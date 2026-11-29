@@ -417,7 +417,8 @@
           "tests/core-follow-up-boundaries.js"
         ],
         "claim": "Exact actual cross-program practice counts toward the app follow-up bound; current core scope overrides historical variant eligibility.",
-        "adaptation": "The numerical bound is an app scheduling choice; no complete composition or release-gate closure is claimed."
+        "adaptation": "The numerical bound is an app scheduling choice; no complete composition or release-gate closure is claimed.",
+        "commit": "ad826fbf32451c144a62def62dcb32469db11381"
       }
     },
     "Movement-specific progression": {

@@ -2441,3 +2441,6 @@ browser suites passed, including four new 320/390px cases. All six controlled/
 two-year duration trajectories remain exact; 108 prescriptions and 432 ordinary
 plans remain unchanged. Source hashes/quotes, audits, suite coverage, release-gate
 checks and all 51 offline assets pass. Real Android acceptance remains open.
+
+Implementation checkpoint: ad826fbf32451c144a62def62dcb32469db11381. Remote CI and DEV checks must
+verify the pushed evidence-anchor commit independently.
