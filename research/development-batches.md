@@ -2420,3 +2420,24 @@ remaining group after the environment restart stopped the local server. No
 assertions were weakened. The 108 prescriptions and 432 ordinary plans match
 the baseline; source/gate/suite audits, generated reports and 51 assets pass.
 Exact-head CI and public DEV verification follow push. All ten areas stay open.
+
+
+## Follow-up scheduling boundaries — 2026-11-29
+
+Baseline 46a3661. Reproduced two failures: five actual squat exposures including
+extra practice outside ABC could still obtain bounded follow-up priority; historical
+C-day circles could reappear after disabling skill sessions. Follow-up selection
+now counts all exact-movement practice and requires current reachable core scope.
+Regression covers future evidence, unchanged earned state/history after settings,
+restoration, immutable planning, and nine duration/frequency combinations.
+
+Rejected broader multi-program consolidation: longitudinal probes increased core
+visits while delaying or losing developing-row qualification. It is not included
+in this change. This safety repair does not establish a complete automatic
+long-term composition strategy. No storage migration or production change.
+
+Verified locally: 83 Node suites, six history-correction tests and all 48 Chromium
+browser suites passed, including four new 320/390px cases. All six controlled/
+two-year duration trajectories remain exact; 108 prescriptions and 432 ordinary
+plans remain unchanged. Source hashes/quotes, audits, suite coverage, release-gate
+checks and all 51 offline assets pass. Real Android acceptance remains open.

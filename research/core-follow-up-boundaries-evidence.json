@@ -1,0 +1,72 @@
+{
+  "date": "2026-11-29",
+  "baseCommit": "46a3661d6bde5a4f37201e20a1b56f7f2ef5e753",
+  "status": "partial",
+  "sources": [
+    {
+      "id": 404,
+      "file": "sources-13.json",
+      "title": "Kettlebell Program Design for Beginners - Tetris of Training Part 1",
+      "url": "https://www.youtube.com/watch?v=sAcBo4H__hE",
+      "sha256": "0d099957e23306ec84dbcdef69940c869c35b26d50ad8117fa6b5e84204a11b4",
+      "quotes": [
+        "you want to spend the majority of your time developing your fundamentals",
+        "the goal is to try to not repeat two of the exact same things two days in a row in the beginning of training"
+      ],
+      "timestamps": null
+    },
+    {
+      "id": 548,
+      "file": "sources-18.json",
+      "title": "Program Design 4 - Basic Kettlebell, 2 Hand Heavy Club, Single arm Club - Training Tetris",
+      "url": "https://www.youtube.com/watch?v=XYuiOsBAvXI",
+      "sha256": "0cdb4d3f1e34f4c8076a90aa4af3133e4b9b693650bff28c68f6b871c2a7dbb2",
+      "quotes": [
+        "we are going to keep these as fundamental programs",
+        "we tend to push people into kettlebells first"
+      ],
+      "timestamps": null
+    },
+    {
+      "id": 288,
+      "file": "sources-09.json",
+      "title": "Kettlebell -the order of operation of learning",
+      "url": "https://www.youtube.com/watch?v=LH5Na78H1pk",
+      "sha256": "16645fd95114060d7c337a674bd007519fd6b8d0029f8de5c1968c988ecb4713",
+      "quotes": [
+        "normally you're adding steps most people do not skip steps",
+        "we have to go back and shore up a weakness"
+      ],
+      "timestamps": null
+    }
+  ],
+  "sourceClaim": "Maintain fundamentals, develop supported steps and address weaknesses. These sources do not prescribe a uniform maintenance frequency, the following scheduling window, or a three-touch rule.",
+  "appAdaptations": [
+    "The existing three-touch follow-up priority bound counts exact movement practice in every program. Unrelated non-core sessions do not reset that bound. This is scheduling priority, not a prohibition on practice or a progression reset.",
+    "Historical core day membership cannot override the currently reachable core scope after settings changes. Restoring a preference restores eligibility without awarding progress.",
+    "The numeric bound remains a Strength Lab adaptation, not a Wildman frequency prescription. No source progression method or V33 storage schema changes."
+  ],
+  "enginePaths": [
+    "engine.js"
+  ],
+  "tests": [
+    "tests/core-follow-up-boundaries.js",
+    "tests/core-follow-up.js",
+    "tests/browser-core-follow-up-boundaries.cjs"
+  ],
+  "remaining": "Sustainable multi-program composition and the other ten release-gate areas remain unresolved. A broader multi-program follow-up experiment was rejected after long-term simulations delayed developing work.",
+  "regressionScope": [
+    "Actual cross-program receipts; future-date exclusion; date correction and undo; immutable projections and V33 restoration",
+    "Train to Settings and Settings to Train skill preference synchronization at 320px and 390px; earned circle state and history unchanged"
+  ],
+  "results": "research/core-follow-up-boundaries-results.json",
+  "baselineCompatibility": "All six controlled/two-year 30/45/60-minute trajectories retain exact counts, qualification dates, progress and next-curriculum metadata; 108 prescriptions and 432 ordinary plans unchanged.",
+  "localVerification": {
+    "nodeSuites": 83,
+    "historyCorrectionTests": 6,
+    "targetedMobileCases": 4,
+    "nodeResult": "passed",
+    "broaderBrowserResult": "passed",
+    "browserSuites": 48
+  }
+}

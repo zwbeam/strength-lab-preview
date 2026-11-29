@@ -498,3 +498,9 @@ recurrence proof or release-gate closure.
 
 Maintenance-host implementation checkpoint: 473fadbbdf010e8b6cef3ab65b2c022eba58c652.
 All ten areas remain unresolved.
+
+
+Follow-up safety refinement (2026-11-29): bounded core follow-up priority counts
+actual exact-movement practice across all programs and respects current core scope
+after skill-session settings changes. Settings do not alter earned progress.
+See research/core-follow-up-boundaries-evidence.json; all ten audit areas remain open.

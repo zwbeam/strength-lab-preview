@@ -869,3 +869,9 @@ earned work; actual begun-lane continuity may preserve the learner while due
 maintenance takes a turn. Hints alone never establish actual work or override
 core, equipment, prerequisite, recovery, duration or progression rules. Read
 research/maintenance-host-evidence.json for source boundaries and diagnostics.
+
+
+Follow-up safety refinement (2026-11-29): bounded core follow-up priority counts
+actual exact-movement practice across all programs and respects current core scope
+after skill-session settings changes. Settings do not alter earned progress.
+See research/core-follow-up-boundaries-evidence.json; all ten audit areas remain open.

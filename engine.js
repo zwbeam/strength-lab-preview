@@ -856,13 +856,17 @@ function blockPlan(s,opts={}){
  const coreVisits=protectedRotation&&s.programComposition.blocks.length===1&&block===s.programComposition.coreBlock&&s.programComposition.continuity!==false&&!opts.projection?timeline.filter(x=>(x.block||'abc')===block&&primaryRecords(x).some(y=>y.actualSets>0)):[];
  const recentCore=coreVisits.at(-1);
  if(protectedRotation&&block===s.programComposition.coreBlock&&s.programComposition.continuity!==false&&!opts.projection&&recentCore&&(recentCore.plan?.timeBlocked?.length||recentCore.plan?.deferred?.length)&&calendarDay(opts.now)-calendarDay(recentCore.date)>=2&&calendarDay(opts.now)-calendarDay(recentCore.date)<=(defaults.reentryDays??14)){
+  const followScope=new Set(coreScopeIds(s,block));
   const followUps=[];for(const item of primaryRecords(recentCore)){
-   if(replaced.has(item.id)||![...days.flatMap(x=>x.ids),...(recentCore.plan?.day?.ids||[])].includes(item.id)||!enabled(item.id)||!deliveredTarget(item)||movementGap(s,item.id,opts.now,through)<2)continue;
+   if(replaced.has(item.id)||!followScope.has(item.id)||![...days.flatMap(x=>x.ids),...(recentCore.plan?.day?.ids||[])].includes(item.id)||!enabled(item.id)||!deliveredTarget(item)||movementGap(s,item.id,opts.now,through)<2)continue;
    const st=stateFor(s,item.id,opts),rx=prescription(s,item.id,opts);
    if(!['legacy','bodyweightPractice'].includes(st.policy.profile)||MOVES[item.id].complex||st.policy.timed||st.policy.continuous||st.policy.roundSeconds||item.policyKey!==rx.policyKey||Number(item.weight)!==rx.weight||rx.sets<1||['reentry','recovery','review','prerequisite'].includes(rx.mode))continue;
    const returning=['reentry','recovery'].includes(item.mode)&&st.phase!=='ready',building=!!st.alternateVolume||st.streak>0&&st.streak<st.policy.exposures;
    if(!returning&&!building)continue;
-   let run=0;for(let i=coreVisits.length-1;i>=0;i--){if(!primaryRecords(coreVisits[i]).some(x=>x.id===item.id&&x.actualSets>0&&x.performed))break;run++;}
+   // Extra actual practice counts even when recorded outside this core.
+   // Unrelated non-core work neither adds a touch nor resets this bound.
+   const practiceVisits=timeline.filter(x=>((x.block||'abc')===block&&primaryRecords(x).some(y=>y.actualSets>0))||(x.items||[]).some(y=>y.id===item.id&&y.actualSets>0)).sort((a,b)=>calendarDay(a.date)-calendarDay(b.date));
+   let run=0;for(let i=practiceVisits.length-1;i>=0;i--){if(!(practiceVisits[i].items||[]).some(x=>x.id===item.id&&x.actualSets>0&&x.performed))break;run++;}
    if(run>=3)continue;
    followUps.push({id:item.id,rank:st.alternateVolume?3:st.streak>0?2:1,reason:returning?'Follow recent clean return practice within the core.':'Complete a bounded clean-exposure follow-up within the core.'});
   }

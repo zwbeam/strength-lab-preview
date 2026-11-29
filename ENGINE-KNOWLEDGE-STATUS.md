@@ -504,3 +504,12 @@ and diagnostics. This is app accounting/continuity, not a source frequency rule.
 All ten areas remain open; genuinely crowded short curricula and wider
 source/physical verification still need work. Runtime rc83-maintenance-hosts
 retains 51 offline assets.
+
+
+Follow-up boundary repair (November 29): current core scope governs eligibility
+even when an old saved C day contained a retired skill variant. Actual exact
+movement practice across other programs counts toward the existing app repeat
+priority bound. Settings preserve earned state; history corrections and undo
+recompute the bound from dated receipts. See research/core-follow-up-boundaries-evidence.json.
+Broader multi-program consolidation was rejected after adverse longitudinal
+results. All ten audit areas remain unresolved. Runtime rc84-follow-up-boundaries.

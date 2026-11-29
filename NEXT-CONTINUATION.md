@@ -929,3 +929,9 @@ remaining group after the environment restart stopped the local server. No
 assertions were weakened. The 108 prescriptions and 432 ordinary plans match
 the baseline; source/gate/suite audits, generated reports and 51 assets pass.
 Exact-head CI and public DEV verification follow push. All ten areas stay open.
+
+
+Follow-up safety refinement (2026-11-29): bounded core follow-up priority counts
+actual exact-movement practice across all programs and respects current core scope
+after skill-session settings changes. Settings do not alter earned progress.
+See research/core-follow-up-boundaries-evidence.json; all ten audit areas remain open.
