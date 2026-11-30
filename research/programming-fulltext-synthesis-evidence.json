@@ -1,0 +1,219 @@
+{
+  "status": "partial",
+  "sources": [
+    {
+      "id": 85,
+      "file": "sources-02.json",
+      "url": "https://www.youtube.com/watch?v=Sb0byJSPDoE",
+      "sha256": "c346045f067510b8f03798fd56b593cb90dc9ad733f8c8fb8b796bc90045c767",
+      "quotes": [
+        "then you'll be able to drop out programs as you need to as your athletic needs change as your equipment availability changes or as the seasons change",
+        "you're not limited by day of the week",
+        "there are three timing formats 30 30 20 10 60 60"
+      ],
+      "offsets": [
+        342,
+        705,
+        5196
+      ]
+    },
+    {
+      "id": 123,
+      "file": "sources-04.json",
+      "url": "https://www.youtube.com/watch?v=xAk3LQhMZDo",
+      "sha256": "caf185bf5eb5f9b8394e1547f0f88f74c73c19bd2ffd7f5f0a9dd0532ebaa9a4",
+      "quotes": [
+        "for just a much shorter period of time and at a lower weight",
+        "the least important one to keep is the snatch",
+        "core concept don't throw it away"
+      ],
+      "offsets": [
+        684,
+        3735,
+        7907
+      ]
+    },
+    {
+      "id": 404,
+      "file": "sources-13.json",
+      "url": "https://www.youtube.com/watch?v=sAcBo4H__hE",
+      "sha256": "0d099957e23306ec84dbcdef69940c869c35b26d50ad8117fa6b5e84204a11b4",
+      "quotes": [
+        "the goal is to try to not repeat two of the exact same things two days in a row in the beginning of training",
+        "the cooldown should be a minimum of 10 minutes",
+        "you want to spend the majority of your time developing your fundamentals"
+      ],
+      "offsets": [
+        5282,
+        6777,
+        7261
+      ]
+    },
+    {
+      "id": 548,
+      "file": "sources-18.json",
+      "url": "https://www.youtube.com/watch?v=XYuiOsBAvXI",
+      "sha256": "0cdb4d3f1e34f4c8076a90aa4af3133e4b9b693650bff28c68f6b871c2a7dbb2",
+      "quotes": [
+        "we are going to keep these as fundamental programs",
+        "the ones that we're gonna pull are the squat and the Turkish getup",
+        "you always train to the weak side first and match it with the strong side"
+      ],
+      "offsets": [
+        511,
+        670,
+        5154
+      ]
+    },
+    {
+      "id": 606,
+      "file": "sources-20.json",
+      "url": "https://www.youtube.com/watch?v=-DoSWaLHDGc",
+      "sha256": "a7d43f3fb2c4fdb95a0f7deeab2fc4c46bc17810b9dc8748dda01c1fea9a2eb9",
+      "quotes": [
+        "we're gonna have to simplify that if you want to keep it in the same amount of time",
+        "this does not have to stay a swing in a turkish getup forever",
+        "we would pick our kettlebell days based on what we wanted to accomplish"
+      ],
+      "offsets": [
+        1767,
+        3752,
+        4328
+      ]
+    }
+  ],
+  "dispositions": [
+    {
+      "sourceId": 85,
+      "status": "full-text-synthesized",
+      "reviewBasis": "Entire archived transcript read; no video verification. Text accounting is not exact protocol implementation.",
+      "contentDisposition": [
+        "ABC denotes distinct programs that interlock; rest/work interruptions shift their sequence rather than consume training. Program choices can change with needs, equipment and season.",
+        "The worked combination is swing, mill-squat and full Bodyweight 101, not arbitrary single exercises claimed equivalent to those complete programs.",
+        "Bodyweight 101 has six workouts and specific introductory 30/30, alternating 20/10 and 60/60 structures with repeated rounds and later optional loading. Current individual app practice routes do not implement that complete protocol.",
+        "Record work and learn timing before harder formats; source pace/rep and weighted-vest examples do not confer automatic progression or waive technique.",
+        "Economic portability, athletic carryover and physiological/pain claims are context; do not turn them into universal medical or performance guarantees."
+      ],
+      "enginePaths": [
+        "engine.js",
+        "programming-education.js"
+      ],
+      "tests": [
+        "tests/synthesis-reconciliation.js",
+        "tests/core-composition.js",
+        "tests/time-budget-feasibility.js"
+      ],
+      "remaining": [
+        "Automatic sustainable phases and source-specific recurrence remain unresolved.",
+        "Full source club/Bodyweight 101 protocols cannot be inferred from individual app routes.",
+        "Visual technique and broad physiological claims are not certified."
+      ]
+    },
+    {
+      "sourceId": 123,
+      "status": "full-text-synthesized",
+      "reviewBasis": "Entire archived transcript read; no video verification. Text accounting is not exact protocol implementation.",
+      "contentDisposition": [
+        "In the conventional-lifting question, preserve familiar fundamental patterns using shorter/lighter practice instead of discarding prior training.",
+        "Examples include submaximal get-up/clean/press/hinge preparation and club/mace rotational patterns, roughly five-to-ten-minute adjuncts. These are examples for another primary program, not universal doses or teaching prerequisites.",
+        "Snatch priority is lower in that particular integration example; it is not a global authorization to remove user-selected snatch training.",
+        "Preserving movement skill is distinct from advancing its original strength method; no adjunct exposure automatically earns original program or component credit.",
+        "Prehab, pain/injury percentages, cosmetic effects and comparisons with gym training are unverified contextual claims. No automatic rehabilitation or risk guarantee is inferred."
+      ],
+      "enginePaths": [
+        "engine.js",
+        "programming-education.js"
+      ],
+      "tests": [
+        "tests/synthesis-reconciliation.js",
+        "tests/core-composition.js",
+        "tests/time-budget-feasibility.js"
+      ],
+      "remaining": [
+        "Automatic sustainable phases and source-specific recurrence remain unresolved.",
+        "Full source club/Bodyweight 101 protocols cannot be inferred from individual app routes.",
+        "Visual technique and broad physiological claims are not certified."
+      ]
+    },
+    {
+      "sourceId": 404,
+      "status": "full-text-synthesized",
+      "reviewBasis": "Entire archived transcript read; no video verification. Text accounting is not exact protocol implementation.",
+      "contentDisposition": [
+        "Beginner examples combine swing/get-up and clean-press/squat in alternative groupings, with recovery days and avoiding consecutive identical work. The example frequency is not a universal schedule.",
+        "Warmup and cooldown belong inside the total time. The source explicitly recommends ten-minute minimum cooldown in this example; an entire twenty-minute main program plus current app preparation cannot be represented as a complete thirty-minute reproduction.",
+        "Fundamentals precede optional harder snatch work; hand/grip exposure and recovery influence ordering. No inferred skin-tear medical prediction is encoded.",
+        "Progressive work can change reps, load or time depending on equipment. The worked numbers do not define every movement\u2019s progression method.",
+        "Source analogies to barbell lifts, physiology and bodybuilding are context, not interchangeable method identities or promises."
+      ],
+      "enginePaths": [
+        "engine.js",
+        "programming-education.js"
+      ],
+      "tests": [
+        "tests/synthesis-reconciliation.js",
+        "tests/core-composition.js",
+        "tests/time-budget-feasibility.js"
+      ],
+      "remaining": [
+        "Automatic sustainable phases and source-specific recurrence remain unresolved.",
+        "Full source club/Bodyweight 101 protocols cannot be inferred from individual app routes.",
+        "Visual technique and broad physiological claims are not certified."
+      ]
+    },
+    {
+      "sourceId": 548,
+      "status": "full-text-synthesized",
+      "reviewBasis": "Entire archived transcript read; no video verification. Text accounting is not exact protocol implementation.",
+      "contentDisposition": [
+        "The example substitutes kettlebell squat/get-up only because a large multi-level two-hand-club program covers corresponding patterns. Basic club front swings/casts are not demonstrated substitutes for that full system.",
+        "Swing/clean-press remain in the kettlebell example, combined with demanding two-hand and lower-intensity single-arm-club days. Work, hand demand and implement loads differ.",
+        "Kettlebell-first accessibility and light-first technical learning are supported context; example starting weights and approximate durations are not owned-equipment mandates.",
+        "Weaker-side-first/matched work is also stated for single-arm clubs; body-side parity must be actual recorded work, not component completion credit.",
+        "Full recovery day and heavy/medium/light arrangement are an adaptable client example, not compulsory Sunday rest or one universal wave. Full club system remains incomplete in the app."
+      ],
+      "enginePaths": [
+        "engine.js",
+        "programming-education.js"
+      ],
+      "tests": [
+        "tests/synthesis-reconciliation.js",
+        "tests/core-composition.js",
+        "tests/time-budget-feasibility.js"
+      ],
+      "remaining": [
+        "Automatic sustainable phases and source-specific recurrence remain unresolved.",
+        "Full source club/Bodyweight 101 protocols cannot be inferred from individual app routes.",
+        "Visual technique and broad physiological claims are not certified."
+      ]
+    },
+    {
+      "sourceId": 606,
+      "status": "full-text-synthesized",
+      "reviewBasis": "Entire archived transcript read; no video verification. Text accounting is not exact protocol implementation.",
+      "contentDisposition": [
+        "The two-KB/two-club-day example alternates implement demands and heavy/light work. It is not a universal four-day requirement.",
+        "Finite time requires selecting complementary programs and changing kettlebell emphasis by goal over time, rather than indefinitely accumulating every movement in every phase.",
+        "Replacement assumes a full seven-family club program with many complexity levels; isolated club routes cannot stand in for all missing families or award their progression credit.",
+        "Off-day mobility/yoga and apparatus comparisons are contextual alternatives, not automatic physiological recovery formulas.",
+        "Movement quality and economical time/equipment are the intended values. Broad athleticism, pain and quality-of-life statements remain unverified outcome claims."
+      ],
+      "enginePaths": [
+        "engine.js",
+        "programming-education.js"
+      ],
+      "tests": [
+        "tests/synthesis-reconciliation.js",
+        "tests/core-composition.js",
+        "tests/time-budget-feasibility.js"
+      ],
+      "remaining": [
+        "Automatic sustainable phases and source-specific recurrence remain unresolved.",
+        "Full source club/Bodyweight 101 protocols cannot be inferred from individual app routes.",
+        "Visual technique and broad physiological claims are not certified."
+      ]
+    }
+  ],
+  "conflicts": [],
+  "remaining": "No universal maintenance frequency follows from these sources; all engine gate areas remain open."
+}

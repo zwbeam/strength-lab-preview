@@ -1,0 +1,147 @@
+{
+  "status": "partial",
+  "sources": [
+    {
+      "id": 130,
+      "file": "sources-04.json",
+      "url": "https://www.youtube.com/watch?v=9tC6sVlnpqY",
+      "sha256": "9fac734dd2578a00c9665c856a5d944fd6e911d4472cbda1384f1754028fae62",
+      "quotes": [
+        "extend the spine flex the spine rotate the spine and stretch the hip",
+        "start with lower times in the beginning if you have to start with one minute start with one minute",
+        "elbows directly underneath our shoulders"
+      ],
+      "offsets": [
+        239,
+        3938,
+        1196
+      ]
+    },
+    {
+      "id": 136,
+      "file": "sources-04.json",
+      "url": "https://www.youtube.com/watch?v=bTGOsMbRvPI",
+      "sha256": "f82ff46baf100c8104e211025e6f4b177de39d31c20a5c12910e6db086fc8939",
+      "quotes": [
+        "you can alter the order of the hips and the spine depending on how much time you have that day",
+        "if that range of motion isn't attainable for you then you need to stack something up",
+        "do an equal amount of time on both sides of your body"
+      ],
+      "offsets": [
+        595,
+        2676,
+        5384
+      ]
+    },
+    {
+      "id": 550,
+      "file": "sources-18.json",
+      "url": "https://www.youtube.com/watch?v=HbFuRSv_gD0",
+      "sha256": "392cb065c3a2d72ed057141a36ceeef635ee3bc92282c658c9401a506777335b",
+      "quotes": [
+        "this is not exactly the warm up this is the warm up format",
+        "if you repeat it twice it's exactly eight minutes on the clock",
+        "below 60 percent of what your working weight is",
+        "if you have a 10 and a 15 pound club then it's probably a 10 pound club",
+        "usually i want a two-minute transition",
+        "i tend to work in smaller spaces"
+      ],
+      "offsets": [
+        975,
+        4214,
+        1346,
+        1394,
+        6726,
+        8236
+      ]
+    }
+  ],
+  "dispositions": [
+    {
+      "sourceId": 130,
+      "status": "full-text-synthesized",
+      "reviewBasis": "Entire archived transcript read; no video verification. This is synthesis accounting, not complete engine integration.",
+      "contentDisposition": [
+        "Extension before flexion in this cooldown example; general extension/flexion/rotation/hips categories.",
+        "Sphinx setup, gaze and breathing are instructional cues requiring visual technique verification; do not prescribe painful range.",
+        "One-minute starting duration and gradual 15-second weekly additions are an example; two/three/four-minute discussion is individual coaching context.",
+        "Affordable equipment-mat discussion is contextual; proposed physiological decompression/resting-length claims are not validated outcomes or medical instructions."
+      ],
+      "enginePaths": [
+        "engine.js",
+        "programming-education.js"
+      ],
+      "tests": [
+        "tests/preparation-engine.js",
+        "tests/preparation-education.js",
+        "tests/synthesis-reconciliation.js"
+      ],
+      "remaining": [
+        "Physical/visual technique confirmation remains open.",
+        "App substitutions and time allocation remain adaptations, not exact source protocols."
+      ]
+    },
+    {
+      "sourceId": 136,
+      "status": "full-text-synthesized",
+      "reviewBasis": "Entire archived transcript read; no video verification. This is synthesis accounting, not complete engine integration.",
+      "contentDisposition": [
+        "Cooldown ordering is adaptable to time and current tightness.",
+        "Pigeon setup, progressive range, support objects and back-leg movement are visual-dependent teaching; ground access and comfortable alternatives remain necessary.",
+        "One-to-four-minute holds and equal sides are source context; shorter comfortable whole-slot app timing is explicitly adapted.",
+        "The less mobile side goes first in this example. Martial-arts and injury/pain explanations are context, not promises or medical treatment."
+      ],
+      "enginePaths": [
+        "engine.js",
+        "programming-education.js"
+      ],
+      "tests": [
+        "tests/preparation-engine.js",
+        "tests/preparation-education.js",
+        "tests/synthesis-reconciliation.js"
+      ],
+      "remaining": [
+        "Physical/visual technique confirmation remains open.",
+        "App substitutions and time allocation remain adaptations, not exact source protocols."
+      ]
+    },
+    {
+      "sourceId": 550,
+      "status": "full-text-synthesized",
+      "reviewBasis": "Entire archived transcript read; no video verification. This is synthesis accounting, not complete engine integration.",
+      "contentDisposition": [
+        "Four categories: light cast/halo, shoulder/neck, spine/roll and hip/shin-box; rotate familiar variants rather than one immutable routine.",
+        "Two rounds of four one-minute stations form the eight-minute example; two 30-second movements may share a station.",
+        "The separate two-minute transition and contextual longer therapeutic warmups are not silently reproduced by an eight-minute budget.",
+        "Very light implement guidance and many movement variants require familiar skills, owned equipment and limited-space substitutions.",
+        "The numerical below-60% statement conflicts with the example 10/15 load ratio (~66.7%). Keep this discrepancy open; the app uses its separate conservative half-load adaptation.",
+        "Therapy, injury and stunt/martial-arts explanations are context; no automatic rehabilitation, rolls/falls or physiological guarantee is licensed."
+      ],
+      "enginePaths": [
+        "engine.js",
+        "programming-education.js"
+      ],
+      "tests": [
+        "tests/preparation-engine.js",
+        "tests/preparation-education.js",
+        "tests/synthesis-reconciliation.js"
+      ],
+      "remaining": [
+        "Physical/visual technique confirmation remains open.",
+        "App substitutions and time allocation remain adaptations, not exact source protocols."
+      ]
+    }
+  ],
+  "conflicts": [
+    {
+      "id": "P550-LOAD",
+      "sourceIds": [
+        550
+      ],
+      "issue": "Below 60% verbal statement versus 10/15-pound example.",
+      "appBehavior": "Existing half-working-load familiar-owned-club cap remains unchanged.",
+      "resolution": "Keep open pending source/video clarification; never silently label the numeric example equivalent to below 60%."
+    }
+  ],
+  "remaining": "Other transcripts and all ten engine gate areas remain unresolved."
+}

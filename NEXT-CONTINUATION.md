@@ -1,5 +1,9 @@
 # Continue Strength Lab integration
 
+Current completion control: [research/COMPLETION-CONTROL.md](research/COMPLETION-CONTROL.md).
+Use the reconciled workstreams and synthesis register; historical open findings
+may be superseded by later implementations.
+
 Use zwbeam/strength-lab-preview branch preview. Read README.md,
 DEVELOPMENT-STATUS.md, TRAINING-RULES.md, MOVEMENT-INTEGRATION-COVERAGE.md, and the latest entries in
 research/development-batches.md. Preserve production, existing V33 keys/history,

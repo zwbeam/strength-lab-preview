@@ -36,3 +36,10 @@ Status: static code inspection, 2026-11-16. Source anchors: `research/contextual
 6. Distinguish app-chosen thresholds (14 days, 70% dose defaults) from Wildman's individualized coaching examples.
 
 No code behavior was changed in this batch; implementation requires test harness review.
+
+## Current reconciliation
+
+This is a historical static audit. A01’s requested explicit lighter-load review
+is now implemented; see ../tests/reentry-load-selection.js and COMPLETION-CONTROL.md.
+Its wider individual-context question remains open. Do not treat all original
+findings as currently missing implementation.

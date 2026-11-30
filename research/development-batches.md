@@ -2470,3 +2470,38 @@ assets and whitespace checks pass. Real Android acceptance remains open.
 
 Implementation checkpoint: 621e130ec87214ad38e765370b3b354b21ad0023. Exact-head CI and public
 DEV verification must follow the preview push independently.
+
+
+## Synthesis completion control and reachable programming reference
+
+Baseline 5500955. Established full-archive evidence reconciliation, eight known
+completion workstreams, 21 unique profiles / 65 movement-profile routes, and an
+explicit 16-lesson instruction queue. Synthesized eight full archived texts #85/#123/#130/#136/#404/#548/#550/#606
+and ten reconciled principles including bounded #281/#557/#496 passages; the full Q&As
+remain undispositioned. Recorded #550’s conflicting light-load numerical example
+without changing the app’s conservative load cap. Reconciled two stale missing
+feature findings against implemented return-load and alternate-volume tests.
+
+Restored the previously unreachable programming education renderer in Learn;
+added five source-linked explanations with clear app limits. No engine dose,
+progression, setting, data migration or production change. New Node checks reject
+false source fingerprints/excerpts/offsets and #441, and exercise actual bilateral
+qualification. Mobile/offline checks verify lesson access and unchanged data.
+Browser server was restarted after environment startup; failed connection-only
+attempts were rerun against verified current bytes. All release areas stay open.
+
+Further full-text programming synthesis identified the central scope constraint:
+#548/#606 substitutions assume a complete club system, while #85’s full Bodyweight
+101 protocol is not reproduced by isolated practice routes. #123 distinguishes
+shorter/lighter familiar maintenance from advancement. Current engine doses and
+histories remain unchanged; these constraints now define the next phase-contract
+batch. An existing paired-swing 390px save timeout was investigated with its
+original assertions; isolated 320/390px rerun passed and remaining suites resumed.
+Learn/smoke coverage started before the final render fix was rechecked separately.
+
+Verified locally: 85 Node suites, six history-correction tests and all 49 browser
+suites passed, including the isolated paired-swing run and resumed remaining
+group. Final five-lesson mobile/offline checks passed at 320/390px; affected
+smoke/curriculum rechecks passed. Source hashes/quotes/offsets, full-archive
+register freshness, suite/gate checks, audits, all 51 offline assets and whitespace
+checks pass. Real Android and all ten release-gate areas remain open.

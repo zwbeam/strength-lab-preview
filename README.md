@@ -1,5 +1,8 @@
 # Strength Lab — Primary App
 
+Current engine/research completion work: [Completion control](research/COMPLETION-CONTROL.md).
+This distinguishes full-text synthesis, bounded source evidence and implemented behavior.
+
 This repository's `preview` branch contains the rebuilt Strength Lab app. The retired interface was removed from the working branch after an archive was created.
 
 ## Recovery checkpoint

@@ -1,0 +1,387 @@
+{
+  "baseCommit": "550095501a7ee6e381679aea7c7eb9938adb9e50",
+  "status": "partial",
+  "sources": [
+    {
+      "id": 281,
+      "file": "sources-09.json",
+      "title": "July 7. 2022 q and a",
+      "url": "https://www.youtube.com/watch?v=OMl0Zapk3RM",
+      "sha256": "0f237540c435fea8a714b2ee09c265385f8c6710ec0ad1ce1b66983c23827e80",
+      "quotes": [
+        "emom is about work capacity",
+        "they're very very different strategies between imam and traditional strength training"
+      ],
+      "offsets": [
+        7523,
+        8013
+      ],
+      "scope": "Reviewed cited passages in their surrounding Q&A context; not whole-video or whole-source certification."
+    },
+    {
+      "id": 557,
+      "file": "sources-18.json",
+      "title": "Q and A may 26",
+      "url": "https://www.youtube.com/watch?v=cCEWf6UHyJI",
+      "sha256": "16fbe4d5da5a46a3c6e8dec790729492705343a0bd5fc7b1196e456bc50decdb",
+      "quotes": [
+        "i think people will do better with multiple short programs",
+        "if you have a small amount of time which most people who work for a living do especially in the summer then there should be short options"
+      ],
+      "offsets": [
+        9439,
+        9664
+      ],
+      "scope": "Reviewed cited passages in their surrounding Q&A context; not whole-video or whole-source certification."
+    },
+    {
+      "id": 496,
+      "file": "sources-16.json",
+      "title": "Mark Wildman Q&A - May 13th, 2023",
+      "url": "https://www.youtube.com/watch?v=Jut85_e-xAk",
+      "sha256": "7eeb5ae40bd3ae3c9eb5586c37ad84f4387ebac04951865c836cafb6897d6030",
+      "quotes": [
+        "your weak side is the limiting reagent",
+        "what you do with the left side you match with the right side",
+        "you can modify anything you want",
+        "is there math to that absolutely not",
+        "you can micro load kettlebells then you can just turn it back into a pure five by five"
+      ],
+      "offsets": [
+        11465,
+        11561,
+        18126,
+        24094,
+        7932
+      ],
+      "scope": "Reviewed cited passages in their surrounding Q&A context; not whole-video or whole-source certification."
+    },
+    {
+      "id": 85,
+      "file": "sources-02.json",
+      "url": "https://www.youtube.com/watch?v=Sb0byJSPDoE",
+      "sha256": "c346045f067510b8f03798fd56b593cb90dc9ad733f8c8fb8b796bc90045c767",
+      "quotes": [
+        "then you'll be able to drop out programs as you need to as your athletic needs change as your equipment availability changes or as the seasons change",
+        "you're not limited by day of the week",
+        "there are three timing formats 30 30 20 10 60 60"
+      ],
+      "offsets": [
+        342,
+        705,
+        5196
+      ]
+    },
+    {
+      "id": 123,
+      "file": "sources-04.json",
+      "url": "https://www.youtube.com/watch?v=xAk3LQhMZDo",
+      "sha256": "caf185bf5eb5f9b8394e1547f0f88f74c73c19bd2ffd7f5f0a9dd0532ebaa9a4",
+      "quotes": [
+        "for just a much shorter period of time and at a lower weight",
+        "the least important one to keep is the snatch",
+        "core concept don't throw it away"
+      ],
+      "offsets": [
+        684,
+        3735,
+        7907
+      ]
+    },
+    {
+      "id": 404,
+      "file": "sources-13.json",
+      "url": "https://www.youtube.com/watch?v=sAcBo4H__hE",
+      "sha256": "0d099957e23306ec84dbcdef69940c869c35b26d50ad8117fa6b5e84204a11b4",
+      "quotes": [
+        "the goal is to try to not repeat two of the exact same things two days in a row in the beginning of training",
+        "the cooldown should be a minimum of 10 minutes",
+        "you want to spend the majority of your time developing your fundamentals"
+      ],
+      "offsets": [
+        5282,
+        6777,
+        7261
+      ]
+    },
+    {
+      "id": 548,
+      "file": "sources-18.json",
+      "url": "https://www.youtube.com/watch?v=XYuiOsBAvXI",
+      "sha256": "0cdb4d3f1e34f4c8076a90aa4af3133e4b9b693650bff28c68f6b871c2a7dbb2",
+      "quotes": [
+        "we are going to keep these as fundamental programs",
+        "the ones that we're gonna pull are the squat and the Turkish getup",
+        "you always train to the weak side first and match it with the strong side"
+      ],
+      "offsets": [
+        511,
+        670,
+        5154
+      ]
+    },
+    {
+      "id": 606,
+      "file": "sources-20.json",
+      "url": "https://www.youtube.com/watch?v=-DoSWaLHDGc",
+      "sha256": "a7d43f3fb2c4fdb95a0f7deeab2fc4c46bc17810b9dc8748dda01c1fea9a2eb9",
+      "quotes": [
+        "we're gonna have to simplify that if you want to keep it in the same amount of time",
+        "this does not have to stay a swing in a turkish getup forever",
+        "we would pick our kettlebell days based on what we wanted to accomplish"
+      ],
+      "offsets": [
+        1767,
+        3752,
+        4328
+      ]
+    }
+  ],
+  "principles": [
+    {
+      "id": "S01",
+      "sourceIds": [
+        281
+      ],
+      "claim": "EMOM/work-capacity examples and traditional strength methods have different structures.",
+      "enginePaths": [
+        "engine.js",
+        "session-timer.js"
+      ],
+      "tests": [
+        "tests/interval-start.js",
+        "tests/preparation-engine.js"
+      ],
+      "status": "adapted-and-tested",
+      "adaptation": "Existing movement-specific timing stays independent; no universal cadence or rest is inferred.",
+      "engineFunctions": [
+        "policyFor",
+        "prescription",
+        "completeRecord"
+      ]
+    },
+    {
+      "id": "S02",
+      "sourceIds": [
+        557
+      ],
+      "claim": "Short modules and optional stacking can accommodate limited time.",
+      "enginePaths": [
+        "engine.js",
+        "rolling-calendar.js"
+      ],
+      "tests": [
+        "tests/time-budget-feasibility.js",
+        "tests/core-follow-up.js"
+      ],
+      "status": "partial",
+      "adaptation": "Hard session ceilings already exist. Full automatic crowded-curriculum composition remains unresolved; 10/15/20-minute examples do not establish universal session lengths.",
+      "engineFunctions": [
+        "timeBudget",
+        "blockPlan",
+        "plan"
+      ]
+    },
+    {
+      "id": "S03",
+      "sourceIds": [
+        496
+      ],
+      "claim": "In the unilateral press answer, the weaker side limits work and the stronger matches.",
+      "enginePaths": [
+        "engine.js",
+        "notebook.js"
+      ],
+      "tests": [
+        "tests/synthesis-reconciliation.js"
+      ],
+      "status": "partial",
+      "adaptation": "Actual bilateral target checks are tested. The app does not automatically identify the weaker side or claim universal parity for rehabilitation.",
+      "engineFunctions": [
+        "completeRecord"
+      ]
+    },
+    {
+      "id": "S04",
+      "sourceIds": [
+        496
+      ],
+      "claim": "Microloadable paired bells allow a fixed-volume load progression example.",
+      "enginePaths": [
+        "engine.js"
+      ],
+      "tests": [
+        "tests/configuration-matrix.js"
+      ],
+      "status": "unresolved",
+      "adaptation": "A separate fixed-volume microload method is not implemented. Do not approximate a small source increment with a larger owned increment. Applicability and source-method review remain.",
+      "engineFunctions": [
+        "availableWorkingLoads",
+        "loadOptions"
+      ]
+    },
+    {
+      "id": "S05",
+      "sourceIds": [
+        496
+      ],
+      "claim": "Changes to a specific timed method require an honest reason; using less load can preserve its interval.",
+      "enginePaths": [
+        "programming-education.js",
+        "engine.js"
+      ],
+      "tests": [
+        "tests/synthesis-reconciliation.js"
+      ],
+      "status": "partial",
+      "adaptation": "Education distinguishes modifications from the source example. Automatic interval/load choice and comprehensive method-label audit are not claimed.",
+      "engineFunctions": [
+        "configureMovement",
+        "policyFor"
+      ]
+    },
+    {
+      "id": "S06",
+      "sourceIds": [
+        496
+      ],
+      "claim": "Return after a break depends on context; the answer rejects a universal mathematical reduction.",
+      "enginePaths": [
+        "engine.js",
+        "programming-education.js"
+      ],
+      "tests": [
+        "tests/reentry-load-selection.js",
+        "tests/browser-reentry-load-selection.cjs"
+      ],
+      "status": "partial",
+      "adaptation": "Explicit owned lighter-load return review already exists. App thresholds and reduced doses remain heuristics, not a source formula; contextual adaptation remains incomplete.",
+      "engineFunctions": [
+        "chooseReentryLoad",
+        "prescription",
+        "stateFor"
+      ]
+    },
+    {
+      "id": "S07",
+      "sourceIds": [
+        548,
+        606
+      ],
+      "claim": "Movement substitution in these examples relies on coverage from complete complementary programs.",
+      "enginePaths": [
+        "engine.js",
+        "programming-education.js"
+      ],
+      "tests": [
+        "tests/synthesis-reconciliation.js",
+        "tests/core-composition.js",
+        "tests/maintenance-cadence.js"
+      ],
+      "status": "partial",
+      "adaptation": "Do not replace get-up/squat with isolated club practice or award component progression. Full seven-family club coverage remains incomplete.",
+      "engineFunctions": [
+        "stateFor",
+        "completeRecord"
+      ]
+    },
+    {
+      "id": "S08",
+      "sourceIds": [
+        85,
+        404,
+        606
+      ],
+      "claim": "Choose and change program emphasis with goals, equipment and finite time rather than accumulating every movement forever.",
+      "enginePaths": [
+        "engine.js",
+        "programming-education.js"
+      ],
+      "tests": [
+        "tests/synthesis-reconciliation.js",
+        "tests/core-composition.js",
+        "tests/maintenance-cadence.js"
+      ],
+      "status": "partial",
+      "adaptation": "A tested automatic phase strategy remains unresolved; no source minimum frequency for every movement is inferred.",
+      "engineFunctions": [
+        "curriculumPlan",
+        "coreAllocation",
+        "plan"
+      ]
+    },
+    {
+      "id": "S09",
+      "sourceIds": [
+        123
+      ],
+      "claim": "Shorter/lighter familiar practice can preserve foundational movement alongside another main program.",
+      "enginePaths": [
+        "engine.js",
+        "programming-education.js"
+      ],
+      "tests": [
+        "tests/synthesis-reconciliation.js",
+        "tests/core-composition.js",
+        "tests/maintenance-cadence.js"
+      ],
+      "status": "partial",
+      "adaptation": "Existing earned maintenance stays separate from original learning targets; this does not prescribe one universal maintenance dose.",
+      "engineFunctions": [
+        "curriculumPlan",
+        "prescription"
+      ]
+    },
+    {
+      "id": "S10",
+      "sourceIds": [
+        85
+      ],
+      "claim": "Full Bodyweight 101 uses specified multi-workout timing formats after introductory learning.",
+      "enginePaths": [
+        "engine.js",
+        "programming-education.js"
+      ],
+      "tests": [
+        "tests/synthesis-reconciliation.js",
+        "tests/core-composition.js",
+        "tests/maintenance-cadence.js"
+      ],
+      "status": "partial",
+      "adaptation": "Individual bodyweight practice routes are partial adaptations, not a complete 30/30 to 20/10 to 60/60 program implementation.",
+      "engineFunctions": [
+        "policyFor",
+        "blockPlan"
+      ]
+    }
+  ],
+  "supersededFindings": [
+    {
+      "old": "research/engine-source-gap-audit-01.md A01",
+      "current": "Explicit lighter-owned-load review is implemented and behavior-tested. Wider return contextualization remains open.",
+      "evidence": "tests/reentry-load-selection.js"
+    },
+    {
+      "old": "ENGINE-KNOWLEDGE-STATUS.md historical rc74 note: alternate subcycle not implemented",
+      "current": "Superseded by the implemented alternate-volume cycle; do not schedule its implementation again.",
+      "evidence": "research/alternate-volume-cycle-evidence.json",
+      "tests": [
+        "tests/alternate-volume-cycle.js",
+        "tests/browser-core-follow-up.cjs"
+      ]
+    }
+  ],
+  "limits": [
+    "This reconciles bounded concepts, not all content in the three Q&As.",
+    "All ten release-gate areas remain unresolved.",
+    "Source inventory, keyword discovery and file existence are not proof of full synthesis or integration."
+  ],
+  "verification": {
+    "nodeSuites": 85,
+    "historyCorrectionTests": 6,
+    "browserSuites": 49,
+    "newMobileCases": 2,
+    "newMobileCoverage": "Five lessons, source links, offline reload and immutable training state at 320/390px",
+    "result": "passed locally; paired-swing original assertions passed in isolated rerun, remaining group resumed; affected smoke/curriculum suites rechecked after render integration"
+  }
+}

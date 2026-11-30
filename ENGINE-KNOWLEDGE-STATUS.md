@@ -1,5 +1,9 @@
 # Strength Lab: engine and transcript integration
 
+Current completion control: [research/COMPLETION-CONTROL.md](research/COMPLETION-CONTROL.md).
+Use the reconciled workstreams and synthesis register; historical open findings
+may be superseded by later implementations.
+
 This is an implementation map, not a claim that the whole archive is integrated.
 Reproduce inventory with `node scripts/audit-curriculum.cjs` and operational routes
 with `node scripts/audit-integration.cjs`. See TRAINING-RULES.md for current engine

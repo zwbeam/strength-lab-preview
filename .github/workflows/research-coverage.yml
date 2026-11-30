@@ -200,6 +200,8 @@ jobs:
           node tests/core-follow-up.js
           node tests/core-follow-up-boundaries.js
           node tests/core-history-order.js
+          node tests/synthesis-reconciliation.js
+          node scripts/reconcile-transcript-synthesis.cjs --check
           node tests/core-day-capacity.js
           node tests/core-scope.js
       # Browser smoke is a separate job. A transient Ubuntu apt outage must not
@@ -320,6 +322,7 @@ jobs:
           node tests/browser-stall-recovery.cjs
           node tests/browser-core-follow-up.cjs
           node tests/browser-core-follow-up-boundaries.cjs
+          node tests/browser-synthesis.cjs
           node tests/browser-core-day-capacity.cjs
           node tests/browser-core-scope.cjs
           node tests/browser-load-setup.cjs

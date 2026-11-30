@@ -1882,6 +1882,25 @@
         ],
         "commit": "c1f11baf1add6059b82445be43a4bc6230a9ee68",
         "verification": "Relevant local behavior suites passed in the complete 68 Node JS / 6 correction / 33 browser suite run. Partial audit only; remaining questions are not closed."
+      },
+      "synthesisControl": {
+        "status": "partial",
+        "baseCommit": "550095501a7ee6e381679aea7c7eb9938adb9e50",
+        "evidence": [
+          "research/programming-synthesis-evidence.json",
+          "research/preparation-fulltext-synthesis-evidence.json",
+          "research/programming-fulltext-synthesis-evidence.json",
+          "research/transcript-synthesis-register.generated.json"
+        ],
+        "enginePaths": [
+          "programming-education.js",
+          "app.js"
+        ],
+        "tests": [
+          "tests/synthesis-reconciliation.js",
+          "tests/browser-synthesis.cjs"
+        ],
+        "limits": "Eight full-text dispositions and ten reconciled principles do not close archive accounting or any other release area."
       }
     }
   }

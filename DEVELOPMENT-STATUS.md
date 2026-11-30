@@ -1,5 +1,9 @@
 # Development status — November 16, 2026
 
+Current completion control: [research/COMPLETION-CONTROL.md](research/COMPLETION-CONTROL.md).
+Use the reconciled workstreams and synthesis register; historical open findings
+may be superseded by later implementations.
+
 Working repository: zwbeam/strength-lab-preview, preview branch. Production is
 unchanged. README data and promotion boundaries remain authoritative.
 

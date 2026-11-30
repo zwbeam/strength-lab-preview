@@ -881,3 +881,11 @@ Chronological follow-up evidence (2026-11-30): planning uses a date-sorted copy 
 filtered history. Imported record order and history date corrections must not
 choose a different latest physical core visit. Saved records and same-day order
 remain intact. See research/core-history-order-evidence.json. All ten areas stay open.
+
+
+Synthesis contract: sources #85/#123/#404/#548/#606 permit changing complementary
+program emphasis under real time constraints. They do not provide a uniform
+maintenance frequency for every movement. Whole-club-program substitutions are
+not licensed by isolated club exercises; source/bodyweight protocols, prerequisites
+and progression histories stay distinct. Full-text synthesis records and open
+questions are in research/COMPLETION-CONTROL.md. Existing engine doses are unchanged.
