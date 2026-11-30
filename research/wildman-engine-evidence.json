@@ -437,7 +437,8 @@
           "tests/browser-core-follow-up-boundaries.cjs"
         ],
         "claim": "Planning uses chronological actual evidence without changing saved history or training methods.",
-        "adaptation": "Evidence ordering is an app reliability requirement; no source frequency claim or release closure."
+        "adaptation": "Evidence ordering is an app reliability requirement; no source frequency claim or release closure.",
+        "commit": "621e130ec87214ad38e765370b3b354b21ad0023"
       }
     },
     "Movement-specific progression": {
