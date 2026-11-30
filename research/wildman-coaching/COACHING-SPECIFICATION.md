@@ -1,9 +1,10 @@
 # Wildman coach — working philosophy specification
 
 **Status: initial cross-source synthesis. Archive-wide review is unfinished.**
-The first two complete archive blocks (#0–#59, 84,252 words) have now been read
-and recorded, alongside eight earlier complete-text dispositions. There are 68
-registered full-text dispositions; the remaining archive is not yet reconciled. Source IDs are
+The first three complete archive blocks (#0–#89, 118,973 words) are now covered.
+Source #85 reuses an earlier complete review instead of being counted twice.
+There are 97 registered full-text dispositions; the remaining archive is not yet
+reconciled. Source IDs are
 inventory order, not publication order or a curriculum.
 This is the coaching model we are trying to understand, independently of the
 current engine. It is not a workout prescription or permission to resume coding.
@@ -76,10 +77,20 @@ ladders as a press exercise versus lighter time-under-tension as a get-up
 breakdown. #14 changes method options with implement geometry, load and available
 increments; #16 gives a volume-based single-arm club example rather than the
 two-hand-club timed method. Purpose and method must be identified before choosing
-the progression mathematics. #47 deliberately slows an advanced clean with
+the progression mathematics. #63 explicitly says one-hand and two-hand club
+programs have separate mathematics even when the first prepares the second.
+#64 primarily treats a paired-bell combination as strength work, while #71 offers
+counted, paced or timed options for another combination. #47 deliberately slows an advanced clean with
 pauses; #57 warns that a midpoint demonstration pause is inappropriate in another
 power-clean task under load. “Faster is better” and “pause everywhere” are both
 wrong as universal coaching rules.
+
+**Measurement is method-specific too:** #82 offers a cat-crawl work duration at
+60% of demonstrated form endurance; #89 offers 60/80% row targets with a specific
+volume relationship and later retesting. Those are actual scoped source options,
+not percentages to generalize to every exercise. #87 permits distance as well as
+time. A technique target, grip/geometry, support and range define what is being
+measured; the exercise label and timer alone are insufficient.
 
 ### P03 — Build competence, then revisit it as demands change
 
@@ -99,7 +110,15 @@ performing the full movement once proves mastery of its difficult transitions.
 accessory program, rather than a calendar-based waiting period for everyone. #52 and #58 also
 assign breakdown drills after someone has learned the whole movement, to refine
 a limiting position or progress to another load. Learning is not just a linear
-list in which a mastered drill is permanently discarded.
+list in which a mastered drill is permanently discarded. #77 also identifies excessive grip tension as a possible
+learning obstacle, while #60 requires secure leverage control for a different
+task. A cue that helps one variant is not automatically right for another.
+#67 explicitly acknowledges different schools and beginner-specific cues.
+
+#83 counts good repetitions meeting the stated straight-leg requirement. #84
+expects low early counts while someone learns. The coach must distinguish
+learning progress, quality in a declared variant and completion of a numerical
+target; doing more attempts is not always the answer to a technical limitation.
 
 ### P04 — The real constraints are part of the program
 
@@ -112,7 +131,9 @@ adapts training sections when available time changes. **Full texts: #85/#606/#55
 Thirty minutes is one legitimate user constraint, not the organizing philosophy.
 The existing engine's eight-minute warmup, ten-minute cooldown and remaining
 strength budget are implementation choices/examples to evaluate later. They are
-not the starting axioms for this research.
+not the starting axioms for this research. Reconfiguration time, ground access,
+padding and safe clearance also matter: “available weight” does not mean a load
+can be changed instantly or that the implement fits this movement/person.
 
 ### P05 — Choose complementary programs; do not assume every movement is always active
 
@@ -229,7 +250,10 @@ not three arbitrary exercise lists. Missed opportunities shift their order.
 time while retaining continuity. #53 says difficulty must become intentionally
 easier at times, with work maintained between harder projects. A lighter day can
 alter load, complexity, duration or role; it is not defined by one universal
-percentage reduction, nor is it necessarily shorter or lower-volume.
+percentage reduction, nor is it necessarily shorter or lower-volume. In #88, the thirty/thirty
+learning format explicitly gives time to record data, orient to the next task and
+recover. Rest has cognitive and logistical purposes as well as physical ones;
+removing it to fit more work can change what is being trained.
 
 **Synthesis:** Overall training frequency, program exposures and movement/tissue
 practice tolerance are different decisions. Select fewer concurrent programs if
@@ -237,6 +261,38 @@ necessary; do not demand equal frequency from every movement or force every day
 to be hard. The exact program-specific recommendations below remain evidence to
 reconcile, not a single finished scheduling formula.
 **Full texts: #33/#34/#45/#49/#53/#56.**
+
+### P13 — Build understanding, then resilient automatic skill
+
+#70 describes a progression toward conscious competence: recognize a limitation,
+understand the cues and intentionally organize the movement. #88 describes a
+further aim of reliable, more automatic execution under stress. These are
+compatible educational aims, not instructions either to think about everything
+forever or to stop attending to quality. A new load or variation can require
+renewed deliberate attention.
+
+#65/#66 show returning to basics when an element changes, varying one task
+variable at a time and slowing when control fails. Their partner/reaction context
+also shows why strength data alone cannot certify activity-specific judgement.
+The coach should reduce programming burden while helping the person understand
+what, why and how—not substitute a completion counter for competence. Absolute
+claims that repetition makes forgetting or incorrect movement impossible remain
+unverified aspirations. **Full texts: #65/#66/#67/#70/#88.**
+
+### P14 — Keep the teaching curriculum and the training program identifiable
+
+An instruction library explains movements and cues. A learning curriculum
+organizes the relevant skill development. A numerical program controls the work,
+progression and recovery for a purpose. They overlap, but #70 explicitly says its
+private-lesson-style teaching series is not the same as the follow-along program.
+
+The named short/full club programs have different family/level counts. #88
+explicitly corrects a Bodyweight 101 release: repeated-exercise twenty/ten and
+in-series twenty/ten are different formats even though the interval numbers match.
+Do not merge versions or reconstruct an absent complete program from scattered
+exercise demonstrations. The available public teaching may support an honestly
+identified adaptation without proving exact reproduction of an announced course.
+**Full texts: #6/#70/#85/#88.**
 
 ## Frequency evidence: keep the level and context explicit
 
@@ -250,10 +306,20 @@ reconcile, not a single finished scheduling formula.
 | #45 | Two weekly club sessions as manageable; three can tax novice hands | Program/tissue adaptation context |
 | #55 | Five-days-weekly mill/throwing-practice language | Exact dose, load and learning-stage scope remain unresolved |
 | #56 | Twice-weekly full single-arm program over repeated weights | Not automatically the same exposure as #55's practice language |
+| #70 | Full two-hand program two/three days; most commonly two alongside others | A named program and its version, not every club drill |
+| #88 | Bodyweight 101 twice weekly alongside other programs; four/five days when used alone | Program role and format determine the recommendation |
 | #53 | Varied short core kickers with multiple time options and easier phases | A particular accessory concept, not every person's entire routine |
 
 ## Interpretations deliberately kept conditional
 
+- **Failure:** #72 generally discourages loss-of-control failure in ballistic
+  work but allows a particular supported floor-press example. This is a bounded
+  exception, not permission to generalize “always fail” or “never fail” across
+  every task and person. Optional aesthetic “candy” follows foundational work in
+  that discussion; it is not required for every goal.
+- **Program versions:** #70 distinguishes named short/full club programs and
+  instruction; #88 explicitly corrects a released timing format. Program identity,
+  purpose and version must remain visible before exact protocol claims.
 - **Frequency:** The #55 five-day practice language has not been conclusively
   reconciled with twice-weekly club programs and novice hand tolerance. “Light
   practice versus heavy training” is a plausible interpretation to investigate,
@@ -303,7 +369,10 @@ source programs or prescriptions**. Exact doses and timelines remain unresolved.
 finds a suitable starting task and checks practical movement competence and usable
 loads. It does not infer readiness from the ownership of 12–32 kg bells or try to
 fill the session with all available skills. It explains what is being learned,
-what successful work would look like, and why the next step follows.
+what successful work would look like, and why the next step follows. It can
+select a smaller controllable task instead of demanding an advanced variant at
+the lowest weight the person happens to own. A broad recommendation to train a
+pattern does not establish readiness for every exercise in that family.
 
 **An experienced trainee returning after a long interruption.** The coach asks
 what changed and distinguishes retained skill from current tolerance for heavy
@@ -340,6 +409,13 @@ is the source's example and rationale, not a prescription for the user's loads.
 forever. There can be renewed technical work, endurance, different complexity or
 a changed goal, with a clear reason for each transition. Preserving earlier skill
 and advancing the current method are distinguishable outcomes.
+
+**Someone practising a crawl or row.** The coach defines the actual target—
+for example, the crawl's form criterion or the row's bar/leg/grip setup—before
+using a baseline. Source #82's duration percentage and #89's rep/volume strategy
+are method-specific options. Changing setup is not automatically proof that the
+same benchmark improved. This is a proposed coaching interpretation, not a new
+app protocol or an assumption that everyone needs a maximum test.
 
 ## Existing development: preserve now, judge against the model later
 

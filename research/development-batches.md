@@ -2562,3 +2562,30 @@ exploration/marketing is accounted for without turning it into mandatory feature
 Relevant research checks passed; runtime files stay byte-identical. No engine/UI
 work, application testing project, production change or new completion estimate.
 Next cursor: #60–#89, reusing the existing complete #85 disposition.
+
+
+## Philosophy synthesis — complete archive block #60–#89
+
+Kept the runtime freeze at b2d5f8ede66052f4766bd344e80c550c2e9ef01b. Read
+29 new full archived texts (32,770 words) and reused the existing complete #85
+disposition. All of sources-02.json is covered, 34,721 words including that
+reused source. Sequential coverage now reaches #0–#89 / 118,973 words; the
+register holds 97 unique full-text dispositions with 622 remaining to reconcile.
+
+Refined the same coaching specification. Conscious understanding and reliable
+automatic skill are connected educational aims; instruction, learning curriculum
+and numerical program are distinct. Preserved named-program versions, including
+the explicitly corrected Bodyweight 101 twenty/ten formats. Specific source
+options include form-endurance baseline dosing, setup-qualified row targets and
+volume/retest cycles, rather than generic percentages for every movement.
+
+Other refinements: rest can support learning/data/task orientation, appropriate
+preparation is more than getting warm, training to failure has a bounded floor-
+press exception, and accessory/aesthetic work has a purpose distinct from main
+athletic work. Some technique cues depend on variant/learning stage; percentage,
+support-position and program-version ambiguities remain explicit. No universal
+medical guarantees or automatic numerical rules were invented.
+
+Existing source/hash/excerpt/offset, duplicate/accounting and gate checks pass.
+All 51 runtime assets are verified against the freeze checkpoint. No engine/UI
+changes or application QA detour. Next cursor: sources-03.json, #90–#119.

@@ -53,19 +53,23 @@ test totals or lines of code. Preserve existing user data and all Git history.
 
 ## Verified research checkpoint
 
-The first two complete inventory blocks (#0–#59) are recorded in
-`../foundations-00-fulltext-synthesis-evidence.json` and
-`../foundations-01-fulltext-synthesis-evidence.json`: sixty full texts, 84,252
-words. Eight earlier full-text dispositions are retained, giving 68 registered
-complete-content dispositions and 651 remaining to reconcile. Remaining records
-are not presumed never read; they lack full dispositions in this register.
-Bounded long-Q&A excerpts remain bounded, not whole-source certification.
+The first three complete inventory blocks (#0–#89) are covered by the
+foundations-00/01/02-fulltext-synthesis-evidence.json records and the reused
+complete #85 review in programming-fulltext-synthesis-evidence.json. Sequential
+coverage is ninety texts / 118,973 words. There are 97 unique full-content
+dispositions overall (seven additional earlier records outside that range), with
+622 remaining to reconcile. Remaining sources are not presumed never read; they
+lack complete-content dispositions in this register. Bounded long-Q&A excerpts
+remain bounded rather than certifying a whole source.
 
-Next cursor: sources-02.json, #60–#89. Source #85 already has a full-text
-disposition in programming-fulltext-synthesis-evidence.json; reuse/cross-reference
-it instead of adding a duplicate. Source order is inventory order, not chronology
-or a proposed course. Continue reading complete content and refining the same
-coaching specification. Never infer a settled rule from the existing engine.
+This block added 29 new full-text reviews / 32,770 words; #85 was reused without
+a duplicate. It refined education/competence goals, program/version identity,
+rest and preparation purpose, supported failure exceptions and method-specific
+quality/baseline measurement. The core philosophy remains provisional.
+
+Next cursor: sources-03.json, #90–#119. Read complete sources and refine this same
+model without resuming engine/UI development. Source order is inventory order,
+not chronology or a proposed course. Preserve contradictions and uncertainty.
 
 The legacy register's engine/profile counts and ten implementation-mapped
 principles are historical implementation accounting, not a measurement of this
