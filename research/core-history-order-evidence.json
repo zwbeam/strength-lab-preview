@@ -1,0 +1,67 @@
+{
+  "date": "2026-11-30",
+  "baseCommit": "2755fe6179c85308d9bc460ae7b33e4fa3f91126",
+  "status": "partial",
+  "sources": [
+    {
+      "id": 404,
+      "file": "sources-13.json",
+      "title": "Kettlebell Program Design for Beginners - Tetris of Training Part 1",
+      "url": "https://www.youtube.com/watch?v=sAcBo4H__hE",
+      "sha256": "0d099957e23306ec84dbcdef69940c869c35b26d50ad8117fa6b5e84204a11b4",
+      "quotes": [
+        "you want to spend the majority of your time developing your fundamentals",
+        "the goal is to try to not repeat two of the exact same things two days in a row in the beginning of training"
+      ],
+      "timestamps": null
+    },
+    {
+      "id": 548,
+      "file": "sources-18.json",
+      "title": "Program Design 4 - Basic Kettlebell, 2 Hand Heavy Club, Single arm Club - Training Tetris",
+      "url": "https://www.youtube.com/watch?v=XYuiOsBAvXI",
+      "sha256": "0cdb4d3f1e34f4c8076a90aa4af3133e4b9b693650bff28c68f6b871c2a7dbb2",
+      "quotes": [
+        "we are going to keep these as fundamental programs",
+        "we tend to push people into kettlebells first"
+      ],
+      "timestamps": null
+    },
+    {
+      "id": 288,
+      "file": "sources-09.json",
+      "title": "Kettlebell -the order of operation of learning",
+      "url": "https://www.youtube.com/watch?v=LH5Na78H1pk",
+      "sha256": "16645fd95114060d7c337a674bd007519fd6b8d0029f8de5c1968c988ecb4713",
+      "quotes": [
+        "normally you're adding steps most people do not skip steps",
+        "we have to go back and shore up a weakness"
+      ],
+      "timestamps": null
+    }
+  ],
+  "sourceClaim": "Maintain fundamentals, develop supported steps and address weaknesses. These sources do not prescribe a uniform maintenance frequency, the following scheduling window, or a three-touch rule.",
+  "appAdaptations": [
+    "blockPlan sorts its filtered history copy by calendar date before selecting recent core practice and replaying follow-up debt. It does not reorder saved sessions. Equal-date storage order remains stable.",
+    "A reversed or rotated valid backup and a history date correction must produce the same plan as the identical chronologically ordered dated evidence. Numeric spacing, repeat bounds, source methods, owned loads and progression rules remain unchanged.",
+    "Chronological evidence handling is a Strength Lab reliability rule, not a source-prescribed training frequency. No source integration area is closed."
+  ],
+  "enginePaths": [
+    "engine.js"
+  ],
+  "tests": [
+    "tests/core-history-order.js",
+    "tests/browser-core-follow-up-boundaries.cjs"
+  ],
+  "remaining": "Crowded short curricula and broader source-to-engine integration remain unresolved; this repair does not establish a complete rotation strategy.",
+  "results": "research/core-history-order-results.json",
+  "baselineCompatibility": "All six controlled/two-year duration trajectories retain exact counts, qualification dates, progress and next-curriculum metadata; 108 prescriptions and 432 ordinary plans remain unchanged.",
+  "localVerification": {
+    "nodeSuites": 84,
+    "historyCorrectionTests": 6,
+    "browserSuites": 48,
+    "targetedMobileCases": 6,
+    "result": "passed",
+    "offlineAssets": 51
+  }
+}

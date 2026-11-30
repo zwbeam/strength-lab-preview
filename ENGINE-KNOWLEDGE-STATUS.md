@@ -513,3 +513,9 @@ priority bound. Settings preserve earned state; history corrections and undo
 recompute the bound from dated receipts. See research/core-follow-up-boundaries-evidence.json.
 Broader multi-program consolidation was rejected after adverse longitudinal
 results. All ten audit areas remain unresolved. Runtime rc84-follow-up-boundaries.
+
+
+Chronological follow-up evidence (2026-11-30): planning uses a date-sorted copy of
+filtered history. Imported record order and history date corrections must not
+choose a different latest physical core visit. Saved records and same-day order
+remain intact. See research/core-history-order-evidence.json. All ten areas stay open.

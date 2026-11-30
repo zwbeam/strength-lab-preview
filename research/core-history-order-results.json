@@ -1,0 +1,147 @@
+{
+  "baselineCommit": "2755fe6179c85308d9bc460ae7b33e4fa3f91126",
+  "command": "node scripts/compare-curriculum.cjs BASELINE_ENGINE",
+  "syntheticActualsOnly": true,
+  "trajectories": [
+    {
+      "scenario": "forty-week-controlled",
+      "minutes": 30,
+      "unchanged": true,
+      "counts": {
+        "workouts": 120,
+        "core": 96,
+        "developingReturns": 4,
+        "earnedReturns": 8,
+        "progressingWork": 16,
+        "maintenance": 6,
+        "maintenanceAlongside": 17
+      },
+      "milestones": {
+        "hingePractice": "2026-01-26",
+        "bodyweightRow": "2026-05-18"
+      }
+    },
+    {
+      "scenario": "forty-week-controlled",
+      "minutes": 45,
+      "unchanged": true,
+      "counts": {
+        "workouts": 120,
+        "core": 70,
+        "developingReturns": 0,
+        "earnedReturns": 26,
+        "progressingWork": 40,
+        "maintenance": 50,
+        "maintenanceAlongside": 78
+      },
+      "milestones": {
+        "hingePractice": "2026-01-23",
+        "bodyweightRow": "2026-02-20",
+        "bodyweightSquat": "2026-03-20",
+        "stepBackLunge": "2026-03-23",
+        "hipDropTwoHand": "2026-04-17",
+        "bearSquat": "2026-04-22",
+        "hipDropSingleHand": "2026-04-24"
+      }
+    },
+    {
+      "scenario": "forty-week-controlled",
+      "minutes": 60,
+      "unchanged": true,
+      "counts": {
+        "workouts": 120,
+        "core": 64,
+        "developingReturns": 0,
+        "earnedReturns": 27,
+        "progressingWork": 40,
+        "maintenance": 67,
+        "maintenanceAlongside": 67
+      },
+      "milestones": {
+        "hingePractice": "2026-01-23",
+        "bodyweightRow": "2026-02-20",
+        "bodyweightSquat": "2026-03-20",
+        "stepBackLunge": "2026-03-23",
+        "hipDropTwoHand": "2026-04-10",
+        "bearSquat": "2026-04-17",
+        "hipDropSingleHand": "2026-04-24"
+      }
+    },
+    {
+      "scenario": "two-year-constraints",
+      "minutes": 30,
+      "unchanged": true,
+      "counts": {
+        "workouts": 286,
+        "core": 266,
+        "developingReturns": 5,
+        "earnedReturns": 12,
+        "progressingWork": 12,
+        "maintenance": 3,
+        "maintenanceAlongside": 15
+      },
+      "milestones": {
+        "hingePractice": "2026-01-23",
+        "bodyweightRow": "2027-08-20"
+      }
+    },
+    {
+      "scenario": "two-year-constraints",
+      "minutes": 45,
+      "unchanged": true,
+      "counts": {
+        "workouts": 286,
+        "core": 221,
+        "developingReturns": 1,
+        "earnedReturns": 48,
+        "progressingWork": 47,
+        "maintenance": 47,
+        "maintenanceAlongside": 105
+      },
+      "milestones": {
+        "hingePractice": "2026-01-23",
+        "bodyweightRow": "2026-02-20",
+        "bodyweightSquat": "2026-03-20",
+        "stepBackLunge": "2026-03-27",
+        "hipDropTwoHand": "2026-04-20",
+        "bearSquat": "2026-05-18",
+        "hipDropSingleHand": "2026-06-12"
+      }
+    },
+    {
+      "scenario": "two-year-constraints",
+      "minutes": 60,
+      "unchanged": true,
+      "counts": {
+        "workouts": 286,
+        "core": 215,
+        "developingReturns": 0,
+        "earnedReturns": 50,
+        "progressingWork": 46,
+        "maintenance": 79,
+        "maintenanceAlongside": 104
+      },
+      "milestones": {
+        "hingePractice": "2026-01-23",
+        "bodyweightRow": "2026-02-20",
+        "bodyweightSquat": "2026-03-20",
+        "stepBackLunge": "2026-03-27",
+        "hipDropTwoHand": "2026-04-20",
+        "bearSquat": "2026-04-24",
+        "hipDropSingleHand": "2026-05-01"
+      }
+    }
+  ],
+  "performanceDiagnostic": [
+    {
+      "scenario": "history-lookup",
+      "sessions": 3000,
+      "movementsPerSession": 10,
+      "iterations": 5,
+      "identical": true,
+      "baselineMs": 10.82,
+      "currentMs": 8.31,
+      "limit": "Synthetic local lookup timing, not a real-device latency guarantee"
+    }
+  ]
+}

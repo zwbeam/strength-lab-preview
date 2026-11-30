@@ -805,7 +805,7 @@ function coreScopeIds(s,block){
 }
 function blockPlan(s,opts={}){
  opts={...opts,now:opts.now??new Date()};opts.readiness??=readinessFor(s,opts.now);
- const through=opts.evidenceThrough??opts.now,timeline=sessionsThrough(s,through,opts.projection);
+ const through=opts.evidenceThrough??opts.now,timeline=sessionsThrough(s,through,opts.projection).sort((a,b)=>calendarDay(a.date)-calendarDay(b.date));
  const block=s.programBlock||'abc';if(!BLOCKS[block])throw Error('Unknown program block');
  const days=block==='abc'?abcDaysFor(s,timeline.filter(x=>(x.items||[]).some(y=>y.actualSets>0)).length):BLOCKS[block].days;
  const slot=timeline.filter(x=>x.slot!==undefined&&(x.block||'abc')===block&&(x.notebookVersion!==1||primaryRecords(x).some(y=>y.actualSets>0))&&(x.calendarVersion!==1||primaryRecords(x).every(y=>y.performed===true))).length%days.length;

@@ -845,3 +845,9 @@ Follow-up safety refinement (2026-11-29): bounded core follow-up priority counts
 actual exact-movement practice across all programs and respects current core scope
 after skill-session settings changes. Settings do not alter earned progress.
 See research/core-follow-up-boundaries-evidence.json; all ten audit areas remain open.
+
+
+Chronological follow-up evidence (2026-11-30): planning uses a date-sorted copy of
+filtered history. Imported record order and history date corrections must not
+choose a different latest physical core visit. Saved records and same-day order
+remain intact. See research/core-history-order-evidence.json. All ten areas stay open.

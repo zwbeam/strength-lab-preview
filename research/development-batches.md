@@ -2444,3 +2444,26 @@ checks and all 51 offline assets pass. Real Android acceptance remains open.
 
 Implementation checkpoint: ad826fbf32451c144a62def62dcb32469db11381. Remote CI and DEV checks must
 verify the pushed evidence-anchor commit independently.
+
+
+## Chronological core history — 2026-11-30
+
+Baseline 2755fe6. A valid reversed import of nine actual core workouts lost its
+circles follow-up even though all dated work and earned state were identical.
+The core planner used storage order to identify its latest physical visit.
+History date correction also preserves storage order, making this a real
+correction/restore reliability issue. blockPlan now sorts its filtered copy by
+calendar day. Stable same-day order and saved history are preserved. Numeric
+frequency, method/load identities, progression and V33 root/storage stay intact.
+
+Regression compares full plans for reversed/rotated backups and date correction/
+undo, checks immutable projections/restores and nine time/frequency cases. Mobile
+coverage imports reversed history at 320/390px and checks both directions of
+Train/Settings skill toggles without changing earned progress or saved history.
+All ten release areas remain unresolved; crowded composition is not closed.
+
+Verified locally: all 84 Node suites, six history-correction tests and 48 Chromium
+browser suites passed, including six 320/390px boundary cases. All six controlled/
+two-year duration trajectories remain exact; 108 prescriptions and 432 ordinary
+plans are unchanged. Source hashes/quotes, audits, gate/suite coverage, 51 offline
+assets and whitespace checks pass. Real Android acceptance remains open.
