@@ -9,9 +9,11 @@ The user has frozen feature, interface and programming development at preview
 Synthesize the archive as a whole first. Preserve existing code and data; retain or
 revise the engine only after the coherent coaching model is established. Necessary
 data-integrity or research-blocking repairs are the only implementation exception.
-Current research cursor: the complete #0–#29 block is recorded (30 new full-text
-reviews; 38 total registered dispositions including the earlier eight). Continue
-with sources-01.json / #30–#59 and revise the coaching model as evidence changes.
+Current research cursor: complete blocks #0–#59 are recorded (60 full texts /
+84,252 words in the sequential pass; 68 total registered dispositions including
+eight earlier reviews). Continue sources-02.json / #60–#89. #85 is already fully
+dispositioned; reuse its record instead of duplicating it. Refine the same coaching
+model and preserve unresolved scope/dose questions.
 No claim of completed whole-archive philosophy is made.
 Older engine-phase priorities below are historical and superseded by this direction.
 

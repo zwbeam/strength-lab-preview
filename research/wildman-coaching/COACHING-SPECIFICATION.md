@@ -1,8 +1,9 @@
 # Wildman coach — working philosophy specification
 
 **Status: initial cross-source synthesis. Archive-wide review is unfinished.**
-The first complete archive block (#0–#29, 49,605 words) has now been read and
-recorded, alongside eight earlier complete-text dispositions. Source IDs are
+The first two complete archive blocks (#0–#59, 84,252 words) have now been read
+and recorded, alongside eight earlier complete-text dispositions. There are 68
+registered full-text dispositions; the remaining archive is not yet reconciled. Source IDs are
 inventory order, not publication order or a curriculum.
 This is the coaching model we are trying to understand, independently of the
 current engine. It is not a workout prescription or permission to resume coding.
@@ -23,6 +24,20 @@ These sources do not establish one compulsory implement, exercise or weekly plan
 for every person. #9 is a historical app-development proposal, not a promise about
 what Strength Lab already implements.
 
+## The emerging coaching model in plain language
+
+Build a broad base of useful movement, then direct it toward the person's life
+and chosen activities. Select a manageable number of complementary programs
+that can receive enough practice. Learn and revisit the important positions; use
+the mathematics appropriate to that program's purpose. Develop both sides, and
+change demands intentionally as load, skill and life change. Include easier work
+in the plan rather than making everything harder forever. Use meaningful variety
+where it helps the program or adherence. Track work and quality to inform the
+next choice, without treating numbers as a guarantee of mastery or health.
+
+This is a provisional interpretation of the reviewed sources, not a finalized
+universal rulebook or an executable engine specification.
+
 ## Emerging principles and their boundaries
 
 ### P01 — Direction over a lifetime, rather than collecting workouts
@@ -37,7 +52,10 @@ routines, while #25 distinguishes useful complementary variety from aimless
 exercise changes. Repeated practice is important in a learning/strength cycle;
 it is not a command that every accessory workout must be identical. Both roles
 can coexist. The archive has not yet established universal phase lengths,
-rotation frequencies or mastery thresholds.
+rotation frequencies or mastery thresholds. #53 names the accessory design
+“constant variance within a theme”; #54 explicitly connects knowledgeable variety
+to enjoyment and consistency. Variety can have a legitimate adherence role as
+well as a technical training purpose.
 
 ### P02 — There are different kinds of training mathematics
 
@@ -58,7 +76,10 @@ ladders as a press exercise versus lighter time-under-tension as a get-up
 breakdown. #14 changes method options with implement geometry, load and available
 increments; #16 gives a volume-based single-arm club example rather than the
 two-hand-club timed method. Purpose and method must be identified before choosing
-the progression mathematics.
+the progression mathematics. #47 deliberately slows an advanced clean with
+pauses; #57 warns that a midpoint demonstration pause is inappropriate in another
+power-clean task under load. “Faster is better” and “pause everywhere” are both
+wrong as universal coaching rules.
 
 ### P03 — Build competence, then revisit it as demands change
 
@@ -75,7 +96,10 @@ from a later numerical program. #18/#23/#24 teach component practice and connect
 bottom, middle and upper portions of a complex get-up; they do not assume that
 performing the full movement once proves mastery of its difficult transitions.
 #22 offers demonstrated basic abilities as entry to a particular intermediate
-accessory program, rather than a calendar-based waiting period for everyone.
+accessory program, rather than a calendar-based waiting period for everyone. #52 and #58 also
+assign breakdown drills after someone has learned the whole movement, to refine
+a limiting position or progress to another load. Learning is not just a linear
+list in which a mastered drill is permanently discarded.
 
 ### P04 — The real constraints are part of the program
 
@@ -168,8 +192,72 @@ Aesthetic or sport goals can be legitimate choices, but personal long-duration
 preferences (#28), advanced targets (#0/#17/#27) and promotional guarantees
 should not become compulsory milestones for every person.
 
+### P10 — General preparation, relevant preparation and the actual activity differ
+
+#36 explicitly describes a broad general-physical-preparedness base, followed by
+activity-specific preparation, sport-specific technique and mental/emotional
+readiness. A movement's role changes with the person and goal: a hinge may be
+general practice for one person and preparation for riding for another. A coach
+identifies the missing piece, practises it, then reintegrates it into the activity.
+
+Strength or a recorded exercise total does not certify sport technique, emotional
+readiness or safe execution of another skill. The pyramid is a coaching framework,
+not proof that an app can calculate all forms of readiness from a single score.
+**Full text: #36; supporting context: #34/#53.**
+
+### P11 — Develop both sides for a long training life
+
+#39 gives a strong, explicit general recommendation: let the weaker side limit
+the work and match it with the stronger, rather than adding extra strong-side
+repetitions. This extends beyond pressing to directional and skill practice. The
+weaker side is not assumed to be left. #32 also recommends balanced mill and
+reverse-mill practice; #50 uses directional changes to expose deficient control.
+
+The same source recognizes temporary specialization for competition/performance
+and a subsequent return to balancing the neglected side. Its long-horizon advice
+is not an individualized rehabilitation prescription or a guarantee against injury.
+**Full texts: #32/#39/#50.**
+
+### P12 — Match program count and demand to actual practice capacity
+
+#33 explicitly distinguishes A/B for three/four days (preferring four) from A/B/C
+for five/six, warning that three separate programs spread practice too thin at
+four days. Here the letters mean distinct programs, each with its own progression,
+not three arbitrary exercise lists. Missed opportunities shift their order.
+
+#34 adds activity outside one's control and describes reducing controlled training
+time while retaining continuity. #53 says difficulty must become intentionally
+easier at times, with work maintained between harder projects. A lighter day can
+alter load, complexity, duration or role; it is not defined by one universal
+percentage reduction, nor is it necessarily shorter or lower-volume.
+
+**Synthesis:** Overall training frequency, program exposures and movement/tissue
+practice tolerance are different decisions. Select fewer concurrent programs if
+necessary; do not demand equal frequency from every movement or force every day
+to be hard. The exact program-specific recommendations below remain evidence to
+reconcile, not a single finished scheduling formula.
+**Full texts: #33/#34/#45/#49/#53/#56.**
+
+## Frequency evidence: keep the level and context explicit
+
+| Source | What is actually recommended or described | Important qualification |
+| --- | --- | --- |
+| #14 | Lifelong squat pattern, probably twice weekly | A pattern, not every named squat variant |
+| #35 | Get-up practice in some form twice weekly across life | Ground competence does not require the same loaded variant forever |
+| #32 | Mill/reverse-mill equally on the same day, at least twice weekly | Scoped club/directional recommendation |
+| #33 | A/B for three/four days, preference four; A/B/C for five/six | Overall concurrent-program framework; it explicitly warns about thin practice |
+| #34 | Shorten controlled programs when uncontrolled sport demands rise | A coaching response, not a fixed activity-recovery buffer |
+| #45 | Two weekly club sessions as manageable; three can tax novice hands | Program/tissue adaptation context |
+| #55 | Five-days-weekly mill/throwing-practice language | Exact dose, load and learning-stage scope remain unresolved |
+| #56 | Twice-weekly full single-arm program over repeated weights | Not automatically the same exposure as #55's practice language |
+| #53 | Varied short core kickers with multiple time options and easier phases | A particular accessory concept, not every person's entire routine |
+
 ## Interpretations deliberately kept conditional
 
+- **Frequency:** The #55 five-day practice language has not been conclusively
+  reconciled with twice-weekly club programs and novice hand tolerance. “Light
+  practice versus heavy training” is a plausible interpretation to investigate,
+  not an established resolution we may silently encode.
 - **Entry point:** #9 describes a club-first historical app rollout; #10 promotes
   swings broadly; #29 teaches preparatory drills; #22 conditions entry on relevant
   abilities. We have not established one compulsory first program for everyone.
@@ -229,10 +317,24 @@ promise every movement equal frequency or assume one club drill replaces a full
 club curriculum. The foundations/maintenance/phase decision is explicit and must
 be supported before being automated.
 
+**A person with three or four training opportunities who wants many programs.**
+The coach explains that the number of independent learning programs affects how
+often each is practised. #33's A/B framework is relevant evidence; it does not
+justify assigning all selected skills and hoping a long rotation solves it. The
+precise curriculum is still to be synthesized, not prescribed here.
+
 **A person whose work, sport or family interrupts training.** The plan remains
 intelligible when rest or other activities shift opportunities. A missed date is
 not imagined completed work. The coach considers actual demands rather than
-blindly issuing catch-up sessions or escalating loads.
+blindly issuing catch-up sessions or escalating loads. Controlled work may become
+shorter/easier while preserving continuity (#34/#53); a planned easier exposure
+can serve a legitimate goal without being labelled a failed progression.
+
+**A trainee with a much stronger right press than left.** In #39's example, the
+coach uses what the weaker side can actually do and matches it on the stronger
+side; more strong-side reps are not the solution. Goals involving temporary
+one-sided performance are distinguished from long-term balanced training. This
+is the source's example and rationale, not a prescription for the user's loads.
 
 **A trainee who has practised for years.** Progress need not mean adding weight
 forever. There can be renewed technical work, endurance, different complexity or

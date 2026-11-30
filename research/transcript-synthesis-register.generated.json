@@ -8,10 +8,10 @@
       441
     ],
     "archiveWords": 954966,
-    "identityLinkedSources": 53,
-    "boundedExcerptLinkedSources": 49,
-    "fullTextDispositions": 38,
-    "remainingFullTextDispositions": 681,
+    "identityLinkedSources": 83,
+    "boundedExcerptLinkedSources": 79,
+    "fullTextDispositions": 68,
+    "remainingFullTextDispositions": 651,
     "wholeTranscriptIntegrationCertified": 0,
     "principlesReconciledThisBatch": 10,
     "operationalMovements": 54,
@@ -923,6 +923,659 @@
       ]
     },
     {
+      "sourceId": 30,
+      "status": "full-text-synthesized",
+      "reviewBasis": "Entire archived text read; not video/technique certification. No current-engine assumptions used to interpret the source.",
+      "contentDisposition": [
+        "Training need not be exclusive allegiance to one discipline; select useful elements from different forms of training.",
+        "The example combines halo with a horn-held pickup/clean reset to practise loaded standing, shoulder movement and repeatable technique, including alternating halo directions.",
+        "Fifty total repetitions, equal directions, suggested male/female loads and three/five-day weekly totals are explicit examples/recommendations for this warmup concept, not the sole preparation protocol or proof of readiness for every learner.",
+        "Controlled clean movement and slower/cleaner execution are emphasized before merely accumulating repetitions. Visual grip, gaze, elbow and posture cues require qualification.",
+        "Claims of statistical significance, physiology and universally appropriate endurance loads are not established by the narration. Other warmup formats in the archive remain legitimate contexts."
+      ],
+      "coachingDestinations": [
+        "purpose",
+        "program selection",
+        "method and skill progression",
+        "individual constraints"
+      ],
+      "remaining": [
+        "Cross-source context and visual-dependent technique remain open.",
+        "Source examples, personal preferences and clinical/performance claims are not automatically universal prescriptions."
+      ]
+    },
+    {
+      "sourceId": 31,
+      "status": "full-text-synthesized",
+      "reviewBasis": "Entire archived text read; not video/technique certification. No current-engine assumptions used to interpret the source.",
+      "contentDisposition": [
+        "The stagger-stance backwards circle is explicitly optional advanced complexity after extensive foundational outside-circle practice; the broad endorsement of club training does not endorse this variation for novices.",
+        "Two-hand then single-hand outside-circle learning and sufficient demonstrated rotation prepare the advanced staggered direction; baseline drills remain useful rather than becoming obsolete.",
+        "A shin-box-based rotational preparation and two/three-minute holds are described for this particular mobility requirement, not a universal mandatory warmup or a substitute for clinical assessment.",
+        "Three-and-a-half years, seven weights, sex/frame-based increments and load ratios are source illustrations of substantial preparation. Time alone does not prove movement readiness.",
+        "The phrase at least 40% of heavy single-arm weight is ambiguous against the stated intent to use a sufficiently light controllable load; preserve it for video/context clarification rather than encoding an automatic minimum.",
+        "Visual clearance, extreme rotation, fixed-foot stance and catching demand direct technique verification. Injury/pain/performance guarantees and universal ranges are not established."
+      ],
+      "coachingDestinations": [
+        "purpose",
+        "program selection",
+        "method and skill progression",
+        "individual constraints"
+      ],
+      "remaining": [
+        "Cross-source context and visual-dependent technique remain open.",
+        "Source examples, personal preferences and clinical/performance claims are not automatically universal prescriptions."
+      ]
+    },
+    {
+      "sourceId": 32,
+      "status": "full-text-synthesized",
+      "reviewBasis": "Entire archived text read; not video/technique certification. No current-engine assumptions used to interpret the source.",
+      "contentDisposition": [
+        "The reverse/outside mill is distinguished from the inside mill and developed from circle/cast components. Direction and movement-chain differences matter.",
+        "Technical practice emphasizes a demonstrable balance/control point; performance execution can flow through it but retains key positions. These are different practice emphases, not evidence that a novice should skip control.",
+        "The source explicitly recommends equal mill/reverse-mill practice on the same day at least twice weekly. Preserve this scoped club-program recommendation; do not turn it into a universal frequency for every movement.",
+        "Breathing changes from deliberate beginner exhalations at control points toward movement-coupled breathing as skill improves. Multiple breathing approaches are accepted when control is demonstrated.",
+        "Grip, elbow path, thumb/shoulder position and rotation are visual-dependent cues. Large target loads, superlatives, historical universality and claims to fix every joint’s pain are not certified outcomes."
+      ],
+      "coachingDestinations": [
+        "purpose",
+        "program selection",
+        "method and skill progression",
+        "individual constraints"
+      ],
+      "remaining": [
+        "Cross-source context and visual-dependent technique remain open.",
+        "Source examples, personal preferences and clinical/performance claims are not automatically universal prescriptions."
+      ]
+    },
+    {
+      "sourceId": 33,
+      "status": "full-text-synthesized",
+      "reviewBasis": "Entire archived text read; not video/technique certification. No current-engine assumptions used to interpret the source.",
+      "contentDisposition": [
+        "A/B/C refers to complementary distinct programs/ideas, each with independent progression, not necessarily three exercise days within one program.",
+        "The source explicitly recommends A/B for three/four training days with a preference for four, and A/B/C for five/six. It warns that A/B/C on four days spreads practice too thin. This is stronger than a mere calendar illustration, while its scope remains this multiple-program framework.",
+        "Skipped days shift the sequence; the next actual session continues with the next program rather than treating a missed calendar slot as completed work.",
+        "Heavy/light step-downs are built into the independent programs. Load, duration and complexity may change; light need not mean fewer repetitions or shorter work. Detailed examples do not define one scalar fatigue formula.",
+        "The narrator prefers six training days and one day off, discourages three or seven in this context and compares other deload organizations. These recommendations need reconciliation with shorter/minimal training and other program-specific sources, not erasure or blanket application.",
+        "The source does not establish per-movement fourteen-day return rules, a universal rotation capacity equation or automatically comparable workload across arbitrary programs."
+      ],
+      "coachingDestinations": [
+        "purpose",
+        "program selection",
+        "method and skill progression",
+        "individual constraints"
+      ],
+      "remaining": [
+        "Cross-source context and visual-dependent technique remain open.",
+        "Source examples, personal preferences and clinical/performance claims are not automatically universal prescriptions."
+      ]
+    },
+    {
+      "sourceId": 34,
+      "status": "full-text-synthesized",
+      "reviewBasis": "Entire archived text read; not video/technique certification. No current-engine assumptions used to interpret the source.",
+      "contentDisposition": [
+        "The framework distinguishes controllable progressive training programs from sport/stunt effort whose schedule and demand are outside the trainee’s control.",
+        "Complementary high/medium/light demands across selected implement programs are intended to support continuing training amid uncontrolled effort. Arbitrarily stacking equally demanding programs, such as all-heavy examples, can break the premise.",
+        "When external demands rise, the source proposes shortening controlled programs, for example thirty to ten minutes, while preserving their continuity. It does not prescribe one fixed recovery buffer or always cancelling the next program.",
+        "Time, load, complexity and heart-rate demand are different dimensions; the example prioritizes portable equipment and space-efficient programs for a movie schedule.",
+        "The framework is explicitly described as partly coaching art rather than a precise universal equation. Claims of self-balancing are a design rationale, not a guarantee or a completed algorithm for every activity."
+      ],
+      "coachingDestinations": [
+        "purpose",
+        "program selection",
+        "method and skill progression",
+        "individual constraints"
+      ],
+      "remaining": [
+        "Cross-source context and visual-dependent technique remain open.",
+        "Source examples, personal preferences and clinical/performance claims are not automatically universal prescriptions."
+      ]
+    },
+    {
+      "sourceId": 35,
+      "status": "full-text-synthesized",
+      "reviewBasis": "Entire archived text read; not video/technique certification. No current-engine assumptions used to interpret the source.",
+      "contentDisposition": [
+        "Ground-to-standing ability is treated as an enduring functional purpose of core practice, with an explicit recommendation to practise a get-up pattern in some form twice weekly across life.",
+        "The flat-back pullover sit-up is a component in a broader deck-squat/get-up family, developed from simpler positions toward full standing. It is not equivalent to a completed full get-up program.",
+        "The lesson teaches grip/lever position, coordinated spinal movement, controlled lowering, pickup and set-down. The exact execution requires visual/body-context qualification.",
+        "Multiple unloaded/loaded and rotational get-up families can serve ground competence. This does not prescribe every named variant each week or require an overhead Turkish get-up for every person.",
+        "Anti-aging, pain and broad quality-of-life claims are source rationale, not guaranteed outcomes. The source provides no complete numerical progression for the pullover sit-up."
+      ],
+      "coachingDestinations": [
+        "purpose",
+        "program selection",
+        "method and skill progression",
+        "individual constraints"
+      ],
+      "remaining": [
+        "Cross-source context and visual-dependent technique remain open.",
+        "Source examples, personal preferences and clinical/performance claims are not automatically universal prescriptions."
+      ]
+    },
+    {
+      "sourceId": 36,
+      "status": "full-text-synthesized",
+      "reviewBasis": "Entire archived text read; not video/technique certification. No current-engine assumptions used to interpret the source.",
+      "contentDisposition": [
+        "The coaching model explicitly distinguishes general physical preparedness as the broad base, activity-specific preparation, sport-specific technique and mental/emotional readiness as the combined competitive outcome.",
+        "The roles overlap: the same movement may be general preparation for one person and activity-specific preparation for another. The final goal determines useful breakout drills, not the exercise name alone.",
+        "Activity-specific preparation addresses necessary pieces such as rolling/falling or hinge endurance; sport-specific work involves the actual technical task. General strength does not certify sport technique or safe participation.",
+        "Coaches alternate between whole practice and a weak component drill, then reintegrate it. Some of this work appears inside a warmup without ceasing to be purposeful skill preparation.",
+        "Named implements are preferred accessible tools, not an exhaustive mandatory shopping list. Universal effectiveness, injury and physiological statements remain unverified; readiness is not a single app score inferred from unrelated completions."
+      ],
+      "coachingDestinations": [
+        "purpose",
+        "program selection",
+        "method and skill progression",
+        "individual constraints"
+      ],
+      "remaining": [
+        "Cross-source context and visual-dependent technique remain open.",
+        "Source examples, personal preferences and clinical/performance claims are not automatically universal prescriptions."
+      ]
+    },
+    {
+      "sourceId": 37,
+      "status": "full-text-synthesized",
+      "reviewBasis": "Entire archived text read; not video/technique certification. No current-engine assumptions used to interpret the source.",
+      "contentDisposition": [
+        "The shield-cast squat combines two learned components, initially separated into distinct phases before fluent integration. Complexity is developed rather than assumed from strength alone.",
+        "The source permits remaining with simple exercises while explaining why more complex movement can support athletic goals. Advanced complexity is a possible direction, not a universal required endpoint.",
+        "Equal work with both high-hand orientations, stable catches, range and controlled set-down are explicit technique concerns. Slight stance variation is acknowledged for the squat context.",
+        "The source supplies a heavy multi-year aspiration and claims combined whole-body effects, not a full executable set/rest/frequency schedule or proof that combination work completes the independent component methods.",
+        "Appearance, anti-aging, injury and broad hypertrophy/athletic guarantees remain contextual claims; heavy demonstrations are not novice loads."
+      ],
+      "coachingDestinations": [
+        "purpose",
+        "program selection",
+        "method and skill progression",
+        "individual constraints"
+      ],
+      "remaining": [
+        "Cross-source context and visual-dependent technique remain open.",
+        "Source examples, personal preferences and clinical/performance claims are not automatically universal prescriptions."
+      ]
+    },
+    {
+      "sourceId": 38,
+      "status": "full-text-synthesized",
+      "reviewBasis": "Entire archived text read; not video/technique certification. No current-engine assumptions used to interpret the source.",
+      "contentDisposition": [
+        "Alternating inside/outside cleans develop from deadlift/rotating-deadlift and dead-stop control toward continuous work; club versions with two hands, then one hand, prepare related kettlebell directions.",
+        "Hand direction, side equality, structural alignment, catch and clearance matter. Larger bell diameter and different lever length change the task; competence with one implement is preparation, not automatic mastery of another.",
+        "The stated purpose is useful progressive portable practice that can coexist with real work, not limitless training volume or a requirement to use every implement.",
+        "The lesson provides technical sequencing, not a complete dose, universal load threshold or compulsory schedule. Claimed pain reduction and injury mechanisms are not validated individualized diagnoses."
+      ],
+      "coachingDestinations": [
+        "purpose",
+        "program selection",
+        "method and skill progression",
+        "individual constraints"
+      ],
+      "remaining": [
+        "Cross-source context and visual-dependent technique remain open.",
+        "Source examples, personal preferences and clinical/performance claims are not automatically universal prescriptions."
+      ]
+    },
+    {
+      "sourceId": 39,
+      "status": "full-text-synthesized",
+      "reviewBasis": "Entire archived text read; not video/technique certification. No current-engine assumptions used to interpret the source.",
+      "contentDisposition": [
+        "This dedicated teaching strongly advocates matching weaker-side capacity and equal practice across sides in long-term training, extending beyond a single pressing example to clubs, mace, throwing and movement skill.",
+        "The stronger side should not accumulate extra repetitions merely because it can do more. The weaker side is not assumed always to be left or nondominant by handedness alone.",
+        "The source contrasts long-horizon balanced ability with temporary specialization for a competition, performance or urgent task, then recommends returning to restore the neglected side.",
+        "Balance includes movement complexity and control, not just equal external loads. Existing unilateral sporting skill does not establish equally developed opposite-side capability.",
+        "The coaching recommendation is explicit and broad; causal guarantees of health, injury prevention or longevity are not proven by the examples. Medical or rehabilitation asymmetry is not addressed as a universal exception-free protocol."
+      ],
+      "coachingDestinations": [
+        "purpose",
+        "program selection",
+        "method and skill progression",
+        "individual constraints"
+      ],
+      "remaining": [
+        "Cross-source context and visual-dependent technique remain open.",
+        "Source examples, personal preferences and clinical/performance claims are not automatically universal prescriptions."
+      ]
+    },
+    {
+      "sourceId": 40,
+      "status": "full-text-synthesized",
+      "reviewBasis": "Entire archived text read; not video/technique certification. No current-engine assumptions used to interpret the source.",
+      "contentDisposition": [
+        "This is exploratory loading of an Arc handle between club and mace, not a finished training protocol. The narrator explicitly leaves suitability and future uses uncertain.",
+        "Lever length, loaded length, hand dimensions and the user’s stature affect clearance and control; a longer light lever may aid one task while making toe/ground clearance unsuitable for another person.",
+        "Weight sleeves and plates can alter mass without the same length change. Actual geometry and adaptation to a new handle matter when comparing practice.",
+        "Prices, prototype masses, testing demonstrations and preferences are contextual. Injury/age examples do not validate a rehabilitation protocol or imply universal Arc suitability."
+      ],
+      "coachingDestinations": [
+        "purpose",
+        "program selection",
+        "method and skill progression",
+        "individual constraints"
+      ],
+      "remaining": [
+        "Cross-source context and visual-dependent technique remain open.",
+        "Source examples, personal preferences and clinical/performance claims are not automatically universal prescriptions."
+      ]
+    },
+    {
+      "sourceId": 41,
+      "status": "full-text-synthesized",
+      "reviewBasis": "Entire archived text read; not video/technique certification. No current-engine assumptions used to interpret the source.",
+      "contentDisposition": [
+        "The complete source is practical equipment transport/storage: durable wheeled cases, secure organized components and a usable travel kit reduce friction and loss.",
+        "Case dimensions, dated costs, approximate luggage weights and the specific trip are context rather than training parameters or current airline-policy guarantees.",
+        "This corroborates accessibility and adherence values but supplies no movement dose, progression, prerequisite or new program to implement."
+      ],
+      "coachingDestinations": [
+        "purpose",
+        "program selection",
+        "method and skill progression",
+        "individual constraints"
+      ],
+      "remaining": [
+        "Cross-source context and visual-dependent technique remain open.",
+        "Source examples, personal preferences and clinical/performance claims are not automatically universal prescriptions."
+      ]
+    },
+    {
+      "sourceId": 42,
+      "status": "full-text-synthesized",
+      "reviewBasis": "Entire archived text read; not video/technique certification. No current-engine assumptions used to interpret the source.",
+      "contentDisposition": [
+        "The product-opening discussion emphasizes smaller actual load increments as a solution to large historical fixed-club jumps. The past failure/difficulty examples are not mandatory future targets.",
+        "Threaded adjustable equipment can take substantial time to reconfigure; this source expects choosing a load before the workout and retaining it, rather than rapid repeated changes within the routine.",
+        "Mass, component compatibility and practical setup costs are part of programming feasibility. Multiple available nominal weights do not imply instantly switchable stations.",
+        "The sleeve capacities, male/female predictions, prices, product endorsements and future progress claims are contextual, not an exact general load-progression algorithm or a complete club program."
+      ],
+      "coachingDestinations": [
+        "purpose",
+        "program selection",
+        "method and skill progression",
+        "individual constraints"
+      ],
+      "remaining": [
+        "Cross-source context and visual-dependent technique remain open.",
+        "Source examples, personal preferences and clinical/performance claims are not automatically universal prescriptions."
+      ]
+    },
+    {
+      "sourceId": 43,
+      "status": "full-text-synthesized",
+      "reviewBasis": "Entire archived text read; not video/technique certification. No current-engine assumptions used to interpret the source.",
+      "contentDisposition": [
+        "This source describes prototype thicker club/Arc/mace handles chosen for personal hand feel and comparison with a preferred bell grip. The new parts’ masses and dimensions are not fully confirmed.",
+        "Grip dimensions, actual apparatus mass and small increments affect paired-club practice and must not be inferred from an old handle’s label or presumed constant specification.",
+        "Long-term durability, manufacturing preferences, historic-athlete feats and personal ambitions are contextual; prototypes and hoped-for heavier extensions are not proof of current availability or universal training goals.",
+        "No complete workout or validated readiness threshold is supplied. The main synthesis contribution is equipment fit, comparability and economical repeated loading."
+      ],
+      "coachingDestinations": [
+        "purpose",
+        "program selection",
+        "method and skill progression",
+        "individual constraints"
+      ],
+      "remaining": [
+        "Cross-source context and visual-dependent technique remain open.",
+        "Source examples, personal preferences and clinical/performance claims are not automatically universal prescriptions."
+      ]
+    },
+    {
+      "sourceId": 44,
+      "status": "full-text-synthesized",
+      "reviewBasis": "Entire archived text read; not video/technique certification. No current-engine assumptions used to interpret the source.",
+      "contentDisposition": [
+        "This is an initial Arc/club kit unboxing with explicitly uncertain future training applications, approximate component weights and historical manufacturing availability.",
+        "A light starting assembly and small increments are praised, but a new lever can change movement rather than simply being the same program at another weight.",
+        "Use available gear rather than waiting for an ideal purchase; product exploration and accessibility are distinct from evidence of a finished protocol.",
+        "Age/post-surgical suitability and universal accessibility claims are not medical validation. Prices, waiting lists and prototype details are dated context, not mandatory user requirements."
+      ],
+      "coachingDestinations": [
+        "purpose",
+        "program selection",
+        "method and skill progression",
+        "individual constraints"
+      ],
+      "remaining": [
+        "Cross-source context and visual-dependent technique remain open.",
+        "Source examples, personal preferences and clinical/performance claims are not automatically universal prescriptions."
+      ]
+    },
+    {
+      "sourceId": 45,
+      "status": "full-text-synthesized",
+      "reviewBasis": "Entire archived text read; not video/technique certification. No current-engine assumptions used to interpret the source.",
+      "contentDisposition": [
+        "The initial product impressions value smaller intermediate load jumps, while acknowledging uncertain weights, assembly, grip condition, fastener engagement and changing lever length. This is exploration, not a mature universally safe protocol.",
+        "The narrator describes a years-long club development example whose pace depends on frequency, and explicitly warns that three weekly club days can be difficult for novice hands during the first six/twelve months; two days is the more manageable example.",
+        "This movement/program/tissue-specific frequency advice must be distinguished from #33’s overall training-frequency guidance. More training days does not automatically mean more exposures to every demanding implement.",
+        "Spacers and longer fasteners are proposed for consistent geometry/usable increments. Do not infer unverified component masses or promise that an adjustable kit makes progress foolproof.",
+        "Price, loading targets, rhetorical safety and personal testing are context; no source-complete numerical progression is supplied."
+      ],
+      "coachingDestinations": [
+        "purpose",
+        "program selection",
+        "method and skill progression",
+        "individual constraints"
+      ],
+      "remaining": [
+        "Cross-source context and visual-dependent technique remain open.",
+        "Source examples, personal preferences and clinical/performance claims are not automatically universal prescriptions."
+      ]
+    },
+    {
+      "sourceId": 46,
+      "status": "full-text-synthesized",
+      "reviewBasis": "Entire archived text read; not video/technique certification. No current-engine assumptions used to interpret the source.",
+      "contentDisposition": [
+        "Handle diameter is partly a purpose/fit choice: thinner competition handles can aid sustained closure, while larger handles change grip demand and may fit another person or flow style.",
+        "The equipment design compares diameter/circumference, lever length, wrist clearance, sleeves and predictable added mass. Measurements, prototypes and versions must be distinguished rather than treated as one universal apparatus geometry.",
+        "The recurring design value is economical useful training with little storage space. Historical fixed-weight gaps motivate small increments, not compulsory maximal loading.",
+        "Personal preferred dimensions, dated costs, uncertain historical feats and online anecdotes do not establish universal size or strength requirements; the source is equipment context, not a complete training program."
+      ],
+      "coachingDestinations": [
+        "purpose",
+        "program selection",
+        "method and skill progression",
+        "individual constraints"
+      ],
+      "remaining": [
+        "Cross-source context and visual-dependent technique remain open.",
+        "Source examples, personal preferences and clinical/performance claims are not automatically universal prescriptions."
+      ]
+    },
+    {
+      "sourceId": 47,
+      "status": "full-text-synthesized",
+      "reviewBasis": "Entire archived text read; not video/technique certification. No current-engine assumptions used to interpret the source.",
+      "contentDisposition": [
+        "Dead-stop double hang clean is an advanced purposeful pace/position change after foundational and paired training, not an introductory clean.",
+        "Stopping in the standing hang increases sustained grip/position demands and changes breathing and cardiovascular characteristics; improvement is not universally faster movement or more repetitions per minute.",
+        "The source distinguishes moving faster, working on pace and intentionally pausing. Each is a different coaching task within endurance-strength development.",
+        "Starts, hand position, standing organization, stance by stature and safe set-down are visual-dependent details. Years, prior load goals and physique claims are context rather than universal numerical qualification.",
+        "No complete set/rest/volume prescription is supplied; the variation can accompany later clean/press/jerk work without proving completion of those independent methods."
+      ],
+      "coachingDestinations": [
+        "purpose",
+        "program selection",
+        "method and skill progression",
+        "individual constraints"
+      ],
+      "remaining": [
+        "Cross-source context and visual-dependent technique remain open.",
+        "Source examples, personal preferences and clinical/performance claims are not automatically universal prescriptions."
+      ]
+    },
+    {
+      "sourceId": 48,
+      "status": "full-text-synthesized",
+      "reviewBasis": "Entire archived text read; not video/technique certification. No current-engine assumptions used to interpret the source.",
+      "contentDisposition": [
+        "Outside paired swing is advanced movement preparation with distinct stance, thumb/grip orientation and clearance demands, often motivated by downhill activity. It is not the same setup as ordinary between-leg paired swings.",
+        "The teaching sequence includes simpler deadlift/swing/clean/press patterns and gradual loading. Numerous quality opportunities support learning, but repetitions alone do not prove correct alignment or safety.",
+        "Kettlebell practice is positioned as strength-endurance plus movement training; pure strength work may need complementary movement practice when sport does not already provide it.",
+        "Total external mass, implement dimensions and per-hand control differ; adding two loads does not establish interchangeable readiness or technique with one load.",
+        "Suggested years, body-size loads, disease prevalence and self-correcting/injury/metabolic claims remain context, not medical evidence or an exact automatic progression protocol."
+      ],
+      "coachingDestinations": [
+        "purpose",
+        "program selection",
+        "method and skill progression",
+        "individual constraints"
+      ],
+      "remaining": [
+        "Cross-source context and visual-dependent technique remain open.",
+        "Source examples, personal preferences and clinical/performance claims are not automatically universal prescriptions."
+      ]
+    },
+    {
+      "sourceId": 49,
+      "status": "full-text-synthesized",
+      "reviewBasis": "Entire archived text read; not video/technique certification. No current-engine assumptions used to interpret the source.",
+      "contentDisposition": [
+        "This is a personal adventure/travel program with broad time availability, not a universal minimum routine for a thirty-minute user. Rolling A/B/C and a movable rest day accommodate unpredictable travel.",
+        "Complementary mace, Hydrocore and paired-club sessions use different work/rest structures, followed by example cycling, rucking, running and outdoor activities. Intentional waves preserve structure while changing demand.",
+        "The narrator changes an initially unmanageable continuous Hydrocore idea to 90/30 work/rest. Program design can adapt honestly to capacity; this is distinct from silently changing a named protocol while claiming exact fidelity.",
+        "Actual gear, terrain, safe ground contact and transport influence choices. Personal interval durations, ruck weight, cycling increments and stretching time are examples rather than prescriptions for every person.",
+        "Possible later kettlebell/snatch additions are explicitly undecided. Do not treat announcements and experimentation as a finished integrated program or guaranteed self-balancing load algorithm."
+      ],
+      "coachingDestinations": [
+        "purpose",
+        "program selection",
+        "method and skill progression",
+        "individual constraints"
+      ],
+      "remaining": [
+        "Cross-source context and visual-dependent technique remain open.",
+        "Source examples, personal preferences and clinical/performance claims are not automatically universal prescriptions."
+      ]
+    },
+    {
+      "sourceId": 50,
+      "status": "full-text-synthesized",
+      "reviewBasis": "Entire archived text read; not video/technique certification. No current-engine assumptions used to interpret the source.",
+      "contentDisposition": [
+        "Alternating mill/reverse-mill via a circle is presented as a control/alignment drill; direction changes and stops reveal whether important support/catch positions are available.",
+        "Foundational circles, pullovers, mills and reverse mills are combined deliberately, not introduced as random interchangeable exercises.",
+        "Side equality and adequate positional control determine whether to reduce load and practise the relevant positions. Leg contribution and force absorption are emphasized rather than treating club work as an arm-only movement.",
+        "Demonstrated loads, historical throwing claims and pain reduction are contextual. This technical exercise does not supply a full set/rest program or a universally validated readiness test."
+      ],
+      "coachingDestinations": [
+        "purpose",
+        "program selection",
+        "method and skill progression",
+        "individual constraints"
+      ],
+      "remaining": [
+        "Cross-source context and visual-dependent technique remain open.",
+        "Source examples, personal preferences and clinical/performance claims are not automatically universal prescriptions."
+      ]
+    },
+    {
+      "sourceId": 51,
+      "status": "full-text-synthesized",
+      "reviewBasis": "Entire archived text read; not video/technique certification. No current-engine assumptions used to interpret the source.",
+      "contentDisposition": [
+        "Lateral kettlebell swing is a preparation for inside/outside cleans when club access is absent, with a two-hand-to-one-hand instructional progression. An alternative implement still changes clearance and technical demand.",
+        "The lightweight timed examples and repeated positional cues support learning rotation and side control, not an automatic guarantee of readiness for the later clean variations.",
+        "Self-observation of consistent foot shifting is offered as useful feedback about asymmetric movement. It is not an individualized diagnosis of hip/spine pain or proof that every foot adjustment is pathological.",
+        "Thirty/sixty/ninety-second examples, strength and sporting-transfer claims remain scoped. Equal directional/hand practice and actual movement quality matter alongside numbers."
+      ],
+      "coachingDestinations": [
+        "purpose",
+        "program selection",
+        "method and skill progression",
+        "individual constraints"
+      ],
+      "remaining": [
+        "Cross-source context and visual-dependent technique remain open.",
+        "Source examples, personal preferences and clinical/performance claims are not automatically universal prescriptions."
+      ]
+    },
+    {
+      "sourceId": 52,
+      "status": "full-text-synthesized",
+      "reviewBasis": "Entire archived text read; not video/technique certification. No current-engine assumptions used to interpret the source.",
+      "contentDisposition": [
+        "Inside-pendulum/inside-pullover is described as an advanced breakdown used after mill experience to improve positions and enable further loading. A component drill can be refinement after a whole skill, not always an obligatory introductory prerequisite.",
+        "The lesson connects dead-stop and continuous cleans, order/catch positions, rotation and pullover elements, using support from legs and hips. Some spoken labels are imprecise; visual end positions need confirmation.",
+        "The coach isolates the limiting piece, improves it and reintegrates the movement. Foundational practice and later technical breakdowns remain useful indefinitely.",
+        "Example sex/frame-based load ranges, historical universality and promised health/sport effects are contextual, not universal thresholds or guarantees.",
+        "The archived transcript ends mid-sentence. Complete available text was reviewed; the missing ending, target or program detail must not be invented."
+      ],
+      "coachingDestinations": [
+        "purpose",
+        "program selection",
+        "method and skill progression",
+        "individual constraints"
+      ],
+      "remaining": [
+        "Archived text ends mid-sentence; missing content requires source clarification.",
+        "Advanced technique, dose and generalized medical/performance claims remain unverified."
+      ]
+    },
+    {
+      "sourceId": 53,
+      "status": "full-text-synthesized",
+      "reviewBasis": "Entire archived text read; not video/technique certification. No current-engine assumptions used to interpret the source.",
+      "contentDisposition": [
+        "This detailed design discussion concerns useful, portable, precisely time-controlled core accessory programs for changing work/performance schedules. It explicitly asks for options matching available time rather than assuming fixed daily training availability.",
+        "The program uses aerial, prone/burpee and fight/get-up families. Constant variance is within useful themes, not unstructured random exercise. Goals and purposeful movement constrain the variety.",
+        "Difficulty does not rise forever: the source explicitly waves intensity and returns to easier durations between projects while maintaining work. Easier planned training is not automatically failure or erasure of development.",
+        "The narrator wants measured, goal-directed and predictable outcomes. Claims that every workout proves improvement, metabolic non-adaptation and guaranteed health/cosmetic effects are design aspirations or unverified explanations, not evidence that every session must advance load/reps.",
+        "Accessory placement is conditional: it can activate before appropriate gym/fight work, while fatiguing core work follows risky aerial skill work so the most consequential task comes first. There is no universal accessory-always-before/after rule.",
+        "Three/five/ten/fourteen-minute examples, a year-long catalog and high-intensity instructions belong to this particular accessory concept, not a complete whole-session protocol for every user or a requirement to reproduce aerial performance.",
+        "The text describes themes and design constraints rather than supplying the entire announced routine catalog. Clinical prevalence, pain causation and broad optimal-training claims remain qualified."
+      ],
+      "coachingDestinations": [
+        "purpose",
+        "program selection",
+        "method and skill progression",
+        "individual constraints"
+      ],
+      "remaining": [
+        "Cross-source context and visual-dependent technique remain open.",
+        "Source examples, personal preferences and clinical/performance claims are not automatically universal prescriptions."
+      ]
+    },
+    {
+      "sourceId": 54,
+      "status": "full-text-synthesized",
+      "reviewBasis": "Entire archived text read; not video/technique certification. No current-engine assumptions used to interpret the source.",
+      "contentDisposition": [
+        "The front/back asymmetrical deadlift is an example of goal-relevant rotational variation inspired by stone lifting, after familiar suitcase patterns. Familiarity with square lifting does not establish tolerance of the rotated task.",
+        "Lower initial demand and three/five-repetition examples allow learning; both stance orientations are practised. Changing feet can serve as a reset, and top/bottom side sets offer a way to count accumulated work.",
+        "Stance, apparatus placement and load distribution are intentionally different from a standard symmetrical deadlift, qualifying any universal square-position rule.",
+        "The source links adherence and enjoyment to knowledgeable variety, not an obligation to maximize weight forever or repeat identical exercises irrespective of goals.",
+        "Historic sport stories, loading targets, tissue/health claims and optional extreme grip challenges are contextual; no complete general program or automatic progression gate is supplied."
+      ],
+      "coachingDestinations": [
+        "purpose",
+        "program selection",
+        "method and skill progression",
+        "individual constraints"
+      ],
+      "remaining": [
+        "Cross-source context and visual-dependent technique remain open.",
+        "Source examples, personal preferences and clinical/performance claims are not automatically universal prescriptions."
+      ]
+    },
+    {
+      "sourceId": 55,
+      "status": "full-text-synthesized",
+      "reviewBasis": "Entire archived text read; not video/technique certification. No current-engine assumptions used to interpret the source.",
+      "contentDisposition": [
+        "The source strongly endorses mill/throwing-pattern practice and contains explicit five-days-weekly language. Preserve that recommendation and its ambiguous practice/dose scope rather than silently replacing it with twice-weekly advice.",
+        "Inside/outside circles, shield cast and near-side pullover prepare mills. A technical mill demonstrates control at key positions; flowing performance retains those positions rather than deleting them.",
+        "Both sides are trained equally. Straight-arm control and adequate ground clearance can require lighter load or an appropriate shorter grip; load and lever length interact.",
+        "The source discusses high-repetition endurance and years-long loading examples. It does not define how a five-day practice recommendation relates to formal heavy club programs, novice hand tolerance or the lower program frequencies in #32/#45/#56.",
+        "Historical universality, predicted injury, personal upper-load examples and claims of universal benefit remain contextual/unverified. Full visual technique and a complete numerical program are not provided."
+      ],
+      "coachingDestinations": [
+        "purpose",
+        "program selection",
+        "method and skill progression",
+        "individual constraints"
+      ],
+      "remaining": [
+        "Cross-source context and visual-dependent technique remain open.",
+        "Source examples, personal preferences and clinical/performance claims are not automatically universal prescriptions."
+      ]
+    },
+    {
+      "sourceId": 56,
+      "status": "full-text-synthesized",
+      "reviewBasis": "Entire archived text read; not video/technique certification. No current-engine assumptions used to interpret the source.",
+      "contentDisposition": [
+        "This program discussion prioritizes balanced inside/outside patterns and both hands, with repeated multi-weight learning cycles meant to support long-term capability and life outside training.",
+        "Three or seven complete passes/weights and roughly one-and-a-half/three-and-a-half-year examples are tied to a particular announced single-arm program at twice-weekly frequency, not universal calendar-based advancement.",
+        "Repeated practice of structure, breathing and movement and tracked numbers are the stated learning approach; reaching the end is followed by revisiting the program with another available weight.",
+        "The source’s absolute permanence, guaranteed success, impossibility of learning incorrectly and causal longevity claims are not validated evidence that load/repetition totals certify technical mastery or eliminate return needs after absence.",
+        "The complete four-package protocol is not supplied here. The explicit twice-weekly program context must be compared with #55’s more frequent practice language rather than assumed identical in dose/stage."
+      ],
+      "coachingDestinations": [
+        "purpose",
+        "program selection",
+        "method and skill progression",
+        "individual constraints"
+      ],
+      "remaining": [
+        "Cross-source context and visual-dependent technique remain open.",
+        "Source examples, personal preferences and clinical/performance claims are not automatically universal prescriptions."
+      ]
+    },
+    {
+      "sourceId": 57,
+      "status": "full-text-synthesized",
+      "reviewBasis": "Entire archived text read; not video/technique certification. No current-engine assumptions used to interpret the source.",
+      "contentDisposition": [
+        "Two-hand dead clean to a two-hand support catch is distinct from a swing clean: straight-line power/reset versus curvilinear endurance, with a different catch and intended use.",
+        "Movement names describe the task. Similar clean-family membership does not make grips, catch technique, cadence or progression identical.",
+        "A deliberately paused teaching demonstration is not necessarily the executable heavy power movement. The source explicitly distinguishes demonstration pauses from the required dynamic catch/force absorption.",
+        "Light learning load, pickup, recatch, line of travel and safe set-down are instruction subjects requiring visual verification; theoretical energy phrasing and guaranteed safety are not established physics or medical conclusions.",
+        "The source offers no complete set/rest/progression protocol or universal load endpoint. Greater power, endurance or heavier-load work depends on which task is being trained."
+      ],
+      "coachingDestinations": [
+        "purpose",
+        "program selection",
+        "method and skill progression",
+        "individual constraints"
+      ],
+      "remaining": [
+        "Cross-source context and visual-dependent technique remain open.",
+        "Source examples, personal preferences and clinical/performance claims are not automatically universal prescriptions."
+      ]
+    },
+    {
+      "sourceId": 58,
+      "status": "full-text-synthesized",
+      "reviewBasis": "Entire archived text read; not video/technique certification. No current-engine assumptions used to interpret the source.",
+      "contentDisposition": [
+        "Mill prep combines inside-circle and shield-cast elements to practise the transition; it serves both introduction before full mills and later mastery/heavier work.",
+        "The same breakdown is not a disposable novice stage. Its coaching purpose and technical demands change with experience and load.",
+        "The source explicitly describes greater leg/drop involvement at substantially heavier loads. A named movement’s demonstration can change legitimately with demand rather than every postural difference being a generic error.",
+        "Sub-fifty-pound thirty/thirty timed work, increasing repetitions and lower repetition rates at heavier load are examples; lower rate after increasing load is not automatically lost progress.",
+        "Equal side/orientation practice and stable order/position control are emphasized. Exact loads, broad pain effects and universal suitability are not certified readiness rules or clinical outcomes."
+      ],
+      "coachingDestinations": [
+        "purpose",
+        "program selection",
+        "method and skill progression",
+        "individual constraints"
+      ],
+      "remaining": [
+        "Cross-source context and visual-dependent technique remain open.",
+        "Source examples, personal preferences and clinical/performance claims are not automatically universal prescriptions."
+      ]
+    },
+    {
+      "sourceId": 59,
+      "status": "full-text-synthesized",
+      "reviewBasis": "Entire archived text read; not video/technique certification. No current-engine assumptions used to interpret the source.",
+      "contentDisposition": [
+        "The mill/reverse-mill breathing lesson defines its units per circle, not one universal breath per complete movement; each full mill includes upper and lower circles.",
+        "The stated single-breath approach amounts to one breathing cycle per component circle, while the double technique uses two per circle; the complete movement therefore has more events than the label alone suggests.",
+        "Heavier versus light/intermediate examples use different breathing strategies. Load, phase and movement structure influence breathing, not a fixed tempo for all exercises.",
+        "The transcript has naming/transcription ambiguities; the inside/outside circle context clarifies the intended mill variants, but exact execution still requires visual/audio verification. No complete dose or automatic progression is supplied."
+      ],
+      "coachingDestinations": [
+        "purpose",
+        "program selection",
+        "method and skill progression",
+        "individual constraints"
+      ],
+      "remaining": [
+        "Cross-source context and visual-dependent technique remain open.",
+        "Source examples, personal preferences and clinical/performance claims are not automatically universal prescriptions."
+      ]
+    },
+    {
       "sourceId": 130,
       "status": "full-text-synthesized",
       "reviewBasis": "Entire archived transcript read; no video verification. This is synthesis accounting, not complete engine integration.",
@@ -1176,6 +1829,44 @@
       ],
       "issue": "Long-duration goals and eventual longer daily training are strongly encouraged in some examples, while the long-cycle source explicitly ties its own long sets to enjoyment and available loads.",
       "resolution": "Separate strength-endurance philosophy, specific program outcomes and personal performance goals. Do not make every user’s available thirty minutes a failure to reach a universal hour-long endpoint."
+    },
+    {
+      "id": "P-FREQUENCY-LEVELS",
+      "sourceIds": [
+        33,
+        34,
+        45,
+        55,
+        56
+      ],
+      "issue": "Overall A/B versus A/B/C frequency recommendations, novice club-hand tolerance, five-day mill practice language and twice-weekly formal program examples cannot be collapsed into one number.",
+      "resolution": "Separate overall training, program exposure, movement/skill practice and demand/tolerance. Keep #55’s exact practice/dose scope unresolved; light daily practice versus formal heavy work is a hypothesis, not an established resolution."
+    },
+    {
+      "id": "P31-LIGHT-LOAD",
+      "sourceIds": [
+        31
+      ],
+      "issue": "At least 40% load wording appears alongside an intent to keep a highly complex variation sufficiently light.",
+      "resolution": "Retain as an uncertain source statement pending audio/video/context clarification. Do not implement an automatic lower/upper load percentage."
+    },
+    {
+      "id": "P-PAUSE-BY-TASK",
+      "sourceIds": [
+        47,
+        57
+      ],
+      "issue": "Deliberate hang pauses are the purpose of one advanced clean variation, while a midpoint teaching pause is unsuitable in another power clean under load.",
+      "resolution": "Not a contradiction when variant, phase and load are explicit. Do not generalize demonstration cadence to all executions or optimize all exercises for speed."
+    },
+    {
+      "id": "P-COACHING-GUARANTEES",
+      "sourceIds": [
+        53,
+        56
+      ],
+      "issue": "Strong statements about mathematically provable improvement and permanent/guaranteed adaptation coexist with planned easier phases and incomplete technical observation.",
+      "resolution": "Preserve the goals of measured, durable development; do not certify technique, permanence, health outcomes or monotonic progress from numbers alone."
     },
     {
       "id": "P550-LOAD",
@@ -2260,9 +2951,13 @@
       "sha256": "2774b311cf4faf7163d15376805b66b0b9a1172ffaf01667ac3839737404a618",
       "words": 974,
       "usable": true,
-      "wholeTranscriptDisposition": "pending-full-content-disposition",
-      "identityEvidence": [],
-      "boundedExcerptEvidence": []
+      "wholeTranscriptDisposition": "full-text-synthesized-not-integration-certified",
+      "identityEvidence": [
+        "foundations-01-fulltext-synthesis-evidence.json"
+      ],
+      "boundedExcerptEvidence": [
+        "foundations-01-fulltext-synthesis-evidence.json"
+      ]
     },
     {
       "id": 31,
@@ -2271,9 +2966,13 @@
       "sha256": "446fdef2211e8715119fdd07fec827e610c76cfa40f736b8bac0b4f314db967b",
       "words": 1433,
       "usable": true,
-      "wholeTranscriptDisposition": "pending-full-content-disposition",
-      "identityEvidence": [],
-      "boundedExcerptEvidence": []
+      "wholeTranscriptDisposition": "full-text-synthesized-not-integration-certified",
+      "identityEvidence": [
+        "foundations-01-fulltext-synthesis-evidence.json"
+      ],
+      "boundedExcerptEvidence": [
+        "foundations-01-fulltext-synthesis-evidence.json"
+      ]
     },
     {
       "id": 32,
@@ -2282,9 +2981,13 @@
       "sha256": "f723df29bc3348f98307384784776d436c9bdfff6d1fc2fa17283541ff99d9e8",
       "words": 1138,
       "usable": true,
-      "wholeTranscriptDisposition": "pending-full-content-disposition",
-      "identityEvidence": [],
-      "boundedExcerptEvidence": []
+      "wholeTranscriptDisposition": "full-text-synthesized-not-integration-certified",
+      "identityEvidence": [
+        "foundations-01-fulltext-synthesis-evidence.json"
+      ],
+      "boundedExcerptEvidence": [
+        "foundations-01-fulltext-synthesis-evidence.json"
+      ]
     },
     {
       "id": 33,
@@ -2293,9 +2996,13 @@
       "sha256": "3ec62c661b6397c9da17188eadbcd73f16f0c77a5f4a96ddabdb87e7a5bbb3a0",
       "words": 1256,
       "usable": true,
-      "wholeTranscriptDisposition": "pending-full-content-disposition",
-      "identityEvidence": [],
-      "boundedExcerptEvidence": []
+      "wholeTranscriptDisposition": "full-text-synthesized-not-integration-certified",
+      "identityEvidence": [
+        "foundations-01-fulltext-synthesis-evidence.json"
+      ],
+      "boundedExcerptEvidence": [
+        "foundations-01-fulltext-synthesis-evidence.json"
+      ]
     },
     {
       "id": 34,
@@ -2304,9 +3011,13 @@
       "sha256": "795c811f11077a2a0076acb9012297e2c7cd4058c1af920f739b2cc9b3f1e707",
       "words": 1136,
       "usable": true,
-      "wholeTranscriptDisposition": "pending-full-content-disposition",
-      "identityEvidence": [],
-      "boundedExcerptEvidence": []
+      "wholeTranscriptDisposition": "full-text-synthesized-not-integration-certified",
+      "identityEvidence": [
+        "foundations-01-fulltext-synthesis-evidence.json"
+      ],
+      "boundedExcerptEvidence": [
+        "foundations-01-fulltext-synthesis-evidence.json"
+      ]
     },
     {
       "id": 35,
@@ -2315,9 +3026,13 @@
       "sha256": "d3fedb2e01dfe370b660951eb40662b1b4a9e1bdd761f5e5c02a1790aac9a490",
       "words": 856,
       "usable": true,
-      "wholeTranscriptDisposition": "pending-full-content-disposition",
-      "identityEvidence": [],
-      "boundedExcerptEvidence": []
+      "wholeTranscriptDisposition": "full-text-synthesized-not-integration-certified",
+      "identityEvidence": [
+        "foundations-01-fulltext-synthesis-evidence.json"
+      ],
+      "boundedExcerptEvidence": [
+        "foundations-01-fulltext-synthesis-evidence.json"
+      ]
     },
     {
       "id": 36,
@@ -2326,9 +3041,13 @@
       "sha256": "b266fb11bdc1c18e8f58559c7c01d7761a4a940c1f3f042aa7df4cb7d9bb92bf",
       "words": 1577,
       "usable": true,
-      "wholeTranscriptDisposition": "pending-full-content-disposition",
-      "identityEvidence": [],
-      "boundedExcerptEvidence": []
+      "wholeTranscriptDisposition": "full-text-synthesized-not-integration-certified",
+      "identityEvidence": [
+        "foundations-01-fulltext-synthesis-evidence.json"
+      ],
+      "boundedExcerptEvidence": [
+        "foundations-01-fulltext-synthesis-evidence.json"
+      ]
     },
     {
       "id": 37,
@@ -2337,9 +3056,13 @@
       "sha256": "b44fb2f7cf1fadd3d51a1df119b27efac7de2e26b7d0ab14346c04355a20b8c2",
       "words": 808,
       "usable": true,
-      "wholeTranscriptDisposition": "pending-full-content-disposition",
-      "identityEvidence": [],
-      "boundedExcerptEvidence": []
+      "wholeTranscriptDisposition": "full-text-synthesized-not-integration-certified",
+      "identityEvidence": [
+        "foundations-01-fulltext-synthesis-evidence.json"
+      ],
+      "boundedExcerptEvidence": [
+        "foundations-01-fulltext-synthesis-evidence.json"
+      ]
     },
     {
       "id": 38,
@@ -2348,9 +3071,13 @@
       "sha256": "7a5da5edba322d1866186141ea99bf163b439307e61123a2b6c8b0627b1278a9",
       "words": 1145,
       "usable": true,
-      "wholeTranscriptDisposition": "pending-full-content-disposition",
-      "identityEvidence": [],
-      "boundedExcerptEvidence": []
+      "wholeTranscriptDisposition": "full-text-synthesized-not-integration-certified",
+      "identityEvidence": [
+        "foundations-01-fulltext-synthesis-evidence.json"
+      ],
+      "boundedExcerptEvidence": [
+        "foundations-01-fulltext-synthesis-evidence.json"
+      ]
     },
     {
       "id": 39,
@@ -2359,9 +3086,13 @@
       "sha256": "ae5ae659948dacec12e810706caa9523c4760d67085382e8b77e30d9d141f9f3",
       "words": 910,
       "usable": true,
-      "wholeTranscriptDisposition": "pending-full-content-disposition",
-      "identityEvidence": [],
-      "boundedExcerptEvidence": []
+      "wholeTranscriptDisposition": "full-text-synthesized-not-integration-certified",
+      "identityEvidence": [
+        "foundations-01-fulltext-synthesis-evidence.json"
+      ],
+      "boundedExcerptEvidence": [
+        "foundations-01-fulltext-synthesis-evidence.json"
+      ]
     },
     {
       "id": 40,
@@ -2370,9 +3101,13 @@
       "sha256": "d55c0560078facef7bf2b94d4250a015f9319b2476dfcaf8796e5524fc63bcc2",
       "words": 1311,
       "usable": true,
-      "wholeTranscriptDisposition": "pending-full-content-disposition",
-      "identityEvidence": [],
-      "boundedExcerptEvidence": []
+      "wholeTranscriptDisposition": "full-text-synthesized-not-integration-certified",
+      "identityEvidence": [
+        "foundations-01-fulltext-synthesis-evidence.json"
+      ],
+      "boundedExcerptEvidence": [
+        "foundations-01-fulltext-synthesis-evidence.json"
+      ]
     },
     {
       "id": 41,
@@ -2381,9 +3116,13 @@
       "sha256": "795bd7cbb8ef8067aaa6a01d905d1620f137bb070c92fcde09e8c25aa44bffd9",
       "words": 1034,
       "usable": true,
-      "wholeTranscriptDisposition": "pending-full-content-disposition",
-      "identityEvidence": [],
-      "boundedExcerptEvidence": []
+      "wholeTranscriptDisposition": "full-text-synthesized-not-integration-certified",
+      "identityEvidence": [
+        "foundations-01-fulltext-synthesis-evidence.json"
+      ],
+      "boundedExcerptEvidence": [
+        "foundations-01-fulltext-synthesis-evidence.json"
+      ]
     },
     {
       "id": 42,
@@ -2392,9 +3131,13 @@
       "sha256": "1b3a9396fc5cecac1c36f74ccb131b4b2ee966bcb651a33908c12dbe37bc768f",
       "words": 1249,
       "usable": true,
-      "wholeTranscriptDisposition": "pending-full-content-disposition",
-      "identityEvidence": [],
-      "boundedExcerptEvidence": []
+      "wholeTranscriptDisposition": "full-text-synthesized-not-integration-certified",
+      "identityEvidence": [
+        "foundations-01-fulltext-synthesis-evidence.json"
+      ],
+      "boundedExcerptEvidence": [
+        "foundations-01-fulltext-synthesis-evidence.json"
+      ]
     },
     {
       "id": 43,
@@ -2403,9 +3146,13 @@
       "sha256": "df10c3c85ee5a23bcaedd5573396705542ce27836b0817f9cfbb7e254b1e8ab0",
       "words": 995,
       "usable": true,
-      "wholeTranscriptDisposition": "pending-full-content-disposition",
-      "identityEvidence": [],
-      "boundedExcerptEvidence": []
+      "wholeTranscriptDisposition": "full-text-synthesized-not-integration-certified",
+      "identityEvidence": [
+        "foundations-01-fulltext-synthesis-evidence.json"
+      ],
+      "boundedExcerptEvidence": [
+        "foundations-01-fulltext-synthesis-evidence.json"
+      ]
     },
     {
       "id": 44,
@@ -2414,9 +3161,13 @@
       "sha256": "942ab60e95eff20d0bf0c75a0167ac9f7024424f46a1a80a7075462ccef180cb",
       "words": 1220,
       "usable": true,
-      "wholeTranscriptDisposition": "pending-full-content-disposition",
-      "identityEvidence": [],
-      "boundedExcerptEvidence": []
+      "wholeTranscriptDisposition": "full-text-synthesized-not-integration-certified",
+      "identityEvidence": [
+        "foundations-01-fulltext-synthesis-evidence.json"
+      ],
+      "boundedExcerptEvidence": [
+        "foundations-01-fulltext-synthesis-evidence.json"
+      ]
     },
     {
       "id": 45,
@@ -2425,9 +3176,13 @@
       "sha256": "d777ace27f0d259030693c941eae20f4cc56de39c4e3b2f4eb5886976d7c3df9",
       "words": 1433,
       "usable": true,
-      "wholeTranscriptDisposition": "pending-full-content-disposition",
-      "identityEvidence": [],
-      "boundedExcerptEvidence": []
+      "wholeTranscriptDisposition": "full-text-synthesized-not-integration-certified",
+      "identityEvidence": [
+        "foundations-01-fulltext-synthesis-evidence.json"
+      ],
+      "boundedExcerptEvidence": [
+        "foundations-01-fulltext-synthesis-evidence.json"
+      ]
     },
     {
       "id": 46,
@@ -2436,9 +3191,13 @@
       "sha256": "7d4221c1ee80aa1b9383da083419fc236bac3b815164bddc738aa965614a398e",
       "words": 1236,
       "usable": true,
-      "wholeTranscriptDisposition": "pending-full-content-disposition",
-      "identityEvidence": [],
-      "boundedExcerptEvidence": []
+      "wholeTranscriptDisposition": "full-text-synthesized-not-integration-certified",
+      "identityEvidence": [
+        "foundations-01-fulltext-synthesis-evidence.json"
+      ],
+      "boundedExcerptEvidence": [
+        "foundations-01-fulltext-synthesis-evidence.json"
+      ]
     },
     {
       "id": 47,
@@ -2447,9 +3206,13 @@
       "sha256": "7f376dcfe9be45916bb7545c9b62c668585e16e1316d51d8a24f3923cf8907dc",
       "words": 735,
       "usable": true,
-      "wholeTranscriptDisposition": "pending-full-content-disposition",
-      "identityEvidence": [],
-      "boundedExcerptEvidence": []
+      "wholeTranscriptDisposition": "full-text-synthesized-not-integration-certified",
+      "identityEvidence": [
+        "foundations-01-fulltext-synthesis-evidence.json"
+      ],
+      "boundedExcerptEvidence": [
+        "foundations-01-fulltext-synthesis-evidence.json"
+      ]
     },
     {
       "id": 48,
@@ -2458,9 +3221,13 @@
       "sha256": "4a78be73605a818f3e4945a1b6cfe0d64ee903426a9d4656087b1bd0f31c3df9",
       "words": 1415,
       "usable": true,
-      "wholeTranscriptDisposition": "pending-full-content-disposition",
-      "identityEvidence": [],
-      "boundedExcerptEvidence": []
+      "wholeTranscriptDisposition": "full-text-synthesized-not-integration-certified",
+      "identityEvidence": [
+        "foundations-01-fulltext-synthesis-evidence.json"
+      ],
+      "boundedExcerptEvidence": [
+        "foundations-01-fulltext-synthesis-evidence.json"
+      ]
     },
     {
       "id": 49,
@@ -2469,9 +3236,13 @@
       "sha256": "e42c085bc8d5eb8ad9e8692725f4399c768b2ba34353248e545ae19d466e30b2",
       "words": 1441,
       "usable": true,
-      "wholeTranscriptDisposition": "pending-full-content-disposition",
-      "identityEvidence": [],
-      "boundedExcerptEvidence": []
+      "wholeTranscriptDisposition": "full-text-synthesized-not-integration-certified",
+      "identityEvidence": [
+        "foundations-01-fulltext-synthesis-evidence.json"
+      ],
+      "boundedExcerptEvidence": [
+        "foundations-01-fulltext-synthesis-evidence.json"
+      ]
     },
     {
       "id": 50,
@@ -2480,9 +3251,13 @@
       "sha256": "3400a63b1ff5e343e7045536c7cbd102240ee6b12e638500b7f552e029b25451",
       "words": 780,
       "usable": true,
-      "wholeTranscriptDisposition": "pending-full-content-disposition",
-      "identityEvidence": [],
-      "boundedExcerptEvidence": []
+      "wholeTranscriptDisposition": "full-text-synthesized-not-integration-certified",
+      "identityEvidence": [
+        "foundations-01-fulltext-synthesis-evidence.json"
+      ],
+      "boundedExcerptEvidence": [
+        "foundations-01-fulltext-synthesis-evidence.json"
+      ]
     },
     {
       "id": 51,
@@ -2491,9 +3266,13 @@
       "sha256": "1b12158d75ffc5740a1ca83a870d2dcf167a7eaf2ac471021479539ba2874ce6",
       "words": 843,
       "usable": true,
-      "wholeTranscriptDisposition": "pending-full-content-disposition",
-      "identityEvidence": [],
-      "boundedExcerptEvidence": []
+      "wholeTranscriptDisposition": "full-text-synthesized-not-integration-certified",
+      "identityEvidence": [
+        "foundations-01-fulltext-synthesis-evidence.json"
+      ],
+      "boundedExcerptEvidence": [
+        "foundations-01-fulltext-synthesis-evidence.json"
+      ]
     },
     {
       "id": 52,
@@ -2502,9 +3281,13 @@
       "sha256": "899e3b61d2d3bec20666977724aeb147300d281216b847831171a6f059ba2b0b",
       "words": 999,
       "usable": true,
-      "wholeTranscriptDisposition": "pending-full-content-disposition",
-      "identityEvidence": [],
-      "boundedExcerptEvidence": []
+      "wholeTranscriptDisposition": "full-text-synthesized-not-integration-certified",
+      "identityEvidence": [
+        "foundations-01-fulltext-synthesis-evidence.json"
+      ],
+      "boundedExcerptEvidence": [
+        "foundations-01-fulltext-synthesis-evidence.json"
+      ]
     },
     {
       "id": 53,
@@ -2513,9 +3296,13 @@
       "sha256": "8b86117976fa8d444f9bccb19fb989388e071dcd6174445ef3fb447954143ca1",
       "words": 2829,
       "usable": true,
-      "wholeTranscriptDisposition": "pending-full-content-disposition",
-      "identityEvidence": [],
-      "boundedExcerptEvidence": []
+      "wholeTranscriptDisposition": "full-text-synthesized-not-integration-certified",
+      "identityEvidence": [
+        "foundations-01-fulltext-synthesis-evidence.json"
+      ],
+      "boundedExcerptEvidence": [
+        "foundations-01-fulltext-synthesis-evidence.json"
+      ]
     },
     {
       "id": 54,
@@ -2524,9 +3311,13 @@
       "sha256": "2d7136a9f90ab39c38fd1638a5aef689960d88a602c25eea93c13a49a85d3d7b",
       "words": 1310,
       "usable": true,
-      "wholeTranscriptDisposition": "pending-full-content-disposition",
-      "identityEvidence": [],
-      "boundedExcerptEvidence": []
+      "wholeTranscriptDisposition": "full-text-synthesized-not-integration-certified",
+      "identityEvidence": [
+        "foundations-01-fulltext-synthesis-evidence.json"
+      ],
+      "boundedExcerptEvidence": [
+        "foundations-01-fulltext-synthesis-evidence.json"
+      ]
     },
     {
       "id": 55,
@@ -2535,9 +3326,13 @@
       "sha256": "9ac201a722b7350a56aef2cfb9d7263540bf3074c4192b8638646208046acbfa",
       "words": 1440,
       "usable": true,
-      "wholeTranscriptDisposition": "pending-full-content-disposition",
-      "identityEvidence": [],
-      "boundedExcerptEvidence": []
+      "wholeTranscriptDisposition": "full-text-synthesized-not-integration-certified",
+      "identityEvidence": [
+        "foundations-01-fulltext-synthesis-evidence.json"
+      ],
+      "boundedExcerptEvidence": [
+        "foundations-01-fulltext-synthesis-evidence.json"
+      ]
     },
     {
       "id": 56,
@@ -2546,9 +3341,13 @@
       "sha256": "5457ba592d7fc06dd8099e963306cb40719a9377d2cfef1df2567fce26a6f25e",
       "words": 719,
       "usable": true,
-      "wholeTranscriptDisposition": "pending-full-content-disposition",
-      "identityEvidence": [],
-      "boundedExcerptEvidence": []
+      "wholeTranscriptDisposition": "full-text-synthesized-not-integration-certified",
+      "identityEvidence": [
+        "foundations-01-fulltext-synthesis-evidence.json"
+      ],
+      "boundedExcerptEvidence": [
+        "foundations-01-fulltext-synthesis-evidence.json"
+      ]
     },
     {
       "id": 57,
@@ -2557,9 +3356,13 @@
       "sha256": "c2ffef8cbb156f401eaee0c42e4a89d151bfec5f0dbe93d597fbba23839f98fe",
       "words": 937,
       "usable": true,
-      "wholeTranscriptDisposition": "pending-full-content-disposition",
-      "identityEvidence": [],
-      "boundedExcerptEvidence": []
+      "wholeTranscriptDisposition": "full-text-synthesized-not-integration-certified",
+      "identityEvidence": [
+        "foundations-01-fulltext-synthesis-evidence.json"
+      ],
+      "boundedExcerptEvidence": [
+        "foundations-01-fulltext-synthesis-evidence.json"
+      ]
     },
     {
       "id": 58,
@@ -2568,9 +3371,13 @@
       "sha256": "44754212a2daf4fa514e90abffc1927607fb016ed7cd23dbc824492a1197e5ed",
       "words": 949,
       "usable": true,
-      "wholeTranscriptDisposition": "pending-full-content-disposition",
-      "identityEvidence": [],
-      "boundedExcerptEvidence": []
+      "wholeTranscriptDisposition": "full-text-synthesized-not-integration-certified",
+      "identityEvidence": [
+        "foundations-01-fulltext-synthesis-evidence.json"
+      ],
+      "boundedExcerptEvidence": [
+        "foundations-01-fulltext-synthesis-evidence.json"
+      ]
     },
     {
       "id": 59,
@@ -2579,9 +3386,13 @@
       "sha256": "f1500eee8db46851abd00681ab0764469503bcc06d6d74bca2c56005272404c6",
       "words": 539,
       "usable": true,
-      "wholeTranscriptDisposition": "pending-full-content-disposition",
-      "identityEvidence": [],
-      "boundedExcerptEvidence": []
+      "wholeTranscriptDisposition": "full-text-synthesized-not-integration-certified",
+      "identityEvidence": [
+        "foundations-01-fulltext-synthesis-evidence.json"
+      ],
+      "boundedExcerptEvidence": [
+        "foundations-01-fulltext-synthesis-evidence.json"
+      ]
     },
     {
       "id": 60,

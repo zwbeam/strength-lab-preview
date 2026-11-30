@@ -1,0 +1,1196 @@
+{
+  "status": "partial",
+  "scope": "Complete archive shard sources-01.json, IDs #30\u2013#59, read in full. Philosophy-first extraction independent of the frozen runtime; text completeness is not video verification or whole-program implementation.",
+  "sources": [
+    {
+      "id": 30,
+      "file": "sources-01.json",
+      "title": "A Simple High Leverage Kettlebell Warmup Everyone Should Try",
+      "url": "https://www.youtube.com/watch?v=bghUS3q1Ayk",
+      "sha256": "2774b311cf4faf7163d15376805b66b0b9a1172ffaf01667ac3839737404a618",
+      "quotes": [
+        "Fitness does not have to be all of one thing or all of another thing.",
+        "You become what you practice."
+      ],
+      "offsets": [
+        0,
+        4158
+      ]
+    },
+    {
+      "id": 31,
+      "file": "sources-01.json",
+      "title": "A Unique Movement for Building Athletic Power | Single Arm Club 36 Backward Circle",
+      "url": "https://www.youtube.com/watch?v=Zw8m3m6ctQE",
+      "sha256": "446fdef2211e8715119fdd07fec827e610c76cfa40f736b8bac0b4f314db967b",
+      "quotes": [
+        "This exercise is not a basic exercise, not even a little bit.",
+        "Most people will never get to this exercise.",
+        "then you can start over with a lightweight"
+      ],
+      "offsets": [
+        606,
+        7086,
+        7634
+      ]
+    },
+    {
+      "id": 32,
+      "file": "sources-01.json",
+      "title": "A super important exercise for martial arts and combat sports. Single Arm Heavy Club 20\u00e2\u20ac\u201dReverse Mill",
+      "url": "https://www.youtube.com/watch?v=B8YWWwRB8fo",
+      "sha256": "f723df29bc3348f98307384784776d436c9bdfff6d1fc2fa17283541ff99d9e8",
+      "quotes": [
+        "it is called a technical reverse Mill",
+        "it becomes a performance Mill",
+        "you need to practice your Mill and your reverse Mill equally on the same day to at least twice a week"
+      ],
+      "offsets": [
+        3772,
+        3867,
+        5944
+      ]
+    },
+    {
+      "id": 33,
+      "file": "sources-01.json",
+      "title": "ABC Program Design - Nerd Math for Fitness Enthusiasts",
+      "url": "https://www.youtube.com/watch?v=yz8YvKRuQL0",
+      "sha256": "3ec62c661b6397c9da17188eadbcd73f16f0c77a5f4a96ddabdb87e7a5bbb3a0",
+      "quotes": [
+        "abc program design means you are running three different types of programs",
+        "if you're training only four days a week the abc program does not work well",
+        "whatever i did yesterday i do the next thing in line the next day i train"
+      ],
+      "offsets": [
+        85,
+        4311,
+        2517
+      ]
+    },
+    {
+      "id": 34,
+      "file": "sources-01.json",
+      "title": "ABC/D Program design - my favorite training layout for training for Movies  - Nerd Math",
+      "url": "https://www.youtube.com/watch?v=ARQiOSwpH2k",
+      "sha256": "795c811f11077a2a0076acb9012297e2c7cd4058c1af920f739b2cc9b3f1e707",
+      "quotes": [
+        "considering d a sport with unregulated effort",
+        "you would just reduce the amount of time that a actually takes",
+        "training cannot be terrible every day"
+      ],
+      "offsets": [
+        245,
+        4097,
+        4539
+      ]
+    },
+    {
+      "id": 35,
+      "file": "sources-01.json",
+      "title": "Abs are for getting UP off the ground \u00e2\u20ac\u201d Kettlebell 46",
+      "url": "https://www.youtube.com/watch?v=IzJOQEe9tGk",
+      "sha256": "d3fedb2e01dfe370b660951eb40662b1b4a9e1bdd761f5e5c02a1790aac9a490",
+      "quotes": [
+        "getting up off for the ground is a basic human skill you should practice it two times a week for the rest of your life in some way",
+        "you could build an entire fitness program just off of breaking get-ups down into small pieces"
+      ],
+      "offsets": [
+        3433,
+        3888
+      ]
+    },
+    {
+      "id": 36,
+      "file": "sources-01.json",
+      "title": "Activity specific preparedness and sport specific preparedness",
+      "url": "https://www.youtube.com/watch?v=EYPmBoY4oPo",
+      "sha256": "b266fb11bdc1c18e8f58559c7c01d7761a4a940c1f3f042aa7df4cb7d9bb92bf",
+      "quotes": [
+        "general physical preparedness is the base of our pyramid and we do the most of it",
+        "the line here is pretty blurry for almost every sport",
+        "you look at the sport you figure out what are the most common movements"
+      ],
+      "offsets": [
+        251,
+        2242,
+        3917
+      ]
+    },
+    {
+      "id": 37,
+      "file": "sources-01.json",
+      "title": "Add Muscle With This Total Body Gainer - Heavy Club 22 - Shield Cast Squat",
+      "url": "https://www.youtube.com/watch?v=s6IId5PAruI",
+      "sha256": "b44fb2f7cf1fadd3d51a1df119b27efac7de2e26b7d0ab14346c04355a20b8c2",
+      "quotes": [
+        "we're going to talk about this in two phases",
+        "you can stay with simple exercises forever",
+        "over time the movements will gloss together"
+      ],
+      "offsets": [
+        714,
+        843,
+        2655
+      ]
+    },
+    {
+      "id": 38,
+      "file": "sources-01.json",
+      "title": "Adding Complexity To Cleans | Kettlebell 93 Single Arm Alternating Clean",
+      "url": "https://www.youtube.com/watch?v=UD8EGrlyEP0",
+      "sha256": "7a5da5edba322d1866186141ea99bf163b439307e61123a2b6c8b0627b1278a9",
+      "quotes": [
+        "the alternating clean is a combination of an inside clean and an outside clean",
+        "take your dead clean turn it into a hang clean",
+        "even if you're working sun up to sun down you should still be able to get in a workout that is effective logical makes sense and is Progressive"
+      ],
+      "offsets": [
+        432,
+        3458,
+        5927
+      ]
+    },
+    {
+      "id": 39,
+      "file": "sources-01.json",
+      "title": "Addressing Strength Imbalances - start sets with your weak side",
+      "url": "https://www.youtube.com/watch?v=--2jBFKXrtQ",
+      "sha256": "ae5ae659948dacec12e810706caa9523c4760d67085382e8b77e30d9d141f9f3",
+      "quotes": [
+        "only do what your left side can do in your training program",
+        "their strong side doesn't have to be right",
+        "if you're preparing for a competition or performance you might then target it"
+      ],
+      "offsets": [
+        341,
+        515,
+        4561
+      ]
+    },
+    {
+      "id": 40,
+      "file": "sources-01.json",
+      "title": "Adex Arc - half way between a club and a mace",
+      "url": "https://www.youtube.com/watch?v=y8fJyhwNTHE",
+      "sha256": "d55c0560078facef7bf2b94d4250a015f9319b2476dfcaf8796e5524fc63bcc2",
+      "quotes": [
+        "it's just a small adaptation phase that you have to be aware of",
+        "that might change if you're shorter than me",
+        "we're not quite sure yet"
+      ],
+      "offsets": [
+        651,
+        5289,
+        6260
+      ]
+    },
+    {
+      "id": 41,
+      "file": "sources-01.json",
+      "title": "Adex Club in the Apache 5800 hard case from Harbour Freight",
+      "url": "https://www.youtube.com/watch?v=W50KUSmS-Dk",
+      "sha256": "795bd7cbb8ef8067aaa6a01d905d1620f137bb070c92fcde09e8c25aa44bffd9",
+      "quotes": [
+        "i want my equipment to last a long time",
+        "you're not losing pieces all the time"
+      ],
+      "offsets": [
+        4298,
+        4872
+      ]
+    },
+    {
+      "id": 42,
+      "file": "sources-01.json",
+      "title": "Adex Mace and Club Add on Kit Box Opening",
+      "url": "https://www.youtube.com/watch?v=drtnfNJZnt0",
+      "sha256": "1b3a9396fc5cecac1c36f74ccb131b4b2ee966bcb651a33908c12dbe37bc768f",
+      "quotes": [
+        "you're gonna pick a weight for your workout",
+        "you're gonna keep that weight the whole time",
+        "it takes a long time to change"
+      ],
+      "offsets": [
+        4806,
+        4919,
+        5048
+      ]
+    },
+    {
+      "id": 43,
+      "file": "sources-01.json",
+      "title": "Adex Wildman prototype mace, club, ARC handles",
+      "url": "https://www.youtube.com/watch?v=mk2BRKejyk8",
+      "sha256": "df10c3c85ee5a23bcaedd5573396705542ce27836b0817f9cfbb7e254b1e8ab0",
+      "quotes": [
+        "these are i believe prototypes",
+        "they weigh more than the standard handles",
+        "the handle grip that i like"
+      ],
+      "offsets": [
+        277,
+        1657,
+        2027
+      ]
+    },
+    {
+      "id": 44,
+      "file": "sources-01.json",
+      "title": "Adex club and mace ARC box opening",
+      "url": "https://www.youtube.com/watch?v=FZLIpU53Hak",
+      "sha256": "942ab60e95eff20d0bf0c75a0167ac9f7024424f46a1a80a7075462ccef180cb",
+      "quotes": [
+        "i don't know how it's going to change it yet",
+        "do the best you can with the gear you have for right now"
+      ],
+      "offsets": [
+        4498,
+        5903
+      ]
+    },
+    {
+      "id": 45,
+      "file": "sources-01.json",
+      "title": "Adex club box opening - initial impressions",
+      "url": "https://www.youtube.com/watch?v=a-Ufhgk7kWg",
+      "sha256": "d777ace27f0d259030693c941eae20f4cc56de39c4e3b2f4eb5886976d7c3df9",
+      "quotes": [
+        "the length of the lever changes",
+        "depending on how often you do it",
+        "three days a week is pretty hard on people for the first six months to a year because their hands have to develop"
+      ],
+      "offsets": [
+        4401,
+        6800,
+        6887
+      ]
+    },
+    {
+      "id": 46,
+      "file": "sources-01.json",
+      "title": "Adex super fat handle design considerations",
+      "url": "https://www.youtube.com/watch?v=5SOEtWN4IFU",
+      "sha256": "7d4221c1ee80aa1b9383da083419fc236bac3b815164bddc738aa965614a398e",
+      "quotes": [
+        "the size of people varies greatly",
+        "the thinner the handle the more you can close your hand",
+        "spend the least amount of money to get the most amount of training"
+      ],
+      "offsets": [
+        401,
+        6343,
+        5141
+      ]
+    },
+    {
+      "id": 47,
+      "file": "sources-01.json",
+      "title": "Advanced Kettlebell Training for Strength\u00e2\u20ac\u201dKettlebell 71 Dead Stop Double Clean",
+      "url": "https://www.youtube.com/watch?v=22bKQqMqAQY",
+      "sha256": "7f376dcfe9be45916bb7545c9b62c668585e16e1316d51d8a24f3923cf8907dc",
+      "quotes": [
+        "this exercise is specifically meant to slow you down",
+        "you can intentionally stop moving at certain points in the exercise"
+      ],
+      "offsets": [
+        3097,
+        3606
+      ]
+    },
+    {
+      "id": 48,
+      "file": "sources-01.json",
+      "title": "Advanced Weight Lifting for Downhill Sports - Kettlebell 63 Double Outside Swing",
+      "url": "https://www.youtube.com/watch?v=yr_fRgGevsE",
+      "sha256": "4a78be73605a818f3e4945a1b6cfe0d64ee903426a9d4656087b1bd0f31c3df9",
+      "quotes": [
+        "the exercise we're demonstrating today is way late",
+        "if you are not playing a sport for an equal amount of time that you are doing your barbell training then you need some other type of movement training"
+      ],
+      "offsets": [
+        1675,
+        7318
+      ]
+    },
+    {
+      "id": 49,
+      "file": "sources-01.json",
+      "title": "Adventure programming - training with gear that travels easily",
+      "url": "https://www.youtube.com/watch?v=cZul9VpC8LQ",
+      "sha256": "e42c085bc8d5eb8ad9e8692725f4399c768b2ba34353248e545ae19d466e30b2",
+      "quotes": [
+        "if we miss a day we might miss a day that's totally fine",
+        "i was trying to just go straight for 16 minutes it did not work out",
+        "same structure different every time"
+      ],
+      "offsets": [
+        667,
+        1694,
+        3518
+      ]
+    },
+    {
+      "id": 50,
+      "file": "sources-01.json",
+      "title": "Align Your Skeleton | Single Arm Club 32 Alternating Mill Change Direction With Circle",
+      "url": "https://www.youtube.com/watch?v=ZvxZrr7pkIs",
+      "sha256": "3400a63b1ff5e343e7045536c7cbd102240ee6b12e638500b7f552e029b25451",
+      "quotes": [
+        "we are changing directions to help us make sure that we are in the correct spot",
+        "we should be equally good at doing this with both hands",
+        "we need to go down in weight"
+      ],
+      "offsets": [
+        2263,
+        2834,
+        2917
+      ]
+    },
+    {
+      "id": 51,
+      "file": "sources-01.json",
+      "title": "An ABnormal Swing | Kettlebell 85 Single Arm Side to Side Swing",
+      "url": "https://www.youtube.com/watch?v=uogJE-U50nc",
+      "sha256": "1b12158d75ffc5740a1ca83a870d2dcf167a7eaf2ac471021479539ba2874ce6",
+      "quotes": [
+        "not everybody has access to heavy clubs",
+        "at the end of every set look down and see if one foot is consistently shifting"
+      ],
+      "offsets": [
+        813,
+        3598
+      ]
+    },
+    {
+      "id": 52,
+      "file": "sources-01.json",
+      "title": "An Ancient Tool for Modern Movement | Single Arm Club 25 Inside Pendulum Inside Pullover",
+      "url": "https://www.youtube.com/watch?v=VFaO93BsNaA",
+      "sha256": "899e3b61d2d3bec20666977724aeb147300d281216b847831171a6f059ba2b0b",
+      "quotes": [
+        "usually after people have done Mills",
+        "we start creating these Advanced breakdown exercises",
+        "there are breakdown exercises for every position"
+      ],
+      "offsets": [
+        3798,
+        4022,
+        4262
+      ]
+    },
+    {
+      "id": 53,
+      "file": "sources-01.json",
+      "title": "An Incredibly Nerdy Video About Bodyweight Core Training",
+      "url": "https://www.youtube.com/watch?v=pKsfUGFlZpQ",
+      "sha256": "8b86117976fa8d444f9bccb19fb989388e071dcd6174445ef3fb447954143ca1",
+      "quotes": [
+        "we need an option for every amount of time we have",
+        "Constant variance within a theme",
+        "Things do not just get harder forever.",
+        "they have to get intentionally easy, but you don't quit training"
+      ],
+      "offsets": [
+        439,
+        8967,
+        11080,
+        11142
+      ]
+    },
+    {
+      "id": 54,
+      "file": "sources-01.json",
+      "title": "An Obscure Deadlift That's Actually Really Useful | Kettlebell 100 Front Back Deadlift",
+      "url": "https://www.youtube.com/watch?v=lYRUAiFgZaY",
+      "sha256": "2d7136a9f90ab39c38fd1638a5aef689960d88a602c25eea93c13a49a85d3d7b",
+      "quotes": [
+        "if you train one side you should train the other side",
+        "the most important thing in Fitness is consistency",
+        "in order to get variation you have to have knowledge"
+      ],
+      "offsets": [
+        4081,
+        5921,
+        6077
+      ]
+    },
+    {
+      "id": 55,
+      "file": "sources-01.json",
+      "title": "An exercise actually carved into stone that everyone should learn\u00e2\u20ac\u201dSingle Arm Heavy Club 19\u00e2\u20ac\u201dMill",
+      "url": "https://www.youtube.com/watch?v=0fm3VX0iKnA",
+      "sha256": "9ac201a722b7350a56aef2cfb9d7263540bf3074c4192b8638646208046acbfa",
+      "quotes": [
+        "if it is not a part of your program 5 days a week you should make it a part of your program 5 days a week forever",
+        "when you are focusing on your stops it's called a technical Mill",
+        "the weight is probably too heavy or the lever is too long"
+      ],
+      "offsets": [
+        1395,
+        4676,
+        6280
+      ]
+    },
+    {
+      "id": 56,
+      "file": "sources-01.json",
+      "title": "Arms and Abs on Autopilot",
+      "url": "https://www.youtube.com/watch?v=TBEnvwhmbz0",
+      "sha256": "5457ba592d7fc06dd8099e963306cb40719a9377d2cfef1df2567fce26a6f25e",
+      "quotes": [
+        "the goal is not temporary benefit the goal is permanent benefit",
+        "at twice a week following perfect math",
+        "not spend your entire life in a box"
+      ],
+      "offsets": [
+        2573,
+        2166,
+        3742
+      ]
+    },
+    {
+      "id": 57,
+      "file": "sources-01.json",
+      "title": "Athletic power development anywhere - 2 hand dead clean to double front rack - Kettlebell basics 50",
+      "url": "https://www.youtube.com/watch?v=acqKxfMGAbk",
+      "sha256": "c2ffef8cbb156f401eaee0c42e4a89d151bfec5f0dbe93d597fbba23839f98fe",
+      "quotes": [
+        "names in kettlebell training tend to describe exactly what the athlete is doing",
+        "if you try to stop in this midpoint which we do to demonstrate in teaching people will end up hurting themselves"
+      ],
+      "offsets": [
+        174,
+        1972
+      ]
+    },
+    {
+      "id": 58,
+      "file": "sources-01.json",
+      "title": "BEST Core Stability Exercise Everyone Should Do\u00e2\u20ac\u201dRotation Is the Missing Link\u00e2\u20ac\u201dHeavy Club 38\u00e2\u20ac\u201dMill Prep",
+      "url": "https://www.youtube.com/watch?v=G_OXuFs2bRs",
+      "sha256": "44754212a2daf4fa514e90abffc1927607fb016ed7cd23dbc824492a1197e5ed",
+      "quotes": [
+        "the mill prep is done at the beginning of training before you learn Mills",
+        "it is done near the end of training or the Mastery side of training",
+        "combining basic moves together gives you ways to get better for a long period of time"
+      ],
+      "offsets": [
+        3280,
+        3358,
+        3087
+      ]
+    },
+    {
+      "id": 59,
+      "file": "sources-01.json",
+      "title": "BREATHING TECHNIQUES - Single and Double breath for the single arm Mill and Reverse Mill",
+      "url": "https://www.youtube.com/watch?v=MqVk-qZruus",
+      "sha256": "f1500eee8db46851abd00681ab0764469503bcc06d6d74bca2c56005272404c6",
+      "quotes": [
+        "it is a single breath for each of the two circles",
+        "we use the double breathing technique"
+      ],
+      "offsets": [
+        1549,
+        1978
+      ]
+    }
+  ],
+  "dispositions": [
+    {
+      "sourceId": 30,
+      "status": "full-text-synthesized",
+      "reviewBasis": "Entire archived text read; not video/technique certification. No current-engine assumptions used to interpret the source.",
+      "contentDisposition": [
+        "Training need not be exclusive allegiance to one discipline; select useful elements from different forms of training.",
+        "The example combines halo with a horn-held pickup/clean reset to practise loaded standing, shoulder movement and repeatable technique, including alternating halo directions.",
+        "Fifty total repetitions, equal directions, suggested male/female loads and three/five-day weekly totals are explicit examples/recommendations for this warmup concept, not the sole preparation protocol or proof of readiness for every learner.",
+        "Controlled clean movement and slower/cleaner execution are emphasized before merely accumulating repetitions. Visual grip, gaze, elbow and posture cues require qualification.",
+        "Claims of statistical significance, physiology and universally appropriate endurance loads are not established by the narration. Other warmup formats in the archive remain legitimate contexts."
+      ],
+      "coachingDestinations": [
+        "purpose",
+        "program selection",
+        "method and skill progression",
+        "individual constraints"
+      ],
+      "remaining": [
+        "Cross-source context and visual-dependent technique remain open.",
+        "Source examples, personal preferences and clinical/performance claims are not automatically universal prescriptions."
+      ]
+    },
+    {
+      "sourceId": 31,
+      "status": "full-text-synthesized",
+      "reviewBasis": "Entire archived text read; not video/technique certification. No current-engine assumptions used to interpret the source.",
+      "contentDisposition": [
+        "The stagger-stance backwards circle is explicitly optional advanced complexity after extensive foundational outside-circle practice; the broad endorsement of club training does not endorse this variation for novices.",
+        "Two-hand then single-hand outside-circle learning and sufficient demonstrated rotation prepare the advanced staggered direction; baseline drills remain useful rather than becoming obsolete.",
+        "A shin-box-based rotational preparation and two/three-minute holds are described for this particular mobility requirement, not a universal mandatory warmup or a substitute for clinical assessment.",
+        "Three-and-a-half years, seven weights, sex/frame-based increments and load ratios are source illustrations of substantial preparation. Time alone does not prove movement readiness.",
+        "The phrase at least 40% of heavy single-arm weight is ambiguous against the stated intent to use a sufficiently light controllable load; preserve it for video/context clarification rather than encoding an automatic minimum.",
+        "Visual clearance, extreme rotation, fixed-foot stance and catching demand direct technique verification. Injury/pain/performance guarantees and universal ranges are not established."
+      ],
+      "coachingDestinations": [
+        "purpose",
+        "program selection",
+        "method and skill progression",
+        "individual constraints"
+      ],
+      "remaining": [
+        "Cross-source context and visual-dependent technique remain open.",
+        "Source examples, personal preferences and clinical/performance claims are not automatically universal prescriptions."
+      ]
+    },
+    {
+      "sourceId": 32,
+      "status": "full-text-synthesized",
+      "reviewBasis": "Entire archived text read; not video/technique certification. No current-engine assumptions used to interpret the source.",
+      "contentDisposition": [
+        "The reverse/outside mill is distinguished from the inside mill and developed from circle/cast components. Direction and movement-chain differences matter.",
+        "Technical practice emphasizes a demonstrable balance/control point; performance execution can flow through it but retains key positions. These are different practice emphases, not evidence that a novice should skip control.",
+        "The source explicitly recommends equal mill/reverse-mill practice on the same day at least twice weekly. Preserve this scoped club-program recommendation; do not turn it into a universal frequency for every movement.",
+        "Breathing changes from deliberate beginner exhalations at control points toward movement-coupled breathing as skill improves. Multiple breathing approaches are accepted when control is demonstrated.",
+        "Grip, elbow path, thumb/shoulder position and rotation are visual-dependent cues. Large target loads, superlatives, historical universality and claims to fix every joint\u2019s pain are not certified outcomes."
+      ],
+      "coachingDestinations": [
+        "purpose",
+        "program selection",
+        "method and skill progression",
+        "individual constraints"
+      ],
+      "remaining": [
+        "Cross-source context and visual-dependent technique remain open.",
+        "Source examples, personal preferences and clinical/performance claims are not automatically universal prescriptions."
+      ]
+    },
+    {
+      "sourceId": 33,
+      "status": "full-text-synthesized",
+      "reviewBasis": "Entire archived text read; not video/technique certification. No current-engine assumptions used to interpret the source.",
+      "contentDisposition": [
+        "A/B/C refers to complementary distinct programs/ideas, each with independent progression, not necessarily three exercise days within one program.",
+        "The source explicitly recommends A/B for three/four training days with a preference for four, and A/B/C for five/six. It warns that A/B/C on four days spreads practice too thin. This is stronger than a mere calendar illustration, while its scope remains this multiple-program framework.",
+        "Skipped days shift the sequence; the next actual session continues with the next program rather than treating a missed calendar slot as completed work.",
+        "Heavy/light step-downs are built into the independent programs. Load, duration and complexity may change; light need not mean fewer repetitions or shorter work. Detailed examples do not define one scalar fatigue formula.",
+        "The narrator prefers six training days and one day off, discourages three or seven in this context and compares other deload organizations. These recommendations need reconciliation with shorter/minimal training and other program-specific sources, not erasure or blanket application.",
+        "The source does not establish per-movement fourteen-day return rules, a universal rotation capacity equation or automatically comparable workload across arbitrary programs."
+      ],
+      "coachingDestinations": [
+        "purpose",
+        "program selection",
+        "method and skill progression",
+        "individual constraints"
+      ],
+      "remaining": [
+        "Cross-source context and visual-dependent technique remain open.",
+        "Source examples, personal preferences and clinical/performance claims are not automatically universal prescriptions."
+      ]
+    },
+    {
+      "sourceId": 34,
+      "status": "full-text-synthesized",
+      "reviewBasis": "Entire archived text read; not video/technique certification. No current-engine assumptions used to interpret the source.",
+      "contentDisposition": [
+        "The framework distinguishes controllable progressive training programs from sport/stunt effort whose schedule and demand are outside the trainee\u2019s control.",
+        "Complementary high/medium/light demands across selected implement programs are intended to support continuing training amid uncontrolled effort. Arbitrarily stacking equally demanding programs, such as all-heavy examples, can break the premise.",
+        "When external demands rise, the source proposes shortening controlled programs, for example thirty to ten minutes, while preserving their continuity. It does not prescribe one fixed recovery buffer or always cancelling the next program.",
+        "Time, load, complexity and heart-rate demand are different dimensions; the example prioritizes portable equipment and space-efficient programs for a movie schedule.",
+        "The framework is explicitly described as partly coaching art rather than a precise universal equation. Claims of self-balancing are a design rationale, not a guarantee or a completed algorithm for every activity."
+      ],
+      "coachingDestinations": [
+        "purpose",
+        "program selection",
+        "method and skill progression",
+        "individual constraints"
+      ],
+      "remaining": [
+        "Cross-source context and visual-dependent technique remain open.",
+        "Source examples, personal preferences and clinical/performance claims are not automatically universal prescriptions."
+      ]
+    },
+    {
+      "sourceId": 35,
+      "status": "full-text-synthesized",
+      "reviewBasis": "Entire archived text read; not video/technique certification. No current-engine assumptions used to interpret the source.",
+      "contentDisposition": [
+        "Ground-to-standing ability is treated as an enduring functional purpose of core practice, with an explicit recommendation to practise a get-up pattern in some form twice weekly across life.",
+        "The flat-back pullover sit-up is a component in a broader deck-squat/get-up family, developed from simpler positions toward full standing. It is not equivalent to a completed full get-up program.",
+        "The lesson teaches grip/lever position, coordinated spinal movement, controlled lowering, pickup and set-down. The exact execution requires visual/body-context qualification.",
+        "Multiple unloaded/loaded and rotational get-up families can serve ground competence. This does not prescribe every named variant each week or require an overhead Turkish get-up for every person.",
+        "Anti-aging, pain and broad quality-of-life claims are source rationale, not guaranteed outcomes. The source provides no complete numerical progression for the pullover sit-up."
+      ],
+      "coachingDestinations": [
+        "purpose",
+        "program selection",
+        "method and skill progression",
+        "individual constraints"
+      ],
+      "remaining": [
+        "Cross-source context and visual-dependent technique remain open.",
+        "Source examples, personal preferences and clinical/performance claims are not automatically universal prescriptions."
+      ]
+    },
+    {
+      "sourceId": 36,
+      "status": "full-text-synthesized",
+      "reviewBasis": "Entire archived text read; not video/technique certification. No current-engine assumptions used to interpret the source.",
+      "contentDisposition": [
+        "The coaching model explicitly distinguishes general physical preparedness as the broad base, activity-specific preparation, sport-specific technique and mental/emotional readiness as the combined competitive outcome.",
+        "The roles overlap: the same movement may be general preparation for one person and activity-specific preparation for another. The final goal determines useful breakout drills, not the exercise name alone.",
+        "Activity-specific preparation addresses necessary pieces such as rolling/falling or hinge endurance; sport-specific work involves the actual technical task. General strength does not certify sport technique or safe participation.",
+        "Coaches alternate between whole practice and a weak component drill, then reintegrate it. Some of this work appears inside a warmup without ceasing to be purposeful skill preparation.",
+        "Named implements are preferred accessible tools, not an exhaustive mandatory shopping list. Universal effectiveness, injury and physiological statements remain unverified; readiness is not a single app score inferred from unrelated completions."
+      ],
+      "coachingDestinations": [
+        "purpose",
+        "program selection",
+        "method and skill progression",
+        "individual constraints"
+      ],
+      "remaining": [
+        "Cross-source context and visual-dependent technique remain open.",
+        "Source examples, personal preferences and clinical/performance claims are not automatically universal prescriptions."
+      ]
+    },
+    {
+      "sourceId": 37,
+      "status": "full-text-synthesized",
+      "reviewBasis": "Entire archived text read; not video/technique certification. No current-engine assumptions used to interpret the source.",
+      "contentDisposition": [
+        "The shield-cast squat combines two learned components, initially separated into distinct phases before fluent integration. Complexity is developed rather than assumed from strength alone.",
+        "The source permits remaining with simple exercises while explaining why more complex movement can support athletic goals. Advanced complexity is a possible direction, not a universal required endpoint.",
+        "Equal work with both high-hand orientations, stable catches, range and controlled set-down are explicit technique concerns. Slight stance variation is acknowledged for the squat context.",
+        "The source supplies a heavy multi-year aspiration and claims combined whole-body effects, not a full executable set/rest/frequency schedule or proof that combination work completes the independent component methods.",
+        "Appearance, anti-aging, injury and broad hypertrophy/athletic guarantees remain contextual claims; heavy demonstrations are not novice loads."
+      ],
+      "coachingDestinations": [
+        "purpose",
+        "program selection",
+        "method and skill progression",
+        "individual constraints"
+      ],
+      "remaining": [
+        "Cross-source context and visual-dependent technique remain open.",
+        "Source examples, personal preferences and clinical/performance claims are not automatically universal prescriptions."
+      ]
+    },
+    {
+      "sourceId": 38,
+      "status": "full-text-synthesized",
+      "reviewBasis": "Entire archived text read; not video/technique certification. No current-engine assumptions used to interpret the source.",
+      "contentDisposition": [
+        "Alternating inside/outside cleans develop from deadlift/rotating-deadlift and dead-stop control toward continuous work; club versions with two hands, then one hand, prepare related kettlebell directions.",
+        "Hand direction, side equality, structural alignment, catch and clearance matter. Larger bell diameter and different lever length change the task; competence with one implement is preparation, not automatic mastery of another.",
+        "The stated purpose is useful progressive portable practice that can coexist with real work, not limitless training volume or a requirement to use every implement.",
+        "The lesson provides technical sequencing, not a complete dose, universal load threshold or compulsory schedule. Claimed pain reduction and injury mechanisms are not validated individualized diagnoses."
+      ],
+      "coachingDestinations": [
+        "purpose",
+        "program selection",
+        "method and skill progression",
+        "individual constraints"
+      ],
+      "remaining": [
+        "Cross-source context and visual-dependent technique remain open.",
+        "Source examples, personal preferences and clinical/performance claims are not automatically universal prescriptions."
+      ]
+    },
+    {
+      "sourceId": 39,
+      "status": "full-text-synthesized",
+      "reviewBasis": "Entire archived text read; not video/technique certification. No current-engine assumptions used to interpret the source.",
+      "contentDisposition": [
+        "This dedicated teaching strongly advocates matching weaker-side capacity and equal practice across sides in long-term training, extending beyond a single pressing example to clubs, mace, throwing and movement skill.",
+        "The stronger side should not accumulate extra repetitions merely because it can do more. The weaker side is not assumed always to be left or nondominant by handedness alone.",
+        "The source contrasts long-horizon balanced ability with temporary specialization for a competition, performance or urgent task, then recommends returning to restore the neglected side.",
+        "Balance includes movement complexity and control, not just equal external loads. Existing unilateral sporting skill does not establish equally developed opposite-side capability.",
+        "The coaching recommendation is explicit and broad; causal guarantees of health, injury prevention or longevity are not proven by the examples. Medical or rehabilitation asymmetry is not addressed as a universal exception-free protocol."
+      ],
+      "coachingDestinations": [
+        "purpose",
+        "program selection",
+        "method and skill progression",
+        "individual constraints"
+      ],
+      "remaining": [
+        "Cross-source context and visual-dependent technique remain open.",
+        "Source examples, personal preferences and clinical/performance claims are not automatically universal prescriptions."
+      ]
+    },
+    {
+      "sourceId": 40,
+      "status": "full-text-synthesized",
+      "reviewBasis": "Entire archived text read; not video/technique certification. No current-engine assumptions used to interpret the source.",
+      "contentDisposition": [
+        "This is exploratory loading of an Arc handle between club and mace, not a finished training protocol. The narrator explicitly leaves suitability and future uses uncertain.",
+        "Lever length, loaded length, hand dimensions and the user\u2019s stature affect clearance and control; a longer light lever may aid one task while making toe/ground clearance unsuitable for another person.",
+        "Weight sleeves and plates can alter mass without the same length change. Actual geometry and adaptation to a new handle matter when comparing practice.",
+        "Prices, prototype masses, testing demonstrations and preferences are contextual. Injury/age examples do not validate a rehabilitation protocol or imply universal Arc suitability."
+      ],
+      "coachingDestinations": [
+        "purpose",
+        "program selection",
+        "method and skill progression",
+        "individual constraints"
+      ],
+      "remaining": [
+        "Cross-source context and visual-dependent technique remain open.",
+        "Source examples, personal preferences and clinical/performance claims are not automatically universal prescriptions."
+      ]
+    },
+    {
+      "sourceId": 41,
+      "status": "full-text-synthesized",
+      "reviewBasis": "Entire archived text read; not video/technique certification. No current-engine assumptions used to interpret the source.",
+      "contentDisposition": [
+        "The complete source is practical equipment transport/storage: durable wheeled cases, secure organized components and a usable travel kit reduce friction and loss.",
+        "Case dimensions, dated costs, approximate luggage weights and the specific trip are context rather than training parameters or current airline-policy guarantees.",
+        "This corroborates accessibility and adherence values but supplies no movement dose, progression, prerequisite or new program to implement."
+      ],
+      "coachingDestinations": [
+        "purpose",
+        "program selection",
+        "method and skill progression",
+        "individual constraints"
+      ],
+      "remaining": [
+        "Cross-source context and visual-dependent technique remain open.",
+        "Source examples, personal preferences and clinical/performance claims are not automatically universal prescriptions."
+      ]
+    },
+    {
+      "sourceId": 42,
+      "status": "full-text-synthesized",
+      "reviewBasis": "Entire archived text read; not video/technique certification. No current-engine assumptions used to interpret the source.",
+      "contentDisposition": [
+        "The product-opening discussion emphasizes smaller actual load increments as a solution to large historical fixed-club jumps. The past failure/difficulty examples are not mandatory future targets.",
+        "Threaded adjustable equipment can take substantial time to reconfigure; this source expects choosing a load before the workout and retaining it, rather than rapid repeated changes within the routine.",
+        "Mass, component compatibility and practical setup costs are part of programming feasibility. Multiple available nominal weights do not imply instantly switchable stations.",
+        "The sleeve capacities, male/female predictions, prices, product endorsements and future progress claims are contextual, not an exact general load-progression algorithm or a complete club program."
+      ],
+      "coachingDestinations": [
+        "purpose",
+        "program selection",
+        "method and skill progression",
+        "individual constraints"
+      ],
+      "remaining": [
+        "Cross-source context and visual-dependent technique remain open.",
+        "Source examples, personal preferences and clinical/performance claims are not automatically universal prescriptions."
+      ]
+    },
+    {
+      "sourceId": 43,
+      "status": "full-text-synthesized",
+      "reviewBasis": "Entire archived text read; not video/technique certification. No current-engine assumptions used to interpret the source.",
+      "contentDisposition": [
+        "This source describes prototype thicker club/Arc/mace handles chosen for personal hand feel and comparison with a preferred bell grip. The new parts\u2019 masses and dimensions are not fully confirmed.",
+        "Grip dimensions, actual apparatus mass and small increments affect paired-club practice and must not be inferred from an old handle\u2019s label or presumed constant specification.",
+        "Long-term durability, manufacturing preferences, historic-athlete feats and personal ambitions are contextual; prototypes and hoped-for heavier extensions are not proof of current availability or universal training goals.",
+        "No complete workout or validated readiness threshold is supplied. The main synthesis contribution is equipment fit, comparability and economical repeated loading."
+      ],
+      "coachingDestinations": [
+        "purpose",
+        "program selection",
+        "method and skill progression",
+        "individual constraints"
+      ],
+      "remaining": [
+        "Cross-source context and visual-dependent technique remain open.",
+        "Source examples, personal preferences and clinical/performance claims are not automatically universal prescriptions."
+      ]
+    },
+    {
+      "sourceId": 44,
+      "status": "full-text-synthesized",
+      "reviewBasis": "Entire archived text read; not video/technique certification. No current-engine assumptions used to interpret the source.",
+      "contentDisposition": [
+        "This is an initial Arc/club kit unboxing with explicitly uncertain future training applications, approximate component weights and historical manufacturing availability.",
+        "A light starting assembly and small increments are praised, but a new lever can change movement rather than simply being the same program at another weight.",
+        "Use available gear rather than waiting for an ideal purchase; product exploration and accessibility are distinct from evidence of a finished protocol.",
+        "Age/post-surgical suitability and universal accessibility claims are not medical validation. Prices, waiting lists and prototype details are dated context, not mandatory user requirements."
+      ],
+      "coachingDestinations": [
+        "purpose",
+        "program selection",
+        "method and skill progression",
+        "individual constraints"
+      ],
+      "remaining": [
+        "Cross-source context and visual-dependent technique remain open.",
+        "Source examples, personal preferences and clinical/performance claims are not automatically universal prescriptions."
+      ]
+    },
+    {
+      "sourceId": 45,
+      "status": "full-text-synthesized",
+      "reviewBasis": "Entire archived text read; not video/technique certification. No current-engine assumptions used to interpret the source.",
+      "contentDisposition": [
+        "The initial product impressions value smaller intermediate load jumps, while acknowledging uncertain weights, assembly, grip condition, fastener engagement and changing lever length. This is exploration, not a mature universally safe protocol.",
+        "The narrator describes a years-long club development example whose pace depends on frequency, and explicitly warns that three weekly club days can be difficult for novice hands during the first six/twelve months; two days is the more manageable example.",
+        "This movement/program/tissue-specific frequency advice must be distinguished from #33\u2019s overall training-frequency guidance. More training days does not automatically mean more exposures to every demanding implement.",
+        "Spacers and longer fasteners are proposed for consistent geometry/usable increments. Do not infer unverified component masses or promise that an adjustable kit makes progress foolproof.",
+        "Price, loading targets, rhetorical safety and personal testing are context; no source-complete numerical progression is supplied."
+      ],
+      "coachingDestinations": [
+        "purpose",
+        "program selection",
+        "method and skill progression",
+        "individual constraints"
+      ],
+      "remaining": [
+        "Cross-source context and visual-dependent technique remain open.",
+        "Source examples, personal preferences and clinical/performance claims are not automatically universal prescriptions."
+      ]
+    },
+    {
+      "sourceId": 46,
+      "status": "full-text-synthesized",
+      "reviewBasis": "Entire archived text read; not video/technique certification. No current-engine assumptions used to interpret the source.",
+      "contentDisposition": [
+        "Handle diameter is partly a purpose/fit choice: thinner competition handles can aid sustained closure, while larger handles change grip demand and may fit another person or flow style.",
+        "The equipment design compares diameter/circumference, lever length, wrist clearance, sleeves and predictable added mass. Measurements, prototypes and versions must be distinguished rather than treated as one universal apparatus geometry.",
+        "The recurring design value is economical useful training with little storage space. Historical fixed-weight gaps motivate small increments, not compulsory maximal loading.",
+        "Personal preferred dimensions, dated costs, uncertain historical feats and online anecdotes do not establish universal size or strength requirements; the source is equipment context, not a complete training program."
+      ],
+      "coachingDestinations": [
+        "purpose",
+        "program selection",
+        "method and skill progression",
+        "individual constraints"
+      ],
+      "remaining": [
+        "Cross-source context and visual-dependent technique remain open.",
+        "Source examples, personal preferences and clinical/performance claims are not automatically universal prescriptions."
+      ]
+    },
+    {
+      "sourceId": 47,
+      "status": "full-text-synthesized",
+      "reviewBasis": "Entire archived text read; not video/technique certification. No current-engine assumptions used to interpret the source.",
+      "contentDisposition": [
+        "Dead-stop double hang clean is an advanced purposeful pace/position change after foundational and paired training, not an introductory clean.",
+        "Stopping in the standing hang increases sustained grip/position demands and changes breathing and cardiovascular characteristics; improvement is not universally faster movement or more repetitions per minute.",
+        "The source distinguishes moving faster, working on pace and intentionally pausing. Each is a different coaching task within endurance-strength development.",
+        "Starts, hand position, standing organization, stance by stature and safe set-down are visual-dependent details. Years, prior load goals and physique claims are context rather than universal numerical qualification.",
+        "No complete set/rest/volume prescription is supplied; the variation can accompany later clean/press/jerk work without proving completion of those independent methods."
+      ],
+      "coachingDestinations": [
+        "purpose",
+        "program selection",
+        "method and skill progression",
+        "individual constraints"
+      ],
+      "remaining": [
+        "Cross-source context and visual-dependent technique remain open.",
+        "Source examples, personal preferences and clinical/performance claims are not automatically universal prescriptions."
+      ]
+    },
+    {
+      "sourceId": 48,
+      "status": "full-text-synthesized",
+      "reviewBasis": "Entire archived text read; not video/technique certification. No current-engine assumptions used to interpret the source.",
+      "contentDisposition": [
+        "Outside paired swing is advanced movement preparation with distinct stance, thumb/grip orientation and clearance demands, often motivated by downhill activity. It is not the same setup as ordinary between-leg paired swings.",
+        "The teaching sequence includes simpler deadlift/swing/clean/press patterns and gradual loading. Numerous quality opportunities support learning, but repetitions alone do not prove correct alignment or safety.",
+        "Kettlebell practice is positioned as strength-endurance plus movement training; pure strength work may need complementary movement practice when sport does not already provide it.",
+        "Total external mass, implement dimensions and per-hand control differ; adding two loads does not establish interchangeable readiness or technique with one load.",
+        "Suggested years, body-size loads, disease prevalence and self-correcting/injury/metabolic claims remain context, not medical evidence or an exact automatic progression protocol."
+      ],
+      "coachingDestinations": [
+        "purpose",
+        "program selection",
+        "method and skill progression",
+        "individual constraints"
+      ],
+      "remaining": [
+        "Cross-source context and visual-dependent technique remain open.",
+        "Source examples, personal preferences and clinical/performance claims are not automatically universal prescriptions."
+      ]
+    },
+    {
+      "sourceId": 49,
+      "status": "full-text-synthesized",
+      "reviewBasis": "Entire archived text read; not video/technique certification. No current-engine assumptions used to interpret the source.",
+      "contentDisposition": [
+        "This is a personal adventure/travel program with broad time availability, not a universal minimum routine for a thirty-minute user. Rolling A/B/C and a movable rest day accommodate unpredictable travel.",
+        "Complementary mace, Hydrocore and paired-club sessions use different work/rest structures, followed by example cycling, rucking, running and outdoor activities. Intentional waves preserve structure while changing demand.",
+        "The narrator changes an initially unmanageable continuous Hydrocore idea to 90/30 work/rest. Program design can adapt honestly to capacity; this is distinct from silently changing a named protocol while claiming exact fidelity.",
+        "Actual gear, terrain, safe ground contact and transport influence choices. Personal interval durations, ruck weight, cycling increments and stretching time are examples rather than prescriptions for every person.",
+        "Possible later kettlebell/snatch additions are explicitly undecided. Do not treat announcements and experimentation as a finished integrated program or guaranteed self-balancing load algorithm."
+      ],
+      "coachingDestinations": [
+        "purpose",
+        "program selection",
+        "method and skill progression",
+        "individual constraints"
+      ],
+      "remaining": [
+        "Cross-source context and visual-dependent technique remain open.",
+        "Source examples, personal preferences and clinical/performance claims are not automatically universal prescriptions."
+      ]
+    },
+    {
+      "sourceId": 50,
+      "status": "full-text-synthesized",
+      "reviewBasis": "Entire archived text read; not video/technique certification. No current-engine assumptions used to interpret the source.",
+      "contentDisposition": [
+        "Alternating mill/reverse-mill via a circle is presented as a control/alignment drill; direction changes and stops reveal whether important support/catch positions are available.",
+        "Foundational circles, pullovers, mills and reverse mills are combined deliberately, not introduced as random interchangeable exercises.",
+        "Side equality and adequate positional control determine whether to reduce load and practise the relevant positions. Leg contribution and force absorption are emphasized rather than treating club work as an arm-only movement.",
+        "Demonstrated loads, historical throwing claims and pain reduction are contextual. This technical exercise does not supply a full set/rest program or a universally validated readiness test."
+      ],
+      "coachingDestinations": [
+        "purpose",
+        "program selection",
+        "method and skill progression",
+        "individual constraints"
+      ],
+      "remaining": [
+        "Cross-source context and visual-dependent technique remain open.",
+        "Source examples, personal preferences and clinical/performance claims are not automatically universal prescriptions."
+      ]
+    },
+    {
+      "sourceId": 51,
+      "status": "full-text-synthesized",
+      "reviewBasis": "Entire archived text read; not video/technique certification. No current-engine assumptions used to interpret the source.",
+      "contentDisposition": [
+        "Lateral kettlebell swing is a preparation for inside/outside cleans when club access is absent, with a two-hand-to-one-hand instructional progression. An alternative implement still changes clearance and technical demand.",
+        "The lightweight timed examples and repeated positional cues support learning rotation and side control, not an automatic guarantee of readiness for the later clean variations.",
+        "Self-observation of consistent foot shifting is offered as useful feedback about asymmetric movement. It is not an individualized diagnosis of hip/spine pain or proof that every foot adjustment is pathological.",
+        "Thirty/sixty/ninety-second examples, strength and sporting-transfer claims remain scoped. Equal directional/hand practice and actual movement quality matter alongside numbers."
+      ],
+      "coachingDestinations": [
+        "purpose",
+        "program selection",
+        "method and skill progression",
+        "individual constraints"
+      ],
+      "remaining": [
+        "Cross-source context and visual-dependent technique remain open.",
+        "Source examples, personal preferences and clinical/performance claims are not automatically universal prescriptions."
+      ]
+    },
+    {
+      "sourceId": 52,
+      "status": "full-text-synthesized",
+      "reviewBasis": "Entire archived text read; not video/technique certification. No current-engine assumptions used to interpret the source.",
+      "contentDisposition": [
+        "Inside-pendulum/inside-pullover is described as an advanced breakdown used after mill experience to improve positions and enable further loading. A component drill can be refinement after a whole skill, not always an obligatory introductory prerequisite.",
+        "The lesson connects dead-stop and continuous cleans, order/catch positions, rotation and pullover elements, using support from legs and hips. Some spoken labels are imprecise; visual end positions need confirmation.",
+        "The coach isolates the limiting piece, improves it and reintegrates the movement. Foundational practice and later technical breakdowns remain useful indefinitely.",
+        "Example sex/frame-based load ranges, historical universality and promised health/sport effects are contextual, not universal thresholds or guarantees.",
+        "The archived transcript ends mid-sentence. Complete available text was reviewed; the missing ending, target or program detail must not be invented."
+      ],
+      "coachingDestinations": [
+        "purpose",
+        "program selection",
+        "method and skill progression",
+        "individual constraints"
+      ],
+      "remaining": [
+        "Archived text ends mid-sentence; missing content requires source clarification.",
+        "Advanced technique, dose and generalized medical/performance claims remain unverified."
+      ]
+    },
+    {
+      "sourceId": 53,
+      "status": "full-text-synthesized",
+      "reviewBasis": "Entire archived text read; not video/technique certification. No current-engine assumptions used to interpret the source.",
+      "contentDisposition": [
+        "This detailed design discussion concerns useful, portable, precisely time-controlled core accessory programs for changing work/performance schedules. It explicitly asks for options matching available time rather than assuming fixed daily training availability.",
+        "The program uses aerial, prone/burpee and fight/get-up families. Constant variance is within useful themes, not unstructured random exercise. Goals and purposeful movement constrain the variety.",
+        "Difficulty does not rise forever: the source explicitly waves intensity and returns to easier durations between projects while maintaining work. Easier planned training is not automatically failure or erasure of development.",
+        "The narrator wants measured, goal-directed and predictable outcomes. Claims that every workout proves improvement, metabolic non-adaptation and guaranteed health/cosmetic effects are design aspirations or unverified explanations, not evidence that every session must advance load/reps.",
+        "Accessory placement is conditional: it can activate before appropriate gym/fight work, while fatiguing core work follows risky aerial skill work so the most consequential task comes first. There is no universal accessory-always-before/after rule.",
+        "Three/five/ten/fourteen-minute examples, a year-long catalog and high-intensity instructions belong to this particular accessory concept, not a complete whole-session protocol for every user or a requirement to reproduce aerial performance.",
+        "The text describes themes and design constraints rather than supplying the entire announced routine catalog. Clinical prevalence, pain causation and broad optimal-training claims remain qualified."
+      ],
+      "coachingDestinations": [
+        "purpose",
+        "program selection",
+        "method and skill progression",
+        "individual constraints"
+      ],
+      "remaining": [
+        "Cross-source context and visual-dependent technique remain open.",
+        "Source examples, personal preferences and clinical/performance claims are not automatically universal prescriptions."
+      ]
+    },
+    {
+      "sourceId": 54,
+      "status": "full-text-synthesized",
+      "reviewBasis": "Entire archived text read; not video/technique certification. No current-engine assumptions used to interpret the source.",
+      "contentDisposition": [
+        "The front/back asymmetrical deadlift is an example of goal-relevant rotational variation inspired by stone lifting, after familiar suitcase patterns. Familiarity with square lifting does not establish tolerance of the rotated task.",
+        "Lower initial demand and three/five-repetition examples allow learning; both stance orientations are practised. Changing feet can serve as a reset, and top/bottom side sets offer a way to count accumulated work.",
+        "Stance, apparatus placement and load distribution are intentionally different from a standard symmetrical deadlift, qualifying any universal square-position rule.",
+        "The source links adherence and enjoyment to knowledgeable variety, not an obligation to maximize weight forever or repeat identical exercises irrespective of goals.",
+        "Historic sport stories, loading targets, tissue/health claims and optional extreme grip challenges are contextual; no complete general program or automatic progression gate is supplied."
+      ],
+      "coachingDestinations": [
+        "purpose",
+        "program selection",
+        "method and skill progression",
+        "individual constraints"
+      ],
+      "remaining": [
+        "Cross-source context and visual-dependent technique remain open.",
+        "Source examples, personal preferences and clinical/performance claims are not automatically universal prescriptions."
+      ]
+    },
+    {
+      "sourceId": 55,
+      "status": "full-text-synthesized",
+      "reviewBasis": "Entire archived text read; not video/technique certification. No current-engine assumptions used to interpret the source.",
+      "contentDisposition": [
+        "The source strongly endorses mill/throwing-pattern practice and contains explicit five-days-weekly language. Preserve that recommendation and its ambiguous practice/dose scope rather than silently replacing it with twice-weekly advice.",
+        "Inside/outside circles, shield cast and near-side pullover prepare mills. A technical mill demonstrates control at key positions; flowing performance retains those positions rather than deleting them.",
+        "Both sides are trained equally. Straight-arm control and adequate ground clearance can require lighter load or an appropriate shorter grip; load and lever length interact.",
+        "The source discusses high-repetition endurance and years-long loading examples. It does not define how a five-day practice recommendation relates to formal heavy club programs, novice hand tolerance or the lower program frequencies in #32/#45/#56.",
+        "Historical universality, predicted injury, personal upper-load examples and claims of universal benefit remain contextual/unverified. Full visual technique and a complete numerical program are not provided."
+      ],
+      "coachingDestinations": [
+        "purpose",
+        "program selection",
+        "method and skill progression",
+        "individual constraints"
+      ],
+      "remaining": [
+        "Cross-source context and visual-dependent technique remain open.",
+        "Source examples, personal preferences and clinical/performance claims are not automatically universal prescriptions."
+      ]
+    },
+    {
+      "sourceId": 56,
+      "status": "full-text-synthesized",
+      "reviewBasis": "Entire archived text read; not video/technique certification. No current-engine assumptions used to interpret the source.",
+      "contentDisposition": [
+        "This program discussion prioritizes balanced inside/outside patterns and both hands, with repeated multi-weight learning cycles meant to support long-term capability and life outside training.",
+        "Three or seven complete passes/weights and roughly one-and-a-half/three-and-a-half-year examples are tied to a particular announced single-arm program at twice-weekly frequency, not universal calendar-based advancement.",
+        "Repeated practice of structure, breathing and movement and tracked numbers are the stated learning approach; reaching the end is followed by revisiting the program with another available weight.",
+        "The source\u2019s absolute permanence, guaranteed success, impossibility of learning incorrectly and causal longevity claims are not validated evidence that load/repetition totals certify technical mastery or eliminate return needs after absence.",
+        "The complete four-package protocol is not supplied here. The explicit twice-weekly program context must be compared with #55\u2019s more frequent practice language rather than assumed identical in dose/stage."
+      ],
+      "coachingDestinations": [
+        "purpose",
+        "program selection",
+        "method and skill progression",
+        "individual constraints"
+      ],
+      "remaining": [
+        "Cross-source context and visual-dependent technique remain open.",
+        "Source examples, personal preferences and clinical/performance claims are not automatically universal prescriptions."
+      ]
+    },
+    {
+      "sourceId": 57,
+      "status": "full-text-synthesized",
+      "reviewBasis": "Entire archived text read; not video/technique certification. No current-engine assumptions used to interpret the source.",
+      "contentDisposition": [
+        "Two-hand dead clean to a two-hand support catch is distinct from a swing clean: straight-line power/reset versus curvilinear endurance, with a different catch and intended use.",
+        "Movement names describe the task. Similar clean-family membership does not make grips, catch technique, cadence or progression identical.",
+        "A deliberately paused teaching demonstration is not necessarily the executable heavy power movement. The source explicitly distinguishes demonstration pauses from the required dynamic catch/force absorption.",
+        "Light learning load, pickup, recatch, line of travel and safe set-down are instruction subjects requiring visual verification; theoretical energy phrasing and guaranteed safety are not established physics or medical conclusions.",
+        "The source offers no complete set/rest/progression protocol or universal load endpoint. Greater power, endurance or heavier-load work depends on which task is being trained."
+      ],
+      "coachingDestinations": [
+        "purpose",
+        "program selection",
+        "method and skill progression",
+        "individual constraints"
+      ],
+      "remaining": [
+        "Cross-source context and visual-dependent technique remain open.",
+        "Source examples, personal preferences and clinical/performance claims are not automatically universal prescriptions."
+      ]
+    },
+    {
+      "sourceId": 58,
+      "status": "full-text-synthesized",
+      "reviewBasis": "Entire archived text read; not video/technique certification. No current-engine assumptions used to interpret the source.",
+      "contentDisposition": [
+        "Mill prep combines inside-circle and shield-cast elements to practise the transition; it serves both introduction before full mills and later mastery/heavier work.",
+        "The same breakdown is not a disposable novice stage. Its coaching purpose and technical demands change with experience and load.",
+        "The source explicitly describes greater leg/drop involvement at substantially heavier loads. A named movement\u2019s demonstration can change legitimately with demand rather than every postural difference being a generic error.",
+        "Sub-fifty-pound thirty/thirty timed work, increasing repetitions and lower repetition rates at heavier load are examples; lower rate after increasing load is not automatically lost progress.",
+        "Equal side/orientation practice and stable order/position control are emphasized. Exact loads, broad pain effects and universal suitability are not certified readiness rules or clinical outcomes."
+      ],
+      "coachingDestinations": [
+        "purpose",
+        "program selection",
+        "method and skill progression",
+        "individual constraints"
+      ],
+      "remaining": [
+        "Cross-source context and visual-dependent technique remain open.",
+        "Source examples, personal preferences and clinical/performance claims are not automatically universal prescriptions."
+      ]
+    },
+    {
+      "sourceId": 59,
+      "status": "full-text-synthesized",
+      "reviewBasis": "Entire archived text read; not video/technique certification. No current-engine assumptions used to interpret the source.",
+      "contentDisposition": [
+        "The mill/reverse-mill breathing lesson defines its units per circle, not one universal breath per complete movement; each full mill includes upper and lower circles.",
+        "The stated single-breath approach amounts to one breathing cycle per component circle, while the double technique uses two per circle; the complete movement therefore has more events than the label alone suggests.",
+        "Heavier versus light/intermediate examples use different breathing strategies. Load, phase and movement structure influence breathing, not a fixed tempo for all exercises.",
+        "The transcript has naming/transcription ambiguities; the inside/outside circle context clarifies the intended mill variants, but exact execution still requires visual/audio verification. No complete dose or automatic progression is supplied."
+      ],
+      "coachingDestinations": [
+        "purpose",
+        "program selection",
+        "method and skill progression",
+        "individual constraints"
+      ],
+      "remaining": [
+        "Cross-source context and visual-dependent technique remain open.",
+        "Source examples, personal preferences and clinical/performance claims are not automatically universal prescriptions."
+      ]
+    }
+  ],
+  "conflicts": [
+    {
+      "id": "P-FREQUENCY-LEVELS",
+      "sourceIds": [
+        33,
+        34,
+        45,
+        55,
+        56
+      ],
+      "issue": "Overall A/B versus A/B/C frequency recommendations, novice club-hand tolerance, five-day mill practice language and twice-weekly formal program examples cannot be collapsed into one number.",
+      "resolution": "Separate overall training, program exposure, movement/skill practice and demand/tolerance. Keep #55\u2019s exact practice/dose scope unresolved; light daily practice versus formal heavy work is a hypothesis, not an established resolution."
+    },
+    {
+      "id": "P31-LIGHT-LOAD",
+      "sourceIds": [
+        31
+      ],
+      "issue": "At least 40% load wording appears alongside an intent to keep a highly complex variation sufficiently light.",
+      "resolution": "Retain as an uncertain source statement pending audio/video/context clarification. Do not implement an automatic lower/upper load percentage."
+    },
+    {
+      "id": "P-PAUSE-BY-TASK",
+      "sourceIds": [
+        47,
+        57
+      ],
+      "issue": "Deliberate hang pauses are the purpose of one advanced clean variation, while a midpoint teaching pause is unsuitable in another power clean under load.",
+      "resolution": "Not a contradiction when variant, phase and load are explicit. Do not generalize demonstration cadence to all executions or optimize all exercises for speed."
+    },
+    {
+      "id": "P-COACHING-GUARANTEES",
+      "sourceIds": [
+        53,
+        56
+      ],
+      "issue": "Strong statements about mathematically provable improvement and permanent/guaranteed adaptation coexist with planned easier phases and incomplete technical observation.",
+      "resolution": "Preserve the goals of measured, durable development; do not certify technique, permanence, health outcomes or monotonic progress from numbers alone."
+    }
+  ],
+  "sourceWordsReviewed": 34647
+}

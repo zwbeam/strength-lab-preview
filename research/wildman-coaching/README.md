@@ -51,15 +51,22 @@ No new completion date or number of “continues” is asserted. Progress is com
 source dispositions, reconciled principles and resolved questions, not commits,
 test totals or lines of code. Preserve existing user data and all Git history.
 
-## Verified research checkpoint for this reset
+## Verified research checkpoint
 
-The first full inventory block (#0–#29) is recorded in
-`../foundations-00-fulltext-synthesis-evidence.json`: 30 full texts, 49,605 words.
-Eight earlier full-text dispositions are retained, giving 38 registered complete
-text dispositions and 681 remaining to reconcile. Those remaining records are
-not presumed never read; they lack complete-content dispositions in this register.
-Bounded excerpts from long Q&As remain bounded, not whole-source certification.
+The first two complete inventory blocks (#0–#59) are recorded in
+`../foundations-00-fulltext-synthesis-evidence.json` and
+`../foundations-01-fulltext-synthesis-evidence.json`: sixty full texts, 84,252
+words. Eight earlier full-text dispositions are retained, giving 68 registered
+complete-content dispositions and 651 remaining to reconcile. Remaining records
+are not presumed never read; they lack full dispositions in this register.
+Bounded long-Q&A excerpts remain bounded, not whole-source certification.
 
-Next source cursor: `sources-01.json`, IDs #30–#59. Read complete content, record
-context/duplicates and update this one coaching specification. Do not jump back
-to engine scheduling because a source mentions a programming idea.
+Next cursor: sources-02.json, #60–#89. Source #85 already has a full-text
+disposition in programming-fulltext-synthesis-evidence.json; reuse/cross-reference
+it instead of adding a duplicate. Source order is inventory order, not chronology
+or a proposed course. Continue reading complete content and refining the same
+coaching specification. Never infer a settled rule from the existing engine.
+
+The legacy register's engine/profile counts and ten implementation-mapped
+principles are historical implementation accounting, not a measurement of this
+philosophy's completion. All ten release-gate areas remain open.

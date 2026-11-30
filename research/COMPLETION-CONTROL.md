@@ -14,12 +14,13 @@ is not permission to treat the archive-wide philosophy as finished.
 ## Current research checkpoint
 
 - Archive: 720 records, 719 usable; #441 excluded.
-- This reset: entire sources-00.json block, #0–#29, read and synthesized;
-  30 full texts / 49,605 words.
-- Registered complete-text dispositions: 38 including eight earlier records.
-- Remaining complete-content dispositions to reconcile: 681. This is not a claim
-  that those sources have never been read or that every source needs a feature.
-- Next cursor: sources-01.json / #30–#59.
+- This reset: complete sources-00.json and sources-01.json, #0–#59, read and
+  synthesized; 60 full texts / 84,252 words.
+- Registered complete-text dispositions: 68 including eight earlier records.
+- Remaining full-content dispositions to reconcile: 651; not presumed unread and
+  not a count of required app features.
+- Next cursor: sources-02.json / #60–#89; #85 already has a full-text disposition
+  and must be reused/cross-referenced instead of duplicated.
 - Source identities, excerpts, offsets and complete-content accounting are checked
   with `node scripts/reconcile-transcript-synthesis.cjs --check` and
   `node tests/synthesis-reconciliation.js`.

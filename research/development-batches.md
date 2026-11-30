@@ -2537,3 +2537,28 @@ accounting/freshness and release-gate tracking. App/browser development and
 retesting are held because the runtime is byte-identical to the frozen checkpoint.
 Next source cursor: sources-01.json, #30–#59. No implementation or new time estimate
 is authorized merely by this provisional draft.
+
+
+## Philosophy synthesis — complete archive block #30–#59
+
+Maintained the runtime freeze at b2d5f8ede66052f4766bd344e80c550c2e9ef01b. Read
+all thirty archived texts in sources-01.json (34,647 words); recorded complete
+content dispositions, URLs, raw fingerprints, exact excerpts/offsets, qualifications
+and open questions. Sequential review now covers #0–#59 / 84,252 words, with
+68 registered full-text dispositions including eight earlier records; 651 remain.
+
+Refined the same coaching specification rather than implementing new behavior.
+New source-backed distinctions include general/activity/sport preparation, broad
+long-horizon side equality, overall versus program versus movement/tissue frequency,
+explicit A/B versus A/B/C recommendations and preserving work through deliberately
+easier phases. Faster movement is not a universal measure of progress, and a
+teaching demonstration pause is not always an executable loaded technique.
+
+Preserved unresolved five-day mill-practice scope versus twice-weekly programs and
+novice hand tolerance. Recorded source #52's incomplete final sentence and #31's
+ambiguous light-load percentage instead of inventing missing details. Equipment
+exploration/marketing is accounted for without turning it into mandatory features.
+
+Relevant research checks passed; runtime files stay byte-identical. No engine/UI
+work, application testing project, production change or new completion estimate.
+Next cursor: #60–#89, reusing the existing complete #85 disposition.
