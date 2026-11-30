@@ -2508,3 +2508,32 @@ checks pass. Real Android and all ten release-gate areas remain open.
 
 Implementation checkpoint: fba7b670c407d0376ee10c2ce2f91699cb097d04. Exact-head CI and public
 DEV verification follow the evidence-anchor preview push.
+
+
+## Philosophy-first reset — research only
+
+User explicitly froze all feature, interface and programming development until
+the archive-wide Wildman philosophy is sorted. Frozen runtime checkpoint:
+b2d5f8ede66052f4766bd344e80c550c2e9ef01b. Active instructions and workstreams
+now require coaching synthesis before engine revision. Existing code/history and
+the original dirty checkout are preserved. No runtime files are changed.
+
+Read all thirty complete archived texts in sources-00.json (49,605 words),
+recorded source fingerprints, exact excerpts/offsets, full-content dispositions
+and contextual limitations. Together with eight existing full-text records this
+gives 38 registered dispositions; 681 remain to reconcile, not presumed unread.
+Created the provisional coaching specification and five plain-language journeys,
+independent of current engine rules. Existing software is retained for later
+retain/revise/defer assessment rather than used to define the philosophy.
+
+New qualifications include learning versus numeric program, program role before
+progression mathematics, recurring fundamental patterns versus named exercises,
+repeating cycles versus varied accessory kickers, contextual snatch goals,
+equipment geometry and day-to-day comfort/pain boundaries. Conflicts/ambiguities
+are preserved rather than resolved through invented universal numbers.
+
+Research validation uses existing excerpt/hash/offset checks, full-content
+accounting/freshness and release-gate tracking. App/browser development and
+retesting are held because the runtime is byte-identical to the frozen checkpoint.
+Next source cursor: sources-01.json, #30–#59. No implementation or new time estimate
+is authorized merely by this provisional draft.

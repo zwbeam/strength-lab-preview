@@ -1,5 +1,17 @@
 # Strength Lab — Primary App
 
+## Active direction: philosophy synthesis only
+
+The user has frozen feature, interface and programming development at preview
+`b2d5f8ede66052f4766bd344e80c550c2e9ef01b`. Read
+[the synthesis brief](research/wildman-coaching/README.md) and
+[the working coaching specification](research/wildman-coaching/COACHING-SPECIFICATION.md).
+Synthesize the archive as a whole first. Preserve existing code and data; retain or
+revise the engine only after the coherent coaching model is established. Necessary
+data-integrity or research-blocking repairs are the only implementation exception.
+Older engine-phase priorities below are historical and superseded by this direction.
+
+
 Current engine/research completion work: [Completion control](research/COMPLETION-CONTROL.md).
 This distinguishes full-text synthesis, bounded source evidence and implemented behavior.
 

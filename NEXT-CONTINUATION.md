@@ -1,5 +1,21 @@
 # Continue Strength Lab integration
 
+## Active direction: philosophy synthesis only
+
+The user has frozen feature, interface and programming development at preview
+`b2d5f8ede66052f4766bd344e80c550c2e9ef01b`. Read
+[the synthesis brief](research/wildman-coaching/README.md) and
+[the working coaching specification](research/wildman-coaching/COACHING-SPECIFICATION.md).
+Synthesize the archive as a whole first. Preserve existing code and data; retain or
+revise the engine only after the coherent coaching model is established. Necessary
+data-integrity or research-blocking repairs are the only implementation exception.
+Current research cursor: the complete #0–#29 block is recorded (30 new full-text
+reviews; 38 total registered dispositions including the earlier eight). Continue
+with sources-01.json / #30–#59 and revise the coaching model as evidence changes.
+No claim of completed whole-archive philosophy is made.
+Older engine-phase priorities below are historical and superseded by this direction.
+
+
 Current completion control: [research/COMPLETION-CONTROL.md](research/COMPLETION-CONTROL.md).
 Use the reconciled workstreams and synthesis register; historical open findings
 may be superseded by later implementations.
