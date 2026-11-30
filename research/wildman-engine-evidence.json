@@ -1900,7 +1900,8 @@
           "tests/synthesis-reconciliation.js",
           "tests/browser-synthesis.cjs"
         ],
-        "limits": "Eight full-text dispositions and ten reconciled principles do not close archive accounting or any other release area."
+        "limits": "Eight full-text dispositions and ten reconciled principles do not close archive accounting or any other release area.",
+        "commit": "fba7b670c407d0376ee10c2ce2f91699cb097d04"
       }
     }
   }

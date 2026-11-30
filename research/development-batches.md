@@ -2505,3 +2505,6 @@ group. Final five-lesson mobile/offline checks passed at 320/390px; affected
 smoke/curriculum rechecks passed. Source hashes/quotes/offsets, full-archive
 register freshness, suite/gate checks, audits, all 51 offline assets and whitespace
 checks pass. Real Android and all ten release-gate areas remain open.
+
+Implementation checkpoint: fba7b670c407d0376ee10c2ce2f91699cb097d04. Exact-head CI and public
+DEV verification follow the evidence-anchor preview push.

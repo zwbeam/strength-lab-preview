@@ -383,5 +383,6 @@
     "newMobileCases": 2,
     "newMobileCoverage": "Five lessons, source links, offline reload and immutable training state at 320/390px",
     "result": "passed locally; paired-swing original assertions passed in isolated rerun, remaining group resumed; affected smoke/curriculum suites rechecked after render integration"
-  }
+  },
+  "implementationCommit": "fba7b670c407d0376ee10c2ce2f91699cb097d04"
 }
