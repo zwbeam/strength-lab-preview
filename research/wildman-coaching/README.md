@@ -100,3 +100,17 @@ foundational preparation, the unresolved club-frequency conflict, technical
 remediation and reasoned adaptations. The final Q&A reviews are available and
 reused; targeted original checks remain bounded. No new whole-review count is
 claimed. Next: a finite method/entry/adaptation evidence matrix for the first coach.
+
+
+## Bounded first-coach reference
+
+[FIRST-COACH-EVIDENCE-MATRIX.md](FIRST-COACH-EVIDENCE-MATRIX.md) consolidates ten
+method/role categories, entry limits, progression and timing, with a finite list
+of remaining synthesis outputs. C13–C16 distinguish club inter-exercise breaks,
+snatch density endpoints, reverse-ladder load transitions and long-term choices.
+Do not treat this matrix as a completed release audit or unfreeze instruction.
+
+
+C17–C19 now cover preparation/cooldown and contextual return. Read
+[COACHING-DECISION-WALKTHROUGHS.md](COACHING-DECISION-WALKTHROUGHS.md) for six
+specification desk reviews and remaining entry/dose limits. They are not app tests.

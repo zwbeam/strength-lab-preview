@@ -534,3 +534,50 @@ first-coach scope can exclude that unverified five-day prescription without
 waiting for an invented universal frequency formula. Named intervals may be
 adapted for a reason (#496), with actual format preserved in the record; a lighter
 load can also serve technical learning (#282). No gate is closed by these findings.
+
+
+## Method-specific progression — consolidated first-coach matrix
+
+[FIRST-COACH-EVIDENCE-MATRIX.md](FIRST-COACH-EVIDENCE-MATRIX.md) now connects ten
+method/role categories to source scope, entry limits, progression decisions and
+whole-session timing. It is the bounded synthesis reference, not proof of current
+engine correctness. C13–C16 preserve additional exact method evidence.
+
+An important clarification is now explicit: #578's continuous single-arm club
+sets are continuous within an exercise; #581 requires setting down and resting
+between exercises. #410's snatch density uses EMOM sets and intentionally varied
+near-hundred totals; it does not share that continuous-club structure. #520's
+reverse-ladder load-volume equations do not establish equal difficulty or earned
+progress at a heavier weight. #288 describes multiple long-term destinations,
+not an automatic calendar-based skill unlock.
+
+The preparation sources also differ in timing scope: #404's beginner layout
+uses a ten-minute minimum cooldown, whereas #598 gives five-to-ten in its named
+program pairing. Preserve both as scoped teaching rather than silently selecting
+one as universal. No transcript arithmetic or promised outcome is treated as a
+validated physiological law.
+
+
+## Preparation, return and acceptance walkthroughs
+
+C17–C19 now reconcile preparation as a format with real transition costs,
+accessible cooldown positions/timing, and returning after interruption as a
+contextual decision. #550 requires continuing preparation, work and cooldown
+within changed time parameters; its eight-minute example includes a separate
+two-minute transition. #130 permits starting with shorter holds; #136 permits
+support and requires equal bilateral time. These source choices do not establish
+one mandatory allocation or medical outcome.
+
+The final May 13 Q&A review and bounded original passage explicitly distinguish
+reacquisition from first learning and decline a universal return formula (#496).
+Keep prior learning/history while reassessing current tolerance; neither erasure
+nor automatic resumption at old loads follows from that teaching.
+
+[COACHING-DECISION-WALKTHROUGHS.md](COACHING-DECISION-WALKTHROUGHS.md) traces six
+concrete cases through the rules: beginner thirty-minute training, advanced-skill
+position remediation, four opportunities with many interests, extended absence,
+longer time options and different progression endpoints. These are specification
+desk reviews, not completed app tests or individually approved prescriptions.
+They establish qualitative coherence while keeping dose and technique limits
+visible. Archive-to-theme reconciliation and movement-specific entry evidence
+remain incomplete; engine work stays frozen.

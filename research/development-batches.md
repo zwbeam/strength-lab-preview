@@ -2632,3 +2632,23 @@ freshness, synthesis regression, conservative gate validation and diff checks.
 All 51 runtime assets unchanged; original checkout retains 18 dirty entries.
 No engine/UI work or application-suite claim; all ten gates remain unresolved.
 Next: consolidate the finite method/entry/adaptation evidence matrix.
+
+
+## Consolidated methods, preparation/return and decision walkthroughs
+
+Reused the final reverse-ladder review and prior source dispositions; checked
+original #578/#581/#410/#520/#288 method teaching, #550/#130/#136 preparation
+and cooldown, and bounded #496 return guidance. Added C13–C19: continuous club
+sets versus required between-exercise breaks, snatch density endpoint, reverse-
+ladder equivalence limits, long-term options, timed preparation transitions,
+accessible cooldowns and contextual reacquisition. Added a ten-category first-
+coach evidence matrix and six qualitative decision walkthroughs. They are not
+app tests or a claim of archive-wide completion. Corrected stale #90–#119 cursor
+in completion control; sequential rereading stays paused.
+
+Passed coaching-rule checker (19 rules/61 exact anchors), synthesis-register
+freshness, synthesis regressions, conservative gate validation, whitespace and
+51-asset runtime-freeze checks. All ten gates remain unresolved. Original dirty
+checkout preserves 18 entries. No raw supplied manuscripts/transcripts committed.
+Next: movement-entry/skill criteria and remaining prior-review-to-theme accounting;
+do not repeat completed qualitative scheduling/return walkthroughs.

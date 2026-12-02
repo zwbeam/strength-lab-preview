@@ -23,9 +23,11 @@ independent heavy/light mathematics. C05–C08 and PROGRAM-COMPOSITION.md now re
 conditional substitutions, familiar retention and program count/sequence. C09–C12 and PRACTICE-AND-MAINTENANCE.md now distinguish pattern retention,
 familiar practice, foundational position checks and technical remediation. The
 five-day mill prescription remains explicitly unresolved, not a research blocker
-for bounded methods. Next consolidate method-specific progression, entry criteria
-and adaptation boundaries from the existing review packets into a finite first-coach
-evidence matrix. Do not restart a sequential transcript pass or unfreeze the engine.
+for bounded methods. The finite FIRST-COACH-EVIDENCE-MATRIX.md now covers ten method/role categories
+and C13–C16 preserve method-specific progression boundaries. C17–C19 now cover preparation/cooldown and contextual return; six specification
+desk reviews are in COACHING-DECISION-WALKTHROUGHS.md. Next reconcile movement
+entry/skill criteria and remaining prior reviews by theme; preserve dose/visual
+uncertainties explicitly. Do not repeat the completed qualitative walkthroughs. Do not restart a sequential transcript pass or unfreeze the engine.
 No claim of completed whole-archive philosophy is made.
 Older engine-phase priorities below are historical and superseded by this direction.
 

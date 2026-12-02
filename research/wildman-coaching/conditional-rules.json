@@ -584,6 +584,364 @@
           "offset": 39416
         }
       ]
+    },
+    {
+      "id": "C13",
+      "classification": "explicit-source-method-with-qualified-synthesis",
+      "scope": "Single-arm club volume-cycle structure and clarification",
+      "decision": "Alternate the prescribed short left/right sets continuously within one exercise, then set down and rest before the next exercise. Keep volume, density and complexity changes distinct.",
+      "prerequisites": [
+        "Suitable foundational variant and load",
+        "Safe hand changes",
+        "Actual quality and grip tolerance"
+      ],
+      "units": [
+        "reps per side per set",
+        "sets per exercise",
+        "between-exercise rest",
+        "load"
+      ],
+      "progressionTrigger": "The described volume endpoint can lead to more weight, density or complexity; it does not force all three together.",
+      "regressionTrigger": "Adjust to grip/quality limits rather than forcing continuous work across all exercises.",
+      "exceptions": [
+        "The twenty-by-five endpoint and four-to-six starting sets describe this method, not a mandatory beginner dose.",
+        "Source #581 clarifies #578: continuity within an exercise does not mean no rest across the complete program.",
+        "Rest examples vary; the source does not establish one automatic rest setting for every trainee.",
+        "Geometry and usable increments matter; approximate multi-year claims are not earned-readiness gates."
+      ],
+      "confidence": "Exact source wording verified; examples and missing selection criteria remain qualified.",
+      "evidence": [
+        {
+          "sourceId": 578,
+          "url": "https://www.youtube.com/watch?v=ZPJd77RvVSM",
+          "sha256": "5112fdd99ae57bdaeccc7c85b3b0ab82234b9e1f91df8a57a83cfca8d92469d7",
+          "quote": "we're doing five and five and then not setting the club down until we're done",
+          "offset": 3236
+        },
+        {
+          "sourceId": 581,
+          "url": "https://www.youtube.com/watch?v=3l4bSG5Nd90",
+          "sha256": "235da9a2ab9304ef9558f7562ff833c603113ad58aa0274793e477bda0280f53",
+          "quote": "then we take a break we set the weight down we wait we dry our hands off",
+          "offset": 2118
+        },
+        {
+          "sourceId": 578,
+          "url": "https://www.youtube.com/watch?v=ZPJd77RvVSM",
+          "sha256": "5112fdd99ae57bdaeccc7c85b3b0ab82234b9e1f91df8a57a83cfca8d92469d7",
+          "quote": "add weight density or complexity as your option at the end of a goal cycle",
+          "offset": 6230
+        }
+      ]
+    },
+    {
+      "id": "C14",
+      "classification": "explicit-source-method-with-qualified-synthesis",
+      "scope": "Kettlebell snatch volume-to-density example",
+      "decision": "Treat density as a distinct progression that approximately preserves total repetitions while increasing reps per side in each minute and reducing the number of minutes.",
+      "prerequisites": [
+        "Established snatch competence",
+        "Completed applicable volume stage",
+        "Hand and grip tolerance",
+        "Usable bell"
+      ],
+      "units": [
+        "reps per side",
+        "EMOM sets",
+        "elapsed minutes",
+        "load"
+      ],
+      "progressionTrigger": "The described sequence ends at ten sets of ten per side; source then favors load or complexity rather than indefinite density.",
+      "regressionTrigger": "Stop the density cycle if hand tolerance deteriorates; another volume cycle is an offered alternative.",
+      "exceptions": [
+        "Example sequence is 20x5, 16x6, 14x7, 12x8, 11x9, 10x10 per side.",
+        "The 96/98/99 totals are intentional approximate volume, not missing reps to award automatically.",
+        "Claims of twice as hard or guaranteed athletic outcomes are not validated physiological equations.",
+        "This snatch method is not the continuous single-arm club method."
+      ],
+      "confidence": "Exact source wording verified; examples and missing selection criteria remain qualified.",
+      "evidence": [
+        {
+          "sourceId": 410,
+          "url": "https://www.youtube.com/watch?v=HuNB0kfiUXk",
+          "sha256": "87aeccb072e72aa2970f4fe927c3a0c8874df9315bcade43b92c635c56a5cd54",
+          "quote": "16 and we multiply it by 6 and that gives us 96 reps on each side",
+          "offset": 2364
+        },
+        {
+          "sourceId": 410,
+          "url": "https://www.youtube.com/watch?v=HuNB0kfiUXk",
+          "sha256": "87aeccb072e72aa2970f4fe927c3a0c8874df9315bcade43b92c635c56a5cd54",
+          "quote": "these are all still emobs",
+          "offset": 3407
+        },
+        {
+          "sourceId": 410,
+          "url": "https://www.youtube.com/watch?v=HuNB0kfiUXk",
+          "sha256": "87aeccb072e72aa2970f4fe927c3a0c8874df9315bcade43b92c635c56a5cd54",
+          "quote": "i don't recommend going up in the density for snatches right now",
+          "offset": 5184
+        },
+        {
+          "sourceId": 410,
+          "url": "https://www.youtube.com/watch?v=HuNB0kfiUXk",
+          "sha256": "87aeccb072e72aa2970f4fe927c3a0c8874df9315bcade43b92c635c56a5cd54",
+          "quote": "if people start to do the density cycle and their hands start to fall apart then you stop the density cycle",
+          "offset": 5877
+        }
+      ]
+    },
+    {
+      "id": "C15",
+      "classification": "explicit-source-method-with-qualified-synthesis",
+      "scope": "Single-arm clean-and-press reverse-ladder load transitions",
+      "decision": "Define one ladder and both-side totals before comparing load-volume. A heavier mathematically equivalent task may still require fewer sets and rebuilding.",
+      "prerequisites": [
+        "Identified ladder format",
+        "Actual completed reps on both sides",
+        "Appropriate candidate load",
+        "Technical readiness"
+      ],
+      "units": [
+        "ladder rungs",
+        "ladders",
+        "reps per side",
+        "implement mass",
+        "mass-times-repetitions"
+      ],
+      "progressionTrigger": "A nominal load-volume calculation is a planning comparison; heavier work needs its own readiness and actual completion.",
+      "regressionTrigger": "At a sticking point the source proposes starting below equivalent set count, illustrating sixty/eighty percent rather than immediate equivalence.",
+      "exceptions": [
+        "Five-to-one is fifteen reps per side, thirty total; five ladders at sixteen kilograms total 2400 kg-reps.",
+        "Twenty kilograms at 120 total reps matches that proxy, not effort, energy or fatigue.",
+        "The transcript contains a forty-percent-of-five-is-four slip; retain the arithmetic discrepancy rather than encode it.",
+        "The heavier weight and new set structure do not inherit earned completion from an equation."
+      ],
+      "confidence": "Exact source wording verified; examples and missing selection criteria remain qualified.",
+      "evidence": [
+        {
+          "sourceId": 520,
+          "url": "https://www.youtube.com/watch?v=xzNqgTOPKXc",
+          "sha256": "8dec7944260aa457bcf56cae39f60f26b6fea4ea3b233618c1ceb492c1b0d6db",
+          "quote": "5 plus 4 plus 3 plus 2 plus 1 is 15",
+          "offset": 2366
+        },
+        {
+          "sourceId": 520,
+          "url": "https://www.youtube.com/watch?v=xzNqgTOPKXc",
+          "sha256": "8dec7944260aa457bcf56cae39f60f26b6fea4ea3b233618c1ceb492c1b0d6db",
+          "quote": "the heavier weight is always harder",
+          "offset": 5524
+        },
+        {
+          "sourceId": 520,
+          "url": "https://www.youtube.com/watch?v=xzNqgTOPKXc",
+          "sha256": "8dec7944260aa457bcf56cae39f60f26b6fea4ea3b233618c1ceb492c1b0d6db",
+          "quote": "you would probably pick a 60 or 80 percent of that number of sets",
+          "offset": 5695
+        },
+        {
+          "sourceId": 520,
+          "url": "https://www.youtube.com/watch?v=xzNqgTOPKXc",
+          "sha256": "8dec7944260aa457bcf56cae39f60f26b6fea4ea3b233618c1ceb492c1b0d6db",
+          "quote": "forty percent of that would be four",
+          "offset": 803
+        }
+      ]
+    },
+    {
+      "id": "C16",
+      "classification": "explicit-source-method-with-qualified-synthesis",
+      "scope": "Learning pathways and long-term options with constrained equipment",
+      "decision": "Choose method from movement competence, available load and purpose. Advanced development can change load, sets, complexity or sustained work; time trained is context, not proof of readiness.",
+      "prerequisites": [
+        "Suitable starting task",
+        "Actual movement readiness",
+        "Usable equipment and time"
+      ],
+      "units": [
+        "load",
+        "sets",
+        "reps",
+        "sustained duration",
+        "complexity"
+      ],
+      "progressionTrigger": "Method-specific earned progression governs the next task; the overview offers several destinations rather than mandatory heavier loads forever.",
+      "regressionTrigger": "Return to simpler work when a weak position or inappropriate load makes the next task unsuitable.",
+      "exceptions": [
+        "Three-to-five-year language is a coaching estimate, not a compulsory waiting period or an automatic unlock.",
+        "Sex-based example loads are historical heuristics, not individual assessment.",
+        "Time-under-tension examples do not establish one safe starting duration for every movement.",
+        "An unavailable lighter implement is a real constraint, not permission to force an owned load."
+      ],
+      "confidence": "Exact source wording verified; examples and missing selection criteria remain qualified.",
+      "evidence": [
+        {
+          "sourceId": 288,
+          "url": "https://www.youtube.com/watch?v=LH5Na78H1pk",
+          "sha256": "16645fd95114060d7c337a674bd007519fd6b8d0029f8de5c1968c988ecb4713",
+          "quote": "finding our starting point is the hard part",
+          "offset": 2720
+        },
+        {
+          "sourceId": 288,
+          "url": "https://www.youtube.com/watch?v=LH5Na78H1pk",
+          "sha256": "16645fd95114060d7c337a674bd007519fd6b8d0029f8de5c1968c988ecb4713",
+          "quote": "there are always options you can either get heavier weights you can add complexity you can add sets",
+          "offset": 8816
+        },
+        {
+          "sourceId": 288,
+          "url": "https://www.youtube.com/watch?v=LH5Na78H1pk",
+          "sha256": "16645fd95114060d7c337a674bd007519fd6b8d0029f8de5c1968c988ecb4713",
+          "quote": "taking a light weight and holding it for one minute is not the same as taking a light weight and holding it for 10 minutes without putting it down",
+          "offset": 8981
+        }
+      ]
+    },
+    {
+      "id": "C17",
+      "classification": "cross-source-synthesis",
+      "scope": "Preparation format, task relevance and total time",
+      "decision": "Select suitable preparation and count its transitions. Preserve preparation/main/cooldown when adapting available time rather than imposing one universal eight-minute routine.",
+      "prerequisites": [
+        "Known session demands",
+        "Suitable movements and light enough usable load",
+        "Available space and surface"
+      ],
+      "units": [
+        "preparation minutes",
+        "transition minutes",
+        "movement categories",
+        "load"
+      ],
+      "progressionTrigger": "Preparation supports readiness; completing its clock does not certify a technical progression.",
+      "regressionTrigger": "Change format or content when time, equipment or individual constraints change; preserve the role honestly.",
+      "exceptions": [
+        "Source #550 gives four categories twice for eight minutes plus a separate two-minute transition.",
+        "Its below-sixty-percent advice conflicts with its ten/fifteen-pound example; no exact loading formula is inferred.",
+        "Longer injury-context preparation is not an app rehabilitation protocol."
+      ],
+      "confidence": "Scoped wording verified; selection and adaptation are not automatically validated by exact quotations.",
+      "evidence": [
+        {
+          "sourceId": 550,
+          "url": "https://www.youtube.com/watch?v=HbFuRSv_gD0",
+          "sha256": "392cb065c3a2d72ed057141a36ceeef635ee3bc92282c658c9401a506777335b",
+          "quote": "this is not exactly the warm up this is the warm up format",
+          "offset": 975
+        },
+        {
+          "sourceId": 550,
+          "url": "https://www.youtube.com/watch?v=HbFuRSv_gD0",
+          "sha256": "392cb065c3a2d72ed057141a36ceeef635ee3bc92282c658c9401a506777335b",
+          "quote": "we have this in this eight minute format instead of 10 minutes because usually i want a two-minute transition",
+          "offset": 6655
+        },
+        {
+          "sourceId": 550,
+          "url": "https://www.youtube.com/watch?v=HbFuRSv_gD0",
+          "sha256": "392cb065c3a2d72ed057141a36ceeef635ee3bc92282c658c9401a506777335b",
+          "quote": "figure out how to continue to warm up workout and cool down within the parameters that you're given",
+          "offset": 5053
+        }
+      ]
+    },
+    {
+      "id": "C18",
+      "classification": "cross-source-synthesis",
+      "scope": "Cooldown selection, accessibility and sides",
+      "decision": "Use relevant accessible cooldown positions with explicit time and equal sides where bilateral; retain source-specific durations rather than a global mandatory hold.",
+      "prerequisites": [
+        "Appropriate accessible position",
+        "Suitable support and surface",
+        "Individual tolerance"
+      ],
+      "units": [
+        "hold duration",
+        "sides",
+        "support",
+        "range"
+      ],
+      "progressionTrigger": "Source #130 offers gradual duration development from a tolerable start; do not advance range or duration solely because a timer elapsed.",
+      "regressionTrigger": "Use lower times or support when the full example is not accessible; discomfort or clinical uncertainty is not solved by a generic percentage.",
+      "exceptions": [
+        "Source #130 prefers two-to-three-minute holds and allows starting at one minute; #136 offers one-to-four minutes.",
+        "Source #404 minimum-ten-minute cooldown and #598 five-to-ten-minute examples have different program contexts.",
+        "Descriptions of tissue length, injury prevention and pain relief are source rationale, not verified outcomes or clinical guarantees."
+      ],
+      "confidence": "Scoped wording verified; selection and adaptation are not automatically validated by exact quotations.",
+      "evidence": [
+        {
+          "sourceId": 130,
+          "url": "https://www.youtube.com/watch?v=9tC6sVlnpqY",
+          "sha256": "9fac734dd2578a00c9665c856a5d944fd6e911d4472cbda1384f1754028fae62",
+          "quote": "if you have to start with one minute start with one minute",
+          "offset": 3978
+        },
+        {
+          "sourceId": 136,
+          "url": "https://www.youtube.com/watch?v=bTGOsMbRvPI",
+          "sha256": "f82ff46baf100c8104e211025e6f4b177de39d31c20a5c12910e6db086fc8939",
+          "quote": "if that range of motion isn't attainable for you then you need to stack something up",
+          "offset": 2676
+        },
+        {
+          "sourceId": 136,
+          "url": "https://www.youtube.com/watch?v=bTGOsMbRvPI",
+          "sha256": "f82ff46baf100c8104e211025e6f4b177de39d31c20a5c12910e6db086fc8939",
+          "quote": "do an equal amount of time on both sides of your body",
+          "offset": 5384
+        }
+      ]
+    },
+    {
+      "id": "C19",
+      "classification": "cross-source-synthesis",
+      "scope": "Returning after ordinary interruption versus first-time learning",
+      "decision": "Assess time away, activity during the break, current tolerance and retained familiarity. Preserve prior history without requiring every return to repeat a beginner cycle or automatically resume its old load.",
+      "prerequisites": [
+        "Known prior actual work",
+        "Context of interruption",
+        "Current relevant movement tolerance"
+      ],
+      "units": [
+        "time away",
+        "actual intervening activity",
+        "current load",
+        "current dose"
+      ],
+      "progressionTrigger": "Reacquisition may differ from first learning; no universal accelerated return threshold is supplied.",
+      "regressionTrigger": "Longer or less active breaks can justify easier re-entry, with adjustment to actual response; no automatic calendar-only formula is source-supported.",
+      "exceptions": [
+        "The one-week/three-week/six-month examples are contextual, not a validated algorithm.",
+        "Prior learning is not proof of present tissue tolerance or permanent flawless technique.",
+        "Pain, injury and illness require separate judgement; the anecdotal injury reductions in other sources do not establish medical clearance."
+      ],
+      "confidence": "Scoped wording verified; selection and adaptation are not automatically validated by exact quotations.",
+      "evidence": [
+        {
+          "sourceId": 496,
+          "url": "https://www.youtube.com/watch?v=Jut85_e-xAk",
+          "sha256": "7eeb5ae40bd3ae3c9eb5586c37ad84f4387ebac04951865c836cafb6897d6030",
+          "quote": "what have they been doing did they take time off did they take time off and climb a mountain",
+          "offset": 23725
+        },
+        {
+          "sourceId": 496,
+          "url": "https://www.youtube.com/watch?v=Jut85_e-xAk",
+          "sha256": "7eeb5ae40bd3ae3c9eb5586c37ad84f4387ebac04951865c836cafb6897d6030",
+          "quote": "is there math to that absolutely not because we're there's simply not enough information",
+          "offset": 24094
+        },
+        {
+          "sourceId": 496,
+          "url": "https://www.youtube.com/watch?v=Jut85_e-xAk",
+          "sha256": "7eeb5ae40bd3ae3c9eb5586c37ad84f4387ebac04951865c836cafb6897d6030",
+          "quote": "you don't have to repeat the whole cycle most likely if you took a ton of time off then sure repeat it",
+          "offset": 25050
+        }
+      ]
     }
   ]
 }

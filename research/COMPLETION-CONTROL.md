@@ -20,7 +20,12 @@ is not permission to treat the archive-wide philosophy as finished.
 - This block added 29 new reviews / 32,770 words.
 - Remaining full-content dispositions to reconcile: 622; not presumed unread
   and not a count of required app features.
-- Next cursor: sources-03.json / #90–#119.
+- Sequential rereading is paused. The supplied final reviews and Book I v18 are
+  available locally; reuse them by topic. See
+  [handoff reconciliation](wildman-coaching/HANDOFF-RECONCILIATION.md).
+- Current bounded synthesis: [first-coach evidence matrix](wildman-coaching/FIRST-COACH-EVIDENCE-MATRIX.md),
+  with nineteen conditional rules and 61 exact source anchors. Remaining work is the
+  finite output list there, not a new automatic #90–#119 pass.
 - Source identities, excerpts, offsets and complete-content accounting are checked
   with `node scripts/reconcile-transcript-synthesis.cjs --check` and
   `node tests/synthesis-reconciliation.js`.
