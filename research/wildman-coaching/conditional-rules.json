@@ -1,0 +1,204 @@
+{
+  "version": 1,
+  "status": "provisional; no authorization to rebuild engine",
+  "basis": "Existing manuscript and supplied review reconciliation with targeted original-source verification; no new full-review count claimed",
+  "rules": [
+    {
+      "id": "C01",
+      "classification": "explicit-source-teaching",
+      "scope": "Ancillary work supporting a primary program; not a universal maintenance protocol",
+      "decision": "Give supporting work a named purpose tied to an observed gap or movement-learning goal. Keep the primary program identifiable; add supporting work only where it fits.",
+      "prerequisites": [
+        "A defined primary objective",
+        "A specific supporting purpose",
+        "Suitable load, skill and available time"
+      ],
+      "units": [
+        "purpose",
+        "load",
+        "complexity",
+        "available session minutes"
+      ],
+      "progressionTrigger": "Primary programs retain their own specific progression. This source supplies no numerical ancillary promotion trigger.",
+      "regressionTrigger": "No numerical trigger supplied; reassess support when its purpose or available time changes.",
+      "exceptions": [
+        "Back-burner work can be complex and very light; simple does not mean ancillary.",
+        "Preparation/cooldown placement is an option, not permission to count all support as completed main work."
+      ],
+      "confidence": "Direct wording verified; individual exercise suitability remains contextual.",
+      "evidence": [
+        {
+          "sourceId": 549,
+          "url": "https://www.youtube.com/watch?v=KnWw8IQLg0c",
+          "sha256": "d601ca25333dda9cc0ff5e80309d90d02a01a0240653db448ce9332614d2272b",
+          "quote": "back-burner training is an ancillary idea to the primary focus of your program",
+          "offset": 141
+        },
+        {
+          "sourceId": 549,
+          "url": "https://www.youtube.com/watch?v=KnWw8IQLg0c",
+          "sha256": "d601ca25333dda9cc0ff5e80309d90d02a01a0240653db448ce9332614d2272b",
+          "quote": "if you had time left in your program you could fill it with something like backburner training mace",
+          "offset": 1960
+        },
+        {
+          "sourceId": 549,
+          "url": "https://www.youtube.com/watch?v=KnWw8IQLg0c",
+          "sha256": "d601ca25333dda9cc0ff5e80309d90d02a01a0240653db448ce9332614d2272b",
+          "quote": "you can push backburner stuff as well into your warm-up and into your cooldown",
+          "offset": 2173
+        }
+      ]
+    },
+    {
+      "id": "C02",
+      "classification": "explicit-source-example",
+      "scope": "Adjusting a stalled repetition-volume cycle, illustrated with four sets of five",
+      "decision": "Distinguish acceptable difficult completion, ugly completion and failure. Shorter sets can form an intermediate cycle before returning to the original goal.",
+      "prerequisites": [
+        "Known movement standard",
+        "Actual completed sets/reps and quality",
+        "An existing repetition-volume goal"
+      ],
+      "units": [
+        "sets",
+        "repetitions per set",
+        "per-side repetitions"
+      ],
+      "progressionTrigger": "Comfortable completion in the source sense can advance; the final set may be difficult. The intermediate-cycle endpoint is an example, not a universal threshold.",
+      "regressionTrigger": "Ugly completion illustrates 5 x 4 instead of 4 x 5; failure illustrates 7 x 3, optionally lower initially.",
+      "exceptions": [
+        "The 80/60 percentages describe repetitions per set here, not implement mass, medical recovery or measured physiological intensity.",
+        "Matching aggregate reps changes set/rest structure and does not establish equal fatigue or equal session duration.",
+        "Other strategies are explicitly possible."
+      ],
+      "confidence": "Direct example verified; generalization to other methods requires separate support.",
+      "evidence": [
+        {
+          "sourceId": 259,
+          "url": "https://www.youtube.com/watch?v=NMi4N3axtg4",
+          "sha256": "0fc000bc9aece7aa3ace499770bb3bb1e846c7554ecfc9167268bdb517759553",
+          "quote": "if you finished it but it was ugly instead of failure then you probably go to the 80 percent",
+          "offset": 3431
+        },
+        {
+          "sourceId": 259,
+          "url": "https://www.youtube.com/watch?v=NMi4N3axtg4",
+          "sha256": "0fc000bc9aece7aa3ace499770bb3bb1e846c7554ecfc9167268bdb517759553",
+          "quote": "seven sets of three seven times three is twenty one",
+          "offset": 3079
+        },
+        {
+          "sourceId": 259,
+          "url": "https://www.youtube.com/watch?v=NMi4N3axtg4",
+          "sha256": "0fc000bc9aece7aa3ace499770bb3bb1e846c7554ecfc9167268bdb517759553",
+          "quote": "we just made the volume cycle that existed longer we didn't throw it away",
+          "offset": 3972
+        }
+      ]
+    },
+    {
+      "id": "C03",
+      "classification": "explicit-source-example",
+      "scope": "Strong and Fit mill/squat plus intermediate kettlebell A/B programs",
+      "decision": "Preserve program identity, work/rest structure and total-session arithmetic before claiming a named program fits available time.",
+      "prerequisites": [
+        "Appropriate intermediate skill and usable load",
+        "Knowledge of the actual program/version"
+      ],
+      "units": [
+        "elapsed minutes",
+        "work seconds",
+        "rest seconds",
+        "interval repetitions",
+        "implement mass"
+      ],
+      "progressionTrigger": "The named example describes six workouts per weight across three levels, then repeating at heavier weight; not a universal qualification gate.",
+      "regressionTrigger": "A load requiring extra rest no longer fits the intended density unchanged.",
+      "exceptions": [
+        "Source estimates of 1\u20137% improvement are expectations, not guaranteed advancement or an acceptance threshold.",
+        "Volume-load is not energy expenditure or a valid cross-movement readiness score.",
+        "The source describes 20/24 elapsed main-work minutes, not 20/24 minutes of active work plus equal additional rest."
+      ],
+      "confidence": "Final supplied review reused and checked against the complete matching transcript.",
+      "evidence": [
+        {
+          "sourceId": 598,
+          "url": "https://www.youtube.com/watch?v=fOLSW0ptqKA",
+          "sha256": "7ddff1f4aa1f9bc8759433037eac02e6a82d83b1d00c34134b57ecf3a7d326ac",
+          "quote": "they are both 30 seconds of work and 30 seconds of break",
+          "offset": 1216
+        },
+        {
+          "sourceId": 598,
+          "url": "https://www.youtube.com/watch?v=fOLSW0ptqKA",
+          "sha256": "7ddff1f4aa1f9bc8759433037eac02e6a82d83b1d00c34134b57ecf3a7d326ac",
+          "quote": "these programs follow the same general format but this one's 20 minutes this one's 24 minutes",
+          "offset": 4306
+        },
+        {
+          "sourceId": 598,
+          "url": "https://www.youtube.com/watch?v=fOLSW0ptqKA",
+          "sha256": "7ddff1f4aa1f9bc8759433037eac02e6a82d83b1d00c34134b57ecf3a7d326ac",
+          "quote": "five to ten minutes of warm-up 20 minutes of working out five to ten minutes of cool down",
+          "offset": 4594
+        },
+        {
+          "sourceId": 598,
+          "url": "https://www.youtube.com/watch?v=fOLSW0ptqKA",
+          "sha256": "7ddff1f4aa1f9bc8759433037eac02e6a82d83b1d00c34134b57ecf3a7d326ac",
+          "quote": "you'd have to take a lot more break time than what is designed in the program",
+          "offset": 3870
+        }
+      ]
+    },
+    {
+      "id": "C04",
+      "classification": "explicit-source-example",
+      "scope": "Viewer ABC program analysis with independently rolling heavy/light cycles",
+      "decision": "Different movements can retain independent mathematics when recombined across days. Heavy/light relationships must specify actual load, volume and movement rather than a universal reduction percentage.",
+      "prerequisites": [
+        "Distinct movement/method records",
+        "Known actual load and work/rest structure"
+      ],
+      "units": [
+        "implement mass",
+        "repetitions",
+        "sets",
+        "work minutes",
+        "rest minutes"
+      ],
+      "progressionTrigger": "The analyzed movements progress on their own mathematics; the examples are not one shared readiness counter.",
+      "regressionTrigger": "No universal regression trigger supplied. Account for practical timing and actual movement demands.",
+      "exceptions": [
+        "The analysis contains uncertain viewer notation and a missing portion of notes; do not reconstruct a complete protocol.",
+        "The preferred 4 kg heavy/light difference is explicitly qualified with smaller examples.",
+        "A lower-load session can have more total repetitions."
+      ],
+      "confidence": "Complete original transcript checked; exercise details with ambiguous notation remain unresolved.",
+      "evidence": [
+        {
+          "sourceId": 665,
+          "url": "https://www.youtube.com/watch?v=RI-UCi7ArVg",
+          "sha256": "6715d928782ac756ab0cff5ccb91471803dd66a1530f8f19387effd2517c0815",
+          "quote": "all of these things can still progress on their own math",
+          "offset": 1728
+        },
+        {
+          "sourceId": 665,
+          "url": "https://www.youtube.com/watch?v=RI-UCi7ArVg",
+          "sha256": "6715d928782ac756ab0cff5ccb91471803dd66a1530f8f19387effd2517c0815",
+          "quote": "instead of holding a constant rest period that's not a big deal it just makes it harder to predict time",
+          "offset": 2568
+        },
+        {
+          "sourceId": 665,
+          "url": "https://www.youtube.com/watch?v=RI-UCi7ArVg",
+          "sha256": "6715d928782ac756ab0cff5ccb91471803dd66a1530f8f19387effd2517c0815",
+          "quote": "i usually like 4k because that's 8.8 pounds that's a substantial difference but i don't always do that",
+          "offset": 4931
+        }
+      ]
+    }
+  ]
+}

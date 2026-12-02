@@ -2589,3 +2589,14 @@ medical guarantees or automatic numerical rules were invented.
 Existing source/hash/excerpt/offset, duplicate/accounting and gate checks pass.
 All 51 runtime assets are verified against the freeze checkpoint. No engine/UI
 changes or application QA detour. Next cursor: sources-03.json, #90–#119.
+
+
+## Prior-research topic reconciliation: composition and progression
+
+Reused Book I v18 chapters 8–9, 11–12 and 20–21 and the final independent v16
+review packet. Checked original sources #259, #549, #598 and #665. Added four
+conditional rules with 13 exact transcript anchors and expanded the single
+coaching specification. No new full-review count, release-gate closure or engine
+change is claimed. Verified anchor identities/hashes/offsets and all 51 runtime
+assets against the freeze checkpoint; ran synthesis reconciliation and gate
+checks. Raw supplied research remains private/local.

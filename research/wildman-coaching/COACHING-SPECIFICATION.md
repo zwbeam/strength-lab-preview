@@ -1,6 +1,9 @@
 # Wildman coach — working philosophy specification
 
-**Status: initial cross-source synthesis. Archive-wide review is unfinished.**
+**Status: provisional cross-source synthesis; prior research reconciliation is active.**
+The supplied review packets and Book I v18 are now available and being reused.
+See [handoff reconciliation](HANDOFF-RECONCILIATION.md). The sequential archive
+pass is paused; remaining register entries are not an unread-source queue.
 The first three complete archive blocks (#0–#89, 118,973 words) are now covered.
 Source #85 reuses an earlier complete review instead of being counted twice.
 There are 97 registered full-text dispositions; the remaining archive is not yet
@@ -425,3 +428,68 @@ implementations, prerequisites, load decisions, progression gates and scheduling
 will need a retain/revise/defer assessment against the completed specification.
 Nothing is being discarded or rewritten during this synthesis. A passing current
 test suite proves existing behavior, not that it faithfully represents the coach.
+
+## Reconciled decisions: primary, supporting and intermediate work
+
+The existing Book I v18 chapters 8–9, 11–12 and 20–21 already connect program
+priority, demand, time constraints and earned progression. Preserve that work
+rather than replace it with another inventory. Their worked calendars, 5/20/5
+minute allocation and return-at-half-volume examples are editorial illustrations,
+not universal Wildman prescriptions. The source-backed decisions below are also
+recorded with exact body anchors in [conditional-rules.json](conditional-rules.json).
+
+**Primary versus supporting work (C01, #549).** Select the primary objective
+before adding exercises. Back-burner work addresses a specific weakness, movement
+hole or learning purpose; it is not automatically another advancing load cycle.
+The source allows support in spare time, preparation or cooldown. It does not
+establish that all secondary skills can be maintained indefinitely at a fixed
+small dose. This gives the composition model an important role distinction:
+primary development, purposeful support and an intermediate solution to a stall
+are different decisions. None requires treating every selected movement as an
+equally urgent independent program.
+
+**A stall can change the route without replacing the destination (C02, #259).**
+Comfortably accomplished work can justify advancing even when the final set is
+difficult. Poor form or failure changes the strategy. The source illustrates
+shorter sets at approximately retained total reps, then an intermediate cycle
+and a return to the original target. Its 80/60% examples concern set length,
+not weight or a general recovery percentage. Rest and total time still need
+checking. This qualifies any blanket instruction to repeat the same failed
+assignment, and does not authorize applying the example to every training method.
+
+**Time checks must respect the method (C03, #598).** The supplied final review
+and original transcript describe 30 seconds work/30 seconds rest within 20-minute
+club and 24-minute kettlebell main blocks. They are elapsed blocks, not active
+work minutes requiring another equally long rest allocation. With the source's
+5–10 minutes each for preparation and cooldown, the totals are 30–40 and 34–44
+minutes before any additional unaccounted setup. The exact kettlebell example
+therefore cannot honestly be called a 30-minute whole session. Selecting another
+supported format or making an explicitly labelled adaptation is different from
+silently deleting rest or preparation. Its six-workout/three-level sequence is
+specific to the named programs, not a global earned-progress rule.
+
+**Independent histories can coexist with changing combinations (C04, #665).**
+The viewer analysis explicitly permits moving the training pieces across days
+while each follows its own mathematics. A lighter squat example has more total
+repetitions than its heavier counterpart. Heavy/light labels alone cannot tell
+the coach which session is easier overall. Stable rest improves time prediction;
+uncertain viewer notation and missing notes prevent treating this analysis as a
+complete reproducible prescription.
+
+### Consequences for the eventual engine comparison
+
+These are acceptance questions, not a claim that current code fails them:
+
+- Can the engine distinguish a primary progression, purposeful supporting work,
+  a planned lighter exposure and a temporary intermediate cycle?
+- Can each method preserve its own history when session combinations change?
+- Does the whole-session estimate include prescribed rest exactly once, plus
+  preparation, cooldown and setup, without treating an example as universal?
+- Can actual completion and technical quality change the next task without
+  erasing the original objective or granting unearned credit?
+
+Still unresolved: automatic selection of a sufficient foundational curriculum,
+movement-specific maintenance doses, criteria for moving between emphasis phases,
+and handling conflicting club-frequency advice. These gaps do not justify
+inventing a schedule from manuscript examples. Next reconcile remaining prior
+reviews by these questions, then assess the retained engine against the model.
