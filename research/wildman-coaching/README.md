@@ -93,3 +93,10 @@ conditional-rules.json preserve scoped evidence; run
 `node scripts/check-coaching-rules.cjs` to verify every fingerprint and exact
 body anchor. This check verifies provenance, not the truth of an interpretation
 or permission to close a release gate.
+
+
+Read [PRACTICE-AND-MAINTENANCE.md](PRACTICE-AND-MAINTENANCE.md) for C09–C12:
+foundational preparation, the unresolved club-frequency conflict, technical
+remediation and reasoned adaptations. The final Q&A reviews are available and
+reused; targeted original checks remain bounded. No new whole-review count is
+claimed. Next: a finite method/entry/adaptation evidence matrix for the first coach.

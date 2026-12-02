@@ -511,3 +511,26 @@ sequence is explicitly a Strength Lab adaptation, not an attributed Wildman
 algorithm. These conclusions supersede the earlier broad statement that the
 entire foundations/phase decision is still unknown; its quantitative and
 learner-specific details remain open.
+
+
+## Practice frequency and maintenance — reconciled meanings
+
+[PRACTICE-AND-MAINTENANCE.md](PRACTICE-AND-MAINTENANCE.md) records the completed
+topic reconciliation and C09–C12 hold exact source support. Maintenance can mean
+preserving a capability, familiar lower-demand practice alongside another primary
+activity, keeping foundational positions available, or temporarily remediating a
+specific technical issue. These are not one universal dose or readiness counter.
+
+The final supplied May 13 Q&A review provides direct support for keeping circles
+as foundational position checks while developing mills (#496), including relevant
+practice in preparation. This narrows the earlier open foundations question: some
+basic drills remain useful without becoming separate primary progressions. They
+still occupy real time and require actual execution.
+
+The five-day mill advice remains unresolved against full-program frequency and
+novice hand tolerance; the source itself discusses heavy high-rep work. Do not
+present light-daily/heavy-twice-weekly as a proven reconciliation. The bounded
+first-coach scope can exclude that unverified five-day prescription without
+waiting for an invented universal frequency formula. Named intervals may be
+adapted for a reason (#496), with actual format preserved in the record; a lighter
+load can also serve technical learning (#282). No gate is closed by these findings.

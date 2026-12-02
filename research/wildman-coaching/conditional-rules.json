@@ -378,6 +378,212 @@
           "offset": 1826
         }
       ]
+    },
+    {
+      "id": "C09",
+      "classification": "cross-source-synthesis",
+      "scope": "Retaining basic club positions while developing mills",
+      "decision": "Keep relevant foundational circles available as actual preparatory practice, rather than permanently replacing all of them with advanced mills.",
+      "prerequisites": [
+        "Suitable foundational movements",
+        "Known technical issue or relevant preparation purpose",
+        "Time within the whole-session budget"
+      ],
+      "units": [
+        "actual practice minutes",
+        "movement variant",
+        "quality"
+      ],
+      "progressionTrigger": "Source supplies no numerical warmup-to-progression conversion; only performed work is recorded for its actual role.",
+      "regressionTrigger": "A missing elbow position is a reason to revisit the relevant drill.",
+      "exceptions": [
+        "The roughly four additional minutes are contextual advice, not a mandatory addition outside a selected time budget.",
+        "Practising a mill does not prove that circles were completed.",
+        "Temporary removal is acknowledged; no exact maximum gap is given."
+      ],
+      "confidence": "Exact source passages checked against matching archive bodies; boundaries below remain explicit.",
+      "evidence": [
+        {
+          "sourceId": 496,
+          "url": "https://www.youtube.com/watch?v=Jut85_e-xAk",
+          "sha256": "7eeb5ae40bd3ae3c9eb5586c37ad84f4387ebac04951865c836cafb6897d6030",
+          "quote": "I never replace inside circles and outside circles they are part of my training all the time",
+          "offset": 67632
+        },
+        {
+          "sourceId": 496,
+          "url": "https://www.youtube.com/watch?v=Jut85_e-xAk",
+          "sha256": "7eeb5ae40bd3ae3c9eb5586c37ad84f4387ebac04951865c836cafb6897d6030",
+          "quote": "the whole point of inside circles outside circles and Shield cast is that you're practicing the midpoints of the mill",
+          "offset": 68552
+        },
+        {
+          "sourceId": 496,
+          "url": "https://www.youtube.com/watch?v=Jut85_e-xAk",
+          "sha256": "7eeb5ae40bd3ae3c9eb5586c37ad84f4387ebac04951865c836cafb6897d6030",
+          "quote": "I think you should work out for an extra four minutes and put more into your warm-up",
+          "offset": 68804
+        }
+      ]
+    },
+    {
+      "id": "C10",
+      "classification": "cross-source-synthesis",
+      "scope": "Club-frequency conflict: exercise advocacy versus full-program exposure and hand tolerance",
+      "decision": "Do not derive a universal five-day club prescription. Preserve competing recommendations with their scope and assess actual dose and tolerance.",
+      "prerequisites": [
+        "Identified program and learner stage",
+        "Known load, duration and hand response"
+      ],
+      "units": [
+        "program exposures per week",
+        "exercise practice days",
+        "load",
+        "duration"
+      ],
+      "progressionTrigger": "No calendar count certifies mastery or permanent adaptation.",
+      "regressionTrigger": "When practice is not tolerable, reassess load/dose; introductory hand tolerance constrains program frequency.",
+      "exceptions": [
+        "Source #55 explicitly recommends five-day mill practice while discussing heavy-club endurance; its dose is not specified for each of those days.",
+        "Source #32 recommends mill and reverse mill equally on the same day at least twice weekly; that is not an instruction for five full programs.",
+        "Source #45 says three weekly sessions can be hard on novice hands; #56 describes a full-program twice-weekly multiweight pathway.",
+        "Light daily versus heavy twice-weekly is not established as the explanation.",
+        "Claims of permanent adaptation or guaranteed outcomes are not validated."
+      ],
+      "confidence": "Exact source passages checked against matching archive bodies; boundaries below remain explicit.",
+      "evidence": [
+        {
+          "sourceId": 55,
+          "url": "https://www.youtube.com/watch?v=0fm3VX0iKnA",
+          "sha256": "9ac201a722b7350a56aef2cfb9d7263540bf3074c4192b8638646208046acbfa",
+          "quote": "if it is not a part of your program 5 days a week you should make it a part of your program 5 days a week forever",
+          "offset": 1395
+        },
+        {
+          "sourceId": 55,
+          "url": "https://www.youtube.com/watch?v=0fm3VX0iKnA",
+          "sha256": "9ac201a722b7350a56aef2cfb9d7263540bf3074c4192b8638646208046acbfa",
+          "quote": "Mills are a high rep activity they are about endurance weightlifting we're not just doing sets of three",
+          "offset": 6656
+        },
+        {
+          "sourceId": 32,
+          "url": "https://www.youtube.com/watch?v=B8YWWwRB8fo",
+          "sha256": "f723df29bc3348f98307384784776d436c9bdfff6d1fc2fa17283541ff99d9e8",
+          "quote": "you need to practice your Mill and your reverse Mill equally on the same day to at least twice a week",
+          "offset": 5944
+        },
+        {
+          "sourceId": 45,
+          "url": "https://www.youtube.com/watch?v=a-Ufhgk7kWg",
+          "sha256": "d777ace27f0d259030693c941eae20f4cc56de39c4e3b2f4eb5886976d7c3df9",
+          "quote": "most people will survive that program two days a week three days a week is pretty hard on people for the first six months to a year because their hands have to develop",
+          "offset": 6833
+        },
+        {
+          "sourceId": 56,
+          "url": "https://www.youtube.com/watch?v=TBEnvwhmbz0",
+          "sha256": "5457ba592d7fc06dd8099e963306cb40719a9377d2cfef1df2567fce26a6f25e",
+          "quote": "at twice a week following perfect math it would take three and half years to do seven weights",
+          "offset": 2166
+        }
+      ]
+    },
+    {
+      "id": "C11",
+      "classification": "cross-source-synthesis",
+      "scope": "Technical remediation with lighter loads",
+      "decision": "Use lighter familiar practice to identify and correct a specific clunky movement before returning to the heavier task. Heavy/light variation can be a learning tool as well as demand management.",
+      "prerequisites": [
+        "A known movement and observable discrepancy",
+        "A usable lighter implement",
+        "Relevant movement instruction"
+      ],
+      "units": [
+        "load",
+        "side",
+        "technical issue"
+      ],
+      "progressionTrigger": "Return to heavier work follows resolution of the movement issue, not merely elapsed time or completion at the light weight.",
+      "regressionTrigger": "If the movement is not smooth, reduce load and isolate what changes.",
+      "exceptions": [
+        "The seven-to-twelve-kilogram range is contextual advice to one viewer, not a universal starting load.",
+        "No objective automatic technique pass criterion is supplied.",
+        "Light practice does not certify a heavier technical variant."
+      ],
+      "confidence": "Exact source passages checked against matching archive bodies; boundaries below remain explicit.",
+      "evidence": [
+        {
+          "sourceId": 282,
+          "url": "https://www.youtube.com/watch?v=XJyBQcviNTw",
+          "sha256": "de8646414cb159f86d066576a12446dd009033eb062ec1594ebe8ec84da8eca2",
+          "quote": "if something's not smooth go back down to the lightweight figure out what's different what part of the movement is it",
+          "offset": 61400
+        },
+        {
+          "sourceId": 282,
+          "url": "https://www.youtube.com/watch?v=XJyBQcviNTw",
+          "sha256": "de8646414cb159f86d066576a12446dd009033eb062ec1594ebe8ec84da8eca2",
+          "quote": "master it with a light weight then go back to the heavyweight",
+          "offset": 61531
+        }
+      ]
+    },
+    {
+      "id": "C12",
+      "classification": "cross-source-synthesis",
+      "scope": "Adapting named intervals, distributed sessions and recovery",
+      "decision": "Preserve the intended method where practical, but permit a reasoned adaptation when actual tolerance or safety requires it; record the changed format honestly.",
+      "prerequisites": [
+        "Identified interval method",
+        "Usable load",
+        "Actual time and recovery constraints"
+      ],
+      "units": [
+        "work seconds",
+        "rest seconds",
+        "session distribution",
+        "load"
+      ],
+      "progressionTrigger": "An adapted session is evidence of what was actually performed, not automatic completion of the original density target.",
+      "regressionTrigger": "Reassess excessive load, reduce or remove training sections, or add rest as context requires.",
+      "exceptions": [
+        "Source #496 favors a lighter club to preserve mill/squat 30/30 but explicitly permits justified timing changes.",
+        "Splitting club density across the day is allowed in the Q&A; this does not erase hand load or establish equivalence with an uninterrupted session.",
+        "Sleep/appetite changes are nonspecific signals, not a diagnosis or a validated automated readiness threshold.",
+        "No fixed recovery-buffer formula follows from these examples."
+      ],
+      "confidence": "Exact source passages checked against matching archive bodies; boundaries below remain explicit.",
+      "evidence": [
+        {
+          "sourceId": 496,
+          "url": "https://www.youtube.com/watch?v=Jut85_e-xAk",
+          "sha256": "7eeb5ae40bd3ae3c9eb5586c37ad84f4387ebac04951865c836cafb6897d6030",
+          "quote": "you can modify any program in any way you just need to have a reason",
+          "offset": 18580
+        },
+        {
+          "sourceId": 496,
+          "url": "https://www.youtube.com/watch?v=Jut85_e-xAk",
+          "sha256": "7eeb5ae40bd3ae3c9eb5586c37ad84f4387ebac04951865c836cafb6897d6030",
+          "quote": "if you want to break it up during the course of day break it up in the course of a day to make it more survivable",
+          "offset": 66782
+        },
+        {
+          "sourceId": 496,
+          "url": "https://www.youtube.com/watch?v=Jut85_e-xAk",
+          "sha256": "7eeb5ae40bd3ae3c9eb5586c37ad84f4387ebac04951865c836cafb6897d6030",
+          "quote": "if you're not surviving maybe your weight is too heavy",
+          "offset": 66896
+        },
+        {
+          "sourceId": 496,
+          "url": "https://www.youtube.com/watch?v=Jut85_e-xAk",
+          "sha256": "7eeb5ae40bd3ae3c9eb5586c37ad84f4387ebac04951865c836cafb6897d6030",
+          "quote": "you can drop sections of your training you can put in more rest days",
+          "offset": 39416
+        }
+      ]
     }
   ]
 }

@@ -20,9 +20,12 @@ Refine the same philosophy; all application development remains held.
 The first topic reconciliation now records C01–C04 in conditional-rules.json:
 primary/supporting roles, stalled-cycle detours, named-program total time and
 independent heavy/light mathematics. C05–C08 and PROGRAM-COMPOSITION.md now reconcile foundational coverage,
-conditional substitutions, familiar retention and program count/sequence. Next
-use existing final review packets to resolve method-specific maintenance and
-learning-frequency questions. Do not restart a sequential transcript pass.
+conditional substitutions, familiar retention and program count/sequence. C09–C12 and PRACTICE-AND-MAINTENANCE.md now distinguish pattern retention,
+familiar practice, foundational position checks and technical remediation. The
+five-day mill prescription remains explicitly unresolved, not a research blocker
+for bounded methods. Next consolidate method-specific progression, entry criteria
+and adaptation boundaries from the existing review packets into a finite first-coach
+evidence matrix. Do not restart a sequential transcript pass or unfreeze the engine.
 No claim of completed whole-archive philosophy is made.
 Older engine-phase priorities below are historical and superseded by this direction.
 

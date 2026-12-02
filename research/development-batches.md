@@ -2616,3 +2616,19 @@ All 51 runtime assets remain byte-identical to the freeze checkpoint; original
 dirty checkout retains 18 entries. No engine or UI tests claimed for this
 research-only change; all ten release-gate areas remain unresolved. Next: reconcile
 method-specific maintenance/learning-frequency evidence using prior final reviews.
+
+
+## Practice-frequency and maintenance reconciliation
+
+Reused final May 13 and combined June 2 Q&A reviews and registered club-source
+reviews. Targeted original checks for #496/#282 remain bounded. Added C09–C12
+and PRACTICE-AND-MAINTENANCE.md: circles as preparatory position checks while
+developing mills, unresolved five-day club advice, lighter technical remediation,
+and reasoned interval/distributed-work adaptations. No unsupported light-daily
+resolution or universal maintenance dose was introduced. The first-coach scope
+can exclude unresolved prescriptions instead of inventing a universal formula.
+Passed coaching-rule verification (12 rules/38 exact anchors), synthesis-register
+freshness, synthesis regression, conservative gate validation and diff checks.
+All 51 runtime assets unchanged; original checkout retains 18 dirty entries.
+No engine/UI work or application-suite claim; all ten gates remain unresolved.
+Next: consolidate the finite method/entry/adaptation evidence matrix.
