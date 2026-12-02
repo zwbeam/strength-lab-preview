@@ -199,6 +199,185 @@
           "offset": 4931
         }
       ]
+    },
+    {
+      "id": "C05",
+      "classification": "cross-source-synthesis",
+      "scope": "Foundational movement coverage across changing programs",
+      "decision": "Preserve a rationale for squat and ground-to-standing capability without requiring every named variant to remain a separate active progression.",
+      "prerequisites": [
+        "Individual suitability and readiness",
+        "Known content of selected programs"
+      ],
+      "units": [
+        "movement pattern",
+        "program role",
+        "weekly opportunities"
+      ],
+      "progressionTrigger": "Advance the selected exercise by its own method; pattern coverage alone earns no exercise progression.",
+      "regressionTrigger": "Reassess a missing capability or a changed goal; no universal retention-expiry interval is established.",
+      "exceptions": [
+        "The twice-weekly recommendations are source advice for patterns, not proof every trainee must perform a loaded variant twice weekly.",
+        "A partial get-up drill is not proof of full floor-to-standing capability."
+      ],
+      "confidence": "Scoped original wording verified; automatic selection and dose remain app adaptations unless separately supported.",
+      "evidence": [
+        {
+          "sourceId": 14,
+          "url": "https://www.youtube.com/watch?v=XYkPEPi2GCQ",
+          "sha256": "49b4e7b793d3fe5f2e0726ef05fbcb9b24714b8f9e93a837d0e44cd4d0912af6",
+          "quote": "You should be working on a full range of movement squat at some point in your training, probably twice a week for the rest of your life.",
+          "offset": 318
+        },
+        {
+          "sourceId": 35,
+          "url": "https://www.youtube.com/watch?v=IzJOQEe9tGk",
+          "sha256": "d3fedb2e01dfe370b660951eb40662b1b4a9e1bdd761f5e5c02a1790aac9a490",
+          "quote": "getting up off for the ground is a basic human skill you should practice it two times a week for the rest of your life in some way",
+          "offset": 3433
+        }
+      ]
+    },
+    {
+      "id": "C06",
+      "classification": "cross-source-synthesis",
+      "scope": "Changing kettlebell emphasis alongside a comprehensive two-hand club curriculum",
+      "decision": "Substitution depends on actual curriculum coverage and level. Kettlebell selections can change with goals; one fixed foundational exercise list is not universal.",
+      "prerequisites": [
+        "Actual club curriculum and level identified",
+        "Relevant prerequisites",
+        "Known goal and available time"
+      ],
+      "units": [
+        "curriculum content",
+        "level",
+        "goal",
+        "session minutes"
+      ],
+      "progressionTrigger": "Each retained or introduced movement preserves its own method and readiness requirements.",
+      "regressionTrigger": "If presumed coverage disappears, reassess the plan rather than assume it persists from the implement name.",
+      "exceptions": [
+        "Source #548 substitutes squat/get-up work using a broad club program; #606 instead illustrates swing/get-up then clean/press/squat options.",
+        "Neither source demonstrates that a few basic circles replace the full described program.",
+        "Related pattern coverage is not transferable progression credit."
+      ],
+      "confidence": "Scoped original wording verified; automatic selection and dose remain app adaptations unless separately supported.",
+      "evidence": [
+        {
+          "sourceId": 548,
+          "url": "https://www.youtube.com/watch?v=XYuiOsBAvXI",
+          "sha256": "0cdb4d3f1e34f4c8076a90aa4af3133e4b9b693650bff28c68f6b871c2a7dbb2",
+          "quote": "the ones that we're gonna pull are the squat and the Turkish getup because both of these things will be covered very intensively in the two-handed Club program",
+          "offset": 670
+        },
+        {
+          "sourceId": 606,
+          "url": "https://www.youtube.com/watch?v=-DoSWaLHDGc",
+          "sha256": "a7d43f3fb2c4fdb95a0f7deeab2fc4c46bc17810b9dc8748dda01c1fea9a2eb9",
+          "quote": "this does not have to stay a swing in a turkish getup forever it could become clean and press in squats on these days",
+          "offset": 3752
+        },
+        {
+          "sourceId": 606,
+          "url": "https://www.youtube.com/watch?v=-DoSWaLHDGc",
+          "sha256": "a7d43f3fb2c4fdb95a0f7deeab2fc4c46bc17810b9dc8748dda01c1fea9a2eb9",
+          "quote": "we would leave our two-hand club program alone because it's going to fill in just massive numbers of holes on its own",
+          "offset": 4414
+        }
+      ]
+    },
+    {
+      "id": "C07",
+      "classification": "cross-source-synthesis",
+      "scope": "Familiar implement practice when conventional lifting becomes primary",
+      "decision": "The source proposes retaining familiar movement practice at shorter duration and lower load, with content relevant to the main lifting task.",
+      "prerequisites": [
+        "Familiar movement and suitable load",
+        "Conventional lifting is the new primary context",
+        "Enough total-session time"
+      ],
+      "units": [
+        "practice minutes",
+        "implement load",
+        "movement role"
+      ],
+      "progressionTrigger": "This is a retention/preparation role; the source gives no automatic numerical promotion threshold.",
+      "regressionTrigger": "Adjust duration/load/content to context; no universal minimum effective dose is established.",
+      "exceptions": [
+        "The source mentions roughly ten minutes and examples of five to ten minutes, not a proven all-movement maintenance requirement.",
+        "Its keep-the-core-six wording is qualified by explicitly deprioritizing snatch.",
+        "Medical-prevention and comparative safety assertions are not established outcomes."
+      ],
+      "confidence": "Scoped original wording verified; automatic selection and dose remain app adaptations unless separately supported.",
+      "evidence": [
+        {
+          "sourceId": 123,
+          "url": "https://www.youtube.com/watch?v=xAk3LQhMZDo",
+          "sha256": "caf185bf5eb5f9b8394e1547f0f88f74c73c19bd2ffd7f5f0a9dd0532ebaa9a4",
+          "quote": "for just a much shorter period of time and at a lower weight",
+          "offset": 684
+        },
+        {
+          "sourceId": 123,
+          "url": "https://www.youtube.com/watch?v=xAk3LQhMZDo",
+          "sha256": "caf185bf5eb5f9b8394e1547f0f88f74c73c19bd2ffd7f5f0a9dd0532ebaa9a4",
+          "quote": "the least important one to keep is the snatch",
+          "offset": 3735
+        },
+        {
+          "sourceId": 123,
+          "url": "https://www.youtube.com/watch?v=xAk3LQhMZDo",
+          "sha256": "caf185bf5eb5f9b8394e1547f0f88f74c73c19bd2ffd7f5f0a9dd0532ebaa9a4",
+          "quote": "if you were going to do something like bench then you would definitely use your turkish get up as a warm up sub maximal instead of a maximal turkish get up",
+          "offset": 3903
+        }
+      ]
+    },
+    {
+      "id": "C08",
+      "classification": "cross-source-synthesis",
+      "scope": "Concurrent independent programs and missed training opportunities",
+      "decision": "Choose concurrent program count with actual practice opportunities in mind. Preserve sequence across missed days and each program's own progression.",
+      "prerequisites": [
+        "Actual likely training frequency",
+        "Complementary program purposes"
+      ],
+      "units": [
+        "program exposures",
+        "weekly opportunities",
+        "sequence position"
+      ],
+      "progressionTrigger": "Each program advances on its own evidence; passing a date does not complete a session.",
+      "regressionTrigger": "When opportunities shrink, reassess concurrent programs rather than stretch all selected programs across an ever-longer rotation.",
+      "exceptions": [
+        "Source advice prefers A/B at three/four days and A/B/C at five/six; this is a contextual framework, not a universal readiness score.",
+        "A program may contain multiple complementary movements; letters do not count individual exercises.",
+        "Personal six-day preference does not justify requiring six days from this user."
+      ],
+      "confidence": "Scoped original wording verified; automatic selection and dose remain app adaptations unless separately supported.",
+      "evidence": [
+        {
+          "sourceId": 33,
+          "url": "https://www.youtube.com/watch?v=yz8YvKRuQL0",
+          "sha256": "3ec62c661b6397c9da17188eadbcd73f16f0c77a5f4a96ddabdb87e7a5bbb3a0",
+          "quote": "if you're training only four days a week the abc program does not work well it spreads it out too much",
+          "offset": 4311
+        },
+        {
+          "sourceId": 33,
+          "url": "https://www.youtube.com/watch?v=yz8YvKRuQL0",
+          "sha256": "3ec62c661b6397c9da17188eadbcd73f16f0c77a5f4a96ddabdb87e7a5bbb3a0",
+          "quote": "whatever i did yesterday i do the next thing in line the next day i train",
+          "offset": 2517
+        },
+        {
+          "sourceId": 33,
+          "url": "https://www.youtube.com/watch?v=yz8YvKRuQL0",
+          "sha256": "3ec62c661b6397c9da17188eadbcd73f16f0c77a5f4a96ddabdb87e7a5bbb3a0",
+          "quote": "all of these things are running on their own program",
+          "offset": 1826
+        }
+      ]
     }
   ]
 }

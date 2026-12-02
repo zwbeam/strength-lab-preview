@@ -493,3 +493,21 @@ movement-specific maintenance doses, criteria for moving between emphasis phases
 and handling conflicting club-frequency advice. These gaps do not justify
 inventing a schedule from manuscript examples. Next reconcile remaining prior
 reviews by these questions, then assess the retained engine against the model.
+
+
+## Foundational coverage and changing emphasis — reconciled composition
+
+[PROGRAM-COMPOSITION.md](PROGRAM-COMPOSITION.md) now joins the prior manuscript
+and reviewed sources into one qualitative decision sequence. C05–C08 add exact
+source support. The central distinction is capability versus exercise identity:
+keep a reasoned foundation, while allowing selected exercises and program roles
+to change. Full club-curriculum substitutions cannot be inferred from a few drills.
+
+This resolves the assumption that every selected exercise must stay a permanent
+advancing program. It does not resolve movement-specific maintenance doses or
+technical readiness from coverage alone. Independent histories remain distinct;
+changing an emphasis does not erase them or grant work credit. The decision
+sequence is explicitly a Strength Lab adaptation, not an attributed Wildman
+algorithm. These conclusions supersede the earlier broad statement that the
+entire foundations/phase decision is still unknown; its quantitative and
+learner-specific details remain open.

@@ -83,3 +83,13 @@ not chronology or a proposed course. Preserve contradictions and uncertainty.
 The legacy register's engine/profile counts and ten implementation-mapped
 principles are historical implementation accounting, not a measurement of this
 philosophy's completion. All ten release-gate areas remain open.
+
+
+## Composition checkpoint
+
+Read [PROGRAM-COMPOSITION.md](PROGRAM-COMPOSITION.md) for the reconciled
+qualitative selection model and remaining dose/frequency questions. C01–C08 in
+conditional-rules.json preserve scoped evidence; run
+`node scripts/check-coaching-rules.cjs` to verify every fingerprint and exact
+body anchor. This check verifies provenance, not the truth of an interpretation
+or permission to close a release gate.

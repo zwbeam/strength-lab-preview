@@ -19,9 +19,10 @@ and reuse that research; #90–#119 is not the active assignment.
 Refine the same philosophy; all application development remains held.
 The first topic reconciliation now records C01–C04 in conditional-rules.json:
 primary/supporting roles, stalled-cycle detours, named-program total time and
-independent heavy/light mathematics. Continue with existing review packets on
-foundational coverage, maintenance and emphasis changes; do not restart a
-sequential transcript pass.
+independent heavy/light mathematics. C05–C08 and PROGRAM-COMPOSITION.md now reconcile foundational coverage,
+conditional substitutions, familiar retention and program count/sequence. Next
+use existing final review packets to resolve method-specific maintenance and
+learning-frequency questions. Do not restart a sequential transcript pass.
 No claim of completed whole-archive philosophy is made.
 Older engine-phase priorities below are historical and superseded by this direction.
 

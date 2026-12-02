@@ -2600,3 +2600,19 @@ coaching specification. No new full-review count, release-gate closure or engine
 change is claimed. Verified anchor identities/hashes/offsets and all 51 runtime
 assets against the freeze checkpoint; ran synthesis reconciliation and gate
 checks. Raw supplied research remains private/local.
+
+
+## Foundational coverage and emphasis reconciliation
+
+Reused the registered reviews for #14/#33/#35/#123/#404/#548/#606 and checked
+their relevant original text. Added C05–C08 and PROGRAM-COMPOSITION.md: enduring
+capability versus exercise identity, conditional full-curriculum substitution,
+familiar retention alongside conventional lifting, and practice-capacity-aware
+program count/sequence. The composition decision sequence is explicitly an app
+adaptation. Added a read-only validator for all eight conditional rules and 24
+exact source anchors. Checks passed: coaching-rule provenance, synthesis-register
+freshness, synthesis regressions, conservative gate validation and diff whitespace.
+All 51 runtime assets remain byte-identical to the freeze checkpoint; original
+dirty checkout retains 18 entries. No engine or UI tests claimed for this
+research-only change; all ten release-gate areas remain unresolved. Next: reconcile
+method-specific maintenance/learning-frequency evidence using prior final reviews.
