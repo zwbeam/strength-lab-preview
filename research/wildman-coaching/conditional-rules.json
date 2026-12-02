@@ -942,6 +942,199 @@
           "offset": 25050
         }
       ]
+    },
+    {
+      "id": "C20",
+      "classification": "source-backed-entry-criteria-with-app-boundaries",
+      "scope": "Introductory kettlebell entry and return to heavier loads",
+      "decision": "Check the relevant deadlift and rack positions before the pathways they support; reuse foundational drills when loading context changes.",
+      "prerequisites": [
+        "Controlled pickup/return",
+        "Suitable deadlift position for swing entry",
+        "Stable wrist/rack for clean-press and get-up pathways"
+      ],
+      "units": [
+        "movement variant",
+        "load",
+        "observed or reported technical condition"
+      ],
+      "progressionTrigger": "Appropriate technical readiness supports choosing the next learning task; no universal count or elapsed time is supplied.",
+      "regressionTrigger": "Revisit basic drills when returning to substantially heavier loading or when a limiting position appears.",
+      "exceptions": [
+        "The announced five-level intro course is not fully reproduced by this overview.",
+        "A familiar unloaded or light drill is not automatic qualification for a heavier ballistic movement.",
+        "The speaker's above-32-kg example is contextual, not a universal threshold."
+      ],
+      "confidence": "Existing reviews reused; exact source passages verified. Technique requires judgement, not numerical certification.",
+      "evidence": [
+        {
+          "sourceId": 29,
+          "url": "https://www.youtube.com/watch?v=jn10c47qbmg",
+          "sha256": "edf09e6592d79a05d42144af730fe22b913d5c6e7be46657ed4f4fd61409081c",
+          "quote": "they have to have a good deadlift position position in order to advance into a swing program",
+          "offset": 429
+        },
+        {
+          "sourceId": 29,
+          "url": "https://www.youtube.com/watch?v=jn10c47qbmg",
+          "sha256": "edf09e6592d79a05d42144af730fe22b913d5c6e7be46657ed4f4fd61409081c",
+          "quote": "they have to have a good rack position in order to get what they want out of a clean impress program and out of their Turkish getup program",
+          "offset": 574
+        },
+        {
+          "sourceId": 29,
+          "url": "https://www.youtube.com/watch?v=jn10c47qbmg",
+          "sha256": "edf09e6592d79a05d42144af730fe22b913d5c6e7be46657ed4f4fd61409081c",
+          "quote": "I like to go back to basic drills",
+          "offset": 853
+        }
+      ]
+    },
+    {
+      "id": "C21",
+      "classification": "source-backed-entry-criteria-with-app-boundaries",
+      "scope": "Clean-and-press learning and controlled ending",
+      "decision": "Require a dependable rack and controlled clean/press/return, including the set-down. Distinguish skill rehearsal from a complete numerical training protocol.",
+      "prerequisites": [
+        "Usable load and overhead space",
+        "Stable rack/wrist",
+        "Gentle controlled clean",
+        "Controlled overhead and return path"
+      ],
+      "units": [
+        "variant",
+        "load",
+        "technical condition",
+        "actual repetitions"
+      ],
+      "progressionTrigger": "After understanding the skill, use an identified suitable program; teaching demonstration reps do not define its whole prescription.",
+      "regressionTrigger": "Return to setup/rack/start-stop drills when catching or ending control deteriorates.",
+      "exceptions": [
+        "Three demonstrated reps per side are a teaching example.",
+        "Two-to-three-year practice and sex-based target weights are not compulsory qualification rules.",
+        "Transcript-only cues do not establish a universally suitable stance or medical benefit."
+      ],
+      "confidence": "Existing reviews reused; exact source passages verified. Technique requires judgement, not numerical certification.",
+      "evidence": [
+        {
+          "sourceId": 637,
+          "url": "https://www.youtube.com/watch?v=lKWWWgZ7XQc",
+          "sha256": "90d0dac65866625b7a44aec11882d56d810102988bf7b718fc952331ba305c3b",
+          "quote": "we are picking the kettle bell up with good technique so that we start in a good rack position",
+          "offset": 2849
+        },
+        {
+          "sourceId": 637,
+          "url": "https://www.youtube.com/watch?v=lKWWWgZ7XQc",
+          "sha256": "90d0dac65866625b7a44aec11882d56d810102988bf7b718fc952331ba305c3b",
+          "quote": "the bottom is fast and then the top is slow",
+          "offset": 3248
+        },
+        {
+          "sourceId": 637,
+          "url": "https://www.youtube.com/watch?v=lKWWWgZ7XQc",
+          "sha256": "90d0dac65866625b7a44aec11882d56d810102988bf7b718fc952331ba305c3b",
+          "quote": "work on this as a skill drill after you understand the skill you can plug it into a program",
+          "offset": 15618
+        }
+      ]
+    },
+    {
+      "id": "C22",
+      "classification": "source-backed-entry-criteria-with-app-boundaries",
+      "scope": "Snatch entry and separate ascent/descent learning",
+      "decision": "Do not treat a painful or inconsistent clean/press as readiness for snatch. Use appropriate component learning before joining the full movement.",
+      "prerequisites": [
+        "Consistent non-impacting clean",
+        "Dependable rack and overhead control",
+        "Appropriate technical instruction and usable load"
+      ],
+      "units": [
+        "variant",
+        "technical condition",
+        "actual repetitions"
+      ],
+      "progressionTrigger": "Readiness for the next technical element is distinct from its later volume/density progression.",
+      "regressionTrigger": "Return to clean/press or a suitable component when the clean is painful, overhead alignment fails or control is missing.",
+      "exceptions": [
+        "The review's ordering of half-snatch and kneeling lessons is a curriculum synthesis, not a calendar or an exhaustive compulsory checklist.",
+        "Ten-minute/two-hundred-rep targets are advanced examples, not entry requirements.",
+        "Completing snatches does not automatically award clean or press progression credit."
+      ],
+      "confidence": "Existing reviews reused; exact source passages verified. Technique requires judgement, not numerical certification.",
+      "evidence": [
+        {
+          "sourceId": 570,
+          "url": "https://www.youtube.com/watch?v=crNLMShSSh0",
+          "sha256": "d46f909574c59baff1356987e9748f6cd659655fda649db8aec86a21a23e7442",
+          "quote": "if people are hitting themselves doing a clean or if they are experiencing pain doing something like a kettle bell clean or a clean impress they're probably not yet ready for a snatch",
+          "offset": 602
+        },
+        {
+          "sourceId": 570,
+          "url": "https://www.youtube.com/watch?v=crNLMShSSh0",
+          "sha256": "d46f909574c59baff1356987e9748f6cd659655fda649db8aec86a21a23e7442",
+          "quote": "an easy way to learn the snatches to break it into phases",
+          "offset": 1379
+        },
+        {
+          "sourceId": 570,
+          "url": "https://www.youtube.com/watch?v=crNLMShSSh0",
+          "sha256": "d46f909574c59baff1356987e9748f6cd659655fda649db8aec86a21a23e7442",
+          "quote": "you need to start with with strength training build up your core do volume cycles and then build into time under tension",
+          "offset": 19351
+        }
+      ]
+    },
+    {
+      "id": "C23",
+      "classification": "source-backed-entry-criteria-with-app-boundaries",
+      "scope": "Club complexity entry and single/double kettlebell combinations",
+      "decision": "Select the actual prerequisite pathway for the implement and variant. Prior skill in a related task supports learning but is not interchangeable technical certification.",
+      "prerequisites": [
+        "Relevant component movements",
+        "Safe implement geometry and clearance",
+        "Suitable load",
+        "Control of both sides or both implements as applicable"
+      ],
+      "units": [
+        "implement count",
+        "variant",
+        "load",
+        "technical condition"
+      ],
+      "progressionTrigger": "Advance complexity when relevant components and changed task demands are appropriate; no shared universal exposure gate follows from the sources.",
+      "regressionTrigger": "Simplify to the relevant components when coordination, clearance or position control is missing.",
+      "exceptions": [
+        "Single-arm club and two-hand club are explicitly different programs.",
+        "The double-kettlebell compilation describes an extensive path and an approximately three-year example; that is not an automatic doubles unlock.",
+        "Having four bells does not require double-bell training.",
+        "Combined movements never establish completed work in separate component histories."
+      ],
+      "confidence": "Existing reviews reused; exact source passages verified. Technique requires judgement, not numerical certification.",
+      "evidence": [
+        {
+          "sourceId": 578,
+          "url": "https://www.youtube.com/watch?v=ZPJd77RvVSM",
+          "sha256": "5112fdd99ae57bdaeccc7c85b3b0ab82234b9e1f91df8a57a83cfca8d92469d7",
+          "quote": "the single arm heavy club is very different from the two-hand heavy club program",
+          "offset": 139
+        },
+        {
+          "sourceId": 578,
+          "url": "https://www.youtube.com/watch?v=ZPJd77RvVSM",
+          "sha256": "5112fdd99ae57bdaeccc7c85b3b0ab82234b9e1f91df8a57a83cfca8d92469d7",
+          "quote": "inside circle outside circle and shield cast",
+          "offset": 723
+        },
+        {
+          "sourceId": 14,
+          "url": "https://www.youtube.com/watch?v=XYkPEPi2GCQ",
+          "sha256": "49b4e7b793d3fe5f2e0726ef05fbcb9b24714b8f9e93a837d0e44cd4d0912af6",
+          "quote": "Work on your double kettle bell front squat on its own and then build into combination movements.",
+          "offset": 10545
+        }
+      ]
     }
   ]
 }

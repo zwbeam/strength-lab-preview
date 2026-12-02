@@ -581,3 +581,26 @@ desk reviews, not completed app tests or individually approved prescriptions.
 They establish qualitative coherence while keeping dose and technique limits
 visible. Archive-to-theme reconciliation and movement-specific entry evidence
 remain incomplete; engine work stays frozen.
+
+
+## Movement-entry criteria and actual review reuse
+
+[MOVEMENT-ENTRY-CRITERIA.md](MOVEMENT-ENTRY-CRITERIA.md) now separates instruction,
+readiness judgement and actual progression evidence across seven foundational
+pathways. C20–C23 anchor introductory deadlift/rack conditions, clean/press control,
+snatch entry and implement-specific components. The existing final Manual 5 and
+snatch review packets were reused rather than recreated.
+
+The core entry principle is observable suitability for the next task, not a
+universal elapsed-time gate. Painful or impacting cleans are not evidence of
+snatch readiness; a completed numerical target does not certify visual control.
+Both controlled starts and controlled endings belong to the skill. Related-task
+experience can support learning without transferring completion or progression.
+The app's actual readiness-recording behavior remains to be assessed later.
+
+[review-theme-reconciliation.json](review-theme-reconciliation.json) now records
+eight prior artifacts actually reused, their fingerprints, topics, destinations
+and scope limits. It is a reconciliation receipt, not another transcript catalog
+or an assertion that every chapter/packet claim was verified. Remaining artifacts
+and advanced movement-entry conditions are explicitly outstanding. No existing
+full-text disposition count is increased by this import.

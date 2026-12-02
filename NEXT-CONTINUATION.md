@@ -25,9 +25,12 @@ familiar practice, foundational position checks and technical remediation. The
 five-day mill prescription remains explicitly unresolved, not a research blocker
 for bounded methods. The finite FIRST-COACH-EVIDENCE-MATRIX.md now covers ten method/role categories
 and C13–C16 preserve method-specific progression boundaries. C17–C19 now cover preparation/cooldown and contextual return; six specification
-desk reviews are in COACHING-DECISION-WALKTHROUGHS.md. Next reconcile movement
-entry/skill criteria and remaining prior reviews by theme; preserve dose/visual
-uncertainties explicitly. Do not repeat the completed qualitative walkthroughs. Do not restart a sequential transcript pass or unfreeze the engine.
+desk reviews are in COACHING-DECISION-WALKTHROUGHS.md. C20–C23 and MOVEMENT-ENTRY-CRITERIA.md now cover foundational entry conditions.
+review-theme-reconciliation.json records eight actual prior-artifact imports and
+their scope. Next extend entry review to get-up transitions and bodyweight routes,
+and reconcile remaining final packets/manuscript sections by substantive theme.
+Preserve dose/visual limits; do not repeat completed clean/press/snatch packets
+or the qualitative walkthroughs. Do not restart a sequential transcript pass or unfreeze the engine.
 No claim of completed whole-archive philosophy is made.
 Older engine-phase priorities below are historical and superseded by this direction.
 

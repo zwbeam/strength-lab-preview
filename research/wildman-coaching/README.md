@@ -114,3 +114,9 @@ Do not treat this matrix as a completed release audit or unfreeze instruction.
 C17–C19 now cover preparation/cooldown and contextual return. Read
 [COACHING-DECISION-WALKTHROUGHS.md](COACHING-DECISION-WALKTHROUGHS.md) for six
 specification desk reviews and remaining entry/dose limits. They are not app tests.
+
+
+[MOVEMENT-ENTRY-CRITERIA.md](MOVEMENT-ENTRY-CRITERIA.md) and C20–C23 cover the
+foundational entry pathways. review-theme-reconciliation.json records actual
+reuse of eight supplied artifacts with explicit scope; other packets remain
+to reconcile. Do not equate a packet fingerprint or source count with synthesis.

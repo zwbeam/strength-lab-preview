@@ -2652,3 +2652,21 @@ freshness, synthesis regressions, conservative gate validation, whitespace and
 checkout preserves 18 entries. No raw supplied manuscripts/transcripts committed.
 Next: movement-entry/skill criteria and remaining prior-review-to-theme accounting;
 do not repeat completed qualitative scheduling/return walkthroughs.
+
+
+## Foundational entry and scoped prior-review reuse
+
+Reused the complete supplied Manual 5 and snatch review packets, with targeted
+original #637/#570 checks; reused prior #29/#578/#14 teaching for related entry
+conditions. Added C20–C23 and MOVEMENT-ENTRY-CRITERIA.md, distinguishing observable
+technical conditions from example durations/weights and automatic progression
+credit. Seven qualitative entry pathways are covered; no complete 54-route
+readiness audit is claimed. Added eight scoped prior-artifact reconciliation
+records with actual fingerprints and destinations, not a new transcript inventory.
+
+Passed coaching-rule and reconciliation checks (23 rules/73 exact anchors/eight
+scoped records), all eight private-artifact fingerprint checks, synthesis freshness
+and regressions, conservative gate validation and diff checks. All 51 runtime
+assets unchanged; original checkout preserves 18 dirty entries. No application
+suite or physical technique verification claimed; no release gates closed.
+Next: get-up/bodyweight entry and remaining final-packet/manuscript theme imports.

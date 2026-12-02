@@ -33,4 +33,18 @@ for (const rule of registry.rules) {
     anchors++;
   }
 }
+const reconciliations = JSON.parse(fs.readFileSync(path.join(root, 'research/wildman-coaching/review-theme-reconciliation.json'), 'utf8'));
+const artifactNames = new Set();
+for (const entry of reconciliations.entries) {
+  requireEvidence(typeof entry.artifact === 'string' && !artifactNames.has(entry.artifact), 'Missing or duplicate reconciliation artifact');
+  artifactNames.add(entry.artifact);
+  requireEvidence(/^[a-f0-9]{64}$/.test(entry.sha256), `${entry.artifact}: missing fingerprint`);
+  requireEvidence(typeof entry.reconciliationScope === 'string' && entry.reconciliationScope.trim(), `${entry.artifact}: missing reuse scope`);
+  requireEvidence(Array.isArray(entry.themes) && entry.themes.length && Array.isArray(entry.destinations) && entry.destinations.length, `${entry.artifact}: missing theme/destination`);
+  for (const destination of entry.destinations) {
+    if (/^C\d+$/.test(destination)) requireEvidence(ids.has(destination), `${entry.artifact}: unknown rule ${destination}`);
+    else requireEvidence(!destination.includes('..') && fs.existsSync(path.join(root, 'research/wildman-coaching', destination)), `${entry.artifact}: missing destination ${destination}`);
+  }
+}
+console.log(`PASS ${artifactNames.size} scoped prior-artifact reconciliation records; original private-file hashes are checked separately when available`);
 console.log(`PASS ${ids.size} coaching rules; ${anchors} exact source anchors; excluded source rejected by policy`);

@@ -1,0 +1,135 @@
+{
+  "version": 1,
+  "purpose": "Record actual reuse and its limits; not a replacement inventory or inferred completion count",
+  "privacy": "Original packet text, transcripts and manuscript remain private/local",
+  "entries": [
+    {
+      "artifact": "research_notes/Strength_Lab_Kettlebell_Manual_5_Verified_Review.md",
+      "sha256": "a8b1425854715dc384ca49c2b95861c36576888a8c56cb960bfd10b794c2c183",
+      "reconciliationScope": "Complete supplied review read; original #637 setup and start-stop passages checked. No new whole-original review claimed.",
+      "themes": [
+        "rack",
+        "clean/press",
+        "controlled set-down",
+        "skill versus program"
+      ],
+      "destinations": [
+        "C21",
+        "MOVEMENT-ENTRY-CRITERIA.md"
+      ],
+      "status": "reused within stated scope; no whole-archive certification"
+    },
+    {
+      "artifact": "research_notes/Strength_Lab_Snatch_Compilation_Full_Review.md",
+      "sha256": "fb87b2745f09f99ddb02fe401db4b2d8e6a88f2194fd4748c949f036246ca8b4",
+      "reconciliationScope": "Complete supplied review read; original #570 entry and programming passages checked. Curriculum ordering retained as synthesis.",
+      "themes": [
+        "snatch entry",
+        "component learning",
+        "advanced targets versus entry"
+      ],
+      "destinations": [
+        "C22",
+        "MOVEMENT-ENTRY-CRITERIA.md"
+      ],
+      "status": "reused within stated scope; no whole-archive certification"
+    },
+    {
+      "artifact": "research_notes/Strength_Lab_Independent_Source_Review_Club_Order_of_Operation.md",
+      "sha256": "d642c4add40f00a519131cf37cf39b9fb772a4effb678164e2f847e26d66eb97",
+      "reconciliationScope": "Supplied review reused for two-hand club order and its stated missing numerical criteria.",
+      "themes": [
+        "complexity/load cycles",
+        "geometry",
+        "course completeness"
+      ],
+      "destinations": [
+        "COACHING-SPECIFICATION.md",
+        "FIRST-COACH-EVIDENCE-MATRIX.md"
+      ],
+      "status": "reused within stated scope; no whole-archive certification"
+    },
+    {
+      "artifact": "research_notes/Strength_Lab_Independent_Three_Full_Reviews_v16.md",
+      "sha256": "0f28fae6cef0fd46dbe9b9c822c0afd62543f9bdddd38a8b6e3b32d199988ef3",
+      "reconciliationScope": "Supplied review reused; original #598 checked. Other packet findings retain contextual attribution, not universal recovery rules.",
+      "themes": [
+        "named AB format",
+        "method identity",
+        "whole-session time",
+        "personal injury anecdote"
+      ],
+      "destinations": [
+        "C03",
+        "FIRST-COACH-EVIDENCE-MATRIX.md"
+      ],
+      "status": "reused within stated scope; no whole-archive certification"
+    },
+    {
+      "artifact": "research_notes/Strength_Lab_Continuation_Four_Verified_Reviews.md",
+      "sha256": "f82288df54896b31f5f336d0e41f9ba8369642dd37416a2b96d2be5bc0a0556e",
+      "reconciliationScope": "Reverse-ladder section reused; original #520 checked. Other exercise sections are not certified by this thematic import.",
+      "themes": [
+        "reverse ladders",
+        "load-volume arithmetic",
+        "heavier transition"
+      ],
+      "destinations": [
+        "C15",
+        "FIRST-COACH-EVIDENCE-MATRIX.md"
+      ],
+      "status": "reused within stated scope; no whole-archive certification"
+    },
+    {
+      "artifact": "research_notes/Strength_Lab_May13_QA_Full_Review_v2.md",
+      "sha256": "3d1fd0d549e1bdefc785eda20e9e1decdb2383326247f9436610401963feb623",
+      "reconciliationScope": "Final supplied full review read; relevant original #496 passages checked. Supersedes partial drafts for discovery, not new whole-original certification.",
+      "themes": [
+        "return after absence",
+        "foundational circles",
+        "rest adaptation",
+        "recovery"
+      ],
+      "destinations": [
+        "C09",
+        "C12",
+        "C19",
+        "PRACTICE-AND-MAINTENANCE.md"
+      ],
+      "status": "reused within stated scope; no whole-archive certification"
+    },
+    {
+      "artifact": "research_notes/Strength_Lab_June_2_QA_Combined_Independent_Review.md",
+      "sha256": "5d3363333f131071ac85ae4c57a36823383f725a3884d2d2bf20451fc700ed63",
+      "reconciliationScope": "Relevant final combined sections reused; original #282 technical-remediation passage checked. Earlier partial checkpoint labels remain historical.",
+      "themes": [
+        "lighter technical remediation",
+        "equipment and goals",
+        "contextual prerequisites"
+      ],
+      "destinations": [
+        "C11",
+        "PRACTICE-AND-MAINTENANCE.md"
+      ],
+      "status": "reused within stated scope; no whole-archive certification"
+    },
+    {
+      "artifact": "editorial/Strength_Lab_Book_I_Integrated_v18_Breathing_Preparation_Recovery.docx",
+      "sha256": "3706674d1d7c48ea90669c38d01093a106203844f2ff96536d7ffce044f94ab2",
+      "reconciliationScope": "Selected chapters 8\u20139, 11\u201312 and 20\u201321 inspected for composition/progression synthesis; not a complete manuscript verification.",
+      "themes": [
+        "primary/supporting roles",
+        "time",
+        "progression",
+        "return",
+        "editorial examples"
+      ],
+      "destinations": [
+        "PROGRAM-COMPOSITION.md",
+        "FIRST-COACH-EVIDENCE-MATRIX.md"
+      ],
+      "status": "reused within stated scope; no whole-archive certification"
+    }
+  ],
+  "remaining": "Other supplied reviews and manuscript sections still require thematic reconciliation. File presence, source-ID occurrence and title tags do not certify integration."
+}

@@ -24,7 +24,7 @@ is not permission to treat the archive-wide philosophy as finished.
   available locally; reuse them by topic. See
   [handoff reconciliation](wildman-coaching/HANDOFF-RECONCILIATION.md).
 - Current bounded synthesis: [first-coach evidence matrix](wildman-coaching/FIRST-COACH-EVIDENCE-MATRIX.md),
-  with nineteen conditional rules and 61 exact source anchors. Remaining work is the
+  with twenty-three conditional rules and 73 exact source anchors. Remaining work is the
   finite output list there, not a new automatic #90–#119 pass.
 - Source identities, excerpts, offsets and complete-content accounting are checked
   with `node scripts/reconcile-transcript-synthesis.cjs --check` and
