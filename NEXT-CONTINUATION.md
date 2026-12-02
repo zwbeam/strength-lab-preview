@@ -12,7 +12,10 @@ data-integrity or research-blocking repairs are the only implementation exceptio
 Current research cursor: complete blocks #0–#89 are covered (90 full texts /
 118,973 words in the sequential pass; 97 unique full-text dispositions overall,
 including seven earlier records outside that range). #85 reused its existing
-complete disposition without a duplicate. Continue sources-03.json / #90–#119.
+complete disposition without a duplicate. **Sequential rereading is paused.**
+The supplied handoff contains the prior review notes and manuscript. First read
+[handoff reconciliation](research/wildman-coaching/HANDOFF-RECONCILIATION.md)
+and reuse that research; #90–#119 is not the active assignment.
 Refine the same philosophy; all application development remains held.
 No claim of completed whole-archive philosophy is made.
 Older engine-phase priorities below are historical and superseded by this direction.

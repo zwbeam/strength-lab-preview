@@ -14,6 +14,15 @@ Read [COACHING-SPECIFICATION.md](COACHING-SPECIFICATION.md). It is a working
 synthesis, **not a completed archive-wide conclusion**. The document distinguishes
 source teaching, cross-source interpretation, proposed app behavior and unknowns.
 
+## Prior research now available
+
+Read [HANDOFF-RECONCILIATION.md](HANDOFF-RECONCILIATION.md) first. The supplied
+archive resolves the transcript hash discrepancy and provides the independent
+review packets and Book I v18. Sequential rereading is paused. Reconcile and
+reuse existing synthesis by topic; target originals only where verification or
+missing detail requires them. The 622 remaining register entries are not an
+unread-source queue. Keep the supplied raw research private/local.
+
 ## Research method
 
 1. Read complete archived sources, not just keyword matches. Existing complete
