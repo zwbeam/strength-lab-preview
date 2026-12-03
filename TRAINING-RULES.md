@@ -924,3 +924,14 @@ history. Pain holds are shared across the same inside-circle motion; progression
 and qualification are not. See research/inside-circle-intro-evidence.json. Current
 coverage is 55 operational routes, 39 reviewed text outlines, 16 partial outlines
 and 22 profiles. This does not certify physical technique or close an audit area.
+
+
+Cooldown source fidelity (December 3): default extension/flexion/rotation/hip
+slots now retain distinct pose citations and static instructions. Bilateral
+positions and hip alternatives expose equal side windows. Overhead, grip and
+hip options use an existing slot rather than add unbudgeted work. Warmup text
+distinguishes #550's activity/transition example from the app setup estimate.
+See research/cooldown-fidelity-evidence.json. Strength prescriptions, budgets,
+records and progress remain intact; no range or duration is earned by a timer.
+Time allocations and substitutions remain explicit app adaptations. Wider
+context-specific formats and physical acceptance remain open.

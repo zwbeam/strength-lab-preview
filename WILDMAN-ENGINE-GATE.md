@@ -550,3 +550,14 @@ it still reports 40/17/0 reduced-return entries at 30/45/60 minutes. Finishing e
 foundation day before adding the next was prototyped and rejected: short-session
 returns rose to 64/33. Neither result closes sustainable composition or another
 audit area. Do not restore that rejected sequencing prototype.
+
+
+Cooldown source fidelity (December 3): default extension/flexion/rotation/hip
+slots now retain distinct pose citations and static instructions. Bilateral
+positions and hip alternatives expose equal side windows. Overhead, grip and
+hip options use an existing slot rather than add unbudgeted work. Warmup text
+distinguishes #550's activity/transition example from the app setup estimate.
+See research/cooldown-fidelity-evidence.json. Strength prescriptions, budgets,
+records and progress remain intact; no range or duration is earned by a timer.
+Time allocations and substitutions remain explicit app adaptations. Wider
+context-specific formats and physical acceptance remain open.

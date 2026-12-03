@@ -886,6 +886,26 @@
         "adaptation": "Source format/order is distinguished from app movement substitutions, numerical half-load filter, existing familiarity checks and ten-minute cooldown allocation. No universal percentage, forced hold, rehabilitation protocol or gate closure.",
         "verification": "All 73 Node JS suites, six correction tests and 39 browser suites passed across the broad run and focused/disclosure follow-ups. The source text/hash checks, 5,184 movement/duration cases, 108 baseline prescriptions and 432 baseline strength-plan comparisons pass. Exact-head CI and live DEV verification follow push. All ten areas remain unresolved.",
         "implementationCommit": "54b359cab3c0f8ffdafcd375040ba49a5882ed72"
+      },
+      "preparationFidelityFollowUp": {
+        "date": "2026-12-03",
+        "status": "partial",
+        "sourceIds": [
+          550
+        ],
+        "evidence": "research/cooldown-fidelity-evidence.json",
+        "enginePaths": [
+          "engine.js",
+          "app.js",
+          "programming-education.js"
+        ],
+        "tests": [
+          "tests/cooldown-fidelity.js",
+          "tests/browser-cooldown-fidelity.cjs",
+          "tests/preparation-engine.js",
+          "tests/browser-preparation-engine.cjs"
+        ],
+        "adaptation": "Source-identified static positions, equal side windows, explicit same-slot choices and truthful transition/allocation disclosure. No universal duration or clinical certification."
       }
     },
     "Cooldown philosophy": {
@@ -958,6 +978,32 @@
         "adaptation": "Source format/order is distinguished from app movement substitutions, numerical half-load filter, existing familiarity checks and ten-minute cooldown allocation. No universal percentage, forced hold, rehabilitation protocol or gate closure.",
         "verification": "All 73 Node JS suites, six correction tests and 39 browser suites passed across the broad run and focused/disclosure follow-ups. The source text/hash checks, 5,184 movement/duration cases, 108 baseline prescriptions and 432 baseline strength-plan comparisons pass. Exact-head CI and live DEV verification follow push. All ten areas remain unresolved.",
         "implementationCommit": "54b359cab3c0f8ffdafcd375040ba49a5882ed72"
+      },
+      "preparationFidelityFollowUp": {
+        "date": "2026-12-03",
+        "status": "partial",
+        "sourceIds": [
+          129,
+          130,
+          132,
+          135,
+          136,
+          137,
+          139
+        ],
+        "evidence": "research/cooldown-fidelity-evidence.json",
+        "enginePaths": [
+          "engine.js",
+          "app.js",
+          "programming-education.js"
+        ],
+        "tests": [
+          "tests/cooldown-fidelity.js",
+          "tests/browser-cooldown-fidelity.cjs",
+          "tests/preparation-engine.js",
+          "tests/browser-preparation-engine.cjs"
+        ],
+        "adaptation": "Source-identified static positions, equal side windows, explicit same-slot choices and truthful transition/allocation disclosure. No universal duration or clinical certification."
       }
     },
     "Prerequisites and skill gates": {

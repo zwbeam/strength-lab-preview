@@ -28,7 +28,7 @@
       "id": "W3",
       "priority": 2,
       "name": "Preparation and cooldown fidelity",
-      "status": "queued-for-engine-audit",
+      "status": "active",
       "acceptance": "Reconcile source examples, transitions and realistic timing against generated preparation. Keep app substitutions and numerical allocations explicit; retain selected-session ceiling.",
       "preFreezeStatus": "partial"
     },

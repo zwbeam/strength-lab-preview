@@ -18,6 +18,21 @@ completion counter.
 
 ## Immediate engineering task
 
+
+Cooldown source fidelity (December 3): default extension/flexion/rotation/hip
+slots now retain distinct pose citations and static instructions. Bilateral
+positions and hip alternatives expose equal side windows. Overhead, grip and
+hip options use an existing slot rather than add unbudgeted work. Warmup text
+distinguishes #550's activity/transition example from the app setup estimate.
+See research/cooldown-fidelity-evidence.json. Strength prescriptions, budgets,
+records and progress remain intact; no range or duration is earned by a timer.
+Time allocations and substitutions remain explicit app adaptations. Wider
+context-specific formats and physical acceptance remain open.
+
+Continue remaining source-specific methods and context-dependent preparation
+formats using 45–60 minutes as the main reference. Do not treat the corrected
+pose guide or a fixed eight/ten allocation as complete source integration.
+
 User direction (December 3): completing supported Wildman-to-engine integration is
 the priority. Use 45–60-minute sessions as the main programming reference. Keep
 30-minute ceilings and actual-work safeguards, but sustained progress at thirty

@@ -211,6 +211,7 @@ jobs:
           node tests/core-day-coverage.js
           node tests/cadence-comparison.js
           node tests/inside-circle-intro.js
+          node tests/cooldown-fidelity.js
       # Browser smoke is a separate job. A transient Ubuntu apt outage must not
       # conceal whether the engine, research, and packaging checks passed.
       - name: Package isolated review build
@@ -338,6 +339,7 @@ jobs:
           node tests/browser-core-day-coverage.cjs
           node tests/browser-cadence-comparison.cjs
           node tests/browser-inside-circle-intro.cjs
+          node tests/browser-cooldown-fidelity.cjs
           node tests/browser-load-setup.cjs
           node tests/browser-baseline-cycles.cjs
           node tests/browser-weekly-limits.cjs

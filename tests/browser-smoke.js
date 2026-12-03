@@ -433,12 +433,12 @@ const expectedCache=JSON.parse(swText.match(/const PREFIX=("[^"]+")/)[1])+JSON.p
      return cases.map(([category,id])=>{
        const html=cooldown({items:[{id,name:E.MOVES[id]?.name||id}],budget:{cooldown:10}});
        const durations=[...html.matchAll(/<li>(\d+) min:/g)].map(x=>Number(x[1]));
-       return {category,html,durations};
+       const guide=E.preparationFor(state,{items:[{id}],budget:{cooldown:10}}).cooldown;return {category,html,durations,sourceIds:guide.stages.map(x=>x.sourceId),sides:guide.stages.filter(x=>x.sides===2).map(x=>x.phases.map(y=>y.seconds))};
      });
    });
-   const cooldownPatterns={hinge:/hamstring movement/i,squat:/ankle motion/i,overhead:/box puppy.dog/i,grip:/wrist opening/i,ground:/floor rotation/i};
+   const cooldownPatterns={hinge:/supported kneeling hip.flexor/i,squat:/hip external.rotation option/i,overhead:/Puppy.dog position/i,grip:/reverse.palm quadruped/i,ground:/hip external.rotation option/i};
    for(const check of cooldownChecks){
-     if(check.durations.reduce((a,b)=>a+b,0)!==10||check.durations.length!==4||!cooldownPatterns[check.category].test(check.html))
+     if(check.durations.reduce((a,b)=>a+b,0)!==10||check.durations.length!==4||!cooldownPatterns[check.category].test(check.html)||JSON.stringify(check.sourceIds)!==JSON.stringify([130,129,137,135])||JSON.stringify(check.sides)!==JSON.stringify([[60,60],[60,60]]))
        throw Error('Cooldown adaptation or time budget incorrect for '+check.category);
    }
    console.log('Five movement-specific cooldown prescriptions passed at '+viewport.width+'px');

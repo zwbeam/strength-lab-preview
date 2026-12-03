@@ -8,8 +8,8 @@
       441
     ],
     "archiveWords": 954966,
-    "identityLinkedSources": 110,
-    "boundedExcerptLinkedSources": 108,
+    "identityLinkedSources": 115,
+    "boundedExcerptLinkedSources": 113,
     "fullTextDispositions": 97,
     "remainingFullTextDispositions": 622,
     "wholeTranscriptIntegrationCertified": 0,
@@ -193,7 +193,7 @@
       "id": "W3",
       "priority": 2,
       "name": "Preparation and cooldown fidelity",
-      "status": "queued-for-engine-audit",
+      "status": "active",
       "acceptance": "Reconcile source examples, transitions and realistic timing against generated preparation. Keep app substitutions and numerical allocations explicit; retain selected-session ceiling.",
       "preFreezeStatus": "partial"
     },
@@ -5007,8 +5007,12 @@
       "words": 1067,
       "usable": true,
       "wholeTranscriptDisposition": "pending-full-content-disposition",
-      "identityEvidence": [],
-      "boundedExcerptEvidence": []
+      "identityEvidence": [
+        "cooldown-fidelity-evidence.json"
+      ],
+      "boundedExcerptEvidence": [
+        "cooldown-fidelity-evidence.json"
+      ]
     },
     {
       "id": 130,
@@ -5019,10 +5023,12 @@
       "usable": true,
       "wholeTranscriptDisposition": "full-text-synthesized-not-integration-certified",
       "identityEvidence": [
+        "cooldown-fidelity-evidence.json",
         "preparation-engine-evidence.json",
         "preparation-fulltext-synthesis-evidence.json"
       ],
       "boundedExcerptEvidence": [
+        "cooldown-fidelity-evidence.json",
         "preparation-engine-evidence.json",
         "preparation-fulltext-synthesis-evidence.json"
       ]
@@ -5046,8 +5052,12 @@
       "words": 497,
       "usable": true,
       "wholeTranscriptDisposition": "pending-full-content-disposition",
-      "identityEvidence": [],
-      "boundedExcerptEvidence": []
+      "identityEvidence": [
+        "cooldown-fidelity-evidence.json"
+      ],
+      "boundedExcerptEvidence": [
+        "cooldown-fidelity-evidence.json"
+      ]
     },
     {
       "id": 133,
@@ -5079,8 +5089,12 @@
       "words": 1032,
       "usable": true,
       "wholeTranscriptDisposition": "pending-full-content-disposition",
-      "identityEvidence": [],
-      "boundedExcerptEvidence": []
+      "identityEvidence": [
+        "cooldown-fidelity-evidence.json"
+      ],
+      "boundedExcerptEvidence": [
+        "cooldown-fidelity-evidence.json"
+      ]
     },
     {
       "id": 136,
@@ -5091,10 +5105,12 @@
       "usable": true,
       "wholeTranscriptDisposition": "full-text-synthesized-not-integration-certified",
       "identityEvidence": [
+        "cooldown-fidelity-evidence.json",
         "preparation-engine-evidence.json",
         "preparation-fulltext-synthesis-evidence.json"
       ],
       "boundedExcerptEvidence": [
+        "cooldown-fidelity-evidence.json",
         "preparation-engine-evidence.json",
         "preparation-fulltext-synthesis-evidence.json"
       ]
@@ -5107,8 +5123,12 @@
       "words": 737,
       "usable": true,
       "wholeTranscriptDisposition": "pending-full-content-disposition",
-      "identityEvidence": [],
-      "boundedExcerptEvidence": []
+      "identityEvidence": [
+        "cooldown-fidelity-evidence.json"
+      ],
+      "boundedExcerptEvidence": [
+        "cooldown-fidelity-evidence.json"
+      ]
     },
     {
       "id": 138,
@@ -5129,8 +5149,12 @@
       "words": 752,
       "usable": true,
       "wholeTranscriptDisposition": "pending-full-content-disposition",
-      "identityEvidence": [],
-      "boundedExcerptEvidence": []
+      "identityEvidence": [
+        "cooldown-fidelity-evidence.json"
+      ],
+      "boundedExcerptEvidence": [
+        "cooldown-fidelity-evidence.json"
+      ]
     },
     {
       "id": 140,
@@ -9770,6 +9794,7 @@
       "wholeTranscriptDisposition": "full-text-synthesized-not-integration-certified",
       "identityEvidence": [
         "automatic-core-cycle-evidence.json",
+        "cooldown-fidelity-evidence.json",
         "cycle-admission-evidence.json",
         "optional-admission-evidence.json",
         "preparation-engine-evidence.json",
@@ -9778,6 +9803,7 @@
       ],
       "boundedExcerptEvidence": [
         "automatic-core-cycle-evidence.json",
+        "cooldown-fidelity-evidence.json",
         "cycle-admission-evidence.json",
         "optional-admission-evidence.json",
         "preparation-engine-evidence.json",

@@ -3021,3 +3021,20 @@ Registry-wide draft identity and preparation matrices now cover the added route
 rather than keeping old fixed route counts. Original assertions remain. Source,
 gate, freshness, syntax, generated reports, demo and package checks pass.
 Runtime rc93-inside-circle-introduction. No storage-key/version migration.
+
+
+Cooldown source fidelity (December 3): default extension/flexion/rotation/hip
+slots now retain distinct pose citations and static instructions. Bilateral
+positions and hip alternatives expose equal side windows. Overhead, grip and
+hip options use an existing slot rather than add unbudgeted work. Warmup text
+distinguishes #550's activity/transition example from the app setup estimate.
+See research/cooldown-fidelity-evidence.json. Strength prescriptions, budgets,
+records and progress remain intact; no range or duration is earned by a timer.
+Time allocations and substitutions remain explicit app adaptations. Wider
+context-specific formats and physical acceptance remain open.
+
+Verified: all 95 Node/setup commands and 57 browser suites pass, plus shared
+demo generation. Compatibility comparison preserves 110 strength prescriptions
+and 450 generated plans; 5,280 preparation cases pass. Browser smoke assertions
+now check source identities/equal sides, and step-up setup waits for saved state.
+Runtime rc94-cooldown-source-fidelity; no storage migration.
