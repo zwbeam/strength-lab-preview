@@ -439,6 +439,29 @@
         "claim": "Planning uses chronological actual evidence without changing saved history or training methods.",
         "adaptation": "Evidence ordering is an app reliability requirement; no source frequency claim or release closure.",
         "commit": "621e130ec87214ad38e765370b3b354b21ad0023"
+      },
+      "automaticCoreCycleAudit": {
+        "date": "2026-12-03",
+        "baseCommit": "79528144f16586016feb95ccb90e07ecc0e24fe3",
+        "status": "partial; no closure",
+        "sourceIds": [
+          550,
+          404,
+          548
+        ],
+        "evidence": "research/automatic-core-cycle-evidence.json",
+        "enginePaths": [
+          "engine.js",
+          "app.js"
+        ],
+        "behaviorTests": [
+          "tests/core-cycle-admission.js",
+          "tests/core-scope.js",
+          "tests/browser-core-cycle-admission.cjs"
+        ],
+        "scope": "Full-stage time feasibility for automatic protected ABC variations and complex substitutions; preserve actual begun methods and independent progression.",
+        "remaining": "Whole-core recurrence, already-begun incompatible cycles, physical technique and Android acceptance remain unresolved.",
+        "verification": "91 Node/setup suites and final complete 53-browser-suite run pass. Runtime fingerprints and initial harness fixes are recorded in the evidence file. Partial audit only; no row closure."
       }
     },
     "Movement-specific progression": {

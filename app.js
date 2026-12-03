@@ -251,6 +251,7 @@ function trainingExplanation(plan){
    items.some(x=>x.earnedMaintenance)?'Reduced maintenance does not advance a cycle. New full endpoint work is required before a progression review':null
   ].filter(Boolean)});
  }
+ if(p.day?.cycleStandby?.length)entries.push({title:'Program time',points:p.day.cycleStandby.map(x=>`${x.name.replace(/^C · /,'')}: new cycle waits for at least ${x.minimumTotalMinutes} minutes per session to fit its full targets. Foundational work continues; your choices and history are saved.`)});
  if(p.requirements?.length)entries.push({title:'Skills to learn next',points:[`Prerequisites affect which advanced movements the engine can prescribe: ${p.requirements.slice(0,4).map(x=>E.MOVES[x.id]?.name||x.id).join(', ')}${p.requirements.length>4?' and others':''}`]});
  if(p.optionalStandby?.length)entries.push({title:'Additional practice',points:['Automatic skill additions are waiting for room after the selected program work. Unfinished written work stays queued.']});
  if(p.composition?.cadence?.warning)entries.push({title:'Rotation note',points:[p.composition.cadence.warning]});

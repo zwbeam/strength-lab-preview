@@ -1,0 +1,219 @@
+{
+  "date": "2026-12-03",
+  "baseCommit": "79528144f16586016feb95ccb90e07ecc0e24fe3",
+  "status": "partial",
+  "sources": [
+    {
+      "id": 550,
+      "title": "Program Design 8 - Basic Warmup",
+      "url": "https://www.youtube.com/watch?v=HbFuRSv_gD0",
+      "sha256": "392cb065c3a2d72ed057141a36ceeef635ee3bc92282c658c9401a506777335b",
+      "quotes": [
+        "when they say five minutes in my job they mean five minutes",
+        "figure out how to continue to warm up workout and cool down within the parameters that you're given"
+      ],
+      "timestamps": null
+    },
+    {
+      "id": 404,
+      "file": "sources-13.json",
+      "title": "Kettlebell Program Design for Beginners - Tetris of Training Part 1",
+      "url": "https://www.youtube.com/watch?v=sAcBo4H__hE",
+      "sha256": "0d099957e23306ec84dbcdef69940c869c35b26d50ad8117fa6b5e84204a11b4",
+      "quotes": [
+        "you want to spend the majority of your time developing your fundamentals",
+        "the goal is to try to not repeat two of the exact same things two days in a row in the beginning of training"
+      ],
+      "timestamps": null
+    },
+    {
+      "id": 548,
+      "file": "sources-18.json",
+      "title": "Program Design 4 - Basic Kettlebell, 2 Hand Heavy Club, Single arm Club - Training Tetris",
+      "url": "https://www.youtube.com/watch?v=XYuiOsBAvXI",
+      "sha256": "0cdb4d3f1e34f4c8076a90aa4af3133e4b9b693650bff28c68f6b871c2a7dbb2",
+      "quotes": [
+        "we are going to keep these as fundamental programs",
+        "we tend to push people into kettlebells first"
+      ],
+      "timestamps": null
+    }
+  ],
+  "sourceClaim": "Training fits the available time while fundamental programs remain. These sources do not prescribe this admission algorithm, a universal maintenance frequency, or the app preparation/cooldown allocation. Existing movement-specific source protocols remain unchanged.",
+  "appAdaptations": [
+    "Apply the existing complete-stage time estimate to automatic ABC paired, snatch and eligible-complex substitutions in protected coordination, including a secondary ABC. If an untouched cycle cannot fit, keep the fundamental day and explain the minimum estimated duration.",
+    "Actual direct same-policy work preserves a begun variation. Forecasts, future records, elapsed time and component work do not begin a new method. Current prerequisite, pain, equipment and recovery gates still apply. A paired variation is preserved when either member has begun; the other member does not inherit progress.",
+    "Pass the selected daily duration through core scope, reservation, curriculum and cadence. Deferred unstarted variations must not remain phantom core demands. Preferences, independent histories, explicit single-program selection and continuity opt-out remain preserved.",
+    "Technical readiness is separate from time feasibility. A complex may remain technically eligible while waiting for a fitting automatic programming window. No component advancement credit is added."
+  ],
+  "tests": [
+    "tests/core-cycle-admission.js",
+    "tests/core-scope.js",
+    "tests/browser-core-cycle-admission.cjs",
+    "tests/cycle-admission.js",
+    "tests/developing-continuity.js"
+  ],
+  "regressionScope": [
+    "Paired targets require at least 49 total estimated minutes; snatch 39; the tested clean/press complex 33, using unchanged policies and app allocations",
+    "30/45/60-minute defaults and opposite daily overrides",
+    "Actual begun work, changed-policy boundaries, future isolation and forecasts",
+    "48 short/long/short actual opportunities with unchanged progression on time changes and backup replay",
+    "Malformed standby metadata rejected during backup validation",
+    "320px/390px paired, snatch and complex import/time change/offline immutable draft cases"
+  ],
+  "remaining": [
+    "Individual target feasibility is necessary, not proof that all movements fit together or recur sustainably.",
+    "The baseline fundamental curriculum may still be oversized at low attendance. Already-begun incompatible cycles remain a separate coaching problem.",
+    "All ten Wildman integration gate areas stay open. No physical-technique or real Android acceptance claim."
+  ],
+  "demonstratedChanges": [
+    {
+      "kind": "paired",
+      "before": {
+        "day": "C \u00b7 Double kettlebell strength",
+        "dayIds": [
+          "doublePress",
+          "doubleSquat"
+        ],
+        "items": [
+          "swing",
+          "cast"
+        ],
+        "standby": [],
+        "total": 28
+      },
+      "after": {
+        "day": "C \u00b7 Strength practice",
+        "dayIds": [
+          "clean",
+          "front",
+          "squat"
+        ],
+        "items": [
+          "swing",
+          "cast"
+        ],
+        "standby": [
+          {
+            "name": "C \u00b7 Double kettlebell strength",
+            "ids": [
+              "doublePress",
+              "doubleSquat"
+            ],
+            "minimumTotalMinutes": 49
+          }
+        ],
+        "total": 28
+      }
+    },
+    {
+      "kind": "snatch",
+      "before": {
+        "day": "C \u00b7 Snatch EMOM",
+        "dayIds": [
+          "snatch"
+        ],
+        "items": [
+          "press",
+          "row",
+          "swing",
+          "cast"
+        ],
+        "standby": [],
+        "total": 30
+      },
+      "after": {
+        "day": "C \u00b7 Strength practice",
+        "dayIds": [
+          "clean",
+          "front",
+          "squat"
+        ],
+        "items": [
+          "press",
+          "row",
+          "swing",
+          "cast"
+        ],
+        "standby": [
+          {
+            "name": "C \u00b7 Snatch EMOM",
+            "ids": [
+              "snatch"
+            ],
+            "minimumTotalMinutes": 39
+          }
+        ],
+        "total": 30
+      }
+    },
+    {
+      "kind": "complex",
+      "before": {
+        "day": "C \u00b7 Strength practice",
+        "dayIds": [
+          "clean",
+          "front",
+          "squat"
+        ],
+        "items": [
+          "squat"
+        ],
+        "standby": [],
+        "total": 24
+      },
+      "after": {
+        "day": "C \u00b7 Strength practice",
+        "dayIds": [
+          "clean",
+          "front",
+          "squat"
+        ],
+        "items": [
+          "clean"
+        ],
+        "standby": [
+          {
+            "name": "Single-arm clean \u2192 press complex",
+            "ids": [
+              "complexCleanPress"
+            ],
+            "minimumTotalMinutes": 33
+          }
+        ],
+        "total": 25
+      }
+    }
+  ],
+  "testInfrastructure": "Paused-clock touch suites use the app-supported reduced-motion preference to avoid smooth-scroll gesture interference; all assertions and real touch input remain. Row-wave clock installs before its pause boundary to avoid elapsed setup transport making that boundary past.",
+  "verification": {
+    "nodeSetupFiles": 91,
+    "browserSuites": 53,
+    "browserSharedSetupCommands": 1,
+    "finalNodeFailures": 0,
+    "finalWholeBrowserFailures": 0,
+    "initialCombinedBrowserFailures": [
+      "row-wave clock initialization (fixed)",
+      "Settings and baseline paused-clock touch/scroll interactions (existing reduced-motion CSS path and dialog acknowledgement; assertions unchanged)",
+      "stall-recovery save timeout (unchanged targeted rerun and final whole run pass)"
+    ],
+    "otherChecks": [
+      "exact workflow syntax",
+      "suite coverage",
+      "coaching/source provenance",
+      "synthesis register freshness",
+      "ten-open release gate",
+      "generated coverage reproducibility",
+      "demo backup consistency",
+      "review package completeness",
+      "git diff --check"
+    ],
+    "runtimeSha256": {
+      "engine.js": "50ea85544575fd1bb623e732258b41aea45a8a2c3599cabc96d3889813191232",
+      "app.js": "38321fd1a4e3f561ef6efe810963991cd5d80bbd49ade807577379d8c5c2706b",
+      "sw.js": "eb1efde784d19b46d897eb88634df48e18ffc8fb95d87ab6f49bde0c1a5a26c6"
+    },
+    "deployment": "separate post-push verification",
+    "physicalTechniqueAndRealAndroid": "not performed"
+  }
+}

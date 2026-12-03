@@ -901,3 +901,16 @@ A possible later core is not actual attendance. No dose, absence threshold,
 source method, progression-review requirement or historical credit changes.
 See research/maintenance-host-timing-evidence.json for actual comparisons and
 tradeoffs; this does not establish sustainable recurrence for every curriculum.
+
+
+## Automatic ABC variations respect complete-stage time feasibility
+
+Within protected coordination, automatic paired, snatch and eligible-complex
+substitutions must have room for their largest complete individual target before
+an untouched cycle begins. Otherwise keep the fundamental day and disclose the
+estimated minimum total minutes. Core scope and reservation use the same daily
+time selection. Preserve actual same-policy begun variations, explicit single
+programs and continuity opt-out. Prerequisites, load availability, recovery and
+actual-work progression remain independent. Backup validation checks standby
+metadata without requiring it in older records. This is an app admission policy,
+not a new Wildman method or a proof of sustainable whole-program recurrence.

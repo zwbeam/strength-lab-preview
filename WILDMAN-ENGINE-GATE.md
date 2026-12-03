@@ -510,3 +510,13 @@ Chronological follow-up evidence (2026-11-30): planning uses a date-sorted copy 
 filtered history. Imported record order and history date corrections must not
 choose a different latest physical core visit. Saved records and same-day order
 remain intact. See research/core-history-order-evidence.json. All ten areas stay open.
+
+
+## Automatic core-cycle admission — partial audit
+
+Automatic protected ABC paired, snatch and eligible-complex variations now share
+the new-cycle time check. Deferred unstarted variations do not inflate current
+core scope; begun work and independent histories remain. See
+research/automatic-core-cycle-evidence.json and the corresponding ledger entry.
+The acceptance proof still needs sustainable whole-core recurrence across actual
+constraints. This correction does not close the rotation row or authorize promotion.

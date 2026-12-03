@@ -18,6 +18,15 @@ completion counter.
 
 ## Immediate engineering task
 
+Automatic ABC variations now use the same full-stage time check as new learning
+programs: paired work, snatch and eligible-complex substitutions wait when their
+unstarted cycle cannot fit. Actual begun work and explicit opt-outs remain intact.
+The actual daily time reaches scope/capacity accounting; fundamentals continue,
+with a clear standby explanation. See automatic-core-cycle-evidence.json and
+core-cycle-admission.js. This does not resolve every oversized fundamental core
+or the recurrence of already-begun incompatible cycles. No release gate closes.
+
+
 The latest maintenance correction distinguishes potential host capacity from a
 workout actually selected now. Due maintenance cannot wait merely because a later
 core could fit it; the existing dedicated-maintenance rules must get a turn. See

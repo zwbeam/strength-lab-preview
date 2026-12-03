@@ -782,14 +782,27 @@ function pendingThrough(s,block,now){
 // One rolling seven-day capacity rule for actual planning and provisional opportunities.
 function weeklyTrainingLimit(s){return Math.min(s.trainingDefaults?.maxTrainingDays??7,s.trainingPreferences?.daysPerWeek??7,s.trainingPreferences?.focus==='strength'?4:7);}
 // Share the reachable A/B/C curriculum between prescriptions and capacity.
-function abcDaysFor(s,physicalCount){
+function automaticCoreBarriers(s,ids,opts){
+ if(!s.programComposition?.enabled||!s.programComposition.coreBlock||s.programComposition.continuity===false)return [];
+ // Actual direct work preserves a begun cycle. Forecasts, elapsed time and
+ // component work inside another movement cannot begin this method.
+ if(ids.some(id=>records(s,id,opts).some(x=>x.actualSets>0&&(x.policyKey||'legacy-v1')===policyFor(id,s).key)))return [];
+ return cycleTimeBarriers(s,ids,opts);
+}
+function abcDaysFor(s,physicalCount,opts={}){
  const preferences=s.trainingPreferences||{};
  return BLOCKS.abc.days.map((d,i)=>{
   if(i!==2)return d;
-  if(preferences.useKb!==false&&preferences.useDoubleKb===true&&s.skills?.rack===true&&s.skills?.doublePress===true&&s.skills?.doubleSquat===true&&(physicalCount%6===2))return {name:'C · Double kettlebell strength',focus:'Matched-pair strength practice',ids:['doublePress','doubleSquat']};
-  if(preferences.conditioning!==false&&preferences.useKb!==false&&s.skills?.overhead===true&&s.skills?.swing===true&&s.skills?.clean===true&&(physicalCount%6===5))return {name:'C · Snatch EMOM',focus:'Optional conditioning and skill density',ids:['snatch']};
-  if(preferences.skillSessions===false)return {name:'C · Strength practice',focus:'Repeat established fundamentals',ids:['clean','front','squat']};
-  return d;
+  const waiting=[];
+  const variant=(name,focus,ids)=>{const barriers=automaticCoreBarriers(s,ids,opts);if(!barriers.length)return{name,focus,ids};waiting.push({name,ids,minimumTotalMinutes:Math.max(...barriers.map(x=>x.minimumTotalMinutes))});return null;};
+  if(preferences.useKb!==false&&preferences.useDoubleKb===true&&s.skills?.rack===true&&s.skills?.doublePress===true&&s.skills?.doubleSquat===true&&(physicalCount%6===2)){
+   const paired=variant('C · Double kettlebell strength','Matched-pair strength practice',['doublePress','doubleSquat']);if(paired)return paired;
+  }
+  if(preferences.conditioning!==false&&preferences.useKb!==false&&s.skills?.overhead===true&&s.skills?.swing===true&&s.skills?.clean===true&&(physicalCount%6===5)){
+   const snatch=variant('C · Snatch EMOM','Optional conditioning and skill density',['snatch']);if(snatch)return snatch;
+  }
+  const basic=preferences.skillSessions===false?{name:'C · Strength practice',focus:'Repeat established fundamentals',ids:['clean','front','squat']}:d;
+  return waiting.length?{...basic,cycleStandby:waiting}:basic;
  });
 }
 function abcFallbackFor(s,day,slot){
@@ -798,16 +811,16 @@ function abcFallbackFor(s,day,slot){
  if(!day.ids.some(enabled))return {name:pref.useKb!==false?'Strength fundamentals':pref.useClub!==false?'Club fundamentals':'Bodyweight fundamentals',focus:'Equipment-compatible foundation practice',ids:fallback.filter(enabled)};
  return day;
 }
-function coreScopeIds(s,block){
+function coreScopeIds(s,block,opts={}){
  if(block!=='abc')return [...new Set(BLOCKS[block].days.flatMap(d=>d.ids))];
- const days=Array.from({length:6},(_,n)=>abcDaysFor(s,n).map((d,i)=>abcFallbackFor(s,d,i))).flat();
+ const days=Array.from({length:6},(_,n)=>abcDaysFor(s,n,opts).map((d,i)=>abcFallbackFor(s,d,i))).flat();
  return [...new Set(days.flatMap(d=>d.ids))];
 }
 function blockPlan(s,opts={}){
  opts={...opts,now:opts.now??new Date()};opts.readiness??=readinessFor(s,opts.now);
  const through=opts.evidenceThrough??opts.now,timeline=sessionsThrough(s,through,opts.projection).sort((a,b)=>calendarDay(a.date)-calendarDay(b.date));
  const block=s.programBlock||'abc';if(!BLOCKS[block])throw Error('Unknown program block');
- const days=block==='abc'?abcDaysFor(s,timeline.filter(x=>(x.items||[]).some(y=>y.actualSets>0)).length):BLOCKS[block].days;
+ const days=block==='abc'?abcDaysFor(s,timeline.filter(x=>(x.items||[]).some(y=>y.actualSets>0)).length,opts):BLOCKS[block].days;
  const slot=timeline.filter(x=>x.slot!==undefined&&(x.block||'abc')===block&&(x.notebookVersion!==1||primaryRecords(x).some(y=>y.actualSets>0))&&(x.calendarVersion!==1||primaryRecords(x).every(y=>y.performed===true))).length%days.length;
  let day=days[slot];
  const budget=timeBudget(opts.minutes??s.defaultMinutes??45),defaults=s.trainingDefaults||{};
@@ -840,8 +853,12 @@ function blockPlan(s,opts={}){
  const continuing=latest?.calendarVersion===1&&primaryRecords(latest).some(x=>x.actualSets>0)&&primaryRecords(latest).some(x=>!x.performed&&!setupOnly(x))&&pending.length>0;
  // On the third ABC day, substitute one eligible complex for overlapping basics.
  // Keep the existing day unchanged unless prerequisite evidence is current.
- const complexChoices=block==='abc'&&slot===2&&pref.useKb!==false&&pref.useComplexes!==false&&(!emphasis||emphasis.complex!=='off')&&!continuing
+ const eligibleComplexes=block==='abc'&&slot===2&&pref.useKb!==false&&pref.useComplexes!==false&&(!emphasis||emphasis.complex!=='off')&&!continuing
   ?complexityOptions(s,opts).filter(x=>x.ready):[];
+ const checkedComplexes=eligibleComplexes.map(x=>({...x,timeBarriers:automaticCoreBarriers(s,[x.id],opts)}));
+ const complexChoices=checkedComplexes.filter(x=>!x.timeBarriers.length);
+ const complexStandby=checkedComplexes.filter(x=>x.timeBarriers.length).map(x=>({name:MOVES[x.id].name,ids:[x.id],minimumTotalMinutes:Math.max(...x.timeBarriers.map(y=>y.minimumTotalMinutes))}));
+ if(complexStandby.length)day={...day,cycleStandby:[...(day.cycleStandby||[]),...complexStandby]};
  // Rotate among independently eligible complexes so a permanently ready
  // pathway cannot starve another. Use recorded exposures, not calendar turns.
  const complexPriority=['complexCleanPress','complexCleanSquatPress','complexDoubleCleanSquatPress'];
@@ -857,7 +874,7 @@ function blockPlan(s,opts={}){
  const coreVisits=protectedRotation&&(s.programComposition.blocks.length===1||opts.coreReturnFollowUp)&&block===s.programComposition.coreBlock&&s.programComposition.continuity!==false&&!opts.projection?timeline.filter(x=>(x.block||'abc')===block&&primaryRecords(x).some(y=>y.actualSets>0)):[];
  const recentCore=coreVisits.at(-1);
  if(protectedRotation&&block===s.programComposition.coreBlock&&s.programComposition.continuity!==false&&!opts.projection&&recentCore&&(recentCore.plan?.timeBlocked?.length||recentCore.plan?.deferred?.length||opts.coreReturnFollowUp&&primaryRecords(recentCore).some(x=>['reentry','recovery'].includes(x.mode)&&deliveredTarget(x)))&&calendarDay(opts.now)-calendarDay(recentCore.date)>=2&&calendarDay(opts.now)-calendarDay(recentCore.date)<=(defaults.reentryDays??14)){
-  const followScope=new Set(coreScopeIds(s,block));
+  const followScope=new Set(coreScopeIds(s,block,opts));
   const followUps=[];for(const item of primaryRecords(recentCore)){
    if(replaced.has(item.id)||!followScope.has(item.id)||![...days.flatMap(x=>x.ids),...(recentCore.plan?.day?.ids||[])].includes(item.id)||!enabled(item.id)||!deliveredTarget(item)||movementGap(s,item.id,opts.now,through)<2)continue;
    const st=stateFor(s,item.id,opts),rx=prescription(s,item.id,opts);
@@ -1123,7 +1140,7 @@ function coreAllocation(s,candidates,history,opts){
  // Old optional C-day variants are history, not current capacity demand.
  // Enumerate the existing six-turn selectors, including equipment fallbacks;
  // preserve the selected fundamentals and their currently needed prerequisites.
- const currentIds=coreBlock==='abc'?coreScopeIds(s,coreBlock):null;
+ const currentIds=coreBlock==='abc'?coreScopeIds(s,coreBlock,opts):null;
  const corePatterns=new Set(currentIds?[...currentIds,...supportingMoves(s,currentIds,opts),...(core?.p.day.ids||[]),...(core?.p.support||[])]:[...BLOCKS[coreBlock].days.flatMap(x=>x.ids),...(core?.p.day.ids||[]),...(core?.p.support||[]),...coreHistory.flatMap(x=>[...(x.plan?.day?.ids||[]),...(x.plan?.support||[])])]);
  const historicalDays=currentIds?new Set([...BLOCKS[coreBlock].days.flatMap(d=>d.ids),...coreHistory.flatMap(x=>x.plan?.day?.ids||[])]):new Set();
  const retiredIds=new Set(currentIds?[...historicalDays].filter(id=>!currentIds.includes(id)||!movementEnabled(s,id)):[]);
@@ -1217,7 +1234,7 @@ function curriculumPlan(s,candidates,history,allocation,opts){
  const cache=new Map(),state=id=>{if(!cache.has(id))cache.set(id,stateFor(s,id,opts));return cache.get(id);};
  const physical=history.filter(x=>(x.items||[]).some(y=>y.actualSets>0));
  const rows=candidates.map(candidate=>{
-  const ids=(candidate.block===core?coreScopeIds(s,core):[...new Set(BLOCKS[candidate.block].days.flatMap(x=>x.ids))]).filter(id=>movementEnabled(s,id));
+  const ids=(candidate.block===core?coreScopeIds(s,core,opts):[...new Set(BLOCKS[candidate.block].days.flatMap(x=>x.ids))]).filter(id=>movementEnabled(s,id));
   const known=ids.filter(id=>(MOVES[id].requires||[]).every(key=>s.skills?.[key]===true));
   const support=(candidate.p.support||[]).filter(id=>candidate.p.items.some(x=>x.id===id&&x.sets>0));
   const rebuilding=id=>!!state(id).alternateVolume||candidate.p.items.some(rx=>rx.id===id&&rx.alternateVolume);
@@ -1327,7 +1344,7 @@ function plan(s,opts={}){
  const trainingDays=[...new Set(history.filter(x=>day-calendarDay(x.date)<56&&(x.items||[]).some(y=>y.actualSets>0)).map(x=>calendarDay(x.date)))].sort((a,b)=>a-b);
  const rotation=rotationCapacity(s,candidates,trainingDays),estimatedReturnDays=trainingDays.length>=4&&rotation.readyBlocks?Math.ceil((trainingDays.at(-1)-trainingDays[0])/(trainingDays.length-1)*rotation.readyBlocks):null;
  const absenceDays=s.trainingDefaults?.reentryDays??14;
- const activeIds=[...new Set(candidates.flatMap(x=>[...(x.block===c.coreBlock?coreScopeIds(s,x.block):BLOCKS[x.block].days.flatMap(d=>d.ids)),...x.p.items.map(rx=>rx.id)]))].filter(id=>movementEnabled(s,id));
+ const activeIds=[...new Set(candidates.flatMap(x=>[...(x.block===c.coreBlock?coreScopeIds(s,x.block,opts):BLOCKS[x.block].days.flatMap(d=>d.ids)),...x.p.items.map(rx=>rx.id)]))].filter(id=>movementEnabled(s,id));
  const movementRows=opts.projection?[]:movementCadence(s,activeIds,opts.now,absenceDays,opts.evidenceThrough);
  const repeated=movementRows.filter(x=>x.repeatedReentry),risk=movementRows.filter(x=>x.atRisk);
  const movementWarning=repeated.length?'Repeated reduced returns: '+repeated.slice(0,3).map(x=>x.name).join(', ')+(repeated.length>3?' and '+(repeated.length-3)+' more':'')+'. Consider fewer active patterns; missed work has not earned progression credit.':risk.length?'Some movements are recurring less often than the configured return window: '+risk.slice(0,3).map(x=>x.name).join(', ')+'. Review the rotation rather than adding catch-up work.':null;
@@ -1555,6 +1572,8 @@ function validatePlanMetadata(p){
  validateCurriculumParts(p);
  timeBudget(p.budget.total);for(const key of ['warmup','cooldown','main'])if(!num(p.budget[key]))throw Error('Invalid recorded budget');
  validateCoreFollowUp(p);
+ const standby=p.day.cycleStandby;
+ if(standby!==undefined&&(!Array.isArray(standby)||standby.length>Object.keys(MOVES).length||standby.some(x=>!x||typeof x.name!=='string'||!x.name.length||x.name.length>200||!Array.isArray(x.ids)||!x.ids.length||new Set(x.ids).size!==x.ids.length||x.ids.some(id=>!Object.hasOwn(MOVES,id))||!Number.isSafeInteger(x.minimumTotalMinutes)||x.minimumTotalMinutes<25)))throw Error('Invalid automatic-cycle standby metadata');
  const ids=new Set();for(const rx of p.items){const m=MOVES[rx?.id];if(!m||ids.has(rx.id)||rx.name!==m.name||rx.unit!==m.unit||rx.side!==m.side||!Number.isInteger(rx.sets)||rx.sets<1||rx.sets>200||!Number.isInteger(rx.reps)||rx.reps<1||!num(rx.weight)||!num(rx.rest)||m.bodyweight&&rx.weight!==0)throw Error('Invalid written prescription');ids.add(rx.id);validateAlternateVolume(rx);validateStation(rx);}
 }
 function validateAdjustments(a){if(!a||typeof a!=='object'||Array.isArray(a)||!Array.isArray(a.changes)||a.changes.some(x=>typeof x!=='string')||!['normal','low','great'].includes(a.readiness))throw Error('Invalid adjustment record');timeBudget(a.normalMinutes);timeBudget(a.minutes);}

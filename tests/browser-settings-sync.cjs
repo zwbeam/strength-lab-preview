@@ -2,7 +2,7 @@
 const {chromium}=require('playwright'),assert=require('node:assert/strict'),E=require('../engine');
 (async()=>{const browser=await chromium.launch({headless:true,...(process.env.PLAYWRIGHT_CHROMIUM_EXECUTABLE_PATH?{executablePath:process.env.PLAYWRIGHT_CHROMIUM_EXECUTABLE_PATH}:{})});try{for(const width of [320,390]){
  const fixture={version:33,defaultMinutes:45,programBlock:'abc',sessions:[],weights:{squat:8,press:8,row:8,swing:8,clean:8,carry:8,cast:5,front:5,circles:5},nextWeights:{},equipment:{kb:[8,10,12],pairs:[8],club:[5,6],clubPairs:[5],maxKbKg:12,maxClubLb:10},skills:{bodyweightSquat:true,stepBackLunge:true,hingePattern:true},trainingPreferences:{daysPerWeek:3,useKb:true,useClub:true,useBodyweight:true,useDoubleKb:false,useDoubleClub:false,useComplexes:false,conditioning:false,skillSessions:false}};
- const context=await browser.newContext({viewport:{width,height:844},hasTouch:true,isMobile:true});await context.addInitScript(s=>{if(!localStorage.getItem('sl-dev-preview-data-v33'))localStorage.setItem('sl-dev-preview-data-v33',JSON.stringify(s));},fixture);const page=await context.newPage(),errors=[],dialogs=[];page.on('pageerror',e=>errors.push(e.message));page.on('dialog',async d=>{if(d.type()==='confirm')await d.accept();else{dialogs.push(d.message());await d.dismiss();}});const startDate=new Date();startDate.setHours(12,0,0,0);// Install before the pause boundary so transport time cannot move the clock past it.
+ const context=await browser.newContext({viewport:{width,height:844},hasTouch:true,isMobile:true,reducedMotion:'reduce'});await context.addInitScript(s=>{if(!localStorage.getItem('sl-dev-preview-data-v33'))localStorage.setItem('sl-dev-preview-data-v33',JSON.stringify(s));},fixture);const page=await context.newPage(),errors=[],dialogs=[];let tapPending=false;page.on('pageerror',e=>errors.push(e.message));page.on('dialog',async d=>{if(d.type()==='confirm')await d.accept();else{dialogs.push(d.message());await d.dismiss();}if(tapPending)await page.evaluate(()=>window.settingsTapHandled=true);});const startDate=new Date();startDate.setHours(12,0,0,0);// Install before the pause boundary so transport time cannot move the clock past it.
  await page.clock.install({time:new Date(startDate.getTime()-60000)});await page.clock.pauseAt(startDate);await page.goto(process.env.STRENGTH_LAB_TEST_URL||'http://127.0.0.1:8765/');await page.waitForFunction(()=>storageReady,undefined,{polling:50});
  async function tab(name){await tap('[data-tab="'+name+'"]');}
  async function open(selector){await page.locator(selector).first().evaluate(el=>{for(let p=el;p;p=p.parentElement)if(p.tagName==='DETAILS')p.open=true;});}
@@ -10,9 +10,11 @@ const {chromium}=require('playwright'),assert=require('node:assert/strict'),E=re
  async function fill(selector,value){await open(selector);await page.locator(selector).fill(String(value));}
  async function check(selector,value){await open(selector);await page.locator(selector).setChecked(value);}
  async function tap(selector){
+  tapPending=true;
+  // An acknowledged validation dialog also proves the app handled this tap.
   // Listen after the app's delegated handler, so assertions observe its result.
-  await page.evaluate(selector=>{window.settingsTapHandled=false;const handled=e=>{if(e.composedPath().some(node=>node.matches?.(selector))){document.removeEventListener('click',handled);window.settingsTapHandled=true;}};document.addEventListener('click',handled);},selector);
-  await page.locator(selector).tap();await page.waitForFunction(()=>window.settingsTapHandled,undefined,{polling:50});
+  await page.evaluate(selector=>{window.settingsTapHandled=false;const handled=e=>{if(e.composedPath().some(node=>node.matches?.(selector))){document.removeEventListener('click',handled);window.settingsTapHandled=true;}};window.settingsTapListener=handled;document.addEventListener('click',handled);},selector);
+  try{await page.locator(selector).tap();await page.waitForFunction(()=>window.settingsTapHandled,undefined,{polling:50});}finally{tapPending=false;await page.evaluate(()=>{document.removeEventListener('click',window.settingsTapListener);delete window.settingsTapListener;});}
  }
  async function click(selector){await open(selector);await tap(selector);}
  // Mobile tap can resolve before its synthesized click applies a preference.

@@ -8083,6 +8083,7 @@
       "usable": true,
       "wholeTranscriptDisposition": "full-text-synthesized-not-integration-certified",
       "identityEvidence": [
+        "automatic-core-cycle-evidence.json",
         "core-composition-evidence.json",
         "core-follow-up-boundaries-evidence.json",
         "core-follow-up-evidence.json",
@@ -8097,6 +8098,7 @@
         "programming-synthesis-evidence.json"
       ],
       "boundedExcerptEvidence": [
+        "automatic-core-cycle-evidence.json",
         "core-composition-evidence.json",
         "core-follow-up-boundaries-evidence.json",
         "core-follow-up-evidence.json",
@@ -9699,6 +9701,7 @@
       "usable": true,
       "wholeTranscriptDisposition": "full-text-synthesized-not-integration-certified",
       "identityEvidence": [
+        "automatic-core-cycle-evidence.json",
         "core-composition-evidence.json",
         "core-day-capacity-evidence.json",
         "core-follow-up-boundaries-evidence.json",
@@ -9718,6 +9721,7 @@
         "programming-synthesis-evidence.json"
       ],
       "boundedExcerptEvidence": [
+        "automatic-core-cycle-evidence.json",
         "core-composition-evidence.json",
         "core-day-capacity-evidence.json",
         "core-follow-up-boundaries-evidence.json",
@@ -9757,6 +9761,7 @@
       "usable": true,
       "wholeTranscriptDisposition": "full-text-synthesized-not-integration-certified",
       "identityEvidence": [
+        "automatic-core-cycle-evidence.json",
         "cycle-admission-evidence.json",
         "optional-admission-evidence.json",
         "preparation-engine-evidence.json",
@@ -9764,6 +9769,7 @@
         "session-ceiling-evidence.json"
       ],
       "boundedExcerptEvidence": [
+        "automatic-core-cycle-evidence.json",
         "cycle-admission-evidence.json",
         "optional-admission-evidence.json",
         "preparation-engine-evidence.json",

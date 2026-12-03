@@ -207,6 +207,7 @@ jobs:
           node scripts/reconcile-transcript-synthesis.cjs --check
           node tests/core-day-capacity.js
           node tests/core-scope.js
+          node tests/core-cycle-admission.js
       # Browser smoke is a separate job. A transient Ubuntu apt outage must not
       # conceal whether the engine, research, and packaging checks passed.
       - name: Package isolated review build
@@ -330,6 +331,7 @@ jobs:
           node tests/browser-synthesis.cjs
           node tests/browser-core-day-capacity.cjs
           node tests/browser-core-scope.cjs
+          node tests/browser-core-cycle-admission.cjs
           node tests/browser-load-setup.cjs
           node tests/browser-baseline-cycles.cjs
           node tests/browser-weekly-limits.cjs

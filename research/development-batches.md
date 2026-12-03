@@ -2917,3 +2917,46 @@ freshness, generated audits, demo backup consistency and review packaging pass.
 All ten release-gate areas remain open. Production, storage keys/schema and the
 original checkout's 18 existing changes are preserved. DEV verification follows
 preview publication; no physical technique or real Android acceptance is claimed.
+
+
+## Automatic core variations: stop adding unreachable new cycles
+
+Reproduced automatic paired/snatch C-day selection whose current opening target
+fits but full endpoint does not. Extended the existing cycle-time estimate to
+protected ABC automatic variations and technically eligible complex substitutions.
+New cycles wait while fundamentals continue; no endpoint is shortened. Propagated
+the selected daily duration into core scope, allocation, curriculum and cadence
+so deferred variation IDs no longer create phantom core demand. This applies to
+secondary ABC programs too. Actual same-policy begun work, explicit programmes,
+continuity opt-out, preferences and independent histories remain preserved.
+
+The Train explanation reports estimated minimum time. New standby metadata is
+validated in saved plans, with old absent metadata accepted. New regressions
+cover the 49-minute paired, 39-minute snatch and 33-minute tested complex
+boundaries, shorter daily overrides, current-method actual work versus future or
+forecast evidence, technically ready versus feasible complexes, immutable history,
+backup replay and malformed metadata. A 48-opportunity short/long/short simulation
+records eligible paired work in the longer phase without time changes awarding
+progress. Six mobile cases cover 320px/390px import, time changes and offline
+immutable drafts. Existing core-scope assertions now check conditional variations
+against time as well as preference, retaining all fundamental-scope assertions.
+
+Source facts versus app admission rules are explicit in automatic-core-cycle-evidence.json. No dose, source method, storage namespace/schema or production
+change; no whole-program recurrence or release-gate completion claim. Final
+verification: 91 Node/setup checks and the complete 53-browser-suite run pass,
+with zero failures in those final runs. Includes 27 two-year composition matrices,
+controlled developing histories, five-year and decade lifecycle checks. Exact
+workflow syntax, provenance, synthesis freshness, conservative gate, generated
+audits, demo consistency and runtime packaging also pass. Runtime and new core
+cases remain byte-identical throughout the final verification. Original dirty
+checkout retains 18 entries; production and storage keys/schema are untouched.
+DEV verification follows preview publication.
+
+The first combined local run exposed browser-harness issues: a clock pause at its
+installation time could already be past after transport, and smooth scrolling
+interfered with rapid touches under paused clocks. Row-wave setup now installs
+before its pause boundary. Dense Settings/baseline tests use the existing reduced-
+motion CSS path while keeping real touches and all assertions. Settings also
+acknowledges expected app validation dialogs and cleans up its event listeners.
+The unchanged stall-recovery suite passes all ten cases on targeted rerun. The
+final whole-browser run is separate from heavy Node simulations, as in CI.
