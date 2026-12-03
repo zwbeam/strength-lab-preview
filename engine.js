@@ -1002,7 +1002,14 @@ function blockPlan(s,opts={}){
   // Heavy/light here means alternating normal and reduced-volume exposures, NOT
   // changing to an unverified heavier bell. Light exposures are non-advancing.
   if(block==='abc'&&coreFollowUp?.id!==id&&pref.focus!=='skill'&&rx.mode==='volume'&&rx.sets>=2&&rx.profile!=='wave'){
-   const prior=records(s,id,opts).filter(x=>x.actualSets>0&&x.performed&&x.mode!=='baseline');
+   // Reduced-volume scheduling belongs to the same dated method/load
+   // comparison as progression. Retained other-method or pre-reset work must
+   // not spend the first normal exposure of a new comparison.
+   const cadenceHistory=recordsAfterLoadReset(s,id,opts).history.filter(x=>(x.policyKey||'legacy-v1')===rx.policyKey&&(x.track||'base')===(rx.track||'base'));
+   // Legacy histories can change loads without a saved reset anchor. Replay
+   // starts a fresh cycle after actual delivered different-load work; so do we.
+   const loadBoundary=cadenceHistory.findLastIndex(x=>Number(x.weight)!==rx.weight&&deliveredLoad(x));
+   const prior=cadenceHistory.slice(loadBoundary+1).filter(x=>x.actualSets>0&&x.performed&&x.mode!=='baseline'&&Number(x.weight)===rx.weight);
    const light=prior.length%2===1;
    if(light){
     const reduced=Math.max(1,Math.floor(rx.sets*.7));

@@ -19,6 +19,19 @@ completion counter.
 ## Immediate engineering task
 
 
+Independent cadence repair (December 3): ABC light turns now use actual comparable
+method/load/track receipts within the dated reset boundary. An old method cannot
+make a fresh method start light. Same-method alternation and actual physical
+recovery remain intact. No numerical prescription or V33 storage change. See
+research/cadence-comparison-evidence.json and the Node/mobile regressions. The
+100-workout ordinary-method diagnostic retains all counts and qualification dates;
+it still reports 40/17/0 reduced-return entries at 30/45/60 minutes. Finishing each
+foundation day before adding the next was prototyped and rejected: short-session
+returns rose to 64/33. Neither result closes sustainable composition or another
+audit area. Do not restore that rejected sequencing prototype.
+
+
+
 Distinct foundation coverage (December 3): adaptive protected ABC reserves distinct
 currently confirmed day content rather than counting identical fallback work
 three times. Formal slots, prerequisites, actual histories and higher observed
@@ -29,6 +42,11 @@ later; both retain actual practice and neither has reduced returns. Nine changed
 condition histories retain strict budgets and backup replay but still report
 returns after absences/partials. This is C08-informed app accounting, not a new
 Wildman frequency prescription. No gate is closed.
+
+The proactive core-packing prototype also remains diagnostic: at 30 minutes it
+reduced returns from 40 to 22 but used 97/100 core visits, nearly excluding learner
+practice. KB-only selections still had 34 returns. Neither alone is a solution.
+See the evidence record before repeating these experiments.
 
 Next: investigate genuinely distinct crowded foundations and incompatible begun
 cycles against the reconciled specification. Do not restart source cataloging or

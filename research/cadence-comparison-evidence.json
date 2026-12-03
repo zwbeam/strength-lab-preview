@@ -1,0 +1,487 @@
+{
+  "date": "2026-12-03",
+  "baseCommit": "9b7d7bee81016bcf5e881ac838a0a50429a609c0",
+  "status": "partial",
+  "sourceEvidence": [
+    {
+      "sourceId": 33,
+      "url": "https://www.youtube.com/watch?v=yz8YvKRuQL0",
+      "sha256": "3ec62c661b6397c9da17188eadbcd73f16f0c77a5f4a96ddabdb87e7a5bbb3a0",
+      "quote": "if you're training only four days a week the abc program does not work well it spreads it out too much",
+      "offset": 4311
+    },
+    {
+      "sourceId": 33,
+      "url": "https://www.youtube.com/watch?v=yz8YvKRuQL0",
+      "sha256": "3ec62c661b6397c9da17188eadbcd73f16f0c77a5f4a96ddabdb87e7a5bbb3a0",
+      "quote": "whatever i did yesterday i do the next thing in line the next day i train",
+      "offset": 2517
+    },
+    {
+      "sourceId": 33,
+      "url": "https://www.youtube.com/watch?v=yz8YvKRuQL0",
+      "sha256": "3ec62c661b6397c9da17188eadbcd73f16f0c77a5f4a96ddabdb87e7a5bbb3a0",
+      "quote": "all of these things are running on their own program",
+      "offset": 1826
+    }
+  ],
+  "sourceClaim": "Programs retain independent progression and sequence. The source does not prescribe the app's alternating reduced-set formula or its storage/comparison design.",
+  "appAdaptation": "The existing ABC light-exposure alternation counts actual performed non-baseline work only within the current dated load-reset boundary, policy identity, track and actual working load. It retains legacy-key fallback. Comparable direct work counts across host blocks; unrelated methods, prior loads and excluded pre-reset records cannot spend a new method exposure. For older unanchored histories, actual delivered different-load work starts a new load comparison as in progression replay.",
+  "preserved": [
+    "All actual history, original prescriptions and independent method progress remain stored.",
+    "Current readiness, pain and physical recovery overlap still take priority, including actual work under another method.",
+    "Same-method alternation, reduced-dose nonadvancement and actual-only progression remain. No method endpoint, dose, load permission, time allocation, preference or storage version changes."
+  ],
+  "regression": {
+    "before": "One retained old-method press receipt changes a new three-exposure method from two prescribed volume sets to one light set, despite new-method streak zero.",
+    "after": "The new method receives its own initial full prescription. One genuine current-method exposure still earns the existing light turn; three clean full exposures remain required for progression.",
+    "tests": [
+      "tests/cadence-comparison.js",
+      "tests/browser-cadence-comparison.cjs"
+    ],
+    "scope": "Method/config changes, wave-to-legacy, retained method return, legacy keys, cross-block actuals, partials, future records, correction/undo, explicit equipment/load replacement, same-load reset, low readiness and consecutive-day recovery; 30/45/60-minute budgets, backups and real mobile Settings/Train/offline actual recording. Unanchored legacy load changes are covered explicitly."
+  },
+  "capacityDiagnostic": {
+    "command": "git show 9b7d7be:engine.js > /tmp/prior-engine.js && node scripts/compare-foundation-capacity.cjs /tmp/prior-engine.js",
+    "scope": "100 actual generated opportunities, three days weekly, KB and two-hand club basics plus row/ground learners; no misses or prolonged absence. This is a scoped synthetic case, not physical validation.",
+    "results": [
+      {
+        "label": "before",
+        "minutes": 30,
+        "counts": {
+          "saved": 100,
+          "core": 83,
+          "returns": 40
+        },
+        "touches": {
+          "squat": 20,
+          "press": 20,
+          "bodyweightRow": 3,
+          "row": 19,
+          "cast": 19,
+          "swing": 19,
+          "carry": 19,
+          "hipDropTwoHand": 12,
+          "bearSquat": 12,
+          "clean": 20,
+          "front": 18,
+          "hipDropSingleHand": 4
+        },
+        "milestones": {
+          "hipDropTwoHand": "2026-08-24",
+          "bearSquat": "2026-10-05",
+          "carry": "2026-11-11",
+          "press": "2027-01-08",
+          "row": "2027-01-11"
+        }
+      },
+      {
+        "label": "after",
+        "minutes": 30,
+        "counts": {
+          "saved": 100,
+          "core": 83,
+          "returns": 40
+        },
+        "touches": {
+          "squat": 20,
+          "press": 20,
+          "bodyweightRow": 3,
+          "row": 19,
+          "cast": 19,
+          "swing": 19,
+          "carry": 19,
+          "hipDropTwoHand": 12,
+          "bearSquat": 12,
+          "clean": 20,
+          "front": 18,
+          "hipDropSingleHand": 4
+        },
+        "milestones": {
+          "hipDropTwoHand": "2026-08-24",
+          "bearSquat": "2026-10-05",
+          "carry": "2026-11-11",
+          "press": "2027-01-08",
+          "row": "2027-01-11"
+        }
+      },
+      {
+        "label": "before",
+        "minutes": 45,
+        "counts": {
+          "saved": 100,
+          "core": 58,
+          "returns": 17
+        },
+        "touches": {
+          "squat": 29,
+          "press": 19,
+          "row": 19,
+          "hipDropTwoHand": 27,
+          "bodyweightRow": 22,
+          "cast": 19,
+          "swing": 19,
+          "carry": 19,
+          "bearSquat": 23,
+          "clean": 19,
+          "front": 19,
+          "bodyweightSquat": 7,
+          "hipDropSingleHand": 16
+        },
+        "milestones": {
+          "hipDropTwoHand": "2026-06-29",
+          "bearSquat": "2026-07-17",
+          "bodyweightRow": "2026-07-22",
+          "squat": "2026-08-05",
+          "hipDropSingleHand": "2026-08-07",
+          "press": "2026-10-05",
+          "clean": "2026-10-16",
+          "row": "2026-10-28",
+          "swing": "2026-11-20",
+          "carry": "2026-11-25",
+          "cast": "2026-11-25",
+          "front": "2026-11-30"
+        }
+      },
+      {
+        "label": "after",
+        "minutes": 45,
+        "counts": {
+          "saved": 100,
+          "core": 58,
+          "returns": 17
+        },
+        "touches": {
+          "squat": 29,
+          "press": 19,
+          "row": 19,
+          "hipDropTwoHand": 27,
+          "bodyweightRow": 22,
+          "cast": 19,
+          "swing": 19,
+          "carry": 19,
+          "bearSquat": 23,
+          "clean": 19,
+          "front": 19,
+          "bodyweightSquat": 7,
+          "hipDropSingleHand": 16
+        },
+        "milestones": {
+          "hipDropTwoHand": "2026-06-29",
+          "bearSquat": "2026-07-17",
+          "bodyweightRow": "2026-07-22",
+          "squat": "2026-08-05",
+          "hipDropSingleHand": "2026-08-07",
+          "press": "2026-10-05",
+          "clean": "2026-10-16",
+          "row": "2026-10-28",
+          "swing": "2026-11-20",
+          "carry": "2026-11-25",
+          "cast": "2026-11-25",
+          "front": "2026-11-30"
+        }
+      },
+      {
+        "label": "before",
+        "minutes": 60,
+        "counts": {
+          "saved": 100,
+          "core": 54,
+          "returns": 0
+        },
+        "touches": {
+          "squat": 36,
+          "press": 18,
+          "row": 18,
+          "hipDropTwoHand": 58,
+          "bodyweightRow": 23,
+          "cast": 18,
+          "swing": 18,
+          "carry": 18,
+          "bearSquat": 25,
+          "clean": 18,
+          "front": 18,
+          "bodyweightSquat": 17,
+          "hipDropSingleHand": 22
+        },
+        "milestones": {
+          "hipDropTwoHand": "2026-06-29",
+          "bearSquat": "2026-07-17",
+          "bodyweightRow": "2026-07-22",
+          "squat": "2026-08-05",
+          "hipDropSingleHand": "2026-08-07",
+          "press": "2026-10-07",
+          "row": "2026-10-07",
+          "cast": "2026-10-12",
+          "carry": "2026-10-12",
+          "clean": "2026-10-19",
+          "front": "2026-10-19",
+          "bodyweightSquat": "2026-10-26",
+          "swing": "2026-12-02"
+        }
+      },
+      {
+        "label": "after",
+        "minutes": 60,
+        "counts": {
+          "saved": 100,
+          "core": 54,
+          "returns": 0
+        },
+        "touches": {
+          "squat": 36,
+          "press": 18,
+          "row": 18,
+          "hipDropTwoHand": 58,
+          "bodyweightRow": 23,
+          "cast": 18,
+          "swing": 18,
+          "carry": 18,
+          "bearSquat": 25,
+          "clean": 18,
+          "front": 18,
+          "bodyweightSquat": 17,
+          "hipDropSingleHand": 22
+        },
+        "milestones": {
+          "hipDropTwoHand": "2026-06-29",
+          "bearSquat": "2026-07-17",
+          "bodyweightRow": "2026-07-22",
+          "squat": "2026-08-05",
+          "hipDropSingleHand": "2026-08-07",
+          "press": "2026-10-07",
+          "row": "2026-10-07",
+          "cast": "2026-10-12",
+          "carry": "2026-10-12",
+          "clean": "2026-10-19",
+          "front": "2026-10-19",
+          "bodyweightSquat": "2026-10-26",
+          "swing": "2026-12-02"
+        }
+      }
+    ],
+    "conclusion": "Ordinary same-method counts and all qualification dates are unchanged by the cadence repair. Short-session crowding remains a distinct unresolved problem.",
+    "kbOnlyControl": {
+      "scope": "Existing useClub=false setting on a disposable diagnostic state, 100 opportunities; no actual user preference changed.",
+      "results": [
+        {
+          "minutes": 30,
+          "core": 73,
+          "returns": 34,
+          "touches": {
+            "squat": 23,
+            "press": 22,
+            "bodyweightRow": 19,
+            "row": 19,
+            "swing": 22,
+            "carry": 19,
+            "clean": 21,
+            "hipDropTwoHand": 12,
+            "bearSquat": 10,
+            "hipDropSingleHand": 1
+          },
+          "milestones": {
+            "bodyweightRow": "2026-07-31",
+            "squat": "2026-11-20",
+            "press": "2026-11-30",
+            "swing": "2026-12-07",
+            "clean": "2026-12-09"
+          }
+        },
+        {
+          "minutes": 45,
+          "core": 57,
+          "returns": 9,
+          "touches": {
+            "squat": 35,
+            "press": 19,
+            "row": 19,
+            "hipDropTwoHand": 35,
+            "bodyweightRow": 24,
+            "swing": 19,
+            "carry": 19,
+            "bearSquat": 23,
+            "clean": 19,
+            "bodyweightSquat": 9,
+            "hipDropSingleHand": 17
+          },
+          "milestones": {
+            "hipDropTwoHand": "2026-06-29",
+            "bearSquat": "2026-07-17",
+            "bodyweightRow": "2026-07-22",
+            "squat": "2026-08-05",
+            "hipDropSingleHand": "2026-08-07",
+            "press": "2026-10-07",
+            "row": "2026-10-07",
+            "clean": "2026-10-14",
+            "carry": "2026-11-04",
+            "swing": "2026-11-23"
+          }
+        },
+        {
+          "minutes": 60,
+          "core": 54,
+          "returns": 0,
+          "touches": {
+            "squat": 36,
+            "press": 18,
+            "row": 18,
+            "hipDropTwoHand": 58,
+            "bodyweightRow": 23,
+            "swing": 18,
+            "carry": 18,
+            "bearSquat": 25,
+            "clean": 18,
+            "bodyweightSquat": 17,
+            "hipDropSingleHand": 22
+          },
+          "milestones": {
+            "hipDropTwoHand": "2026-06-29",
+            "bearSquat": "2026-07-17",
+            "bodyweightRow": "2026-07-22",
+            "squat": "2026-08-05",
+            "hipDropSingleHand": "2026-08-07",
+            "press": "2026-10-07",
+            "row": "2026-10-07",
+            "carry": "2026-10-12",
+            "clean": "2026-10-19",
+            "bodyweightSquat": "2026-10-26",
+            "swing": "2026-12-02"
+          }
+        }
+      ],
+      "decision": "Not a standalone solution: reduced returns persist and club practice is omitted."
+    },
+    "proactivePackingPrototype": {
+      "scope": "Outside the working tree: reserve at least the estimated bins needed for current full core prescriptions, with actual budget/transitions; retained observed floors and earned-maintenance reduction. Not deployed.",
+      "results": [
+        {
+          "minutes": 30,
+          "core": 97,
+          "returns": 22,
+          "touches": {
+            "squat": 25,
+            "press": 20,
+            "row": 21,
+            "cast": 21,
+            "bodyweightRow": 2,
+            "swing": 20,
+            "carry": 19,
+            "clean": 19,
+            "front": 22,
+            "hipDropTwoHand": 1,
+            "bearSquat": 1
+          },
+          "milestones": {
+            "squat": "2026-09-09",
+            "front": "2026-09-21",
+            "row": "2026-10-07",
+            "clean": "2026-12-09",
+            "cast": "2026-12-18"
+          }
+        },
+        {
+          "minutes": 45,
+          "core": 63,
+          "returns": 6,
+          "touches": {
+            "squat": 32,
+            "press": 21,
+            "row": 21,
+            "hipDropTwoHand": 25,
+            "bodyweightRow": 19,
+            "cast": 21,
+            "swing": 21,
+            "carry": 21,
+            "bearSquat": 20,
+            "clean": 21,
+            "front": 20,
+            "bodyweightSquat": 7,
+            "hipDropSingleHand": 11
+          },
+          "milestones": {
+            "hipDropTwoHand": "2026-06-29",
+            "bearSquat": "2026-07-17",
+            "bodyweightRow": "2026-07-22",
+            "squat": "2026-08-05",
+            "hipDropSingleHand": "2026-08-07",
+            "press": "2026-09-28",
+            "row": "2026-09-28",
+            "carry": "2026-10-02",
+            "cast": "2026-10-05",
+            "clean": "2026-10-07",
+            "front": "2026-10-07",
+            "swing": "2026-11-13"
+          }
+        },
+        {
+          "minutes": 60,
+          "core": 54,
+          "returns": 0,
+          "touches": {
+            "squat": 36,
+            "press": 18,
+            "row": 18,
+            "hipDropTwoHand": 58,
+            "bodyweightRow": 23,
+            "cast": 18,
+            "swing": 18,
+            "carry": 18,
+            "bearSquat": 25,
+            "clean": 18,
+            "front": 18,
+            "bodyweightSquat": 17,
+            "hipDropSingleHand": 22
+          },
+          "milestones": {
+            "hipDropTwoHand": "2026-06-29",
+            "bearSquat": "2026-07-17",
+            "bodyweightRow": "2026-07-22",
+            "squat": "2026-08-05",
+            "hipDropSingleHand": "2026-08-07",
+            "press": "2026-10-07",
+            "row": "2026-10-07",
+            "cast": "2026-10-12",
+            "carry": "2026-10-12",
+            "clean": "2026-10-19",
+            "front": "2026-10-19",
+            "bodyweightSquat": "2026-10-26",
+            "swing": "2026-12-02"
+          }
+        }
+      ],
+      "decision": "Not adopted as a complete strategy. At 30 minutes core visits rise from 83 to 97 of 100, returns fall from 40 to 22, but developing practice nearly disappears (two row and one ground visit). At 45 minutes returns fall from 17 to 6. Smaller return counts alone do not establish sustainable composition."
+    }
+  },
+  "rejectedPrototype": {
+    "description": "Hold each ABC day until its fitting mandatory targets finish, before introducing the next formal day; tested outside the working tree and not implemented.",
+    "actual100Workouts": {
+      "30Minutes": {
+        "baselineCore": 83,
+        "prototypeCore": 72,
+        "baselineReturns": 40,
+        "prototypeReturns": 64
+      },
+      "45Minutes": {
+        "baselineReturns": 17,
+        "prototypeReturns": 33
+      },
+      "60Minutes": {
+        "baselineReturns": 0,
+        "prototypeReturns": 0
+      }
+    },
+    "decision": "Reject: earlier row exposure does not justify more reduced returns and lost/later foundational qualifications. Do not restore this prototype as a scheduling fix."
+  },
+  "remaining": [
+    "Genuinely distinct crowded foundations and already-begun methods whose endpoints do not fit still need a stronger evidence-supported curriculum solution.",
+    "All ten release-gate areas remain unresolved; full archive claim revalidation, visual technique and real Android acceptance are not certified."
+  ],
+  "verification": {
+    "node": "93 registered Node/setup commands passed on the final engine after adding the legacy unanchored-load regression.",
+    "browser": "55 registered browser suites plus shared demo generation passed on the final candidate. Six new real Settings/Train mobile cases pass at 320/390 pixels and 30/45/60 minutes.",
+    "buildAndResearch": "Syntax, source/coaching anchors, conservative release gate, synthesis freshness, generated curriculum/integration reports, demo cross-check and review package asset completeness pass.",
+    "harnessRepair": "Row-wave retains every original assertion and real touch action. Reduced motion avoids smooth-scroll interference under its paused clock; wait for the saved height before checking the geometry gate. Both mobile widths and the full browser run pass.",
+    "limits": "Headless mobile Chromium is not physical technique or real Android acceptance. All ten gate areas stay unresolved."
+  }
+}

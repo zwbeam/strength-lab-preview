@@ -532,3 +532,15 @@ later; both retain actual practice and neither has reduced returns. Nine changed
 condition histories retain strict budgets and backup replay but still report
 returns after absences/partials. This is C08-informed app accounting, not a new
 Wildman frequency prescription. No gate is closed.
+
+
+Independent cadence repair (December 3): ABC light turns now use actual comparable
+method/load/track receipts within the dated reset boundary. An old method cannot
+make a fresh method start light. Same-method alternation and actual physical
+recovery remain intact. No numerical prescription or V33 storage change. See
+research/cadence-comparison-evidence.json and the Node/mobile regressions. The
+100-workout ordinary-method diagnostic retains all counts and qualification dates;
+it still reports 40/17/0 reduced-return entries at 30/45/60 minutes. Finishing each
+foundation day before adding the next was prototyped and rejected: short-session
+returns rose to 64/33. Neither result closes sustainable composition or another
+audit area. Do not restore that rejected sequencing prototype.

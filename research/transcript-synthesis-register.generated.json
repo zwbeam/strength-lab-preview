@@ -3682,10 +3682,12 @@
       "usable": true,
       "wholeTranscriptDisposition": "full-text-synthesized-not-integration-certified",
       "identityEvidence": [
+        "cadence-comparison-evidence.json",
         "core-day-coverage-evidence.json",
         "foundations-01-fulltext-synthesis-evidence.json"
       ],
       "boundedExcerptEvidence": [
+        "cadence-comparison-evidence.json",
         "core-day-coverage-evidence.json",
         "foundations-01-fulltext-synthesis-evidence.json"
       ]

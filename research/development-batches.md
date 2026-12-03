@@ -2985,3 +2985,22 @@ Verified candidate: 92 Node/setup commands and all 54 browser suites pass, plus
 shared demo generation. Syntax, source/gate/freshness, generated reports, demo
 cross-check and runtime review packaging checks pass. Runtime rc91-core-day-coverage.
 No user-data migration or production/main change.
+
+
+Independent cadence repair (December 3): ABC light turns now use actual comparable
+method/load/track receipts within the dated reset boundary. An old method cannot
+make a fresh method start light. Same-method alternation and actual physical
+recovery remain intact. No numerical prescription or V33 storage change. See
+research/cadence-comparison-evidence.json and the Node/mobile regressions. The
+100-workout ordinary-method diagnostic retains all counts and qualification dates;
+it still reports 40/17/0 reduced-return entries at 30/45/60 minutes. Finishing each
+foundation day before adding the next was prototyped and rejected: short-session
+returns rose to 64/33. Neither result closes sustainable composition or another
+audit area. Do not restore that rejected sequencing prototype.
+
+Final verification: 93 Node/setup commands and all 55 browser suites pass, plus
+shared demo generation. Source/gate/freshness, syntax, generated reports, demo
+cross-check and review packaging pass. Row-wave's paused-clock test uses reduced
+motion and waits for the saved station height, retaining all real touches and
+assertions. The added legacy load-change case preserves replay's reset boundary.
+Runtime rc92-independent-light-cadence; no V33 migration or production/main change.

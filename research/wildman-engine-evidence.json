@@ -773,6 +773,23 @@
           "browserSuites": 44,
           "mobileCases": 4
         }
+      },
+      "cadenceComparisonFollowUp": {
+        "date": "2026-12-03",
+        "status": "partial",
+        "baseCommit": "9b7d7bee81016bcf5e881ac838a0a50429a609c0",
+        "sourceIds": [
+          33
+        ],
+        "enginePaths": [
+          "engine.js"
+        ],
+        "tests": [
+          "tests/cadence-comparison.js",
+          "tests/browser-cadence-comparison.cjs"
+        ],
+        "evidence": "research/cadence-comparison-evidence.json",
+        "adaptation": "ABC reduced-volume scheduling now respects current method/load/reset identity, like progression. The existing numerical light-day formula remains an app adaptation; no audit closure."
       }
     },
     "Warmup philosophy": {
