@@ -72,3 +72,24 @@ volume pathway (G5) and the recurring clean/press versus episodic snatch advice
 with its remaining combined-program scope tension (G6). Original programming
 passages were checked. No new generic chapter or rule-count milestone was needed.
 Remaining supplied packets/manuscript sections are not claimed reconciled.
+
+
+## Further entry, equipment and advanced-variant comparison
+
+Four more final packets (v18 four-source, v19 four-source, v21 two-source and v15
+five-source) were read completely and compared: fifteen further prior source
+reviews. Most material reinforces task-specific dose, actual variant, graded
+complexity, suitable supports and qualified clinical/transfer claims. Sandbag and
+advanced club examples need not expand the bounded first-coach scope. Context-only
+interview biography supplies no exercise protocol.
+
+G7 integrates the deconditioned nonballistic entry menu and distinct seated/standing
+press tasks. G8 makes actual equipment increments and adaptive clearance explicit.
+Relevant original passages #539/#709/#711 were checked. Historical beta formats
+and client improvement estimates do not establish current app behavior or guaranteed
+progress. The reliable static hunter-squat source is distinct from excluded #441;
+its existence does not repair the corrupted source.
+
+Actual artifact identities, fingerprints and import scope are recorded in the
+same reconciliation register. No duplicate transcript-review totals are added.
+Other packets/manuscript sections still require comparison before full closure.

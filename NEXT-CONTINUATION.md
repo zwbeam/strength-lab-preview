@@ -15,6 +15,9 @@ recorded in targeted-gap-review.json. Continue the remaining substantive review
 comparison; do not repeat the range/breath/base/motion additions. Do not claim
 all remaining packets were checked. Four further final packets (v22 closeout,
 v24 interviews, five-review v20 and continuation v17) are now reconciled.
+Four more final packets (v18 four-source, v19 four-source, v21 two-source,
+v15 five-source) are now reconciled; G7/G8 integrate accessible entry and actual
+equipment configuration. Do not repeat these imports.
 G5/G6 preserve purpose-specific club endpoint and recurring/episodic-program
 scope; do not repeat those imports.
 Runtime remains frozen; preserve all user data and history.

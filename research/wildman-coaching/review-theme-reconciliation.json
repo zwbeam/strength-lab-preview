@@ -217,6 +217,94 @@
         "TARGETED-GAP-REVIEW.md"
       ],
       "status": "reconciled within stated scope; not new whole-original review certification"
+    },
+    {
+      "artifact": "research_notes/Strength_Lab_Independent_Four_Full_Reviews_v18.md",
+      "sha256": "2e22103769d01499a14a8a04571240b7194478245195b1164cca4436137c135a",
+      "reconciliationScope": "Complete supplied review packet read and compared against the core model. Supplementary/advanced examples remain scoped; pain substitution is not remote diagnosis.",
+      "themes": [
+        "supplementary sandbag method",
+        "pain-related substitution limits",
+        "staggered advanced club",
+        "club complexity"
+      ],
+      "sourceKeys": [
+        "6mo09xM2LUQ",
+        "xB949KdpvYM",
+        "-_zakCA2BKs",
+        "YDiCpsonXbY"
+      ],
+      "destinations": [
+        "COACHING-SPECIFICATION.md",
+        "TARGETED-GAP-REVIEW.md"
+      ],
+      "status": "reconciled within stated scope; not new whole-original review certification"
+    },
+    {
+      "artifact": "research_notes/Strength_Lab_Independent_Four_Full_Reviews_v19.md",
+      "sha256": "19b354b0ca7d2c6c4c71099c82c1af239db6f2b65bc36839bf97213895d3dedb",
+      "reconciliationScope": "Complete supplied review packet read and compared against the core model. Proposed adaptive setup requires individual assessment; no protocol inferred from interview biography.",
+      "themes": [
+        "adaptive clearance",
+        "advanced staggered control",
+        "club variant methods",
+        "context-only interview"
+      ],
+      "sourceKeys": [
+        "J4OefJ8KVcQ",
+        "Q4xrDcjerv4",
+        "2piGF24kFrI",
+        "sR1vpAqfcl8"
+      ],
+      "destinations": [
+        "COACHING-SPECIFICATION.md",
+        "TARGETED-GAP-REVIEW.md"
+      ],
+      "status": "reconciled within stated scope; not new whole-original review certification"
+    },
+    {
+      "artifact": "research_notes/Strength_Lab_Independent_Two_Full_Reviews_v21.md",
+      "sha256": "ce71df60c07a0c3700ebcf1d41ef4ce963370cae56ee16b290b6d5c38ae919ab",
+      "reconciliationScope": "Complete supplied review packet read and compared against the core model. Historical beta design is not a specification of shipped/current app behavior; product details are historical.",
+      "themes": [
+        "actual equipment increments",
+        "historical app learning design",
+        "session arithmetic",
+        "data comparability"
+      ],
+      "sourceKeys": [
+        "_OATUv3cSkQ",
+        "U2x6gpsVMbk"
+      ],
+      "destinations": [
+        "COACHING-SPECIFICATION.md",
+        "TARGETED-GAP-REVIEW.md"
+      ],
+      "status": "reconciled within stated scope; not new whole-original review certification"
+    },
+    {
+      "artifact": "research_notes/Strength_Lab_Continuation_Five_Full_Source_Reviews_v15.md",
+      "sha256": "a0dd987d56f0a6357c9bce520a2d6a385dff1954139ff25815171c58ccbaf58e",
+      "reconciliationScope": "Complete supplied review packet read and compared against the core model. No unspecified doses invented; static hunters squat is not the excluded corrupted discus-clean source.",
+      "themes": [
+        "squat target removal",
+        "variant relationships",
+        "deconditioned entry",
+        "double combinations",
+        "preparatory club drill"
+      ],
+      "sourceKeys": [
+        "cnZ8Mx8NQPE",
+        "LLt-wIkB_Xs",
+        "L99sVERGT34",
+        "t5fDkX3vjiU",
+        "XH_HFWZQt4c"
+      ],
+      "destinations": [
+        "COACHING-SPECIFICATION.md",
+        "TARGETED-GAP-REVIEW.md"
+      ],
+      "status": "reconciled within stated scope; not new whole-original review certification"
     }
   ],
   "remaining": "Other supplied reviews and manuscript sections still require thematic reconciliation. File presence, source-ID occurrence and title tags do not certify integration."

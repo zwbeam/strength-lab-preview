@@ -45,6 +45,21 @@ component learning and implement-specific pathways (C20–C26). App adaptation:
 how these conditions are represented or collected without implying visual
 certification.
 
+### Accessible entry and equipment are concrete conditions
+
+The deconditioned method (#539) supplies suitcase deadlift, box squat and standing
+or seated press entries, with a deliberately easy beginning. It does not require
+every beginner to start with ballistic swings. Seated and standing presses are
+separate task categories; their records and readiness are not interchangeable.
+The example ladder is a particular pathway, not a mandatory initial dose (G7).
+
+Use actual available increments and usable configurations, not an assumed continuous
+range. The historical adjustable-bell example in #709 explicitly lacks some
+intermediate loads; it cannot establish today's user's exact inventory. Lever
+length, fit, support and clearance matter as well as mass. #711 discusses potential
+seated club/mace adaptations while acknowledging no wheelchair was present; this
+supports checking constraints, not certifying a setup for an individual (G8).
+
 ## 2. Compose a manageable curriculum
 
 Select complementary primary programs that can receive meaningful practice within

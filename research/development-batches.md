@@ -2736,3 +2736,19 @@ Passed twelve supplied-artifact fingerprint checks, coaching/gap provenance,
 synthesis freshness/regressions, conservative gate and diff checks. All 51
 runtime assets unchanged; original checkout retains 18 dirty entries. Remaining
 packet/manuscript comparison stays active; no release gates closed.
+
+
+## Accessible entry and equipment-constraint packet reconciliation
+
+Read four further final packets (v18 four-source, v19 four-source, v21 two-source,
+v15 five-source): fifteen prior source reviews compared against the single model.
+G7/G8 integrate deconditioned nonballistic entry, separate standing/seated press
+tasks, actual load increments and support/lever clearance. Original #539/#709/
+#711 relevant passages verified. Advanced variants, historical beta plans and
+proposed adaptive setups retain explicit limits; no universal doses invented.
+
+Passed provenance/reconciliation checks, sixteen actual-artifact fingerprints,
+synthesis freshness/regressions, conservative gate, whitespace and 51-asset
+freeze checks. Original checkout preserves 18 dirty entries. No app changes,
+new original full-review totals or release-gate closures claimed. Remaining
+packet/manuscript substantive comparison continues.

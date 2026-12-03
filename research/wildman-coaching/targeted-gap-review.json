@@ -6,7 +6,8 @@
     "Selected Book I v18 passages in chapters 3/5/7/10/13/14/17/18/19",
     "Previously reconciled final review packets and source method matrix",
     "Targeted original checks #566/#579/#59/#528/#513",
-    "Four further supplied final packets read completely: v22 closeout, v24 interviews, five reviews v20, and continuation v17 (15 usable source reviews plus the excluded-source note); original #596/#674 programming passages checked."
+    "Four further supplied final packets read completely: v22 closeout, v24 interviews, five reviews v20, and continuation v17 (15 usable source reviews plus the excluded-source note); original #596/#674 programming passages checked.",
+    "Four further final packets fully compared: v18 four-source, v19 four-source, v21 two-source and v15 five-source continuation; original #539/#709/#711 relevant passages checked."
   ],
   "findings": [
     {
@@ -144,6 +145,66 @@
           "sha256": "023e372e36af73eb46ef791f624207d12487c624d9175d1a61545c8f376e65b6",
           "quote": "You're going to do some version of clean and press twice a week from now until the day you die.",
           "offset": 7861
+        }
+      ]
+    },
+    {
+      "id": "G7",
+      "gap": "Foundational entry need not start with ballistic swings",
+      "resolution": "The deconditioned program menu and deliberately easy beginning are explicit alternatives; seated and standing press remain distinct tasks.",
+      "classification": "contextual source entry method",
+      "boundary": "The example volume ladder is specific to this pathway, not a universal starting dose or guaranteed progression on every workout.",
+      "evidence": [
+        {
+          "sourceId": 539,
+          "url": "https://www.youtube.com/watch?v=L99sVERGT34",
+          "sha256": "a525339ebf83a5e3ba2cddbfaf156c17a9fddc36402713f97cfe4430a9a84b78",
+          "quote": "for the suitcase deadlift for the box squat and for the press",
+          "offset": 4165
+        },
+        {
+          "sourceId": 539,
+          "url": "https://www.youtube.com/watch?v=L99sVERGT34",
+          "sha256": "a525339ebf83a5e3ba2cddbfaf156c17a9fddc36402713f97cfe4430a9a84b78",
+          "quote": "make it standing and seated two separate categories and consider them two separate things",
+          "offset": 4260
+        },
+        {
+          "sourceId": 539,
+          "url": "https://www.youtube.com/watch?v=L99sVERGT34",
+          "sha256": "a525339ebf83a5e3ba2cddbfaf156c17a9fddc36402713f97cfe4430a9a84b78",
+          "quote": "if you go and you try to do 20 sets on day one and you're so sore you can't move the next day then you are unlikely to train again",
+          "offset": 3146
+        }
+      ]
+    },
+    {
+      "id": "G8",
+      "gap": "Equipment feasibility includes actual increments, geometry and support clearance",
+      "resolution": "Treat advertised ranges as insufficient for selecting loads or seated variants; establish the actual usable configuration.",
+      "classification": "source constraints with explicit individual-assessment boundary",
+      "boundary": "Historical product specifications are not user inventory facts; the adaptive-athlete discussion is a proposed setup, not demonstrated wheelchair safety or a rehabilitation protocol.",
+      "evidence": [
+        {
+          "sourceId": 709,
+          "url": "https://www.youtube.com/watch?v=_OATUv3cSkQ",
+          "sha256": "5873f5f81a32ec7f7a40b5b64dc1493dbd34b61d18d78e0e2ca8bf83cc49b03f",
+          "quote": "there is no 13 and there is no 31.",
+          "offset": 4842
+        },
+        {
+          "sourceId": 711,
+          "url": "https://www.youtube.com/watch?v=J4OefJ8KVcQ",
+          "sha256": "499f3945045a25aef4e4601cf792bd118042a918fa3dbc009d52aff32409f572",
+          "quote": "the length of the lever might mean that it will interfere with the wheels of your wheelchair",
+          "offset": 946
+        },
+        {
+          "sourceId": 711,
+          "url": "https://www.youtube.com/watch?v=J4OefJ8KVcQ",
+          "sha256": "499f3945045a25aef4e4601cf792bd118042a918fa3dbc009d52aff32409f572",
+          "quote": "we don't have a wheelchair here",
+          "offset": 645
         }
       ]
     }
