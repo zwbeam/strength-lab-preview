@@ -24,8 +24,8 @@ contracts and research/*evidence.json for source facts versus app adaptations.
 
 - 720 archived records are inventoried; 719 are usable under the supplied audit.
   Corrupt source #441 is excluded. Inventory does not mean programming integration.
-- 54 movements have an operational engine route and dedicated instruction.
-- 38 instruction outlines are reviewed within their stated scope. Sixteen retain
+- 55 movement routes have an operational engine path and dedicated instruction.
+- 39 instruction outlines are reviewed within their stated scope. Sixteen retain
   instructional/source/visual gaps. An operational route does not close those gaps.
 - Eight Book outlines remain separate and provisional. The unavailable master
   source ledger and anchored external reviews prevent a defensible percentage of
@@ -558,3 +558,13 @@ it still reports 40/17/0 reduced-return entries at 30/45/60 minutes. Finishing e
 foundation day before adding the next was prototyped and rejected: short-session
 returns rose to 64/33. Neither result closes sustainable composition or another
 audit area. Do not restore that rejected sequencing prototype.
+
+
+Source #596 introductory inside-circle route (December 3): separate four-to-ten
+sets of five per hand, weaker-side choice, source-context two-session cadence,
+explicit smallest-permitted-owned-load review and conservative four-set restart.
+The longer four-to-twenty route retains its existing gates and independent
+history. Pain holds are shared across the same inside-circle motion; progression
+and qualification are not. See research/inside-circle-intro-evidence.json. Current
+coverage is 55 operational routes, 39 reviewed text outlines, 16 partial outlines
+and 22 profiles. This does not certify physical technique or close an audit area.

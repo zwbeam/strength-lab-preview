@@ -10,7 +10,7 @@ The supplied audit reports 505 master + 214 independent completions. All 214 jou
 |---|---:|---:|---:|---|
 | Single kettlebell | 16 | 16 | 0 | Partial scope; see per-movement states below. |
 | Double kettlebell | 5 | 5 | 0 | Partial scope; see per-movement states below. |
-| Heavy club | 11 | 11 | 0 | Partial scope; see per-movement states below. |
+| Heavy club | 12 | 12 | 0 | Partial scope; see per-movement states below. |
 | Double club | 5 | 5 | 0 | Partial scope; see per-movement states below. |
 | Complexes | 3 | 3 | 0 | Partial scope; see per-movement states below. |
 | Bodyweight | 14 | 14 | 0 | Partial scope; see per-movement states below. |
@@ -34,6 +34,7 @@ The supplied audit reports 505 master + 214 independent completions. All 214 jou
 | complexCleanPress | legacy | partial: combined technique outline; dose/rest are app defaults and visual review remains necessary | #295 |
 | complexCleanSquatPress | legacy | partial: source-reviewed components; single-bell combination remains an app arrangement and transitions need visual verification | #295, #305, #335 |
 | complexDoubleCleanSquatPress | legacy | partial: full sequence described in transcript; clearance and transitions need visual confirmation | #335 |
+| clubInsideIntro | insideIntro | reviewed outline | #596 |
 | getup | getup | partial: source-backed primer; full transitions still require video review | #423, #604 |
 | clubInside | singleClub | reviewed outline | #275 |
 | clubOutside | singleClub | reviewed outline | #648 |

@@ -3004,3 +3004,20 @@ cross-check and review packaging pass. Row-wave's paused-clock test uses reduced
 motion and waits for the saved station height, retaining all real touches and
 assertions. The added legacy load-change case preserves replay's reset boundary.
 Runtime rc92-independent-light-cadence; no V33 migration or production/main change.
+
+
+Source #596 introductory inside-circle route (December 3): separate four-to-ten
+sets of five per hand, weaker-side choice, source-context two-session cadence,
+explicit smallest-permitted-owned-load review and conservative four-set restart.
+The longer four-to-twenty route retains its existing gates and independent
+history. Pain holds are shared across the same inside-circle motion; progression
+and qualification are not. See research/inside-circle-intro-evidence.json. Current
+coverage is 55 operational routes, 39 reviewed text outlines, 16 partial outlines
+and 22 profiles. This does not certify physical technique or close an audit area.
+
+Verified candidate: 94 Node/setup commands and all 56 browser suites pass, plus
+shared demo generation. The four new mobile cases use 45/60-minute budgets.
+Registry-wide draft identity and preparation matrices now cover the added route
+rather than keeping old fixed route counts. Original assertions remain. Source,
+gate, freshness, syntax, generated reports, demo and package checks pass.
+Runtime rc93-inside-circle-introduction. No storage-key/version migration.

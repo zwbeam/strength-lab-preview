@@ -4,7 +4,7 @@ All listed engine movements use the shared notebook, actual-result evaluator, da
 
 ## Fully integrated within the reviewed instructional scope
 
-`swing`, `squat`, `press`, `row`, `clean`, `circles`, `doubleSquat`, `clubInside`, `clubOutside`, `clubShield`, `getupFloor`, `getupElbow`, `getupHand`, `getupHipPass`, `clubInsidePendulum`, `clubOutsidePendulum`, `clubFrontPullover`, `clubOutsidePullover`, `clubInsidePullover`, `hingePractice`, `hipDropTwoHand`, `hipDropSingleHand`, `bearSquat`, `deadlift`, `bodyweightSquat`, `stepBackLunge`, `singleRackSquat`, `bearCrawl`, `catCrawl`, `kneeSlidingPlank`, `hoverSlidingPlank`, `bodyweightRow`, `boxStepUp`, `staticStepUp`, `doubleDeadlift`, `doubleSwing`, `handToHandSwing`, `singleArmSwing`.
+`swing`, `squat`, `press`, `row`, `clean`, `circles`, `doubleSquat`, `clubInsideIntro`, `clubInside`, `clubOutside`, `clubShield`, `getupFloor`, `getupElbow`, `getupHand`, `getupHipPass`, `clubInsidePendulum`, `clubOutsidePendulum`, `clubFrontPullover`, `clubOutsidePullover`, `clubInsidePullover`, `hingePractice`, `hipDropTwoHand`, `hipDropSingleHand`, `bearSquat`, `deadlift`, `bodyweightSquat`, `stepBackLunge`, `singleRackSquat`, `bearCrawl`, `catCrawl`, `kneeSlidingPlank`, `hoverSlidingPlank`, `bodyweightRow`, `boxStepUp`, `staticStepUp`, `doubleDeadlift`, `doubleSwing`, `handToHandSwing`, `singleArmSwing`.
 
 These have dedicated reviewed outlines and an operational engine path. Technique remains self-confirmed. Broader curriculum branches can still be missing.
 
@@ -63,6 +63,7 @@ Every row: Library → gates → inventory → schedule → prescription → act
 | complexCleanPress | partial: combined technique outline; dose/rest are app defaults and visual review remains necessary | practice:clean, practice:press | kb | abc (conditional) | legacy; app numeric choices |
 | complexCleanSquatPress | partial: source-reviewed components; single-bell combination remains an app arrangement and transitions need visual verification | practice:clean, practice:singleRackSquat, practice:press | kb | abc (conditional) | legacy; app numeric choices |
 | complexDoubleCleanSquatPress | partial: full sequence described in transcript; clearance and transitions need visual confirmation | practice:doubleSquat, practice:doublePress | owned matched kettlebell pair, kg per bell | abc (conditional) | legacy; app numeric choices |
+| clubInsideIntro | reviewed outline | clubGrip, clubInsideIntro | club | insideIntro | insideIntro; source example #596 |
 | getup | partial: source-backed primer; full transitions still require video review | floorPress, rollToElbow, pressToHand, hipPass, getupOverhead, getup | kb | getup | getup; source example #423 |
 | clubInside | reviewed outline | clubTwoHandFoundation, clubGrip, clubInside | club | singleClub | singleClub; source example #578 |
 | clubOutside | reviewed outline | clubTwoHandFoundation, clubGrip, clubOutside | club | singleClub | singleClub; source example #578 |

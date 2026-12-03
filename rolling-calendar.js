@@ -22,7 +22,7 @@ function project(s,now,end=add(now,83),opts={}){
   if(events.some(a=>a.replacesStrength!==false)||recent)continue;
   if(s.sessions.some(x=>x.date===cursor&&(x.items||[]).some(y=>y.actualSets>0)))continue;
   const allDays=[...new Set([...history.map(x=>x.date),...planned.map(x=>x.date)])];if(allDays.filter(d=>diff(cursor,d)>=0&&diff(cursor,d)<7).length>=days)continue;
-  const planOptions={now:cursor,evidenceThrough:now,projection:i>0,projectedBlocks:s.programComposition?.coreBlock?planned.map(x=>x.plan.block):undefined,minutes:cursor===now&&i===0?opts.minutes??s.defaultMinutes??45:s.defaultMinutes||45,readiness:cursor===now&&i===0?opts.readiness:'normal'};
+  const planOptions={plannedIntroDays:planned.filter(x=>x.plan.items.some(y=>y.id==='clubInsideIntro')).map(x=>x.date),now:cursor,evidenceThrough:now,projection:i>0,projectedBlocks:s.programComposition?.coreBlock?planned.map(x=>x.plan.block):undefined,minutes:cursor===now&&i===0?opts.minutes??s.defaultMinutes??45:s.defaultMinutes||45,readiness:cursor===now&&i===0?opts.readiness:'normal'};
   let p=E.plan(virtual,planOptions);
   // A temporarily blocked remainder must not freeze every ready program.
   // Restore the saved selection for ordering only; no physical work is invented.

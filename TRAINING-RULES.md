@@ -914,3 +914,13 @@ programs and continuity opt-out. Prerequisites, load availability, recovery and
 actual-work progression remain independent. Backup validation checks standby
 metadata without requiring it in older records. This is an app admission policy,
 not a new Wildman method or a proof of sustainable whole-program recurrence.
+
+
+Source #596 introductory inside-circle route (December 3): separate four-to-ten
+sets of five per hand, weaker-side choice, source-context two-session cadence,
+explicit smallest-permitted-owned-load review and conservative four-set restart.
+The longer four-to-twenty route retains its existing gates and independent
+history. Pain holds are shared across the same inside-circle motion; progression
+and qualification are not. See research/inside-circle-intro-evidence.json. Current
+coverage is 55 operational routes, 39 reviewed text outlines, 16 partial outlines
+and 22 profiles. This does not certify physical technique or close an audit area.

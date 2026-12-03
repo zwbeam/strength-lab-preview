@@ -18,6 +18,20 @@ completion counter.
 
 ## Immediate engineering task
 
+User direction (December 3): completing supported Wildman-to-engine integration is
+the priority. Use 45–60-minute sessions as the main programming reference. Keep
+30-minute ceilings and actual-work safeguards, but sustained progress at thirty
+minutes is not a prerequisite for the broader audit. Defer the product decision
+about short-session tradeoffs until the core integration is complete.
+
+The #596 introductory inside-circle route is now implemented as its own method,
+skill gate and program, with source-specific cadence/load guidance and separate
+history. Read research/inside-circle-intro-evidence.json. Continue the remaining
+source-specific methods and all ten audit areas; do not resume 30-minute
+optimization as a blocker.
+
+## Earlier constrained-duration diagnostics (historical context)
+
 
 Independent cadence repair (December 3): ABC light turns now use actual comparable
 method/load/track receipts within the dated reset boundary. An old method cannot

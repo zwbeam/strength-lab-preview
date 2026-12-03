@@ -49,22 +49,16 @@ implementation, not the universe of Wildman's philosophy or research completion.
 
 ## Work order
 
-W0 (coaching philosophy) and W6 (whole-archive synthesis accounting) are active in
-completion-workstreams.json. Other workstreams are held. Read complete sources,
-extract conditional teachings, compare corroboration/exceptions, record conflicts
-and grow one coherent coaching model. Describe actual user journeys without
-inventing exact source prescriptions. Preserve contextual, duplicate, promotional
-and out-of-scope material with explicit dispositions.
+User direction (December 3): completing supported Wildman-to-engine integration is
+the priority. Use 45–60-minute sessions as the main programming reference. Keep
+30-minute ceilings and actual-work safeguards, but sustained progress at thirty
+minutes is not a prerequisite for the broader audit. Defer the product decision
+about short-session tradeoffs until the core integration is complete.
 
-Only after that model is established should existing code receive a retain/revise/
-defer assessment. Much infrastructure is a candidate for reuse, but current
-engine behavior must not dictate the interpretation of a source. All ten release
-areas remain open. Physical technique and Android acceptance are later distinct
-requirements; they are not certified by text synthesis.
-
-Every continuation reports actual sources reviewed, changes/qualifications to
-the coaching model, unresolved questions and an exact research cursor. Do not
-replace this with bug counts, test totals, new settings or guessed “continues.”
+Apply the established available-handoff specification to engine behavior. The
+old synthesis-only work hold is superseded. Keep source context, adaptations and
+unresolved evidence distinct. Missing master essays and real-device/technique
+acceptance remain explicit limits; do not restart cataloging.
 
 ## Research record format
 

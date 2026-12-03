@@ -340,6 +340,29 @@
       "sourceComplete": false
     },
     {
+      "id": "clubInsideIntro",
+      "name": "Introductory single-arm inside circle",
+      "instruction": "reviewed outline",
+      "prerequisites": [
+        "clubGrip",
+        "clubInsideIntro"
+      ],
+      "equipment": "club",
+      "blocks": [
+        "insideIntro"
+      ],
+      "profile": "insideIntro",
+      "availableProfiles": [
+        "insideIntro"
+      ],
+      "sourceIds": [
+        596
+      ],
+      "exactParameters": 596,
+      "operational": true,
+      "sourceComplete": true
+    },
+    {
       "id": "getup",
       "name": "Turkish get-up",
       "instruction": "partial: source-backed primer; full transitions still require video review",

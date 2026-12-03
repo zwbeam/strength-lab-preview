@@ -11,7 +11,7 @@ for(const id of Object.keys(E.MOVES))for(let minutes=25;minutes<=120;minutes++){
  const p={items:[{id,name:'Presentation text only',weight:E.MOVES[id].gear==='club'?5:E.MOVES[id].bodyweight?0:12}],budget:E.timeBudget(minutes)},snapshot=JSON.stringify(p),prep=E.preparationFor(empty,p,opts);
  assert.equal(prep.warmup.rounds*prep.warmup.stations.reduce((n,x)=>n+x.seconds,0),480);assert.equal(prep.cooldown.stages.reduce((n,x)=>n+x.minutes,0),10);assert.equal(prep.warmup.light,null);assert.equal(JSON.stringify(p),snapshot);cases++;
 }
-assert.equal(JSON.stringify(empty),before);assert.equal(cases,54*96);
+assert.equal(JSON.stringify(empty),before);assert.equal(cases,Object.keys(E.MOVES).length*96);
 for(const id of ['boxStepUp','staticStepUp','bearSquat'])assert.equal(E.preparationFor(empty,plan(id),opts).patterns.squat,true);
 for(const id of ['getupFloor','getupElbow','hipDropTwoHand','bearCrawl','catCrawl','kneeSlidingPlank','hoverSlidingPlank'])assert.equal(E.preparationFor(empty,plan(id),opts).patterns.ground,true);
 assert.equal(E.preparationFor(empty,plan('doublePress'),opts).patterns.hinge,true,'The registered double clean-and-press retains clean preparation without parsing its name');

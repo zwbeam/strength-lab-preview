@@ -1,0 +1,62 @@
+{
+  "date": "2026-12-03",
+  "baseCommit": "57f93550a5ee1c693fd51808e29791d405caeb91",
+  "status": "partial-area-audit; implemented introductory route",
+  "sourceIds": [
+    596
+  ],
+  "source": {
+    "id": 596,
+    "title": "Strengthen your core with the Inside Circle if you are overweight or deconditioned",
+    "url": "https://www.youtube.com/watch?v=j3K0VByun6w",
+    "sha256": "546bb69a72b36f613d08dc50de2970bd7f2a7187a9f262bef890e24932422a78",
+    "quotes": [
+      "we are going to start with four sets of five on each hand",
+      "we are not going to set the club down in between each side",
+      "we are going to start with our weak side",
+      "do two workouts a week that way your joints have time to adapt to the load",
+      "four sets of five becomes five sets of five becomes six sets of five becomes seven sets of five becomes eight becomes nine becomes ten sets of five",
+      "the smallest unit of weight you can add"
+    ]
+  },
+  "implemented": [
+    "Distinct clubInsideIntro movement, insideIntro profile and opt-in block preserve the #596 four-to-ten example without replacing the existing #578 four-to-twenty route.",
+    "Explicit introductory familiarity and controlled-grip checks; the old three-weight transition confirmations remain on the longer route. Introduction never awards longer-route progression, supporting qualification or advanced skill confirmation.",
+    "Five reps per hand, continuous actual-work confirmation, selectable weaker side, one-set stage increments, source-context twice-weekly planning and smallest permitted owned load review.",
+    "Two actual practice sessions per rolling seven days include partial physical work. Calendar forecasts constrain provisional appointments separately and cannot create physical evidence. Other coordinated programs remain available.",
+    "Original prescriptions, backup/draft identity decoding, offline execution and independent histories remain compatible with V33.",
+    "Shared unresolved inside-circle pain blocks both variants. An explicit review acknowledges both versions and requires fresh reduced-return work; it never awards progression."
+  ],
+  "appAdaptations": [
+    "Two clean full exposures per stage are the existing configurable app default. Planning pace, grip/intro confirmations and rolling seven-day interpretation are app safeguards. No technique or clinical safety certification is claimed.",
+    "The demonstration is treated as continuous assigned practice; source explicitly prohibits parking between sides.",
+    "Source permits four- or five-set restarts by comfort. The app conservatively restarts at four after explicit owned-load review; users are not automatically increased. Existing load-jump limits still apply.",
+    "Separate introductory identity and shared pain-review semantics are engineering decisions. #596 is not generalized to outside circles, shield casts or advanced transitions."
+  ],
+  "enginePaths": [
+    "engine.js",
+    "rolling-calendar.js",
+    "app.js",
+    "movement-instruction.js",
+    "programming-education.js"
+  ],
+  "tests": [
+    "tests/inside-circle-intro.js",
+    "tests/browser-inside-circle-intro.cjs",
+    "tests/draft-save-regression.js",
+    "tests/preparation-engine.js",
+    "tests/curriculum-integration.js",
+    "tests/research-coverage.js"
+  ],
+  "remaining": [
+    "The older longer single-arm program and its advanced gates remain independently defined.",
+    "Physical technique and real Android acceptance remain external requirements; no whole-area release closure is claimed."
+  ],
+  "methodStatus": "adapted-and-tested within source #596 introductory scope",
+  "verification": {
+    "node": "94 registered Node/setup commands pass; additional smallest-owned-increment case passes in the source-specific suite.",
+    "browser": "All 56 browser suites plus shared demo generation pass; four new mobile cases cover 45/60 minutes at 320/390 pixels. Equipment-save and import-readiness tests retain all engine assertions and now wait for saved/imported state.",
+    "researchAndBuild": "Source/coaching anchors, conservative release gate, synthesis freshness, generated reports, syntax, demo cross-check and runtime package completeness pass. Generated route reports are reproducible against the reviewed candidate.",
+    "limits": "No physical technique or real Android certification. No full audit-area closure or production promotion."
+  }
+}

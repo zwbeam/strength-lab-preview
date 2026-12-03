@@ -790,6 +790,30 @@
         ],
         "evidence": "research/cadence-comparison-evidence.json",
         "adaptation": "ABC reduced-volume scheduling now respects current method/load/reset identity, like progression. The existing numerical light-day formula remains an app adaptation; no audit closure."
+      },
+      "insideCircleIntroFollowUp": {
+        "date": "2026-12-03",
+        "status": "partial",
+        "sourceIds": [
+          596
+        ],
+        "evidence": "research/inside-circle-intro-evidence.json",
+        "enginePaths": [
+          "engine.js",
+          "rolling-calendar.js",
+          "app.js",
+          "movement-instruction.js",
+          "programming-education.js"
+        ],
+        "tests": [
+          "tests/inside-circle-intro.js",
+          "tests/browser-inside-circle-intro.cjs",
+          "tests/draft-save-regression.js",
+          "tests/preparation-engine.js",
+          "tests/curriculum-integration.js",
+          "tests/research-coverage.js"
+        ],
+        "adaptation": "A separate #596 introductory 4\u201310 route; actual-source parameters versus app gates, cadence interpretation and conservative four-set restart are recorded explicitly. No full audit-area closure."
       }
     },
     "Warmup philosophy": {

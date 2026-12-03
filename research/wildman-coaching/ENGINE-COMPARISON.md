@@ -6,6 +6,14 @@ engine path was assessed. The available-handoff synthesis now supplies one core
 model. No generic research rewrite or sequential transcript review is required
 to begin this bounded comparison. Production and user data remain unchanged.
 
+## Implemented follow-up
+
+Source #596 now has a separate operational introductory inside-circle route.
+Its 4–10 cycle, cadence, load-review context and gates remain distinct from #578.
+See ../inside-circle-intro-evidence.json. Earlier observations below describe the
+historical baseline. Current user priority is 45–60-minute source integration;
+30-minute progression optimization is deferred.
+
 ## Concrete observations
 
 | Area | Actual retained behavior | Decision |

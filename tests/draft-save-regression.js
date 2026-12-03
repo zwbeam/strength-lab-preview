@@ -50,7 +50,7 @@ for(const id of Object.keys(E.MOVES))for(const profile of E.availableProfiles(id
  const p={day:{name:'Identity schema only'},items:[rx],cap:42,budget:E.timeBudget(60)},d={date:methodDate,started:methodDate+'T12:00:00Z',stage:'work',plan:p,items:N.newItems(p),notebookVersion:1};
  E.validateDraft(d,s);E.validateDraft(d,allMoves());if(id==='getup')getupSchema=structuredClone(d);const bad=structuredClone(d);bad.plan.items[0].policyKey='["unknown-method",1]';assert.throws(()=>E.validateDraft(bad,s));identities++;
 }
-assert.equal(identities,65);console.log('PASS 65 supported profile identities against original and changed/default configurations, custom nesting/revisions and unknown-identity rejection without physical records');
+assert.equal(identities,Object.keys(E.MOVES).reduce((n,id)=>n+E.availableProfiles(id).length,0));console.log('PASS all supported profile identities against original and changed/default configurations, custom nesting/revisions and unknown-identity rejection without physical records');
 for(const [block,id,change] of [
  ['bodyweightPull','bodyweightRow',s=>{s.equipment.rowBar.heightCm=110;}],
  ['stepUpPractice','boxStepUp',s=>{s.equipment.stepPlatform={available:false,heightCm:20};}],

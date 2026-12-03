@@ -8,16 +8,16 @@
       441
     ],
     "archiveWords": 954966,
-    "identityLinkedSources": 109,
-    "boundedExcerptLinkedSources": 107,
+    "identityLinkedSources": 110,
+    "boundedExcerptLinkedSources": 108,
     "fullTextDispositions": 97,
     "remainingFullTextDispositions": 622,
     "wholeTranscriptIntegrationCertified": 0,
     "principlesReconciledThisBatch": 10,
-    "operationalMovements": 54,
+    "operationalMovements": 55,
     "partialInstructions": 16,
-    "distinctProfiles": 21,
-    "movementProfileRoutes": 65
+    "distinctProfiles": 22,
+    "movementProfileRoutes": 66
   },
   "reviewUnits": [
     {
@@ -170,22 +170,22 @@
       "id": "W0",
       "priority": 0,
       "name": "Archive-wide Wildman philosophy and coaching specification",
-      "status": "active",
+      "status": "available-handoff-reconciled; full-archive-evidence-limits-retained",
       "acceptance": "Complete source-backed synthesis of purpose, conditional coaching decisions, method distinctions, progression, recovery, maintenance and long-term program evolution; account for all usable sources, preserve uncertainties, and present plain-language journeys and a bounded first-coach scope before engine implementation."
     },
     {
       "id": "W1",
       "priority": 1,
       "name": "Core programming synthesis and crowded composition",
-      "status": "held-for-coaching-synthesis",
-      "acceptance": "Reconcile #85/#123/#281/#404/#496/#548/#557/#606 into bounded principles; verify 30/45/60-minute, 2/3/5-day beginner/experienced trajectories with owned limited equipment, missed work and changed goals. Report infeasible selections honestly; no loss of foundational work, invented doses or developing-lane starvation.",
+      "status": "active",
+      "acceptance": "Evidence-supported sustainable composition using 45–60-minute sessions as the main reference, preserving foundations and movement-specific methods. Thirty-minute plans retain strict ceilings and earned-progress safeguards; optimizing continued short-session progress is deferred by user direction.",
       "preFreezeStatus": "open"
     },
     {
       "id": "W2",
       "priority": 2,
       "name": "Movement-specific protocol audit",
-      "status": "held-for-coaching-synthesis",
+      "status": "active",
       "acceptance": "Each implemented movement/profile route has a verified source principle or explicit app adaptation, actual-work behavior test, prerequisite/equipment/recovery checks and a decision on source methods not implemented. Equipment-specific microloading remains an applicability question, not an assumed mandatory feature.",
       "preFreezeStatus": "open"
     },
@@ -193,7 +193,7 @@
       "id": "W3",
       "priority": 2,
       "name": "Preparation and cooldown fidelity",
-      "status": "held-for-coaching-synthesis",
+      "status": "queued-for-engine-audit",
       "acceptance": "Reconcile source examples, transitions and realistic timing against generated preparation. Keep app substitutions and numerical allocations explicit; retain selected-session ceiling.",
       "preFreezeStatus": "partial"
     },
@@ -201,7 +201,7 @@
       "id": "W4",
       "priority": 2,
       "name": "Prerequisite, equipment and recovery contracts",
-      "status": "held-for-coaching-synthesis",
+      "status": "queued-for-engine-audit",
       "acceptance": "Audit source-supported skill order, side requirements, continuity and load choices through the actual runtime. Explicit return-load review already exists; do not reopen its implementation as missing. Broader individualized return context remains unresolved.",
       "preFreezeStatus": "partial"
     },
@@ -209,7 +209,7 @@
       "id": "W5",
       "priority": 3,
       "name": "Instructional gaps",
-      "status": "held-for-coaching-synthesis",
+      "status": "queued-for-engine-audit",
       "acceptance": "Resolve each of the 16 current partial lessons with anchored teaching or document a specific visual/source blocker. Never turn uncertain technique into instructions.",
       "preFreezeStatus": "open"
     },
@@ -225,7 +225,7 @@
       "id": "W7",
       "priority": 3,
       "name": "Automated reliability and deployment",
-      "status": "held-for-coaching-synthesis",
+      "status": "active",
       "acceptance": "All Node/browser suites and exact-head CI pass; DEV bytes and affected mobile/offline flows verified; no user-data loss or unearned progression.",
       "preFreezeStatus": "ongoing"
     },
@@ -233,7 +233,7 @@
       "id": "W8",
       "priority": 4,
       "name": "Physical and Android acceptance",
-      "status": "held-for-coaching-synthesis",
+      "status": "pending-physical-and-device-acceptance",
       "acceptance": "Document real-device Android install, offline/reload, audio/lock/interruption, backup/restore and representative technique acceptance. Browser emulation cannot close this workstream.",
       "preFreezeStatus": "external-verification-needed"
     }
@@ -2654,6 +2654,10 @@
     {
       "movement": "complexDoubleCleanSquatPress",
       "profile": "legacy"
+    },
+    {
+      "movement": "clubInsideIntro",
+      "profile": "insideIntro"
     },
     {
       "movement": "getup",
@@ -10288,8 +10292,12 @@
       "words": 1472,
       "usable": true,
       "wholeTranscriptDisposition": "pending-full-content-disposition",
-      "identityEvidence": [],
-      "boundedExcerptEvidence": []
+      "identityEvidence": [
+        "inside-circle-intro-evidence.json"
+      ],
+      "boundedExcerptEvidence": [
+        "inside-circle-intro-evidence.json"
+      ]
     },
     {
       "id": 597,

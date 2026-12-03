@@ -463,6 +463,35 @@
       ]
     },
     {
+      "id": "clubInsideIntro",
+      "name": "Introductory single-arm inside circle",
+      "category": "club",
+      "automatic": true,
+      "profile": "insideIntro",
+      "availableProfiles": [
+        "insideIntro"
+      ],
+      "coverage": "reviewed outline",
+      "sourceIds": [
+        596
+      ],
+      "skillPrerequisites": [
+        "clubGrip",
+        "clubInsideIntro"
+      ],
+      "practicePrerequisites": [],
+      "sequence": [],
+      "policySources": [
+        596
+      ],
+      "exactParametersSource": 596,
+      "appDefaults": [
+        "exposure gates",
+        "readiness/recovery numeric adjustments",
+        "equipment jump cap"
+      ]
+    },
+    {
       "id": "getup",
       "name": "Turkish get-up",
       "category": "kb",

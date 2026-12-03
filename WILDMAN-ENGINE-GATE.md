@@ -6,6 +6,12 @@ Status: OPEN — no claim of complete research integration.
 
 Research-to-engine fidelity takes precedence over cosmetic UI changes. Keep data-loss and security fixes unblocked. Do not promote preview to main until the evidence matrix below is complete, the relevant regression suites pass on the exact candidate commit, and an Android acceptance pass is documented. Source inventory alone never counts as engine integration.
 
+User direction (December 3): completing supported Wildman-to-engine integration is
+the priority. Use 45–60-minute sessions as the main programming reference. Keep
+30-minute ceilings and actual-work safeguards, but sustained progress at thirty
+minutes is not a prerequisite for the broader audit. Defer the product decision
+about short-session tradeoffs until the core integration is complete.
+
 ## Required evidence for each programming principle
 
 Each entry must record (1) verified source IDs and bounded claim, (2) engine function and relevant configuration, (3) user-visible outcome, (4) automated behavior test and test result, (5) distinction between source instruction and Strength Lab adaptation, (6) status: verified, adapted-and-tested, unresolved, or deliberately out-of-scope with justification.
@@ -18,7 +24,7 @@ Do not mark a principle verified solely because a movement has a lesson, a sourc
 
 | Area | Current evidence | Acceptance test needed | Status |
 | --- | --- | --- | --- |
-| Sustainable program rotation | Rolling A/B/C; protected-core opportunity reservation, observed coverage and strict protected-core time ceiling | Longitudinal 30/45/60 minute, 2–5 days/week feasibility without perpetual re-entry | Unresolved |
+| Sustainable program rotation | Rolling A/B/C; protected-core opportunity reservation, observed coverage and strict protected-core time ceiling | Longitudinal 45/60-minute composition and movement-specific recurrence; retain safe 30-minute limits while its progress tradeoffs are deferred | Unresolved |
 | Movement-specific progression | Separate volume, density, timed and wave methods | Clean completion, miss, partial, load changes, baseline reset and independent method identities | Unresolved |
 | Warmup philosophy | Eight-minute two-round four-station allocation, source #550 | Movement-aware preparation, time constraints, clear safety and technique options | Unresolved |
 | Cooldown philosophy | Ten-minute app allocation, not attributed as a Wildman mandate | Pattern-aware recovery, realistic duration and source-vs-app labeling | Unresolved |
@@ -26,7 +32,7 @@ Do not mark a principle verified solely because a movement has a lesson, a sourc
 | Recovery and continuity | Readiness, pain review, re-entry and missed-work logic | Multi-month absences, fatigue, skipped days and edited history replay | Unresolved |
 | Equipment and real-world constraints | Owned loads, matched pairs, station geometry | No invented loads, impossible stations, or automatic unsafe increases | Unresolved |
 | Source-specific methods | Selected club, bodyweight, paired KB, get-up, snatch examples | Protocol-level comparisons against verified source excerpts | Unresolved |
-| Movement instruction | 54 routes; 38 reviewed outlines; 16 partial per ENGINE-KNOWLEDGE-STATUS.md | Close partial teaching and visual gaps without guessing | Unresolved |
+| Movement instruction | 55 routes; 39 reviewed outlines; 16 partial per ENGINE-KNOWLEDGE-STATUS.md | Close partial teaching and visual gaps without guessing | Unresolved |
 | Full research accounting | 720 inventoried, 719 usable, source #441 excluded | Reconcile source ledger, audit journal, destination and engine-relevant gaps | Unresolved |
 
 ## Workflow for every future Continue
