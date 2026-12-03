@@ -889,3 +889,15 @@ maintenance frequency for every movement. Whole-club-program substitutions are
 not licensed by isolated club exercises; source/bodyweight protocols, prerequisites
 and progression histories stay distinct. Full-text synthesis records and open
 questions are in research/COMPLETION-CONTROL.md. Existing engine doses are unchanged.
+
+
+## Due maintenance needs a timely selected host
+
+Capacity estimates may include possible host space in the core and admitted
+learner. Once maintenance is due, only the currently reserved core or selected
+learner can cover that immediate obligation. Otherwise the existing dedicated
+maintenance choice, unfinished-work priority and fairness bounds remain in force.
+A possible later core is not actual attendance. No dose, absence threshold,
+source method, progression-review requirement or historical credit changes.
+See research/maintenance-host-timing-evidence.json for actual comparisons and
+tradeoffs; this does not establish sustainable recurrence for every curriculum.

@@ -1266,7 +1266,10 @@ function curriculumPlan(s,candidates,history,allocation,opts){
  const interval=trainingDays.length>=3?Math.max(1,Math.ceil((trainingDays.at(-1)-trainingDays[0])/(trainingDays.length-1))):Math.ceil(7/Math.min(s.trainingPreferences?.daysPerWeek||3,weeklyTrainingLimit(s)));
  const developingVisits=physical.filter(x=>(x.block||'abc')!==core&&s.programComposition.blocks.includes(x.block||'abc'));
  let maintained=0;for(let i=developingVisits.length-1;i>=0;i--){const x=developingVisits[i];if(x.plan?.composition?.curriculum?.selection!=='maintenance')break;maintained++;}
- const dedicatedDue=options.filter(x=>((x.refresh&&!(active&&x.reviewCanWait))||x.gap+interval>days)&&!bases.some(p=>coversMaintenance(p,x,s))).map(x=>({...maintenance.find(y=>y.block===x.block),gap:x.gap,priorityId:x.id}));
+ // Admission can estimate future host space, but due maintenance needs a host
+ // that can actually be selected now. A merely possible later core is not enough.
+ const dueBases=(allocation.candidate?[allocation.candidate.p]:active?[active.candidate.p]:[]).map(p=>curatedPlan(p,allowedFor(active)));
+ const dedicatedDue=options.filter(x=>((x.refresh&&!(active&&x.reviewCanWait))||x.gap+interval>days)&&!dueBases.some(p=>coversMaintenance(p,x,s))).map(x=>({...maintenance.find(y=>y.block===x.block),gap:x.gap,priorityId:x.id}));
  const maintenanceChoice=dedicatedDue.length&&(!active||maintained<2)?dedicatedDue[0]:null;
  const fallback=!active&&options.length?{...maintenance.find(x=>x.block===options[0].block),priorityId:options[0].id}:null;
  const selectedMaintenance=maintenanceChoice||fallback;

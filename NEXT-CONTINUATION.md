@@ -18,6 +18,15 @@ completion counter.
 
 ## Immediate engineering task
 
+The latest maintenance correction distinguishes potential host capacity from a
+workout actually selected now. Due maintenance cannot wait merely because a later
+core could fit it; the existing dedicated-maintenance rules must get a turn. See
+maintenance-host-timing-evidence.json and the new Node/mobile regressions. No dose,
+frequency, review or progression rules change. Controlled histories show fewer
+earned returns with a documented tradeoff in later ground qualification dates.
+Do not restore the rejected continuing-maintenance/forced-core-host prototypes.
+
+
 The current verified batch checks full-cycle time feasibility before admitting
 a new developing program. It queues untouched programs whose complete individual
 stages cannot fit the selected budget, retains begun work and saved selections,

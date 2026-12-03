@@ -1,0 +1,152 @@
+{
+  "baseCommit": "2715256ba02909fc6a524cbe1141e1f9d18f6303",
+  "scope": "Six controlled 120-opportunity histories; experienced earned get-up trainee with core, row and ground learning. Synthetic results do not certify real-world outcomes.",
+  "reproduce": "git show 2715256:engine.js > /tmp/prior-engine.js; node scripts/compare-maintenance.cjs /tmp/prior-engine.js",
+  "trajectories": [
+    {
+      "minutes": 30,
+      "label": "before",
+      "counts": {
+        "workouts": 119,
+        "getup": 20,
+        "getupReturns": 3,
+        "row": 21,
+        "rowReturns": 1,
+        "maintenance": 72,
+        "developingReturns": 0,
+        "earnedReturns": 14
+      },
+      "milestones": {
+        "bodyweightRow": "2026-06-19",
+        "hingePractice": "2026-06-22",
+        "bodyweightSquat": "2026-07-13",
+        "stepBackLunge": "2026-07-13",
+        "hipDropTwoHand": "2026-08-07",
+        "bearSquat": "2026-08-14",
+        "hipDropSingleHand": "2026-08-26"
+      },
+      "rowCycles": 1
+    },
+    {
+      "minutes": 30,
+      "label": "after",
+      "counts": {
+        "workouts": 119,
+        "getup": 20,
+        "getupReturns": 1,
+        "row": 21,
+        "rowReturns": 1,
+        "maintenance": 73,
+        "developingReturns": 0,
+        "earnedReturns": 12
+      },
+      "milestones": {
+        "bodyweightRow": "2026-06-19",
+        "hingePractice": "2026-06-22",
+        "bodyweightSquat": "2026-07-13",
+        "stepBackLunge": "2026-07-13",
+        "hipDropTwoHand": "2026-08-12",
+        "bearSquat": "2026-08-28",
+        "hipDropSingleHand": "2026-08-31"
+      },
+      "rowCycles": 1
+    },
+    {
+      "minutes": 45,
+      "label": "before",
+      "counts": {
+        "workouts": 119,
+        "getup": 26,
+        "getupReturns": 1,
+        "row": 30,
+        "rowReturns": 0,
+        "maintenance": 75,
+        "developingReturns": 0,
+        "earnedReturns": 2
+      },
+      "milestones": {
+        "bodyweightRow": "2026-06-17",
+        "hingePractice": "2026-06-22",
+        "bodyweightSquat": "2026-07-03",
+        "stepBackLunge": "2026-07-03",
+        "hipDropTwoHand": "2026-07-22",
+        "bearSquat": "2026-07-22",
+        "hipDropSingleHand": "2026-07-29"
+      },
+      "rowCycles": 1
+    },
+    {
+      "minutes": 45,
+      "label": "after",
+      "counts": {
+        "workouts": 119,
+        "getup": 26,
+        "getupReturns": 1,
+        "row": 30,
+        "rowReturns": 0,
+        "maintenance": 75,
+        "developingReturns": 0,
+        "earnedReturns": 2
+      },
+      "milestones": {
+        "bodyweightRow": "2026-06-17",
+        "hingePractice": "2026-06-22",
+        "bodyweightSquat": "2026-07-03",
+        "stepBackLunge": "2026-07-03",
+        "hipDropTwoHand": "2026-07-27",
+        "bearSquat": "2026-07-27",
+        "hipDropSingleHand": "2026-07-31"
+      },
+      "rowCycles": 1
+    },
+    {
+      "minutes": 60,
+      "label": "before",
+      "counts": {
+        "workouts": 119,
+        "getup": 26,
+        "getupReturns": 1,
+        "row": 30,
+        "rowReturns": 0,
+        "maintenance": 75,
+        "developingReturns": 0,
+        "earnedReturns": 3
+      },
+      "milestones": {
+        "bodyweightRow": "2026-06-17",
+        "hingePractice": "2026-06-22",
+        "bodyweightSquat": "2026-07-03",
+        "stepBackLunge": "2026-07-03",
+        "hipDropTwoHand": "2026-07-22",
+        "bearSquat": "2026-07-22",
+        "hipDropSingleHand": "2026-07-29"
+      },
+      "rowCycles": 1
+    },
+    {
+      "minutes": 60,
+      "label": "after",
+      "counts": {
+        "workouts": 119,
+        "getup": 26,
+        "getupReturns": 1,
+        "row": 30,
+        "rowReturns": 0,
+        "maintenance": 75,
+        "developingReturns": 0,
+        "earnedReturns": 3
+      },
+      "milestones": {
+        "bodyweightRow": "2026-06-17",
+        "hingePractice": "2026-06-22",
+        "bodyweightSquat": "2026-07-03",
+        "stepBackLunge": "2026-07-03",
+        "hipDropTwoHand": "2026-07-22",
+        "bearSquat": "2026-07-22",
+        "hipDropSingleHand": "2026-07-29"
+      },
+      "rowCycles": 1
+    }
+  ],
+  "tradeoffs": "Thirty-minute earned re-entry records fall 14 to 12; get-up returns 3 to 1. Early row/hinge/squat qualifications retain their dates. Two-hand hip drop shifts August 7 to 12; bear squat August 14 to 28; single-hand hip drop August 26 to 31. The full curriculum ends five days later with fewer unnecessary returns. Forty-five-minute later ground dates shift modestly with unchanged return totals; sixty-minute results match. Tests retain explicit learning deadlines and strengthen earned-return allowance to twelve."
+}

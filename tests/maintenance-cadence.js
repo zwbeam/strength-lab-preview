@@ -51,8 +51,10 @@ if(require.main===module){
   for(const rx of written.items)if(rx.id!=='getup'&&!qualified[rx.id]&&E.stateFor(long,rx.id,{now:when}).cycles>0)qualified[rx.id]=when;
  }
  assert.ok(qualified.bodyweightRow<='2026-06-19','Dedicated maintenance must not delay the initial row cycle by another week');
- for(const id of ['hingePractice','bodyweightRow','bodyweightSquat','stepBackLunge','hipDropTwoHand','hipDropSingleHand','bearSquat'])assert.ok(qualified[id]&&qualified[id]<='2026-08-26',id+' must earn its foundation cycle through actual work');
- assert.equal(returns.developing,0);assert.ok(returns.earned<=14);E.validateBackup(long);
+ // Timely retention reduces earned returns; the last ground qualification shifts
+ // five days later in this controlled history. Keep explicit progress deadlines.
+ for(const id of ['hingePractice','bodyweightRow','bodyweightSquat','stepBackLunge','hipDropTwoHand','hipDropSingleHand','bearSquat'])assert.ok(qualified[id]&&qualified[id]<='2026-08-31',id+' must earn its foundation cycle through actual work');
+ assert.equal(returns.developing,0);assert.ok(returns.earned<=12);E.validateBackup(long);
  const fs=require('node:fs'),path=require('node:path'),crypto=require('node:crypto'),evidence=require('../research/maintenance-cadence-evidence.json');
  for(const source of evidence.sources){assert.notEqual(source.id,441);const archived=JSON.parse(fs.readFileSync(path.join(__dirname,'..',source.file),'utf8')).find(x=>x.id===source.id);assert.ok(archived);assert.equal(crypto.createHash('sha256').update(archived.text).digest('hex'),source.sha256);for(const quote of source.quotes)assert.ok(archived.text.includes(quote));}
  console.log('PASS dedicated maintenance cadence: developing opportunity, bounded full review, actual-only load gate, partial/legacy urgency, correction/undo, future isolation, forecast purity, backup and roomy additions');

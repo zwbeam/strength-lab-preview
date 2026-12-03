@@ -2881,3 +2881,39 @@ coverage report reproducibility, demo consistency and review packaging also pass
 The earlier evidence-register repair 9f6534e passes both GitHub audit/browser jobs.
 No release gate closed, user-data migration, production change or physical/real
 Android acceptance is claimed. DEV verification follows the pushed commit.
+
+
+## Timely maintenance: distinguish possible space from selected work
+
+Reproduced a thirty-minute learner whose full row work cannot host due get-up
+maintenance. The old engine counts spare room in an unselected core and chooses
+the row anyway, omitting the due movement. The correction checks the actual
+reserved core or selected learner at this decision. If neither covers due work,
+the existing dedicated-maintenance choice can act. Dose, source methods,
+progression review, unfinished-work priority and fairness rules stay unchanged.
+
+A broader continuing-maintenance prototype and forced-core-host prototype were
+rejected after worsening longitudinal outcomes. No new review count, maintenance
+frequency or recovery threshold is included. The accepted comparison reduces
+thirty-minute earned return records from 14 to 12 and get-up returns from three
+to one, with no developing returns. Row, hinge and squat qualifications retain
+their dates; two-hand hip drop shifts five days, bear squat fourteen days and
+single-hand hip drop five days later. The complete developing curriculum ends
+five days later. Tests preserve explicit qualification deadlines and strengthen
+the earned-return bound, rather than concealing the retention/progression tradeoff.
+Forty-five-minute return totals stay the same with later ground dates; sixty-minute
+results match. These are controlled synthetic results, not physical guarantees.
+
+New regressions cover dedicated versus selected core hosts, actual immutable
+history, correction/undo, future-date exclusion, backup replay and mobile offline
+save with explicit bilateral actuals. See maintenance-host-timing-evidence.json
+and maintenance-host-timing-results.json. All 90 Node/setup suites pass. All 52
+browser suites pass after two investigated failures: Settings sync now observes
+actual click-handler completion and polls independently of the paused animation
+clock, with every functional assertion retained; the unchanged load-evidence
+suite passes all ten cases on targeted rerun after a concurrent Start timeout.
+Exact workflow syntax, suite coverage, source/coaching/gate checks, synthesis
+freshness, generated audits, demo backup consistency and review packaging pass.
+All ten release-gate areas remain open. Production, storage keys/schema and the
+original checkout's 18 existing changes are preserved. DEV verification follows
+preview publication; no physical technique or real Android acceptance is claimed.

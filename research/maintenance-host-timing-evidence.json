@@ -1,0 +1,85 @@
+{
+  "date": "2026-12-03",
+  "baseCommit": "2715256ba02909fc6a524cbe1141e1f9d18f6303",
+  "status": "partial",
+  "sources": [
+    {
+      "id": 85,
+      "file": "sources-02.json",
+      "title": "Body weight 101 program integration with swing and strong and fit mill squat program - design talk",
+      "url": "https://www.youtube.com/watch?v=Sb0byJSPDoE",
+      "sha256": "c346045f067510b8f03798fd56b593cb90dc9ad733f8c8fb8b796bc90045c767",
+      "quotes": [
+        "each piece of the tetris program can be totally different but they can integrate and interlock in different ways"
+      ],
+      "timestamps": null
+    },
+    {
+      "id": 123,
+      "file": "sources-04.json",
+      "title": "Combining kettlebells and clubs with conventional lifting - overview",
+      "url": "https://www.youtube.com/watch?v=xAk3LQhMZDo",
+      "sha256": "caf185bf5eb5f9b8394e1547f0f88f74c73c19bd2ffd7f5f0a9dd0532ebaa9a4",
+      "quotes": [
+        "for just a much shorter period of time and at a lower weight"
+      ],
+      "timestamps": null
+    },
+    {
+      "id": 548,
+      "file": "sources-18.json",
+      "title": "Program Design 4 - Basic Kettlebell, 2 Hand Heavy Club, Single arm Club - Training Tetris",
+      "url": "https://www.youtube.com/watch?v=XYuiOsBAvXI",
+      "sha256": "0cdb4d3f1e34f4c8076a90aa4af3133e4b9b693650bff28c68f6b871c2a7dbb2",
+      "quotes": [
+        "we are going to keep these as fundamental programs"
+      ],
+      "timestamps": null
+    }
+  ],
+  "sourceClaim": "Maintain foundational programs while complementary programs receive meaningful work. Contextual shorter maintenance work does not supply a universal maintenance frequency, dose or this scheduler algorithm.",
+  "appDecisions": [
+    "Admission estimates may consider available host space across core and learning programs. When a movement is due, only the reserved core or currently selected learner counts as an immediate host. Otherwise use the existing dedicated-maintenance selection and fairness rules.",
+    "No change to movement methods, dose reduction, re-entry thresholds, progression review, historical actuals or storage schema. Reduced maintenance still prevents load advancement until fresh full endpoint work.",
+    "The broader continued-maintenance and forced-core-host prototypes were rejected after longitudinal checks delayed learning or increased returns. Their new numerical review bounds are not included."
+  ],
+  "tests": [
+    "tests/maintenance-host-timing.js",
+    "tests/browser-maintenance-host-timing.cjs",
+    "tests/maintenance-cadence.js",
+    "tests/maintenance-hosts.js"
+  ],
+  "results": "research/maintenance-host-timing-results.json",
+  "remaining": [
+    "All ten Wildman release gates remain open.",
+    "No claim that the complete core is sustainable at every time/frequency combination.",
+    "Physical technique and actual Android device acceptance remain separate."
+  ],
+  "verification": {
+    "nodeSetupFiles": 90,
+    "nodeFailures": 0,
+    "browserSuites": 52,
+    "sharedBrowserSetup": 1,
+    "initialBrowserFailures": [
+      "Settings synchronization: paused-clock state polling and tap completion; test now waits after the app handler, assertions unchanged; final suite passes both widths",
+      "Load evidence: final start timed out under concurrent full run; unchanged targeted rerun passes all ten cases"
+    ],
+    "finalFailuresAfterTargetedReruns": 0,
+    "otherChecks": [
+      "exact workflow syntax",
+      "suite coverage",
+      "source/coaching provenance",
+      "synthesis register freshness",
+      "generated audit reproducibility",
+      "demo backup/report consistency",
+      "review package completeness",
+      "git diff --check"
+    ],
+    "runtimeSha256": {
+      "engine.js": "748e1642448f4c19c44bd96514daf8a795a3d49b5c561a51fb30a728ddc697e2",
+      "sw.js": "1b611b8f139ecc59992861ed65801170bdc13bd9c07e9c1f337371de77157f3a"
+    },
+    "deployment": "separate verification after preview push",
+    "physicalTechniqueAndRealAndroid": "not performed"
+  }
+}

@@ -133,6 +133,7 @@ jobs:
           node tests/curriculum-strategy.js
           node tests/maintenance-cadence.js
           node tests/maintenance-hosts.js
+          node tests/maintenance-host-timing.js
           node tests/core-window.js
           node tests/core-composition.js
           node tests/wildman-gate.js
@@ -347,6 +348,7 @@ jobs:
           node tests/browser-curriculum-strategy.cjs
           node tests/browser-maintenance-cadence.cjs
           node tests/browser-maintenance-hosts.cjs
+          node tests/browser-maintenance-host-timing.cjs
           node tests/browser-draft-policy.cjs
           node tests/browser-preparation-engine.cjs
           node tests/browser-load-evidence.cjs
