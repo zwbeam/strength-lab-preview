@@ -1200,6 +1200,17 @@ function appendMaintenance(s,plan,curriculum,opts){
 }
 // Capacity curation is an app scheduling policy. It never modifies a movement's
 // prescription or treats forecast work as physical evidence.
+// Necessary time feasibility, not a promise of sustainable recurrence. Preserve
+// each method's complete stages and intervals; never shorten its endpoint to fit.
+function cycleTimeBarriers(s,ids,opts){
+ const budget=timeBudget(opts.minutes??s.defaultMinutes??45);
+ return ids.flatMap(id=>{
+  const policy=policyFor(id,s),heavy=policy.profile==='wave'?policy.stages.map(x=>({sets:waveHeavySets(x.sets*x.reps*policy.config.lightWeight,policy.heavyReps,policy.config.heavyWeight),reps:policy.heavyReps,rest:policy.volume.rest})):[];
+  const stages=[...policy.stages,...heavy,...(policy.higherStages||[]),...(policy.density||[]).map(x=>({...x,rest:0}))];
+  const required=Math.max(...stages.map(stage=>protectedMinutes([{id,...stage,rest:stage.rest??policy.volume.rest,roundSeconds:policy.roundSeconds,continuous:policy.continuous,secondsPerSet:targetSeconds(id,stage.reps,policy)}])));
+  return required>budget.main+1e-8?[{id,requiredMainMinutes:Math.ceil(required-1e-8),minimumTotalMinutes:Math.ceil(required+budget.warmup+budget.cooldown-1e-8)}]:[];
+ });
+}
 function curriculumPlan(s,candidates,history,allocation,opts){
  const core=s.programComposition?.coreBlock;
  if(!core||s.programComposition.continuity===false)return null;
@@ -1213,7 +1224,9 @@ function curriculumPlan(s,candidates,history,allocation,opts){
   const scope=[...new Set([...known,...support])],developing=scope.filter(id=>state(id).phase!=='ready'||rebuilding(id));
   const ready=candidate.p.items.some(x=>x.sets>0);
   const role=candidate.block===core?'core':developing.length?'developing':known.length?'maintenance':'awaiting';
-  return{candidate,ready,block:candidate.block,role,programDays:BLOCKS[candidate.block].days.length,earnedIds:known.filter(id=>state(id).phase==='ready'&&!rebuilding(id)),developingIds:developing,awaitingIds:ids.filter(id=>!known.includes(id))};
+  const cycleBarriers=role==='developing'?cycleTimeBarriers(s,developing,opts):[];
+  const begun=physical.some(x=>(x.block||'abc')===candidate.block&&primaryRecords(x).some(y=>y.actualSets>0))||developing.some(id=>records(s,id,opts).some(x=>x.actualSets>0&&(x.policyKey||'legacy-v1')===state(id).policy.key));
+  return{candidate,ready,block:candidate.block,role,programDays:BLOCKS[candidate.block].days.length,earnedIds:known.filter(id=>state(id).phase==='ready'&&!rebuilding(id)),developingIds:developing,awaitingIds:ids.filter(id=>!known.includes(id)),cycleBarriers,timeAdmissionBlocked:!begun&&cycleBarriers.length>0};
  });
  const other=rows.filter(x=>x.block!==core&&x.candidate.p.items.some(y=>y.sets>0));
  const maintenance=other.filter(x=>x.role==='maintenance'),developing=other.filter(x=>x.role==='developing');
@@ -1231,24 +1244,24 @@ function curriculumPlan(s,candidates,history,allocation,opts){
  const initialMaintenanceVisits=maintenanceCost(balancedBases),initialLearningVisits=Math.max(0,available-initialMaintenanceVisits);
  const recorded=physical.findLast(x=>x.plan?.composition?.curriculum)?.plan.composition.curriculum;
  const hinted=rows.find(x=>x.role==='developing'&&x.block===(recorded?.activeBlock||recorded?.pausedBlock));
- const managed=demand>available+1e-8||!!(recorded?.activeBlock||recorded?.pausedBlock)&&recorded?.mode!=='balanced'&&developing.length>0;
+ const managed=developing.some(x=>x.timeAdmissionBlocked)||demand>available+1e-8||!!(recorded?.activeBlock||recorded?.pausedBlock)&&recorded?.mode!=='balanced'&&developing.length>0;
  const details={mode:managed?'focused':'balanced',sourceIds:[85,123,404,548,606],coreBlock:core,activeBlock:null,pausedBlock:null,capacity:{returnDays:days,effectiveDaysPerWeek:pace,availableVisits:available,maintenanceVisits:initialMaintenanceVisits,learningVisits:initialLearningVisits,demandVisits:demand},blocks:[],provenance:'Strength Lab capacity adaptation; source methods, actual qualification and technical reviews remain independent.'};
- if(!managed){details.blocks=rows.map(x=>({block:x.block,role:x.role,ready:x.ready,earnedIds:x.earnedIds,developingIds:x.developingIds,awaitingIds:x.awaitingIds}));return{managed:false,details,options};}
+ if(!managed){details.blocks=rows.map(x=>({block:x.block,role:x.role,ready:x.ready,earnedIds:x.earnedIds,developingIds:x.developingIds,awaitingIds:x.awaitingIds,...(x.cycleBarriers.length?{cycleTimeBarriers:x.cycleBarriers}:{})}));return{managed:false,details,options};}
  // Only the admitted learner and the protected core can supply host space.
  // Use the same curated items that would actually be written into a workout.
  const allowedFor=x=>new Set([...(x?BLOCKS[x.block].days.flatMap(d=>d.ids):[]),...establishedIds]);
  const basesFor=x=>[...(x?[x.candidate.p]:[]),...corePlans].map(p=>curatedPlan(p,allowedFor(x)));
- const fits=x=>x.ready&&x.programDays<=Math.max(0,available-maintenanceCost(basesFor(x)))+1e-8;
+ const fits=x=>x.ready&&!x.timeAdmissionBlocked&&x.programDays<=Math.max(0,available-maintenanceCost(basesFor(x)))+1e-8;
  const begun=developing.filter(x=>x.candidate.last>=0).sort((a,b)=>b.candidate.last-a.candidate.last);
  // Keep genuinely begun work in its lane when today's host space changes.
  // This does not admit an untouched lane or spend a reserved core opportunity.
- const continuing=hinted?.candidate.last>=0&&hinted.ready&&hinted.programDays<=available+1e-8;
+ const continuing=hinted?.candidate.last>=0&&!hinted.timeAdmissionBlocked&&hinted.ready&&hinted.programDays<=available+1e-8;
  const active=hinted&&(continuing||fits(hinted))?hinted:begun.find(fits)||developing.find(fits);
  const bases=basesFor(active),maintenanceVisits=maintenanceCost(bases),learningVisits=Math.max(0,available-maintenanceVisits);
  details.capacity.maintenanceVisits=maintenanceVisits;details.capacity.learningVisits=learningVisits;
  details.activeBlock=active?.block||null;details.pausedBlock=!active?hinted?.block||null:null;
  if(!active)details.mode=rows.some(x=>x.block!==core&&x.role==='developing')?'capacity':'maintenance';
- details.blocks=rows.map(x=>({block:x.block,role:x.role==='developing'?(x===active?'developing':'queued'):x.role,ready:x.ready,earnedIds:x.earnedIds,developingIds:x.developingIds,awaitingIds:x.awaitingIds}));
+ details.blocks=rows.map(x=>({block:x.block,role:x.role==='developing'?(x===active?'developing':'queued'):x.role,ready:x.ready,earnedIds:x.earnedIds,developingIds:x.developingIds,awaitingIds:x.awaitingIds,...(x.cycleBarriers.length?{cycleTimeBarriers:x.cycleBarriers}:{})}));
  const trainingDays=[...new Set(physical.map(x=>calendarDay(x.date)))].slice(-8);
  const interval=trainingDays.length>=3?Math.max(1,Math.ceil((trainingDays.at(-1)-trainingDays[0])/(trainingDays.length-1))):Math.ceil(7/Math.min(s.trainingPreferences?.daysPerWeek||3,weeklyTrainingLimit(s)));
  const developingVisits=physical.filter(x=>(x.block||'abc')!==core&&s.programComposition.blocks.includes(x.block||'abc'));
@@ -1259,8 +1272,10 @@ function curriculumPlan(s,candidates,history,allocation,opts){
  const selectedMaintenance=maintenanceChoice||fallback;
  let maintenanceCandidate=selectedMaintenance?.candidate;
  if(selectedMaintenance){const input={...s,programBlock:selectedMaintenance.block,deferredByBlock:{...s.deferredByBlock,[selectedMaintenance.block]:[selectedMaintenance.priorityId]}};maintenanceCandidate={...maintenanceCandidate,p:blockPlan(input,{...opts,omitUnstartedLoads:true,earnedMaintenance:true})};}
- const candidate=maintenanceCandidate||active?.candidate||(allocation.details.ready?candidates.find(x=>x.block===core&&x.p.items.length):null)||other[0]?.candidate||null;
+ const candidate=maintenanceCandidate||active?.candidate||(allocation.details.ready?candidates.find(x=>x.block===core&&x.p.items.length):null)||other.find(x=>!x.timeAdmissionBlocked)?.candidate||candidates.find(x=>x.block===core)||null;
  details.reason=!allocation.details.ready?'The selected core is currently blocked; this eligible alternative keeps its own targets and prerequisites.':selectedMaintenance?'Maintain earned work in '+BLOCKS[selectedMaintenance.block].name+' before continuing the developing program.':active?'Focus developing work on '+BLOCKS[active.block].name+' until its current eligible movement cycles are earned. Other selected programs wait for capacity.'+(continuing&&!fits(active)?' The begun learner keeps its place; due maintenance still takes its own turn. This estimate does not provide room to start another program.':''):'The protected core and earned maintenance use the estimated return-window capacity. Additional developing programs remain selected and queued; no catch-up work or progression credit is added.';
+ const blockedCycles=developing.filter(x=>x.timeAdmissionBlocked);
+ if(blockedCycles.length)details.reason+=' '+blockedCycles.map(x=>BLOCKS[x.block].name+' remains selected and queued: its full cycle needs at least '+Math.max(...x.cycleBarriers.map(y=>y.minimumTotalMinutes))+' minutes including preparation and cooldown. Existing progression is unchanged.').join(' ');
  return{managed:true,candidate,details,options,allowedIds:allowedFor(active),maintenanceBlock:maintenanceChoice?.block||null};
 }
 function plan(s,opts={}){

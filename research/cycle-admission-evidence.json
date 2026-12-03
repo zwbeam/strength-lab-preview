@@ -1,0 +1,109 @@
+{
+  "date": "2026-12-03",
+  "baseCommit": "9f6534e",
+  "status": "partial",
+  "sources": [
+    {
+      "id": 550,
+      "title": "Program Design 8 - Basic Warmup",
+      "url": "https://www.youtube.com/watch?v=HbFuRSv_gD0",
+      "sha256": "392cb065c3a2d72ed057141a36ceeef635ee3bc92282c658c9401a506777335b",
+      "quotes": [
+        "when they say five minutes in my job they mean five minutes",
+        "figure out how to continue to warm up workout and cool down within the parameters that you're given"
+      ],
+      "timestamps": null
+    },
+    {
+      "id": 404,
+      "file": "sources-13.json",
+      "title": "Kettlebell Program Design for Beginners - Tetris of Training Part 1",
+      "url": "https://www.youtube.com/watch?v=sAcBo4H__hE",
+      "sha256": "0d099957e23306ec84dbcdef69940c869c35b26d50ad8117fa6b5e84204a11b4",
+      "quotes": [
+        "you want to spend the majority of your time developing your fundamentals",
+        "the goal is to try to not repeat two of the exact same things two days in a row in the beginning of training"
+      ],
+      "timestamps": null
+    },
+    {
+      "id": 548,
+      "file": "sources-18.json",
+      "title": "Program Design 4 - Basic Kettlebell, 2 Hand Heavy Club, Single arm Club - Training Tetris",
+      "url": "https://www.youtube.com/watch?v=XYuiOsBAvXI",
+      "sha256": "0cdb4d3f1e34f4c8076a90aa4af3133e4b9b693650bff28c68f6b871c2a7dbb2",
+      "quotes": [
+        "we are going to keep these as fundamental programs",
+        "we tend to push people into kettlebells first"
+      ],
+      "timestamps": null
+    }
+  ],
+  "sourceClaim": "Available time bounds the entire session; fundamentals remain part of training. None of these sources prescribes the app admission algorithm or a universal maintenance frequency.",
+  "appAdaptations": [
+    "For each developing non-core program, estimate the largest complete individual stage across its configured volume, density, row and load-bounded heavy/light tracks. Reuse existing movement timing and protected rest accounting. A fitting individual stage is necessary, not sufficient, for a sustainable complete program.",
+    "Queue an untouched program when any current eligible developing movement has a stage that cannot fit alone. Prefer a fitting learner; retain explicit program choices and show the minimum total session estimate. Do not rewrite source endpoints or methods.",
+    "Preserve programs with actual primary attendance or actual same-policy movement work, including changed time budgets. Preserve explicit continuity opt-out, protected core, histories and progression. Core program redesign and advice for already-begun incompatible cycles remain separate work."
+  ],
+  "tests": [
+    "tests/cycle-admission.js",
+    "tests/browser-cycle-admission.cjs",
+    "tests/time-budget-feasibility.js",
+    "tests/maintenance-hosts.js"
+  ],
+  "remaining": [
+    "All ten release gates stay open.",
+    "Does not prove recurrence sufficiency, solve core curriculum feasibility or claim all 30-minute development starvation resolved.",
+    "Timing remains an estimate; no physical/Android acceptance implied."
+  ],
+  "regressionScope": [
+    "30/45/60-minute choices and exact 38/39-minute snatch boundary",
+    "Thirty-round push-up example and long heavy/light wave track",
+    "Actual begun work, future exclusion, continuity opt-out and blocked-core fallback",
+    "Projected attendance and saved active-lane hints cannot bypass actual admission",
+    "48 generated opportunities across short/long/short time budgets with backup validation",
+    "320px and 390px Train explanations, shared duration changes and offline import"
+  ],
+  "demonstratedChange": {
+    "state": "fresh 30-minute protected abc + snatch + hingePractice, all familiar skills, configured snatch load",
+    "before": {
+      "mode": "balanced",
+      "activeBlock": null,
+      "snatchRole": "developing",
+      "total": 30
+    },
+    "after": {
+      "mode": "focused",
+      "activeBlock": "hingePractice",
+      "snatchRole": "queued",
+      "total": 30
+    },
+    "minimumSnatchTotalMinutes": 39,
+    "limits": "Current core still receives its reservation. No claim of globally improved re-entry or complete recurrence feasibility."
+  },
+  "localVerification": {
+    "nodeSetupFiles": 89,
+    "browserSuites": 51,
+    "browserSetupCommands": 1,
+    "failures": 0,
+    "retriesInFinalFullRun": 0,
+    "checks": [
+      "exact workflow JavaScript syntax",
+      "CI suite coverage",
+      "source-anchor and coaching-rule checks",
+      "synthesis register freshness",
+      "ten-open Wildman gate",
+      "curriculum and integration report reproducibility",
+      "demo backup/report consistency",
+      "runtime review package completeness",
+      "git diff --check"
+    ],
+    "runtimeSha256": {
+      "engine.js": "28575f95d5cf23b24e8dca705a6bfda6c19e61990f6b8ba6f7a4edfd60f503e5",
+      "app.js": "540082cb84653caf2c929a25a77ac9ec83632068a56bdc9ecf6848127d3d7809",
+      "sw.js": "0f5ce72832b7fa35bcadecbf92b535b05d8655f3188a95dcda847e4dffd6f7fa"
+    },
+    "physicalTechniqueAndRealAndroid": "not performed",
+    "deployment": "separate post-push verification"
+  }
+}

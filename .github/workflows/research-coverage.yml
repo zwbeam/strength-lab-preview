@@ -200,6 +200,7 @@ jobs:
           node tests/core-follow-up.js
           node tests/core-follow-up-boundaries.js
           node tests/core-follow-up-multiple.js
+          node tests/cycle-admission.js
           node tests/core-history-order.js
           node tests/synthesis-reconciliation.js
           node scripts/reconcile-transcript-synthesis.cjs --check
@@ -324,6 +325,7 @@ jobs:
           node tests/browser-core-follow-up.cjs
           node tests/browser-core-follow-up-boundaries.cjs
           node tests/browser-core-follow-up-multiple.cjs
+          node tests/browser-cycle-admission.cjs
           node tests/browser-synthesis.cjs
           node tests/browser-core-day-capacity.cjs
           node tests/browser-core-scope.cjs

@@ -246,6 +246,7 @@ function trainingExplanation(plan){
    `Foundations: ${E.BLOCKS[curriculum.coreBlock].name}`,
    curriculum.activeBlock?`Learning focus: ${E.BLOCKS[curriculum.activeBlock].name}. Finish its current eligible movement cycles before starting more programs`:queued.length?'Developing programs are waiting for training capacity':'Maintain the cycles you have earned',
    queued.length?`Waiting for room: ${queued.slice(0,3).map(x=>E.BLOCKS[x.block].name).join(', ')}${queued.length>3?' and others':''}`:null,
+   ...queued.filter(x=>x.cycleTimeBarriers?.length).slice(0,3).map(x=>`${E.BLOCKS[x.block].name}: full cycle needs at least ${Math.max(...x.cycleTimeBarriers.map(y=>y.minimumTotalMinutes))} minutes including preparation and cooldown. Your selection and history are saved`),
    added.length?`Earned maintenance included: ${added.map(x=>E.MOVES[x.id].name).join(', ')}`:null,
    items.some(x=>x.earnedMaintenance)?'Reduced maintenance does not advance a cycle. New full endpoint work is required before a progression review':null
   ].filter(Boolean)});

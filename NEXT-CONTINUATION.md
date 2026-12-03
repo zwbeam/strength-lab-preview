@@ -18,6 +18,15 @@ completion counter.
 
 ## Immediate engineering task
 
+The current verified batch checks full-cycle time feasibility before admitting
+a new developing program. It queues untouched programs whose complete individual
+stages cannot fit the selected budget, retains begun work and saved selections,
+and explains the required total minutes. See tests/cycle-admission.js and
+research/cycle-admission-evidence.json. This is a necessary condition, not proof
+of sustainable recurrence. Core selection and already-begun incompatible cycles
+still need separate assessment. Do not conflate this with solving all re-entry.
+
+
 Read research/wildman-coaching/ENGINE-COMPARISON.md. The read-only comparison
 and four completed baseline suites identify the first priorities:
 

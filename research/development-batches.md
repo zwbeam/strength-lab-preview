@@ -2844,3 +2844,40 @@ synchronization passes at both widths. Source/provenance/gate checks, workflow
 syntax, report audits, demo backup/report consistency and review package checks
 pass. Original dirty checkout retains 18 entries. Physical technique and actual
 Android acceptance remain unverified. Deployment verification is separate.
+
+
+## Full-cycle time feasibility before new-program admission
+
+Preview CI for cba6a67 exposed a stale generated synthesis register after the new
+evidence file was added. Regeneration and reconciliation checks fixed it in
+9f6534e; no runtime changed. All previous browser and synthetic-history CI jobs
+passed. Preserve this distinction from the earlier locally passing Node suites.
+
+Reproduced a fresh 30-minute composition admitting the snatch program even though
+its later twenty complete EMOM rounds require at least 39 total estimated minutes.
+The engine now scans each current eligible developing movement's configured
+volume/density/row/heavy-light stages with existing protected timing, before admitting a new
+non-core program. Incompatible untouched programs stay selected and queued;
+a fitting learner can take the available lane. The existing Train explanation
+shows the minimum total time. A longer duration restores eligibility without
+progression credit. Actual begun work, explicit continuity opt-out, saved programs,
+independent methods and storage compatibility remain preserved.
+
+This is an app scheduling safeguard supported by finite-time and foundational
+training principles, not a source numerical admission formula. A stage fitting
+alone is necessary, not sufficient, for sustainable recurrence. Core composition,
+already-begun incompatible cycles and the poor development attendance observed
+in constrained matrices remain separate unresolved work. All ten gates stay open.
+Forecast attendance and an active-lane hint cannot count as actual begun work.
+New regressions include both track timing, the exact 38/39-minute boundary,
+blocked-core fallback and 48 generated short/long/short-budget opportunities.
+See cycle-admission-evidence.json. Final full candidate verification passes:
+89 Node/setup checks, 51 browser suites plus shared demo generation, zero failures
+and zero retries in that final run. This includes 27 two-year composition matrices,
+controlled developing trajectories, five-year and decade lifecycle histories,
+Settings/Train sync, offline, backups, history corrections and existing methods.
+Exact workflow syntax, source/coaching/gate checks, synthesis-register freshness,
+coverage report reproducibility, demo consistency and review packaging also pass.
+The earlier evidence-register repair 9f6534e passes both GitHub audit/browser jobs.
+No release gate closed, user-data migration, production change or physical/real
+Android acceptance is claimed. DEV verification follows the pushed commit.
