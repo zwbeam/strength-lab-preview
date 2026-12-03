@@ -11,6 +11,18 @@ Read [the research brief](wildman-coaching/README.md) and
 The specification is provisional; completing a draft or passing existing tests
 is not permission to treat the archive-wide philosophy as finished.
 
+## Active checkpoint: supplied-material synthesis reconciled
+
+The available-handoff thematic pass is complete with scoped dispositions for all
+61 research notes and four editorial artifacts. The single core specification is
+ready for bounded engine comparison. See wildman-coaching/ENGINE-COMPARISON.md
+for concrete observations and completed baseline tests. Do not resume packet
+cataloging or generic philosophy writing. This does not claim revalidation of
+absent master-review essays or full engine integration; all release gates remain
+open. Runtime remains unchanged at this checkpoint.
+
+The historical source-register counts below remain provenance, not an unread queue.
+
 ## Current research checkpoint
 
 - Archive: 720 records, 719 usable; #441 excluded.

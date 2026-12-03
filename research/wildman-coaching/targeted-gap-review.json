@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "status": "targeted substantive comparison completed within recorded scope; not exhaustive archive certification",
+  "status": "available-handoff thematic pass completed with explicit lineage and source-certification limits",
   "comparisonBasis": [
     "Consolidated COACHING-SPECIFICATION.md at 9354cbe",
     "Selected Book I v18 passages in chapters 3/5/7/10/13/14/17/18/19",
@@ -8,7 +8,8 @@
     "Targeted original checks #566/#579/#59/#528/#513",
     "Four further supplied final packets read completely: v22 closeout, v24 interviews, five reviews v20, and continuation v17 (15 usable source reviews plus the excluded-source note); original #596/#674 programming passages checked.",
     "Four further final packets fully compared: v18 four-source, v19 four-source, v21 two-source and v15 five-source continuation; original #539/#709/#711 relevant passages checked.",
-    "May 26 final full review read completely; May 21 complementary partial and continuation reviews read completely; historical v49 reconciliation and duplicate-correction notes read. Original #557 get-up and #481 hand-response passages checked."
+    "May 26 final full review read completely; May 21 complementary partial and continuation reviews read completely; historical v49 reconciliation and duplicate-correction notes read. Original #557 get-up and #481 hand-response passages checked.",
+    "All remaining final technical-note collections in the reconciliation register compared; raw transcript appendices and earlier drafts dispositioned via preferred final records, not reread as new research. Core Book I chapter themes and collection architecture considered."
   ],
   "findings": [
     {
@@ -247,7 +248,85 @@
           "offset": 44546
         }
       ]
+    },
+    {
+      "id": "G11",
+      "gap": "Complex counting units can differ from component repetitions",
+      "resolution": "Require a declared counting unit and sequence before comparing complex totals; never transfer complex credit to component histories.",
+      "classification": "explicit source counting caveat plus app record requirement",
+      "boundary": "One complex can contain multiple presses/cleans; equal displayed counts are not equal component work.",
+      "evidence": [
+        {
+          "sourceId": 363,
+          "url": "https://www.youtube.com/watch?v=cEXrSDF2CzI",
+          "sha256": "345027a8ad707b603240dd7730cbfe60c55d597d3e57fb16ae9b6c3eccb52680",
+          "quote": "how you count this is particular to the coach",
+          "offset": 3889
+        },
+        {
+          "sourceId": 363,
+          "url": "https://www.youtube.com/watch?v=cEXrSDF2CzI",
+          "sha256": "345027a8ad707b603240dd7730cbfe60c55d597d3e57fb16ae9b6c3eccb52680",
+          "quote": "three symmetrical presses and three seesaw presses",
+          "offset": 3838
+        }
+      ]
+    },
+    {
+      "id": "G12",
+      "gap": "Learning pathways branch; related drills are not universal prerequisite chains",
+      "resolution": "Keep assisted rack-to-press learning available without requiring a ballistic clean at the same time; remedial drills are purpose-specific branches.",
+      "classification": "source teaching plus curriculum synthesis",
+      "boundary": "This does not remove clean competence from clean-and-press; source lesson examples are not universal doses.",
+      "evidence": [
+        {
+          "sourceId": 258,
+          "url": "https://www.youtube.com/watch?v=se0piLa6cSY",
+          "sha256": "2d83e86e0580e43c74b6198696f45a6f070e3d63fe9a88a0ceee3b0762132c3d",
+          "quote": "let's build our press on top of our rack position which we have learned in previous videos",
+          "offset": 5974
+        },
+        {
+          "sourceId": 258,
+          "url": "https://www.youtube.com/watch?v=se0piLa6cSY",
+          "sha256": "2d83e86e0580e43c74b6198696f45a6f070e3d63fe9a88a0ceee3b0762132c3d",
+          "quote": "we're going to pick it up with two hands",
+          "offset": 6160
+        }
+      ]
+    },
+    {
+      "id": "G13",
+      "gap": "A named hand transition does not imply an airborne toss",
+      "resolution": "Preserve the actual release/receive instruction for each variant rather than borrowing another transition cue.",
+      "classification": "explicit task-specific instruction",
+      "boundary": "The held-contact high catch is distinct from advanced release/catch variants; text does not certify the user's technique.",
+      "evidence": [
+        {
+          "sourceId": 352,
+          "url": "https://www.youtube.com/watch?v=AnPkYnKAxy8",
+          "sha256": "942d9bbc0f557cbf91e92ab459f13ee51951d81669ad80eed51f0e8e1d27bb44",
+          "quote": "one hand is not letting go until the other hand has a firm grip",
+          "offset": 4227
+        }
+      ]
+    },
+    {
+      "id": "G14",
+      "gap": "Power-oriented and efficiency-oriented versions are distinct tasks",
+      "resolution": "Keep style/purpose and work/rest identity when comparing load, pace and endurance. More efficient sustained work is not simply a universal upgrade.",
+      "classification": "explicit source distinction with app comparability requirement",
+      "boundary": "The half-load learning example and duration claims are contextual, not universal transition thresholds.",
+      "evidence": [
+        {
+          "sourceId": 446,
+          "url": "https://www.youtube.com/watch?v=15m93HeM2m4",
+          "sha256": "2f1cbdae77a9673f262651f4d256f4090ed6afef5e50dcb48d7207c6ec496d10",
+          "quote": "they are two separate athletic skills and i highly recommend you learn both",
+          "offset": 5131
+        }
+      ]
     }
   ],
-  "remainingAccounting": "Other supplied review/manuscript material still requires scoped reconciliation. No claim that all 61 review files or all 719 usable transcripts were compared here."
+  "remainingAccounting": "All 61 supplied research-note artifacts have scoped dispositions; all 214 independent journal IDs occur in considered final/supplement notes. This is not independent verification of the absent 505 detailed essays or of every claim across 719 sources."
 }

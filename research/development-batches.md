@@ -2768,3 +2768,48 @@ synthesis freshness/regressions, conservative gate, diff and runtime-freeze
 checks. All 51 runtime assets unchanged; original 18 dirty entries preserved.
 Remaining thematic comparison active; no whole-archive completion, application
 regressions, clinical verification or gate closure claimed.
+
+
+## Available-handoff synthesis closure and concrete engine baseline
+
+Completed the remaining final technical-note comparisons in one sustained pass,
+including the complementary current twenty-source validations, both next-twenty
+collections, three-plus-fourteen validations, all three independent twenty-source
+collections, Manual 2–4 supplements, smaller continuations, squat and source-quality
+records. Duplicate raw-source appendices were omitted deliberately; prepared
+records and checkpoints have preferred-final lineage dispositions with source-ID
+inclusion checks. All 61 supplied note artifacts now have explicit dispositions,
+plus four editorial records. All 214 independent-journal IDs occur in considered
+final/supplement notes. No new original full-review totals or independent
+revalidation of the absent 505 essays is claimed. Core Book I themes and collection
+architecture were compared; this is not a publication-level sentence audit.
+
+G11–G14 integrate complex-count units, branching assisted learning, held versus
+released hand transitions and power/efficiency task identity into the single core
+specification. Available-material synthesis is ready for bounded engine comparison;
+remaining visual/clinical/full-course and whole-archive claim limits stay explicit.
+The active continuation now ends packet cataloging/general philosophy rewrites.
+
+Read-only ENGINE-COMPARISON.md traces timeBudget, policyFor(singleClub),
+progressionCredit, availableWorkingLoads and coreAllocation. Completed tests:
+- node tests/time-budget-feasibility.js — PASS, including honest endpoint deferral.
+- node tests/programming-profile-contract.js — PASS.
+- node tests/core-composition.js — PASS, 27 two-year matrices.
+- node tests/core-window.js — PASS, nine resumed-curriculum histories.
+
+The diagnostic results are not curriculum acceptance: the thirty-minute,
+twice-weekly kettlebell matrix saved 196 sessions, with 13 developing sessions
+and 190 re-entry item records under its scripted disruptions. Prioritize actual
+manageable selection and full-cycle admission; do not call those records session
+counts or infer a defect without a reproducing behavior test. SingleClub retains
+four-to-twenty endpoint; the distinct introductory four-to-ten route is an explicit
+comparison gap, not permission to overwrite existing histories.
+
+Research provenance, all 65 private-artifact fingerprints, 61-note closure and
+preferred-record checks, synthesis freshness/regressions, conservative gate,
+whitespace and runtime-freeze checks pass. All 51 runtime assets byte-identical
+to freeze checkpoint; original checkout retains 18 dirty entries. No browser,
+Android, clinical or DEV-deployment verification claimed for this research-only
+change. All ten implementation gate areas remain open. Next: concrete scheduler
+behavior regression and correction from ENGINE-COMPARISON.md, not more packet
+counting or a new general philosophy.

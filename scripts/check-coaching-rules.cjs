@@ -66,3 +66,13 @@ for (const finding of gapReview.findings) {
   }
 }
 console.log(`PASS ${gapIds.size} scoped gap findings; ${gapAnchors} exact source anchors`);
+
+if (reconciliations.closure) {
+  const noteEntries = reconciliations.entries.filter(e => e.artifact.startsWith('research_notes/'));
+  requireEvidence(reconciliations.closure.notesAccounted === noteEntries.length, 'Handoff note accounting mismatch');
+  for (const entry of reconciliations.entries) {
+    for (const preferred of entry.preferredArtifacts || []) requireEvidence(preferred !== entry.artifact && artifactNames.has(preferred), `${entry.artifact}: invalid preferred final record`);
+  }
+  requireEvidence(typeof reconciliations.closure.master505Limitation === 'string' && reconciliations.closure.master505Limitation.trim(), 'Missing master-ledger limitation');
+  console.log(`PASS handoff closure accounting: ${noteEntries.length} note dispositions; preferred records resolve; source-certification limit retained`);
+}

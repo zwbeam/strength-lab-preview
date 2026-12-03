@@ -1,7 +1,7 @@
 # Strength Lab coaching specification
 
-Status: consolidated core coaching model for review. This is the single decision
-reference. Detailed research is preserved in SUPPORTING-SYNTHESIS-NOTES.md;
+Status: available-handoff core synthesis reconciled; ready for bounded engine
+comparison. This is the single decision reference. Detailed research is preserved in SUPPORTING-SYNTHESIS-NOTES.md;
 conditional-rules.json supplies scoped exact evidence. Consolidation does not
 certify full-archive accounting, physical technique or existing engine behavior.
 The runtime freeze remains in effect.
@@ -147,6 +147,28 @@ training. This is a scope tension, not proof that every press variation or club
 curriculum is interchangeable. Do not resolve it by awarding unperformed work or
 inventing a universal frequency. The goal and actual coverage remain explicit (G6).
 
+### Specify exactly what is being counted and learned
+
+A complex repetition may contain several component movements. #363 explicitly
+warns that counting conventions vary; define the sequence and counting unit
+before comparing totals. Do not convert complex counts into separate component
+progression credits (G11).
+
+Learning is a branching curriculum. An assisted rack can support learning the
+press without adding a dynamic clean at the same time (#258). A temporary clean
+correction is a remedial branch, not a compulsory lifetime accessory or a universal
+prerequisite chain. Preserve each task's actual entry conditions (G12).
+
+Hand changes also differ: #352 keeps one hand attached until the receiving grip
+is secure. That is not an airborne toss. Other advanced transitions deliberately
+release and catch; do not substitute their cues or award readiness across variants
+from a shared name (G13).
+
+Power-oriented and efficiency-oriented swing versions are different athletic
+skills (#446), with different coordination and duration goals. Keep the actual
+style and purpose visible in training comparisons. Do not treat a longer timer,
+a lighter implement or a more complex technique as a universal upgrade (G14).
+
 ## 4. Earn changes through actual work and appropriate quality
 
 Use actual completed repetitions, sets or form-valid duration, plus relevant
@@ -268,13 +290,17 @@ The core model is now consolidated; the supporting documents are evidence and
 scope detail, not competing specifications. No further generic philosophy chapters
 or rule-count milestones are required merely to restate this model.
 
-Before calling full research synthesis complete, reconcile the remaining supplied
-review/manuscript themes for substantive additions or contradictions. Record the
-actual materials considered and targeted unresolved claims; do not restart a
-sequential reread or confuse source accounting with unperformed research.
+The available handoff now has a completed thematic pass: all 61 research-note
+files have explicit technical-review, checkpoint, raw-dossier or administrative
+dispositions. All 214 independent-journal IDs occur in considered final/supplement
+notes. Core manuscript themes and collection architecture were compared; this is
+not a sentence-by-sentence publication audit. Separate detailed essays for the
+505 master-ledger completions were absent, and no claim of independently
+revalidating every statement across 719 sources is made. Those limits do not
+require restarting the supplied research.
 
-The next deliverable is one gap review against this specification, followed by a
-clear statement of whether each gap blocks the bounded coach or belongs outside
-its supported scope. Once that model is established, assess existing engine
-behavior with a retain/revise/defer comparison and test necessary corrections.
-This document does not silently lift the runtime freeze or close release gates.
+The next deliverable is concrete engine comparison against this model. The
+read-only initial comparison is in ENGINE-COMPARISON.md. Generic philosophy
+rewriting and packet cataloging are no longer the active task. Runtime changes
+remain held while the behavior comparison identifies evidence-backed corrections;
+this synthesis checkpoint does not close implementation release gates.

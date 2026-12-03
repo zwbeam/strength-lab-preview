@@ -116,7 +116,7 @@
     {
       "artifact": "editorial/Strength_Lab_Book_I_Integrated_v18_Breathing_Preparation_Recovery.docx",
       "sha256": "3706674d1d7c48ea90669c38d01093a106203844f2ff96536d7ffce044f94ab2",
-      "reconciliationScope": "Selected chapters 8\u20139, 11\u201312 and 20\u201321 inspected for composition/progression synthesis; not a complete manuscript verification.",
+      "reconciliationScope": "Core chapter themes 1\u201324 compared across recorded sessions, with remaining foundation, volume, preparation/cooldown and detailed hinge/rack/clean chapters considered in this closure pass. Selected passages, not an exhaustive sentence-by-sentence factual or publication audit; editorial examples stay adaptations.",
       "themes": [
         "primary/supporting roles",
         "time",
@@ -485,7 +485,1112 @@
         "TARGETED-GAP-REVIEW.md"
       ],
       "status": "earlier checkpoint; final combined review preferred"
+    },
+    {
+      "artifact": "research_notes/Strength_Lab_Current20_Closeout_Reviews_11_to_20.md",
+      "sha256": "47f3e8021db7229f3665ff556dc739b794f6fd0a63dd4dff3fb7b0828b3709c1",
+      "reconciliationScope": "Complete supplied technical review notes read and compared against the single core model; no new full-original review certification.",
+      "themes": [
+        "task identity and prerequisites",
+        "method-specific dose",
+        "actual-work comparability",
+        "context and scope"
+      ],
+      "sourceKeys": [
+        "0OYJ6kqJQQI",
+        "26GZTfSdz-s",
+        "2VbR2WBbe90",
+        "3-LpR2FCHUI",
+        "3wdbhjp3lsI",
+        "43dnNYARiAc",
+        "66BuPCRIPdg",
+        "85ecKoAtVhY",
+        "9DSTFolIG10",
+        "H_dHlURiHdw",
+        "Rrqji4U6gws",
+        "SY9uscZKVno",
+        "TyZ8iYv6Ip0",
+        "X0MLRBuNiIg",
+        "bET3BJkaYKQ",
+        "fvwlIUW04hg",
+        "hKc-F9dxTro",
+        "icFHo5ufhUc",
+        "ip3_OeiUujQ",
+        "kdPuPtngYVw"
+      ],
+      "destinations": [
+        "COACHING-SPECIFICATION.md",
+        "TARGETED-GAP-REVIEW.md"
+      ],
+      "status": "technical notes reconciled"
+    },
+    {
+      "artifact": "research_notes/Strength_Lab_Continuation_Validated_3_Nov09.md",
+      "sha256": "498560f239b5368ccf0ce7849ee420f5fbed3e0be8bd3aa7aac8fe6906353f9f",
+      "reconciliationScope": "Complete supplied technical review notes read and compared against the single core model; no new full-original review certification.",
+      "themes": [
+        "task identity and prerequisites",
+        "method-specific dose",
+        "actual-work comparability",
+        "context and scope"
+      ],
+      "sourceKeys": [
+        "26GZTfSdz-s",
+        "3-LpR2FCHUI",
+        "icFHo5ufhUc"
+      ],
+      "destinations": [
+        "COACHING-SPECIFICATION.md",
+        "TARGETED-GAP-REVIEW.md"
+      ],
+      "status": "technical notes reconciled"
+    },
+    {
+      "artifact": "research_notes/Strength_Lab_Current_Batch_Validation_4.md",
+      "sha256": "3f8412a8131c9980b8607cdd8253f99e976b29e03b012e991ad7a55ec513e793",
+      "reconciliationScope": "Complete supplied technical review notes read and compared against the single core model; no new full-original review certification.",
+      "themes": [
+        "task identity and prerequisites",
+        "method-specific dose",
+        "actual-work comparability",
+        "context and scope"
+      ],
+      "sourceKeys": [
+        "0OYJ6kqJQQI",
+        "43dnNYARiAc",
+        "85ecKoAtVhY",
+        "H_dHlURiHdw"
+      ],
+      "destinations": [
+        "COACHING-SPECIFICATION.md",
+        "TARGETED-GAP-REVIEW.md"
+      ],
+      "status": "technical notes reconciled"
+    },
+    {
+      "artifact": "research_notes/Strength_Lab_Current_Batch_Validation_6_9_10.md",
+      "sha256": "fc76155deb4f3aba07914503064b9d02954a5ffaf747285962851987fdb3f051",
+      "reconciliationScope": "Complete supplied technical review notes read and compared against the single core model; no new full-original review certification.",
+      "themes": [
+        "task identity and prerequisites",
+        "method-specific dose",
+        "actual-work comparability",
+        "context and scope"
+      ],
+      "sourceKeys": [
+        "SY9uscZKVno",
+        "bET3BJkaYKQ",
+        "fvwlIUW04hg"
+      ],
+      "destinations": [
+        "COACHING-SPECIFICATION.md",
+        "TARGETED-GAP-REVIEW.md"
+      ],
+      "status": "technical notes reconciled"
+    },
+    {
+      "artifact": "research_notes/Strength_Lab_Next20_Completed_Technical_Reviews.md",
+      "sha256": "d42c58eebcaa6d93663fd804b288e1de7567ba409e1b84d75315d5139458b89f",
+      "reconciliationScope": "Complete supplied technical review notes read and compared against the single core model; no new full-original review certification.",
+      "themes": [
+        "task identity and prerequisites",
+        "method-specific dose",
+        "actual-work comparability",
+        "context and scope"
+      ],
+      "sourceKeys": [
+        "0_wHseV7B-o",
+        "5AMLBj2ye8U",
+        "87TMT9yCxx8",
+        "CcJqrCGxWIo",
+        "Ik0U7DfvudM",
+        "Jtw0HexRySo",
+        "KTDVl0Lkdc4",
+        "M1odDXOFRO8",
+        "MRXE9Ppiu_Q",
+        "SlQajO3Pr10",
+        "U6gnFVy6ecc",
+        "XN-5l6SiSZU",
+        "da-mWDm54hw",
+        "g8IuRD5w0rs",
+        "gyD56KzniO8",
+        "hc8b8hXtYHA",
+        "o53tSQrsVXA",
+        "ocvd3ExmbrM",
+        "r1b8btVfk6w",
+        "s8M1MSNVk-g"
+      ],
+      "destinations": [
+        "COACHING-SPECIFICATION.md",
+        "TARGETED-GAP-REVIEW.md"
+      ],
+      "status": "technical notes reconciled"
+    },
+    {
+      "artifact": "research_notes/Strength_Lab_Next20_Complete_Batch.md",
+      "sha256": "6645d7572cc09885a5ac7444c3c9f3c3c2b180c76a14d580e05c46b51e2573e5",
+      "reconciliationScope": "Complete technical review sections compared; duplicated original-transcript appendices intentionally omitted. Thin source-3 technical summary remains a movement-instruction limitation, not certified full technique.",
+      "themes": [
+        "task identity and prerequisites",
+        "method-specific dose",
+        "actual-work comparability",
+        "context and scope"
+      ],
+      "sourceKeys": [
+        "1K4hgXfUinU",
+        "1xAJ749SIrU",
+        "39ngyHsT6NA",
+        "48qvCvJJr8Y",
+        "AnPkYnKAxy8",
+        "Bc3kZPDt6WE",
+        "FjXW-C3D5oQ",
+        "P4-QApZNIGo",
+        "RyIq9ZBxnNo",
+        "b6JhIX3H2Nc",
+        "cEXrSDF2CzI",
+        "fWPDPBliCEk",
+        "gwGSXiOEVGA",
+        "ieDA4V9WGNQ",
+        "oFeVqrO5afk",
+        "ogTCmJV_smo",
+        "okO-7womT5Q",
+        "tMt2hzfFGzo",
+        "veaxVBKcTFI",
+        "y4MFTparTmE"
+      ],
+      "destinations": [
+        "COACHING-SPECIFICATION.md",
+        "TARGETED-GAP-REVIEW.md"
+      ],
+      "status": "technical notes reconciled"
+    },
+    {
+      "artifact": "research_notes/Strength_Lab_Validated_Reviews_3.md",
+      "sha256": "32c431b5e29d639b64a9fbf93a437f77800f1b0c93ab4d4f3a4d2601e49da5e5",
+      "reconciliationScope": "Complete supplied technical review notes read and compared against the single core model; no new full-original review certification.",
+      "themes": [
+        "task identity and prerequisites",
+        "method-specific dose",
+        "actual-work comparability",
+        "context and scope"
+      ],
+      "sourceKeys": [
+        "76UsJCUVEUQ",
+        "Znuo3pNQQMQ",
+        "o5gwVapaO-s"
+      ],
+      "destinations": [
+        "COACHING-SPECIFICATION.md",
+        "TARGETED-GAP-REVIEW.md"
+      ],
+      "status": "technical notes reconciled"
+    },
+    {
+      "artifact": "research_notes/Strength_Lab_Remaining_14_Validated_Reviews.md",
+      "sha256": "848968b1de123f301b72d513a363000f83e8c365dd332278b1196bebab1f3f0f",
+      "reconciliationScope": "Complete supplied technical review notes read and compared against the single core model; no new full-original review certification.",
+      "themes": [
+        "task identity and prerequisites",
+        "method-specific dose",
+        "actual-work comparability",
+        "context and scope"
+      ],
+      "sourceKeys": [
+        "6GjtemsVJQk",
+        "9RRWCkMIRSs",
+        "AKijGRXII3c",
+        "B5cR6fX19O8",
+        "I26O1ct_hik",
+        "Kp3vI32re9s",
+        "MYpz7OykS7I",
+        "_hwcsS3pNok",
+        "eHdjJExPMW0",
+        "guwI1RWTiag",
+        "gxEpA4CGagc",
+        "iK245LFa-VA",
+        "qxZTvOKhCyE",
+        "scMnuG4Wx9A"
+      ],
+      "destinations": [
+        "COACHING-SPECIFICATION.md",
+        "TARGETED-GAP-REVIEW.md"
+      ],
+      "status": "technical notes reconciled"
+    },
+    {
+      "artifact": "research_notes/Strength_Lab_Independent_Batch_20_Reviews.md",
+      "sha256": "cdb75a16b5a5e98ff85e4ed8d8f8fd16490a1ecd7673a9ad7ecc315330ba1997",
+      "reconciliationScope": "Complete supplied technical review notes read and compared against the single core model; no new full-original review certification.",
+      "themes": [
+        "task identity and prerequisites",
+        "method-specific dose",
+        "actual-work comparability",
+        "context and scope"
+      ],
+      "sourceKeys": [
+        "1ai4dMzNfTg",
+        "3Wz30DVa1Z8",
+        "7o2AjkIzjwU",
+        "9ne1Z5_tQEc",
+        "A98uhv66MC8",
+        "CTPm9DBfZEU",
+        "E6gpvI1pFnY",
+        "EIyOdqTf3r8",
+        "FcoMJn3AlFs",
+        "JUcmmpcEP0w",
+        "Oud4B3oBeSU",
+        "QONWQig1lS0",
+        "RE6CSomDvl8",
+        "T_lITJHSZ4M",
+        "WLN_wsZZ_i0",
+        "djbf0z0XvXk",
+        "goxIFV4L8X4",
+        "kyhhTntpVdY",
+        "lzGc7hHygmk",
+        "owiXLvQmVrg",
+        "uUmvC6VEXpQ"
+      ],
+      "destinations": [
+        "COACHING-SPECIFICATION.md",
+        "TARGETED-GAP-REVIEW.md"
+      ],
+      "status": "technical notes reconciled"
+    },
+    {
+      "artifact": "research_notes/Strength_Lab_Independent_Batch_20_Third_Reviews.md",
+      "sha256": "31a4f195a7d6120b014651eb93f21f47379531a968a34e5fb4690dff25e529e3",
+      "reconciliationScope": "Complete supplied technical review notes read and compared against the single core model; no new full-original review certification.",
+      "themes": [
+        "task identity and prerequisites",
+        "method-specific dose",
+        "actual-work comparability",
+        "context and scope"
+      ],
+      "sourceKeys": [
+        "--Va9kOkkKE",
+        "2XsD2l0w3-k",
+        "8w9zQBv7Wvk",
+        "9YMRKqxUIsw",
+        "MMJtXvnj2Kw",
+        "VFHj4FehsfM",
+        "WlCyWR07ikY",
+        "XUWEweN4Q8M",
+        "_TTaZX9FKao",
+        "bF4uiBADLdA",
+        "bLA2KSghSdc",
+        "coDXMQjqfiY",
+        "fZXwdBRvIkg",
+        "fk8AG0s1-UI",
+        "fzxHsYWorHk",
+        "kyhhTntpVdY",
+        "phDCxF1Bs-I",
+        "qYVd3sYyQNI",
+        "viCFuF7NMts",
+        "wIkxWnQs_30",
+        "xtTI8yNgbS0"
+      ],
+      "destinations": [
+        "COACHING-SPECIFICATION.md",
+        "TARGETED-GAP-REVIEW.md"
+      ],
+      "status": "technical notes reconciled"
+    },
+    {
+      "artifact": "research_notes/Strength_Lab_Independent_Batch_20_Fourth_Reviews.md",
+      "sha256": "a8aa95db1b038439b43af962828b43b13f8b7b4b99b026b9aeda98cff717f4d4",
+      "reconciliationScope": "Complete supplied technical review notes read and compared against the single core model; no new full-original review certification.",
+      "themes": [
+        "task identity and prerequisites",
+        "method-specific dose",
+        "actual-work comparability",
+        "context and scope"
+      ],
+      "sourceKeys": [
+        "EA4N9y9a7jA",
+        "EQoFbGKM79M",
+        "EttGTi4MkwY",
+        "IJZDi7BTXQk",
+        "JDmRy0OTdCU",
+        "Jg-6wXgx-uw",
+        "Mlrxe8V_DvE",
+        "P2-3XgnkAls",
+        "RCYDoawgGa8",
+        "UBgmGdoUyEU",
+        "VJZDDi-0vGU",
+        "ayX7-O9hRdE",
+        "dxRt4_Vtc_M",
+        "mxuRsKibYrQ",
+        "o0YDqKCFJOw",
+        "peTb9b1Z1TY",
+        "qS-NxtfG4qw",
+        "qYDZ4-LINUY",
+        "yQUYjqDvvfM",
+        "z3cwkA3pkh4"
+      ],
+      "destinations": [
+        "COACHING-SPECIFICATION.md",
+        "TARGETED-GAP-REVIEW.md"
+      ],
+      "status": "technical notes reconciled"
+    },
+    {
+      "artifact": "research_notes/Strength_Lab_Independent_Source_Review_Part2.md",
+      "sha256": "2315d59e39182c3a9bca922f0b5ad0e16906fba46b5bc925cb5780da47d629ba",
+      "reconciliationScope": "Complete supplied technical review notes read and compared against the single core model; no new full-original review certification.",
+      "themes": [
+        "task identity and prerequisites",
+        "method-specific dose",
+        "actual-work comparability",
+        "context and scope"
+      ],
+      "sourceKeys": [
+        "H_ByFHcO-ZU"
+      ],
+      "destinations": [
+        "COACHING-SPECIFICATION.md",
+        "TARGETED-GAP-REVIEW.md"
+      ],
+      "status": "technical notes reconciled"
+    },
+    {
+      "artifact": "research_notes/Strength_Lab_Independent_Source_Review_Part3.md",
+      "sha256": "313b4fddba5dd6028107b44032dffa70d8488724d337a8bacfe06dd2bc9b2b88",
+      "reconciliationScope": "Complete supplied technical review notes read and compared against the single core model; no new full-original review certification.",
+      "themes": [
+        "task identity and prerequisites",
+        "method-specific dose",
+        "actual-work comparability",
+        "context and scope"
+      ],
+      "sourceKeys": [
+        "VntvuF5tAvI"
+      ],
+      "destinations": [
+        "COACHING-SPECIFICATION.md",
+        "TARGETED-GAP-REVIEW.md"
+      ],
+      "status": "technical notes reconciled"
+    },
+    {
+      "artifact": "research_notes/Strength_Lab_Independent_Source_Review_Part4.md",
+      "sha256": "f62484f772cb3d0143e78cee2927dec1138d12b441c1ced20debe173eadab053",
+      "reconciliationScope": "Complete supplied technical review notes read and compared against the single core model; no new full-original review certification.",
+      "themes": [
+        "task identity and prerequisites",
+        "method-specific dose",
+        "actual-work comparability",
+        "context and scope"
+      ],
+      "sourceKeys": [
+        "se0piLa6cSY"
+      ],
+      "destinations": [
+        "COACHING-SPECIFICATION.md",
+        "TARGETED-GAP-REVIEW.md"
+      ],
+      "status": "technical notes reconciled"
+    },
+    {
+      "artifact": "research_notes/Strength_Lab_Independent_Batch_4_Reviews.md",
+      "sha256": "cee5053159f64ccf2dd66b9d566607d7ab44cf0390e1d1d4e3f9b3aed7992857",
+      "reconciliationScope": "Complete supplied technical review notes read and compared against the single core model; no new full-original review certification.",
+      "themes": [
+        "task identity and prerequisites",
+        "method-specific dose",
+        "actual-work comparability",
+        "context and scope"
+      ],
+      "sourceKeys": [
+        "L8CnCMQze2U",
+        "RdlLPAYCkZQ",
+        "oyqKesp1Lqk",
+        "r-xvqtg56tY"
+      ],
+      "destinations": [
+        "COACHING-SPECIFICATION.md",
+        "TARGETED-GAP-REVIEW.md"
+      ],
+      "status": "technical notes reconciled"
+    },
+    {
+      "artifact": "research_notes/Strength_Lab_Independent_Batch_Five_New_Technical_Reviews.md",
+      "sha256": "76eabe07fb102139254bccbcd5599bedb7b549c3a88b9ab1f64ab91869658d72",
+      "reconciliationScope": "Complete supplied technical review notes read and compared against the single core model; no new full-original review certification.",
+      "themes": [
+        "task identity and prerequisites",
+        "method-specific dose",
+        "actual-work comparability",
+        "context and scope"
+      ],
+      "sourceKeys": [
+        "9AE-geo8jBg",
+        "G0uQRS9lKTU",
+        "IRnzQbozjio",
+        "SchCGLfQbjI",
+        "mvMQGOyImf0"
+      ],
+      "destinations": [
+        "COACHING-SPECIFICATION.md",
+        "TARGETED-GAP-REVIEW.md"
+      ],
+      "status": "technical notes reconciled"
+    },
+    {
+      "artifact": "research_notes/Strength_Lab_Independent_New_Five_Reviews.md",
+      "sha256": "134bdfb1a001cad85cecc2b3164322a1ca8a4a4abdd4b1092ebda63b0097739f",
+      "reconciliationScope": "Complete supplied technical review notes read and compared against the single core model; no new full-original review certification.",
+      "themes": [
+        "task identity and prerequisites",
+        "method-specific dose",
+        "actual-work comparability",
+        "context and scope"
+      ],
+      "sourceKeys": [
+        "-RD1qqe7P8M",
+        "Mf2QuZvRtQ4",
+        "P8EvLTzRamU",
+        "Y7x667svnYo",
+        "g5sz5o3Xmnc"
+      ],
+      "destinations": [
+        "COACHING-SPECIFICATION.md",
+        "TARGETED-GAP-REVIEW.md"
+      ],
+      "status": "technical notes reconciled"
+    },
+    {
+      "artifact": "research_notes/Strength_Lab_Continuation_Five_Full_Reviews.md",
+      "sha256": "2016eb4353970ba62d964df70b5ecd00ea10f742fede4ebd9fe44f8a682d7b67",
+      "reconciliationScope": "Complete supplied technical review notes read and compared against the single core model; no new full-original review certification.",
+      "themes": [
+        "task identity and prerequisites",
+        "method-specific dose",
+        "actual-work comparability",
+        "context and scope"
+      ],
+      "sourceKeys": [
+        "15m93HeM2m4",
+        "6p1niExqXSA",
+        "EQGUPetJ3LY",
+        "N-k-lreqpfg",
+        "SdPEkv56Lt8"
+      ],
+      "destinations": [
+        "COACHING-SPECIFICATION.md",
+        "TARGETED-GAP-REVIEW.md"
+      ],
+      "status": "technical notes reconciled"
+    },
+    {
+      "artifact": "research_notes/Strength_Lab_Three_New_Full_Reviews.md",
+      "sha256": "dc169b654786c6435d618bbbf31fdfdc95089ca7e70c79f02abff68f080465fb",
+      "reconciliationScope": "Complete supplied technical review notes read and compared against the single core model; no new full-original review certification.",
+      "themes": [
+        "task identity and prerequisites",
+        "method-specific dose",
+        "actual-work comparability",
+        "context and scope"
+      ],
+      "sourceKeys": [
+        "7Pnein1QoCk",
+        "Mf2QuZvRtQ4",
+        "QOTuMN9A0Hc"
+      ],
+      "destinations": [
+        "COACHING-SPECIFICATION.md",
+        "TARGETED-GAP-REVIEW.md"
+      ],
+      "status": "technical notes reconciled"
+    },
+    {
+      "artifact": "research_notes/Strength_Lab_Independent_Five_Complete_Reviews_Nov09.md",
+      "sha256": "0fa5065c2728566816ac799ab170d530c5803b9e71470b2a944500edc3b7d31b",
+      "reconciliationScope": "Complete supplied technical review notes read and compared against the single core model; no new full-original review certification.",
+      "themes": [
+        "task identity and prerequisites",
+        "method-specific dose",
+        "actual-work comparability",
+        "context and scope"
+      ],
+      "sourceKeys": [
+        "2liJG-oIdtk",
+        "91citDXgmoE",
+        "W_04Zv3p2HM",
+        "axx4kfUzkl4",
+        "z916C16iK54"
+      ],
+      "destinations": [
+        "COACHING-SPECIFICATION.md",
+        "TARGETED-GAP-REVIEW.md"
+      ],
+      "status": "technical notes reconciled"
+    },
+    {
+      "artifact": "research_notes/Strength_Lab_Independent_Batch_10_Reviews.md",
+      "sha256": "5c19f13cc0e3212f7e6e4d12823898feec16dce65d7f23f8fe41af82f7d9203e",
+      "reconciliationScope": "Complete supplied technical review notes read and compared against the single core model; no new full-original review certification.",
+      "themes": [
+        "task identity and prerequisites",
+        "method-specific dose",
+        "actual-work comparability",
+        "context and scope"
+      ],
+      "sourceKeys": [
+        "5Q4vMOYvAGg",
+        "7d3WKwry58k",
+        "Mr-l0Kvowi4",
+        "WbCUSxp2ewQ",
+        "XAZKzuCNWMA",
+        "XIy_XOUAEto",
+        "_SSEgx0GK_o",
+        "dATi077msAI",
+        "oxksb8prjCg",
+        "xVBRtOASNBo"
+      ],
+      "destinations": [
+        "COACHING-SPECIFICATION.md",
+        "TARGETED-GAP-REVIEW.md"
+      ],
+      "status": "technical notes reconciled"
+    },
+    {
+      "artifact": "research_notes/Strength_Lab_Independent_Batch_Squat_21_23.md",
+      "sha256": "270f2f7e27a203fba3b0beb31a80b89ee49d161dfcab67e612410f935d30da54",
+      "reconciliationScope": "Complete supplied technical review notes read and compared against the single core model; no new full-original review certification.",
+      "themes": [
+        "task identity and prerequisites",
+        "method-specific dose",
+        "actual-work comparability",
+        "context and scope"
+      ],
+      "sourceKeys": [
+        "Aik5-BStbnc",
+        "KTDVl0Lkdc4",
+        "XJyBQcviNTw",
+        "cnZ8Mx8NQPE"
+      ],
+      "destinations": [
+        "COACHING-SPECIFICATION.md",
+        "TARGETED-GAP-REVIEW.md"
+      ],
+      "status": "technical notes reconciled"
+    },
+    {
+      "artifact": "research_notes/Strength_Lab_20_Source_Continuation_Index.md",
+      "sha256": "3e39d6deda6c44290e6df9973333bc7cb8332d95f1b0b4a44ab9f8f3fbffd6b3",
+      "reconciliationScope": "Complete administrative/source-quality record read; preserves historical accounting and excluded-source limits. Not an additional training prescription.",
+      "themes": [
+        "source accounting",
+        "exclusion and review lineage"
+      ],
+      "sourceKeys": [
+        "6GjtemsVJQk",
+        "76UsJCUVEUQ",
+        "7Pnein1QoCk",
+        "9RRWCkMIRSs",
+        "AKijGRXII3c",
+        "B5cR6fX19O8",
+        "I26O1ct_hik",
+        "Kp3vI32re9s",
+        "MYpz7OykS7I",
+        "Mf2QuZvRtQ4",
+        "QOTuMN9A0Hc",
+        "Znuo3pNQQMQ",
+        "_hwcsS3pNok",
+        "eHdjJExPMW0",
+        "guwI1RWTiag",
+        "gxEpA4CGagc",
+        "iK245LFa-VA",
+        "o5gwVapaO-s",
+        "qxZTvOKhCyE",
+        "scMnuG4Wx9A"
+      ],
+      "destinations": [
+        "COACHING-SPECIFICATION.md",
+        "TARGETED-GAP-REVIEW.md"
+      ],
+      "status": "administrative record reconciled"
+    },
+    {
+      "artifact": "research_notes/Strength_Lab_Final_Source_Audit_v1.md",
+      "sha256": "bbc135a1169c48da68bd1ee1c05d7868644836e304448192888ab6ee05d9ef1d",
+      "reconciliationScope": "Complete administrative/source-quality record read; preserves historical accounting and excluded-source limits. Not an additional training prescription.",
+      "themes": [
+        "source accounting",
+        "exclusion and review lineage"
+      ],
+      "sourceKeys": [
+        "kyhhTntpVdY"
+      ],
+      "destinations": [
+        "COACHING-SPECIFICATION.md",
+        "TARGETED-GAP-REVIEW.md"
+      ],
+      "status": "administrative record reconciled"
+    },
+    {
+      "artifact": "research_notes/Strength_Lab_Hunters_Squat_Final_Verification_Record.md",
+      "sha256": "f8aac24bba07098bfbed2a2dbd64524cb3e0fddd56e8e42092deed1d9715b923",
+      "reconciliationScope": "Complete administrative/source-quality record read; preserves historical accounting and excluded-source limits. Not an additional training prescription.",
+      "themes": [
+        "source accounting",
+        "exclusion and review lineage"
+      ],
+      "sourceKeys": [
+        "kyhhTntpVdY"
+      ],
+      "destinations": [
+        "COACHING-SPECIFICATION.md",
+        "TARGETED-GAP-REVIEW.md"
+      ],
+      "status": "administrative record reconciled"
+    },
+    {
+      "artifact": "research_notes/Strength_Lab_Caption_Quality_Flag_v16.md",
+      "sha256": "b2943429f673764b6f4a1b59b31c1bfc40b1139dcd34b72ac79ec0df5bb432a4",
+      "reconciliationScope": "Complete administrative/source-quality record read; preserves historical accounting and excluded-source limits. Not an additional training prescription.",
+      "themes": [
+        "source accounting",
+        "exclusion and review lineage"
+      ],
+      "sourceKeys": [
+        "kyhhTntpVdY"
+      ],
+      "destinations": [
+        "COACHING-SPECIFICATION.md",
+        "TARGETED-GAP-REVIEW.md"
+      ],
+      "status": "administrative record reconciled"
+    },
+    {
+      "artifact": "research_notes/Strength_Lab_Independent_Batch_Next20_Checkpoint_5.md",
+      "sha256": "0d920ee7d313f2eaf669446feca4421544b9432f7c1e923a88c038d9ff1d04ce",
+      "reconciliationScope": "Prepared source dossier, draft or earlier checkpoint; final reviewed notes for the same source IDs are preferred. Source-ID inclusion checked, not sentence-by-sentence equality or independent rereading. Original preserved.",
+      "themes": [
+        "lineage",
+        "avoid duplicate review"
+      ],
+      "sourceKeys": [
+        "1K4hgXfUinU",
+        "fWPDPBliCEk",
+        "ieDA4V9WGNQ",
+        "okO-7womT5Q",
+        "tMt2hzfFGzo"
+      ],
+      "destinations": [
+        "COACHING-SPECIFICATION.md",
+        "TARGETED-GAP-REVIEW.md"
+      ],
+      "status": "earlier/raw record disposition",
+      "preferredArtifacts": [
+        "research_notes/Strength_Lab_Next20_Complete_Batch.md"
+      ]
+    },
+    {
+      "artifact": "research_notes/Strength_Lab_Deduplicated_Queue_17_Technical_Reviews.md",
+      "sha256": "7348f7bff933950db1bd438638e6c0592c1bc1bc54ba5d05d77cd81ec06d589e",
+      "reconciliationScope": "Prepared source dossier, draft or earlier checkpoint; final reviewed notes for the same source IDs are preferred. Source-ID inclusion checked, not sentence-by-sentence equality or independent rereading. Original preserved.",
+      "themes": [
+        "lineage",
+        "avoid duplicate review"
+      ],
+      "sourceKeys": [
+        "-RD1qqe7P8M",
+        "6GjtemsVJQk",
+        "76UsJCUVEUQ",
+        "9RRWCkMIRSs",
+        "AKijGRXII3c",
+        "B5cR6fX19O8",
+        "I26O1ct_hik",
+        "Kp3vI32re9s",
+        "MYpz7OykS7I",
+        "P8EvLTzRamU",
+        "Znuo3pNQQMQ",
+        "_hwcsS3pNok",
+        "eHdjJExPMW0",
+        "guwI1RWTiag",
+        "gxEpA4CGagc",
+        "iK245LFa-VA",
+        "kyhhTntpVdY",
+        "o5gwVapaO-s",
+        "qxZTvOKhCyE",
+        "scMnuG4Wx9A"
+      ],
+      "destinations": [
+        "COACHING-SPECIFICATION.md",
+        "TARGETED-GAP-REVIEW.md"
+      ],
+      "status": "earlier/raw record disposition",
+      "preferredArtifacts": [
+        "research_notes/Strength_Lab_Validated_Reviews_3.md",
+        "research_notes/Strength_Lab_Remaining_14_Validated_Reviews.md",
+        "research_notes/Strength_Lab_Independent_New_Five_Reviews.md",
+        "research_notes/Strength_Lab_Final_Source_Audit_v1.md"
+      ]
+    },
+    {
+      "artifact": "research_notes/Strength_Lab_Independent_Batch_10_Checkpoint_5.md",
+      "sha256": "b1b7efa0fe1677342bea9dd4e7c3b48a46606387b81f5a0d74362f425d6f8f7a",
+      "reconciliationScope": "Prepared source dossier, draft or earlier checkpoint; final reviewed notes for the same source IDs are preferred. Source-ID inclusion checked, not sentence-by-sentence equality or independent rereading. Original preserved.",
+      "themes": [
+        "lineage",
+        "avoid duplicate review"
+      ],
+      "sourceKeys": [
+        "5Q4vMOYvAGg",
+        "7d3WKwry58k",
+        "WbCUSxp2ewQ",
+        "_SSEgx0GK_o",
+        "oxksb8prjCg"
+      ],
+      "destinations": [
+        "COACHING-SPECIFICATION.md",
+        "TARGETED-GAP-REVIEW.md"
+      ],
+      "status": "earlier/raw record disposition",
+      "preferredArtifacts": [
+        "research_notes/Strength_Lab_Independent_Batch_10_Reviews.md"
+      ]
+    },
+    {
+      "artifact": "research_notes/Strength_Lab_Next20_Technical_Reviews_11_to_20.md",
+      "sha256": "3cb137b0e60e06a7a6a9cc1373251eed0e5a288cd7a2c574a8d2c456733e2b06",
+      "reconciliationScope": "Prepared source dossier, draft or earlier checkpoint; final reviewed notes for the same source IDs are preferred. Source-ID inclusion checked, not sentence-by-sentence equality or independent rereading. Original preserved.",
+      "themes": [
+        "lineage",
+        "avoid duplicate review"
+      ],
+      "sourceKeys": [
+        "39ngyHsT6NA",
+        "48qvCvJJr8Y",
+        "AnPkYnKAxy8",
+        "Bc3kZPDt6WE",
+        "FjXW-C3D5oQ",
+        "P4-QApZNIGo",
+        "RyIq9ZBxnNo",
+        "cEXrSDF2CzI",
+        "oFeVqrO5afk",
+        "ogTCmJV_smo"
+      ],
+      "destinations": [
+        "COACHING-SPECIFICATION.md",
+        "TARGETED-GAP-REVIEW.md"
+      ],
+      "status": "earlier/raw record disposition",
+      "preferredArtifacts": [
+        "research_notes/Strength_Lab_Next20_Complete_Batch.md"
+      ]
+    },
+    {
+      "artifact": "research_notes/Strength_Lab_Next20_Full_Text_Research_Dossiers.md",
+      "sha256": "a86163b94d5f6fc5051c98531fdaf38917ac431c272a29175984a4dc40420aad",
+      "reconciliationScope": "Prepared source dossier, draft or earlier checkpoint; final reviewed notes for the same source IDs are preferred. Source-ID inclusion checked, not sentence-by-sentence equality or independent rereading. Original preserved.",
+      "themes": [
+        "lineage",
+        "avoid duplicate review"
+      ],
+      "sourceKeys": [
+        "0_wHseV7B-o",
+        "5AMLBj2ye8U",
+        "87TMT9yCxx8",
+        "CcJqrCGxWIo",
+        "Ik0U7DfvudM",
+        "Jtw0HexRySo",
+        "KTDVl0Lkdc4",
+        "M1odDXOFRO8",
+        "MRXE9Ppiu_Q",
+        "SlQajO3Pr10",
+        "U6gnFVy6ecc",
+        "XN-5l6SiSZU",
+        "da-mWDm54hw",
+        "g8IuRD5w0rs",
+        "gyD56KzniO8",
+        "hc8b8hXtYHA",
+        "o53tSQrsVXA",
+        "ocvd3ExmbrM",
+        "r1b8btVfk6w",
+        "s8M1MSNVk-g"
+      ],
+      "destinations": [
+        "COACHING-SPECIFICATION.md",
+        "TARGETED-GAP-REVIEW.md"
+      ],
+      "status": "earlier/raw record disposition",
+      "preferredArtifacts": [
+        "research_notes/Strength_Lab_Next20_Completed_Technical_Reviews.md"
+      ]
+    },
+    {
+      "artifact": "research_notes/Strength_Lab_Next20_Technical_Reviews_6_to_10.md",
+      "sha256": "69ba20593f8b69ad272fdb6b403ec66e1664683fb547c62f0db3aa6f278adacb",
+      "reconciliationScope": "Prepared source dossier, draft or earlier checkpoint; final reviewed notes for the same source IDs are preferred. Source-ID inclusion checked, not sentence-by-sentence equality or independent rereading. Original preserved.",
+      "themes": [
+        "lineage",
+        "avoid duplicate review"
+      ],
+      "sourceKeys": [
+        "1xAJ749SIrU",
+        "b6JhIX3H2Nc",
+        "gwGSXiOEVGA",
+        "veaxVBKcTFI",
+        "y4MFTparTmE"
+      ],
+      "destinations": [
+        "COACHING-SPECIFICATION.md",
+        "TARGETED-GAP-REVIEW.md"
+      ],
+      "status": "earlier/raw record disposition",
+      "preferredArtifacts": [
+        "research_notes/Strength_Lab_Next20_Complete_Batch.md"
+      ]
+    },
+    {
+      "artifact": "research_notes/Strength_Lab_Next20_Verifiable_Full_Source_Packet.md",
+      "sha256": "93d66b27960120bb054ba23fbecc035ea3f9ada9aff34353f00e142fcb510c6d",
+      "reconciliationScope": "Prepared source dossier, draft or earlier checkpoint; final reviewed notes for the same source IDs are preferred. Source-ID inclusion checked, not sentence-by-sentence equality or independent rereading. Original preserved.",
+      "themes": [
+        "lineage",
+        "avoid duplicate review"
+      ],
+      "sourceKeys": [
+        "0OYJ6kqJQQI",
+        "26GZTfSdz-s",
+        "2VbR2WBbe90",
+        "3-LpR2FCHUI",
+        "3wdbhjp3lsI",
+        "43dnNYARiAc",
+        "66BuPCRIPdg",
+        "85ecKoAtVhY",
+        "9DSTFolIG10",
+        "H_dHlURiHdw",
+        "Rrqji4U6gws",
+        "SY9uscZKVno",
+        "TyZ8iYv6Ip0",
+        "X0MLRBuNiIg",
+        "bET3BJkaYKQ",
+        "fvwlIUW04hg",
+        "hKc-F9dxTro",
+        "icFHo5ufhUc",
+        "ip3_OeiUujQ",
+        "kdPuPtngYVw"
+      ],
+      "destinations": [
+        "COACHING-SPECIFICATION.md",
+        "TARGETED-GAP-REVIEW.md"
+      ],
+      "status": "earlier/raw record disposition",
+      "preferredArtifacts": [
+        "research_notes/Strength_Lab_Current20_Closeout_Reviews_11_to_20.md",
+        "research_notes/Strength_Lab_Continuation_Validated_3_Nov09.md",
+        "research_notes/Strength_Lab_Current_Batch_Validation_4.md",
+        "research_notes/Strength_Lab_Current_Batch_Validation_6_9_10.md"
+      ]
+    },
+    {
+      "artifact": "research_notes/Strength_Lab_Independent_Batch_20_Checkpoint_10.md",
+      "sha256": "919155cfe7ca80e657cdb839daeb7cc90a572e81ea018f9f3ba23b4228af16ba",
+      "reconciliationScope": "Prepared source dossier, draft or earlier checkpoint; final reviewed notes for the same source IDs are preferred. Source-ID inclusion checked, not sentence-by-sentence equality or independent rereading. Original preserved.",
+      "themes": [
+        "lineage",
+        "avoid duplicate review"
+      ],
+      "sourceKeys": [
+        "1ai4dMzNfTg",
+        "7o2AjkIzjwU",
+        "9ne1Z5_tQEc",
+        "A98uhv66MC8",
+        "CTPm9DBfZEU",
+        "EIyOdqTf3r8",
+        "JUcmmpcEP0w",
+        "RE6CSomDvl8",
+        "T_lITJHSZ4M",
+        "WLN_wsZZ_i0"
+      ],
+      "destinations": [
+        "COACHING-SPECIFICATION.md",
+        "TARGETED-GAP-REVIEW.md"
+      ],
+      "status": "earlier/raw record disposition",
+      "preferredArtifacts": [
+        "research_notes/Strength_Lab_Independent_Batch_20_Reviews.md"
+      ]
+    },
+    {
+      "artifact": "research_notes/Strength_Lab_20_Source_Technical_Synthesis_and_Indexed_Evidence.md",
+      "sha256": "8459897c41705715a5adb30b8d663e0f2451beaffd3169443a848fa4c8e69554",
+      "reconciliationScope": "Prepared source dossier, draft or earlier checkpoint; final reviewed notes for the same source IDs are preferred. Source-ID inclusion checked, not sentence-by-sentence equality or independent rereading. Original preserved.",
+      "themes": [
+        "lineage",
+        "avoid duplicate review"
+      ],
+      "sourceKeys": [
+        "0OYJ6kqJQQI",
+        "2VbR2WBbe90",
+        "3wdbhjp3lsI",
+        "43dnNYARiAc",
+        "66BuPCRIPdg",
+        "85ecKoAtVhY",
+        "9DSTFolIG10",
+        "H_dHlURiHdw",
+        "Rrqji4U6gws",
+        "SY9uscZKVno",
+        "TyZ8iYv6Ip0",
+        "X0MLRBuNiIg",
+        "bET3BJkaYKQ",
+        "fvwlIUW04hg",
+        "hKc-F9dxTro",
+        "ip3_OeiUujQ",
+        "kdPuPtngYVw"
+      ],
+      "destinations": [
+        "COACHING-SPECIFICATION.md",
+        "TARGETED-GAP-REVIEW.md"
+      ],
+      "status": "earlier/raw record disposition",
+      "preferredArtifacts": [
+        "research_notes/Strength_Lab_Current20_Closeout_Reviews_11_to_20.md",
+        "research_notes/Strength_Lab_Continuation_Validated_3_Nov09.md",
+        "research_notes/Strength_Lab_Current_Batch_Validation_4.md",
+        "research_notes/Strength_Lab_Current_Batch_Validation_6_9_10.md"
+      ]
+    },
+    {
+      "artifact": "editorial/Strength_Lab_Collection_Architecture.docx",
+      "sha256": "3c5308e8cec52b67207823c2e5f4213ab581a38ea8b11b18cf10f1a9e2a0dd0e",
+      "reconciliationScope": "Complete architecture text read; planning-only volume structure, not a completed source-verified textbook.",
+      "themes": [
+        "curriculum scope",
+        "editorial boundaries"
+      ],
+      "sourceKeys": [],
+      "destinations": [
+        "COACHING-SPECIFICATION.md",
+        "TARGETED-GAP-REVIEW.md"
+      ],
+      "status": "planning context reconciled"
+    },
+    {
+      "artifact": "editorial/Strength_Lab_Book_I_Consolidation_Audit_v1.md",
+      "sha256": "2baff5d19e99b3375290665166bbaecbc821b4cbece3eff87aea4cdd5831e71b",
+      "reconciliationScope": "Existing consolidation audit read; historical structural/verification findings, not source support for training claims.",
+      "themes": [
+        "editorial provenance"
+      ],
+      "sourceKeys": [],
+      "destinations": [
+        "COACHING-SPECIFICATION.md",
+        "TARGETED-GAP-REVIEW.md"
+      ],
+      "status": "editorial control reconciled"
+    },
+    {
+      "artifact": "editorial/Strength_Lab_Book_I_Editorial_Integration_Map_v1.md",
+      "sha256": "e147dfba38b752235da806da1db4fd9386ec85b28ad9169c5e47a5cd5396c9af",
+      "reconciliationScope": "Map scope and chapter/source leads inspected; title-based candidates explicitly not accepted as claim evidence or a full review of every lead.",
+      "themes": [
+        "discovery-only map"
+      ],
+      "sourceKeys": [
+        "-_zakCA2BKs",
+        "0OYJ6kqJQQI",
+        "0oRuCQOkPRo",
+        "15m93HeM2m4",
+        "1rkGfL1EdWI",
+        "2piGF24kFrI",
+        "5Q4vMOYvAGg",
+        "66BuPCRIPdg",
+        "6mo09xM2LUQ",
+        "76UsJCUVEUQ",
+        "7d3WKwry58k",
+        "91citDXgmoE",
+        "9RRWCkMIRSs",
+        "AoEYX36Q2Zg",
+        "Aqa3LQTzz8k",
+        "BHvw12tqhNM",
+        "D2AJzIVufeY",
+        "DX_ZNGks1lU",
+        "HbFuRSv_gD0",
+        "JPKCHFPoAFU",
+        "JUcmmpcEP0w",
+        "K83RM7H9WrY",
+        "Kp3vI32re9s",
+        "L99sVERGT34",
+        "MYpz7OykS7I",
+        "MeCh0X2fLao",
+        "Mlrxe8V_DvE",
+        "MqVk-qZruus",
+        "N-k-lreqpfg",
+        "Nw7UP08BD5k",
+        "P8EvLTzRamU",
+        "PwPFgbqn1IQ",
+        "Q4xrDcjerv4",
+        "R82K_GmdMvU",
+        "RCYDoawgGa8",
+        "SY9uscZKVno",
+        "SdPEkv56Lt8",
+        "T_lITJHSZ4M",
+        "TyZ8iYv6Ip0",
+        "WbCUSxp2ewQ",
+        "X0MLRBuNiIg",
+        "XAZKzuCNWMA",
+        "XH_HFWZQt4c",
+        "XN-5l6SiSZU",
+        "XPpGrNOi7_I",
+        "Y7x667svnYo",
+        "YarJh0UW7-0",
+        "_OATUv3cSkQ",
+        "_tmYMBWvXHA",
+        "axx4kfUzkl4",
+        "ayX7-O9hRdE",
+        "bTGOsMbRvPI",
+        "cjSBqygk-zE",
+        "cnZ8Mx8NQPE",
+        "crNLMShSSh0",
+        "e4mizgRSqcg",
+        "fOLSW0ptqKA",
+        "fV1902mRvQ0",
+        "fWPDPBliCEk",
+        "fd7p3ooHD_c",
+        "fvwlIUW04hg",
+        "gyD56KzniO8",
+        "hKc-F9dxTro",
+        "iK245LFa-VA",
+        "icFHo5ufhUc",
+        "ieDA4V9WGNQ",
+        "izCJRU2u4ck",
+        "j3K0VByun6w",
+        "jmyUKJmX6gI",
+        "kdPuPtngYVw",
+        "lKWWWgZ7XQc",
+        "lz7uO7Tl2ls",
+        "mNt7guHRP4U",
+        "owiXLvQmVrg",
+        "r1b8btVfk6w",
+        "rNg6j6SgyBU",
+        "rUdFrgwgbiI",
+        "t5fDkX3vjiU",
+        "tp2SB0jguzY",
+        "wlhV-cUQeNQ",
+        "xB949KdpvYM",
+        "xVBRtOASNBo",
+        "xzNqgTOPKXc",
+        "yuJNSETl-tI",
+        "z3cwkA3pkh4",
+        "z916C16iK54"
+      ],
+      "destinations": [
+        "COACHING-SPECIFICATION.md",
+        "TARGETED-GAP-REVIEW.md"
+      ],
+      "status": "discovery-only disposition"
     }
   ],
-  "remaining": "Other supplied reviews and manuscript sections still require thematic reconciliation. File presence, source-ID occurrence and title tags do not certify integration."
+  "remaining": "Physical instruction/clinical claims, missing full-course details and whole-archive claim certification remain scoped limits. The available-handoff thematic pass is complete; do not restart packet cataloging.",
+  "closure": {
+    "notesAccounted": 61,
+    "independentJournalIdsLocatedInConsideredNotes": 214,
+    "meaning": "Available-handoff thematic reconciliation and lineage disposition, not independent revalidation of all source claims or implementation.",
+    "master505Limitation": "Only status/tag ledger supplied; separate detailed essays absent. Do not restart all 505 or claim those essays were reviewed.",
+    "runtimeStatus": "Unchanged; read-only engine comparison can now use the consolidated core model. No release gates closed."
+  }
 }

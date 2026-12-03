@@ -1,4 +1,13 @@
-# Wildman coaching synthesis — active project
+# Wildman coaching synthesis — reconciled core reference
+
+The available handoff has completed its thematic pass: all 61 research-note
+artifacts have scoped dispositions and four editorial records have comparison
+limits. The core specification is ready for bounded engine comparison.
+ENGINE-COMPARISON.md is the next working reference; stop general philosophy
+rewrites and packet counting. Missing 505 detailed essays, whole-archive claim
+certification and physical verification remain explicit limits, not falsely
+completed work. Runtime is unchanged; all release gates remain open.
+
 
 **The software is frozen at preview `b2d5f8ede66052f4766bd344e80c550c2e9ef01b`.**
 The user's direction is to sort out Wildman's philosophy from the archive as a
