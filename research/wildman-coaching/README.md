@@ -136,3 +136,9 @@ C24–C26 now extend MOVEMENT-ENTRY-CRITERIA.md to get-up transitions, static ve
 moving crawl, and corrected bodyweight format identities. Added specification
 desk reviews preserve partial-work and transition/rest boundaries. Existing
 repository full-text dispositions are reused; no new whole-source count claimed.
+
+
+TARGETED-GAP-REVIEW.md records the substantive comparison and bounded-scope
+decisions; four omissions were integrated into the single specification. Exact
+evidence and inspected scope are in targeted-gap-review.json. Remaining packet/
+manuscript comparison is still outstanding; this is not whole-archive closure.

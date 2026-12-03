@@ -87,6 +87,35 @@ The FIRST-COACH-EVIDENCE-MATRIX.md holds the scoped entry, method and timing
 details. Announcements and public examples do not reproduce absent complete
 courses. A supported adaptation must be identified as an adaptation.
 
+## Technical variables that the decision must preserve
+
+**Usable range is progress.** A learning objective can be improving a controlled
+range rather than accumulating more reps at the current range. The squat-depth
+example prioritizes depth before expanding volume/load; its five-by-five example
+is contextual, not universal. Record the actual target/support/range where it
+changes the task. A changed box height is not directly comparable to an unchanged
+repetition count without that context (#566; G1 in targeted-gap-review.json).
+
+**Breathing belongs to the task.** Different loads, purposes and movement phases
+can use different breathing strategies. A mill contains two circles, so its
+single-breath terminology is per circle rather than automatically per whole mill.
+Instruction must identify the actual coordination; do not impose a universal
+breathing upgrade or infer mastery from respiratory counts. Source physiology
+analogies are not established clinical or mechanical laws (#579/#59; G2).
+
+**Standing, stepping and stance are different demands.** The reviewed framework
+builds stationary control before adding foot movement and deeper postures, with
+step-back as an instructional preference. This supports selecting an appropriate
+simpler task, not forcing every athlete to wait a fixed number of years. A moving
+or altered-base variant has its own coordination requirements; the same weight
+and rep total do not make it equivalent (#528; G3).
+
+**Analyze actual motion and resisted motion.** Translation and rotation provide
+language for understanding coverage and overlap. Resisting unwanted rotation can
+be part of an exercise even without visible turning. Use the framework to explain
+complementarity, not demand all six directions every workout or claim guaranteed
+sport transfer. Actual curriculum and purpose still govern substitution (#513; G4).
+
 ## 4. Earn changes through actual work and appropriate quality
 
 Use actual completed repetitions, sets or form-valid duration, plus relevant

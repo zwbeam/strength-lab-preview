@@ -9,6 +9,11 @@ treat growing rule counts as completion. Reconcile remaining supplied reviews
 and manuscript against the consolidated model for substantive additions or
 contradictions, identify which gaps block the bounded coach, and then assess
 readiness for engine comparison. Do not resume sequential transcript rereading.
+The first targeted comparison is in TARGETED-GAP-REVIEW.md: four substantive
+omissions were integrated into the single model with exact evidence. Scope is
+recorded in targeted-gap-review.json. Continue the remaining substantive review
+comparison; do not repeat the range/breath/base/motion additions. Do not claim
+all remaining packets were checked.
 Runtime remains frozen; preserve all user data and history.
 
 

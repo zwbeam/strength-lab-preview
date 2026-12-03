@@ -2702,3 +2702,20 @@ No new rule-count milestone or whole-archive completion is claimed. Current
 continuation now requires a targeted substantive gap review against this one
 reference rather than further generic philosophy chapters or sequential rereads.
 Runtime freeze remains in force.
+
+
+## Targeted substantive comparison against the consolidated model
+
+Compared selected Book I passages on range, measurement, progression, recovery,
+learning, breathing, session coherence, stance and motion analysis against the
+single model and prior reconciled packets. Original checks #566/#579/#59/#528/
+#513 support four omissions now integrated: range as progress, task/component
+breathing, changed-base coordination and motion/resisted-motion analysis.
+TARGETED-GAP-REVIEW.md separates bounded-scope exclusions from later engine
+verification; targeted-gap-review.json records actual comparison scope and eight
+exact anchors. No whole-manuscript or remaining-all-packet certification claimed.
+
+Passed coaching/reconciliation and gap evidence checks, synthesis freshness and
+regressions, conservative gate and diff checks. Runtime assets unchanged (51);
+original checkout retains 18 dirty entries. No engine/browser or physical
+verification claimed. Remaining substantive review comparison stays active.

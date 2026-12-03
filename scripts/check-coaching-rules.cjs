@@ -48,3 +48,21 @@ for (const entry of reconciliations.entries) {
 }
 console.log(`PASS ${artifactNames.size} scoped prior-artifact reconciliation records; original private-file hashes are checked separately when available`);
 console.log(`PASS ${ids.size} coaching rules; ${anchors} exact source anchors; excluded source rejected by policy`);
+
+const gapReview = JSON.parse(fs.readFileSync(path.join(root, 'research/wildman-coaching/targeted-gap-review.json'), 'utf8'));
+const gapIds = new Set();
+let gapAnchors = 0;
+for (const finding of gapReview.findings) {
+  requireEvidence(typeof finding.id === 'string' && !gapIds.has(finding.id), 'Missing or duplicate gap ID');
+  gapIds.add(finding.id);
+  for (const field of ['gap', 'resolution', 'classification', 'boundary']) requireEvidence(typeof finding[field] === 'string' && finding[field].trim(), `${finding.id}: missing ${field}`);
+  requireEvidence(Array.isArray(finding.evidence) && finding.evidence.length, `${finding.id}: missing evidence`);
+  for (const anchor of finding.evidence) {
+    const source = sources.get(anchor.sourceId);
+    requireEvidence(source && anchor.sourceId !== 441, `${finding.id}: unknown or excluded source`);
+    requireEvidence(anchor.url === source.url && anchor.sha256 === crypto.createHash('sha256').update(source.text).digest('hex'), `${finding.id}: identity mismatch`);
+    requireEvidence(typeof anchor.quote === 'string' && anchor.quote.trim() && Number.isInteger(anchor.offset) && anchor.offset >= 0 && source.text.slice(anchor.offset, anchor.offset + anchor.quote.length) === anchor.quote, `${finding.id}: quote/offset mismatch`);
+    gapAnchors++;
+  }
+}
+console.log(`PASS ${gapIds.size} scoped gap findings; ${gapAnchors} exact source anchors`);

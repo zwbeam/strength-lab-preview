@@ -1,0 +1,52 @@
+# Targeted gap review against the consolidated coaching model
+
+The comparison identified four substantive omissions and incorporated them into
+COACHING-SPECIFICATION.md: usable-range development; movement-specific breathing;
+standing/stepping/stance demands; and motion versus resisted-motion analysis.
+Exact source evidence and interpretation limits are in targeted-gap-review.json.
+No separate competing philosophy specification is created.
+
+## Scope and limits of this comparison
+
+Compared selected Book I v18 material in chapters 3, 5, 7, 10, 13, 14, 17, 18 and
+19 against the consolidated model, its method matrix and previously reconciled
+review packets. Original checks targeted #566/#579/#59/#528/#513. This is not a
+claim of reading every remaining manuscript paragraph or all 61 review files.
+Truncated/selected manuscript passages are not whole-manuscript verification.
+The existing 719-source accounting is preserved; no new whole-source count is
+claimed. Source #441 remains excluded.
+
+## Which uncertainties actually block what?
+
+| Item | Decision for the bounded coach | Remaining verification |
+| --- | --- | --- |
+| Five-day mill advocacy | Exclude an automatic five-hard-day prescription; preserve known scoped program formats | Wider dose interpretation remains open; no light-daily explanation invented |
+| Universal maintenance interval | Do not require or claim one; preserve purposeful familiar practice and actual histories | Any automatic per-method dose or expiry needs explicit adaptation and behavior tests |
+| Fixed warmup/cooldown allocation | Do not impose one source-wide allocation; choose a fitting explicit plan | Actual complete-session timing must be tested when engine work resumes |
+| Missing full-course protocols | Do not claim exact reproduction | Only available supported methods or identified adaptations can enter the bounded scope |
+| Technique certification | Do not infer it from timers/counts | Instruction and individual/visual readiness remain distinct |
+| New range, breath and base-of-support contexts | Integrated into the core model | Retained code must later be checked for comparisons that ignore changed task context |
+| Remaining prior-research themes | Do not claim whole-archive synthesis complete yet | Reconcile remaining substantive material against this one model; record what was actually considered |
+
+A missing universal formula is not automatically a missing philosophy. The model
+already explains how priorities, method identity, prerequisites, time and recovery
+constrain decisions. However, this does not authorize replacing a missing source
+formula with an unlabelled invented rule. App adaptations must be explicit and
+reviewable before implementation.
+
+## What the eventual engine comparison must establish
+
+The concrete comparison should check selection and independent progression,
+actual-work credit, variant/range comparability, preparation/rest/transition timing,
+recovery/re-entry, prerequisite handling and data integrity. Findings must reference
+actual code and observed behavior rather than assume existing tests establish
+source fidelity. No implementation findings or corrections are claimed here.
+
+## Remaining synthesis work
+
+Complete the remaining supplied review/manuscript thematic comparison. The scope
+is substantive additions, exceptions and contradictions against the consolidated
+specification—not new generic chapters, another sequential transcript inventory,
+or repeated foundational packets. Keep an honest record of materials inspected.
+Then state whether the core model is ready for the concrete engine comparison.
+Runtime remains frozen; all ten implementation release gates remain open.

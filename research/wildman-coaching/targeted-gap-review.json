@@ -1,0 +1,105 @@
+{
+  "version": 1,
+  "status": "targeted substantive comparison completed within recorded scope; not exhaustive archive certification",
+  "comparisonBasis": [
+    "Consolidated COACHING-SPECIFICATION.md at 9354cbe",
+    "Selected Book I v18 passages in chapters 3/5/7/10/13/14/17/18/19",
+    "Previously reconciled final review packets and source method matrix",
+    "Targeted original checks #566/#579/#59/#528/#513"
+  ],
+  "findings": [
+    {
+      "id": "G1",
+      "gap": "Usable range can be the primary progression variable",
+      "resolution": "Integrated in the single specification; preserve target height/range context and do not confuse more restricted-range reps with solving a range-learning goal.",
+      "classification": "source teaching plus recording adaptation",
+      "evidence": [
+        {
+          "sourceId": 566,
+          "url": "https://www.youtube.com/watch?v=fV1902mRvQ0",
+          "sha256": "0a601c4763d79cfc0841877105e1c2f1df559daadd86bc90770068256b10bf84",
+          "quote": "we would rather do less work focus on depth and then get them lower once we get them to a full range of motion then we will start adding more volume to the program or heavier weights",
+          "offset": 2169
+        }
+      ],
+      "boundary": "Five-by-five and two/three times weekly are the source example, not a universal restriction or clinical protocol."
+    },
+    {
+      "id": "G2",
+      "gap": "Breathing must be identified for movement components and purpose",
+      "resolution": "Integrated in the single specification; do not impose one breath count per exercise name or treat a breathing change as automatic strength progress.",
+      "classification": "source teaching plus instruction boundary",
+      "evidence": [
+        {
+          "sourceId": 579,
+          "url": "https://www.youtube.com/watch?v=Aqa3LQTzz8k",
+          "sha256": "40542c866839cfc0da00fe805b4d909e2a32941e4f1043416f676aa293d73aad",
+          "quote": "these techniques are dependent on the weight",
+          "offset": 6055
+        },
+        {
+          "sourceId": 59,
+          "url": "https://www.youtube.com/watch?v=MqVk-qZruus",
+          "sha256": "f1500eee8db46851abd00681ab0764469503bcc06d6d74bca2c56005272404c6",
+          "quote": "it is a single breath for each of the two circles the one below the waist and the one above the waist",
+          "offset": 1549
+        }
+      ],
+      "boundary": "Physiological explanations and changing apparent weight are not treated as validated mechanics or medical guidance."
+    },
+    {
+      "id": "G3",
+      "gap": "Base of support and stepping change the coordination task",
+      "resolution": "Integrated in the single specification; establish appropriate simpler control before layering movement and retain variant identity.",
+      "classification": "source teaching plus variant-recording adaptation",
+      "evidence": [
+        {
+          "sourceId": 528,
+          "url": "https://www.youtube.com/watch?v=pprP6hIuppU",
+          "sha256": "a51250b852469ccd4dfe56d5afd9446dd69d31d8159191d9c88c38adc7a7b731",
+          "quote": "we start all of our training with no foot movement",
+          "offset": 389
+        },
+        {
+          "sourceId": 528,
+          "url": "https://www.youtube.com/watch?v=pprP6hIuppU",
+          "sha256": "a51250b852469ccd4dfe56d5afd9446dd69d31d8159191d9c88c38adc7a7b731",
+          "quote": "stepping back is the easier one to control because when you step back one foot is already in place",
+          "offset": 4537
+        },
+        {
+          "sourceId": 528,
+          "url": "https://www.youtube.com/watch?v=pprP6hIuppU",
+          "sha256": "a51250b852469ccd4dfe56d5afd9446dd69d31d8159191d9c88c38adc7a7b731",
+          "quote": "other people are probably thinking about this in a different way and that's fine",
+          "offset": 9093
+        }
+      ],
+      "boundary": "The described order is his teaching preference, not a mandatory years-long lock or a universal safe footwork sequence."
+    },
+    {
+      "id": "G4",
+      "gap": "Complementarity needs motion and resisted-motion analysis",
+      "resolution": "Integrated in the single specification; inspect actual demands and avoid counting exercises or requiring all directions every session.",
+      "classification": "source analysis framework plus selection adaptation",
+      "evidence": [
+        {
+          "sourceId": 513,
+          "url": "https://www.youtube.com/watch?v=5v-FnTpSPQ4",
+          "sha256": "ab3eb19d0b328c7b1554e69ad52ccee35594970c5c5c11f85e3fe968de87857f",
+          "quote": "this is really a coaching analysis tool",
+          "offset": 144
+        },
+        {
+          "sourceId": 513,
+          "url": "https://www.youtube.com/watch?v=5v-FnTpSPQ4",
+          "sha256": "ab3eb19d0b328c7b1554e69ad52ccee35594970c5c5c11f85e3fe968de87857f",
+          "quote": "there would be an anti-rotation or an anti-yaw in a lot of kettlebell training",
+          "offset": 3865
+        }
+      ],
+      "boundary": "Six degrees of freedom is an analysis aid; it does not prove transfer or quantitative equivalence between exercises."
+    }
+  ],
+  "remainingAccounting": "Other supplied review/manuscript material still requires scoped reconciliation. No claim that all 61 review files or all 719 usable transcripts were compared here."
+}
