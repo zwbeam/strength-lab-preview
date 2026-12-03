@@ -2670,3 +2670,22 @@ and regressions, conservative gate validation and diff checks. All 51 runtime
 assets unchanged; original checkout preserves 18 dirty entries. No application
 suite or physical technique verification claimed; no release gates closed.
 Next: get-up/bodyweight entry and remaining final-packet/manuscript theme imports.
+
+
+## Get-up and bodyweight entry reconciliation
+
+Reused registered #18/#23/#24/#82/#88 reviews with targeted original passage
+checks. Added C24–C26: distinct get-up phases and enduring breakdown practice,
+form-valid cat-crawl duration versus static practice, and bodyweight format
+identity with actual transitions/between-exercise rest. Extended the existing
+entry matrix and added two specification desk reviews; no new whole-source
+review count or implementation correctness claimed. Supplied independent notes
+have no separate matching packets for these sources; repository dispositions
+are the reuse basis.
+
+Passed coaching provenance/reconciliation checks (26 rules/83 anchors/eight
+scoped imports), synthesis freshness/regressions, conservative gate and diff
+checks. All 51 runtime assets unchanged; original dirty checkout retains 18
+entries. All ten release gates remain open; no browser/physical verification
+claimed for this research-only batch. Next: remaining final-packet/manuscript
+themes, advanced pathways and substitution evidence.

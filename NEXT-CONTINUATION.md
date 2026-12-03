@@ -27,8 +27,11 @@ for bounded methods. The finite FIRST-COACH-EVIDENCE-MATRIX.md now covers ten me
 and C13–C16 preserve method-specific progression boundaries. C17–C19 now cover preparation/cooldown and contextual return; six specification
 desk reviews are in COACHING-DECISION-WALKTHROUGHS.md. C20–C23 and MOVEMENT-ENTRY-CRITERIA.md now cover foundational entry conditions.
 review-theme-reconciliation.json records eight actual prior-artifact imports and
-their scope. Next extend entry review to get-up transitions and bodyweight routes,
-and reconcile remaining final packets/manuscript sections by substantive theme.
+their scope. C24–C26 now cover get-up phases, crawl form-endurance and bodyweight format
+identity; MOVEMENT-ENTRY-CRITERIA.md and the additional desk review preserve
+partial-versus-full work and transition/rest boundaries. Next reconcile remaining
+final packets/manuscript sections by substantive theme, especially advanced
+pathways and substitutions; do not repeat these foundational entries.
 Preserve dose/visual limits; do not repeat completed clean/press/snatch packets
 or the qualitative walkthroughs. Do not restart a sequential transcript pass or unfreeze the engine.
 No claim of completed whole-archive philosophy is made.

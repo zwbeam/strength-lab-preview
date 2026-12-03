@@ -120,3 +120,9 @@ specification desk reviews and remaining entry/dose limits. They are not app tes
 foundational entry pathways. review-theme-reconciliation.json records actual
 reuse of eight supplied artifacts with explicit scope; other packets remain
 to reconcile. Do not equate a packet fingerprint or source count with synthesis.
+
+
+C24–C26 now extend MOVEMENT-ENTRY-CRITERIA.md to get-up transitions, static versus
+moving crawl, and corrected bodyweight format identities. Added specification
+desk reviews preserve partial-work and transition/rest boundaries. Existing
+repository full-text dispositions are reused; no new whole-source count claimed.

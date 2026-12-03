@@ -61,12 +61,50 @@ access to kneeling/floor positions. Do not invent diagrams or claim physical
 verification from these text checks. Claims of universal pain correction or
 injury prevention remain attributed rationale rather than demonstrated outcomes.
 
+## Get-up and bodyweight entries — additional reconciliation
+
+C24–C26 reuse the existing full-text dispositions for #18/#23/#24/#82/#88;
+relevant original passages were checked, without creating new full-review counts.
+The supplied independent packets contain no matching separate reviews for these
+source IDs, so the existing repository reviews are the reuse basis.
+
+| Pathway | Relevant condition | Coaching consequence | Limit |
+| --- | --- | --- | --- |
+| Floor press to roll/elbow/hand | #24 keeps press and roll distinct; #23 teaches controlled intermediate descent | Select the missing phase and retain control on the way down | A floor press count does not certify a quarter/half get-up |
+| Half-kneeling middle and step-back | #18/#24 identify support position, overhead control and relevant floor access | Work on the actual sticking point rather than force full reps | Kneeling suitability, support and exact placement need individual/visual judgement |
+| Hip pass to standing | #23 explicitly separates the hip pass from the later stand-up | Partial work remains meaningful but is recorded as that component | A knee pass is not a completed ground-to-standing repetition |
+| Experienced get-up practice | #23 says breakdown drills continue indefinitely | Revisit a limiting top/middle/bottom phase when useful | Earlier full completion does not award unperformed component work |
+| Static quadruped to moving cat crawl | #82 defines low knees, trunk position and opposite limb movement | Distinguish the actual task and its form-valid duration | A static hold cannot certify traveling coordination |
+| Bodyweight learning to denser formats | #88 distinguishes learning intervals and corrected program versions | Preserve orientation, data recording and actual transitions | Timer numbers alone do not identify a method or establish readiness |
+
+### Preparation and equipment constraints in these pathways
+
+Floor access, suitable padding/support, safe overhead clearance and a genuinely
+usable load matter before assigning loaded kneeling or get-up work. Twelve
+kilograms is the user's available kettlebell minimum, not a source-backed universal
+starting get-up load. If it is unsuitable, identify a suitable learning task or
+equipment limitation; do not force the movement to make the inventory fit.
+
+### Numerical and progression boundaries
+
+For cat crawl, #82 offers sixty percent of demonstrated form endurance, not sixty
+percent of whatever time a timer ran. Its four-minute goal does not override a
+beginner's current capacity. The historical rail/stair/building examples are not
+part of the bounded first coach. Unknown form endurance remains unknown.
+
+For Bodyweight 101, the repeated-exercise twenty/ten example includes eight rounds
+and a one-minute break before changing exercises. Advanced in-series twenty/ten
+has a ten-second transition between different tasks. These are different demands;
+rest cannot disappear from the time estimate or be silently reclassified as work.
+The release correction is not a complete substitute for the program's absent
+movement-by-movement materials. Frequency examples alongside other programs or
+when used alone remain conditional alternatives.
+
 ## Remaining movement-entry work
 
-The matrix covers the initial foundational pathways, not all fifty-four retained
-movement routes. Each additional route needs a suitable instruction source,
-relevant prerequisites and explicit limits before claiming equivalent readiness
-coverage. In particular, get-up transitions, movement-specific bodyweight entries
-and advanced club/double-bell variants need their own source-to-condition review.
-This is the remaining scope, not a reason to repeat the completed clean/press and
-snatch review packets. Source #441 remains excluded.
+These entries broaden the foundational matrix; they do not certify all retained
+movement routes. Advanced club/double-bell variants, other bodyweight routes and
+movement-specific substitutions still need their own source-to-condition review.
+Keep visual-verification dependencies explicit rather than invent technical pass
+scores. Source #441 stays excluded. Do not repeat the reconciled clean/press,
+snatch and get-up component packets simply to increase source counts.

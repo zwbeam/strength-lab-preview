@@ -1135,6 +1135,161 @@
           "offset": 10545
         }
       ]
+    },
+    {
+      "id": "C24",
+      "classification": "source-backed-entry-criteria-with-app-boundaries",
+      "scope": "Get-up learning and continuing breakdown practice",
+      "decision": "Select the relevant component and establish phase control before combining more transitions. Keep breakdown drills available after initial learning.",
+      "prerequisites": [
+        "Suitable floor access/support",
+        "Usable load",
+        "Relevant rack/press and controlled pickup/set-down",
+        "Control in the chosen base of support"
+      ],
+      "units": [
+        "component",
+        "load",
+        "actual work per side",
+        "quality"
+      ],
+      "progressionTrigger": "Component control supports choosing the next learning task; partial get-ups do not certify full floor-to-standing skill.",
+      "regressionTrigger": "Revisit the limiting phase, setup or load when control is missing.",
+      "exceptions": [
+        "The public bottom/middle/top examples do not reconstruct the announced thirty-five-drill course.",
+        "Performing a full get-up does not award separate component progression credit.",
+        "Floor press/roll phases, overhead control and hip/knee placement need technical judgement and visual verification."
+      ],
+      "confidence": "Prior registered reviews reused; relevant original passages checked. Physical execution and individual readiness remain separate.",
+      "evidence": [
+        {
+          "sourceId": 18,
+          "url": "https://www.youtube.com/watch?v=k3REwk0uQA4",
+          "sha256": "1373da84140fa712adf2cee153c7493f658d02c2cfee864d83d0cda052726d16",
+          "quote": "We worked on the middle. We worked on the top.",
+          "offset": 7123
+        },
+        {
+          "sourceId": 23,
+          "url": "https://www.youtube.com/watch?v=S-a07RSIE3Y",
+          "sha256": "e0fded74e32445b5283ebf433d5a3a8d5e668c93735bcea2fde475400ac97a5a",
+          "quote": "we do these breakdown drills forever",
+          "offset": 15411
+        },
+        {
+          "sourceId": 24,
+          "url": "https://www.youtube.com/watch?v=mJAaVi8oBHM",
+          "sha256": "5df3103be6f258abbbcad3491b1060817141b78c3b217dcdf516d3fc02156252",
+          "quote": "do not gloss those two things together it will make it very difficult for you to do Turkish getups in the long term",
+          "offset": 15394
+        },
+        {
+          "sourceId": 23,
+          "url": "https://www.youtube.com/watch?v=S-a07RSIE3Y",
+          "sha256": "e0fded74e32445b5283ebf433d5a3a8d5e668c93735bcea2fde475400ac97a5a",
+          "quote": "think of this exercise as the bottom part of a Turkish getup with the hard part the hip pass but without the standup at the top",
+          "offset": 11709
+        }
+      ]
+    },
+    {
+      "id": "C25",
+      "classification": "source-backed-entry-criteria-with-app-boundaries",
+      "scope": "Cat-crawl form-endurance entry",
+      "decision": "Define the actual crawl position before using duration. Separate static practice, moving crawl and other variants.",
+      "prerequisites": [
+        "Suitable floor and space",
+        "Tolerable support on hands/feet",
+        "Suitable declared low-knee position"
+      ],
+      "units": [
+        "variant",
+        "form-valid duration",
+        "rest",
+        "sets"
+      ],
+      "progressionTrigger": "The source offers sixty percent of demonstrated form endurance, then volume development; not a global readiness percentage.",
+      "regressionTrigger": "Do not count loss of the declared form as valid target duration; choose appropriate simpler work or dose.",
+      "exceptions": [
+        "Four-minute goal and one-minute examples are not mandatory starting doses.",
+        "A static hold does not certify moving coordination or distance.",
+        "Rail, building-edge and stair examples stay outside the bounded first-coach scope.",
+        "Unknown form endurance is not permission to invent a baseline from elapsed time."
+      ],
+      "confidence": "Prior registered reviews reused; relevant original passages checked. Physical execution and individual readiness remain separate.",
+      "evidence": [
+        {
+          "sourceId": 82,
+          "url": "https://www.youtube.com/watch?v=psv4ntPIBEo",
+          "sha256": "7364feebc109eb0bf66c68eefdd319cfbb2a16b3c18d5ecf94ac345d9e0bd7f7",
+          "quote": "The main thing about the cat crawl is that we're trying to keep our knees about 1 to 2 in off the ground.",
+          "offset": 573
+        },
+        {
+          "sourceId": 82,
+          "url": "https://www.youtube.com/watch?v=psv4ntPIBEo",
+          "sha256": "7364feebc109eb0bf66c68eefdd319cfbb2a16b3c18d5ecf94ac345d9e0bd7f7",
+          "quote": "start and test how long you can do this keeping your knees 1 in off the ground, and then do 60% of that amount of time.",
+          "offset": 3011
+        },
+        {
+          "sourceId": 82,
+          "url": "https://www.youtube.com/watch?v=psv4ntPIBEo",
+          "sha256": "7364feebc109eb0bf66c68eefdd319cfbb2a16b3c18d5ecf94ac345d9e0bd7f7",
+          "quote": "Set yourself up for a minute break in the beginning",
+          "offset": 3456
+        }
+      ]
+    },
+    {
+      "id": "C26",
+      "classification": "source-backed-entry-criteria-with-app-boundaries",
+      "scope": "Bodyweight format identity and learning transitions",
+      "decision": "Preserve version and exercise ordering. Learning rest permits recording, orientation and recovery, not just physical rest.",
+      "prerequisites": [
+        "Suitable movements and floor access",
+        "Known format/version",
+        "Capacity for actual transition demands"
+      ],
+      "units": [
+        "work seconds",
+        "rest seconds",
+        "rounds",
+        "exercise order",
+        "between-exercise break"
+      ],
+      "progressionTrigger": "Source introduces initial formats before advanced in-series work; this is not automatic technique certification or one universal unlock count.",
+      "regressionTrigger": "A familiar learning format may suit stress/recovery, subject to individual judgement.",
+      "exceptions": [
+        "Thirty/thirty, repeated-exercise twenty/ten, sixty/sixty and advanced in-series twenty/ten are distinct formats.",
+        "Repeated-exercise twenty/ten includes a stated one-minute break before the next exercise.",
+        "Twice-weekly with other programs versus four/five days alone are alternatives, not additive requirements.",
+        "Claims of permanent skill, metabolic correction and guaranteed outcomes are not validated."
+      ],
+      "confidence": "Prior registered reviews reused; relevant original passages checked. Physical execution and individual readiness remain separate.",
+      "evidence": [
+        {
+          "sourceId": 88,
+          "url": "https://www.youtube.com/watch?v=xS_VaAI0YvE",
+          "sha256": "6756874a69450163195637d99600f775a17b1184423883f62676d097d9771209",
+          "quote": "enough recovery time so that you can look at your sheet or follow along and figure out what your next exercise is",
+          "offset": 921
+        },
+        {
+          "sourceId": 88,
+          "url": "https://www.youtube.com/watch?v=xS_VaAI0YvE",
+          "sha256": "6756874a69450163195637d99600f775a17b1184423883f62676d097d9771209",
+          "quote": "we want you to go all the way through eight sets of one exercise and then have a one minute break",
+          "offset": 2221
+        },
+        {
+          "sourceId": 88,
+          "url": "https://www.youtube.com/watch?v=xS_VaAI0YvE",
+          "sha256": "6756874a69450163195637d99600f775a17b1184423883f62676d097d9771209",
+          "quote": "your transition time is only 10 seconds this was supposed to be included in the advanced version of this program",
+          "offset": 3786
+        }
+      ]
     }
   ]
 }

@@ -105,3 +105,20 @@ that the current app behaves this way. They expose the remaining requirements:
 movement-specific entry criteria, individual dose/adaptation boundaries and a
 complete prior-research-to-theme reconciliation before declaring the philosophy
 milestone complete. No release gate is closed here.
+
+
+## Additional desk review: partial get-up and bodyweight timer changes
+
+A trainee completes a floor press and roll but cannot yet control the hip pass.
+C24 retains the successful partial practice and selects the relevant next learning
+task; it does not call the partial work a full get-up or increase an independent
+press/lunge history. An unsuitable owned load remains a constraint. This resolves
+the distinction between useful foundational practice and full movement readiness.
+
+A trainee changes from a learning format to twenty/ten. C26 first identifies
+whether that means repeated exercise or advanced in-series work. The repeated
+format includes its between-exercise break; the in-series format requires faster
+orientation. The change does not itself prove technical readiness or earned
+progress. C25 likewise requires an actual form-valid crawl baseline before using
+its specific duration percentage. These are specification desk reviews, not tests
+of current app behavior or physically verified prescriptions.

@@ -604,3 +604,20 @@ and scope limits. It is a reconciliation receipt, not another transcript catalog
 or an assertion that every chapter/packet claim was verified. Remaining artifacts
 and advanced movement-entry conditions are explicitly outstanding. No existing
 full-text disposition count is increased by this import.
+
+
+## Get-up phases and bodyweight entry — reconciled extension
+
+C24–C26 extend the entry matrix using the existing #18/#23/#24/#82/#88 reviews.
+Get-up preparation and partial transitions have identifiable skill value without
+certifying the whole movement. The source separates floor press/roll phases and
+hip pass/standing, and keeps breakdown practice relevant after learning. Record
+what was done; full get-ups do not create component progression credits.
+
+Cat-crawl timing depends on the declared form and actual form endurance. Static
+support and traveling coordination differ. Bodyweight format identity includes
+exercise ordering and between-exercise recovery: the repeated-exercise twenty/ten
+example has a one-minute break; advanced in-series twenty/ten changes tasks with
+only ten seconds. The same interval numbers do not establish the same skill or
+workout. These distinctions constrain any eventual time/progression implementation,
+but do not certify readiness or reproduce an absent complete course.
