@@ -4,7 +4,9 @@ Status: available-handoff core synthesis reconciled; ready for bounded engine
 comparison. This is the single decision reference. Detailed research is preserved in SUPPORTING-SYNTHESIS-NOTES.md;
 conditional-rules.json supplies scoped exact evidence. Consolidation does not
 certify full-archive accounting, physical technique or existing engine behavior.
-The runtime freeze remains in effect.
+The earlier philosophy-only runtime hold has been superseded by the user’s
+instruction to apply this reconciled model through bounded, tested engine work.
+This does not close any integration release gate.
 
 ## Purpose and governing philosophy
 

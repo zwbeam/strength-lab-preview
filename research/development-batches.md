@@ -2960,3 +2960,28 @@ motion CSS path while keeping real touches and all assertions. Settings also
 acknowledges expected app validation dialogs and cleans up its event listeners.
 The unchanged stall-recovery suite passes all ten cases on targeted rerun. The
 final whole-browser run is separate from heavy Node simulations, as in CI.
+
+
+Distinct foundation coverage (December 3): adaptive protected ABC reserves distinct
+currently confirmed day content rather than counting identical fallback work
+three times. Formal slots, prerequisites, actual histories and higher observed
+recurrence demands remain. Capacity guidance and reduction scenarios use the same
+demand. See research/core-day-coverage-evidence.json. In the scoped two-day/week
+30-minute comparison, row qualification is six weeks earlier and hinge one week
+later; both retain actual practice and neither has reduced returns. Nine changed-
+condition histories retain strict budgets and backup replay but still report
+returns after absences/partials. This is C08-informed app accounting, not a new
+Wildman frequency prescription. No gate is closed.
+
+Browser verification note: the paused-clock paired-swing test could miss its save
+tap while smooth scrolling was frozen. It now uses the existing reduced-motion
+path, like the other dense paused-clock tests. Real touches, the full 6–20 cycle,
+correction, offline replay and all progression assertions remain. Both 320px and
+390px cases pass on targeted rerun. An interrupted broad browser run is resumed
+with completed-suite results retained and remaining cases rerun; no interruption
+is counted as a pass.
+
+Verified candidate: 92 Node/setup commands and all 54 browser suites pass, plus
+shared demo generation. Syntax, source/gate/freshness, generated reports, demo
+cross-check and runtime review packaging checks pass. Runtime rc91-core-day-coverage.
+No user-data migration or production/main change.

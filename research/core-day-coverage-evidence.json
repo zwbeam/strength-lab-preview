@@ -1,0 +1,91 @@
+{
+  "date": "2026-12-03",
+  "baseCommit": "19adaaa2574acc7d6a4a831a53546408621772ec",
+  "status": "partial",
+  "sourceEvidence": [
+    {
+      "sourceId": 33,
+      "url": "https://www.youtube.com/watch?v=yz8YvKRuQL0",
+      "sha256": "3ec62c661b6397c9da17188eadbcd73f16f0c77a5f4a96ddabdb87e7a5bbb3a0",
+      "quote": "if you're training only four days a week the abc program does not work well it spreads it out too much",
+      "offset": 4311
+    },
+    {
+      "sourceId": 33,
+      "url": "https://www.youtube.com/watch?v=yz8YvKRuQL0",
+      "sha256": "3ec62c661b6397c9da17188eadbcd73f16f0c77a5f4a96ddabdb87e7a5bbb3a0",
+      "quote": "whatever i did yesterday i do the next thing in line the next day i train",
+      "offset": 2517
+    },
+    {
+      "sourceId": 33,
+      "url": "https://www.youtube.com/watch?v=yz8YvKRuQL0",
+      "sha256": "3ec62c661b6397c9da17188eadbcd73f16f0c77a5f4a96ddabdb87e7a5bbb3a0",
+      "quote": "all of these things are running on their own program",
+      "offset": 1826
+    }
+  ],
+  "sourceClaim": "Choose concurrent program count with actual practice opportunities in mind. Preserve sequence across missed days and each program's own progression.",
+  "appAdaptations": [
+    "Count distinct currently confirmed, enabled ABC day content, including relevant prerequisite support, instead of reserving three different coverage visits when formal day labels repeat the same work. Keep all formal slots and individual histories. Only adaptive protected ABC changes; explicit continuity opt-out remains formal.",
+    "Higher observed physical recurrence remains a floor. User-visible capacity, reduction scenarios and estimates use the same demand as reservation. No source prescribes this deduplication algorithm or a numerical minimum frequency.",
+    "Skill confirmation can expand distinct coverage but never creates completed work or earned progress. Empty confirmed content does not imply a usable single-day foundation. No dose, load, progression, preparation, cooldown or storage version change."
+  ],
+  "enginePaths": [
+    "engine.js:coreCoverageDays",
+    "engine.js:coreAllocation",
+    "engine.js:rotationCapacity"
+  ],
+  "tests": [
+    "tests/core-day-coverage.js",
+    "tests/browser-core-day-coverage.cjs",
+    "tests/rotation-capacity.js",
+    "tests/core-window.js",
+    "tests/core-scope.js",
+    "tests/maintenance-hosts.js"
+  ],
+  "comparisonCommand": "git show 19adaaa:engine.js > /tmp/prior-engine.js && node scripts/compare-core-days.cjs /tmp/prior-engine.js",
+  "comparisonScope": "Synthetic 80 opportunities, two days/week, 30 minutes, hinge and row confirmed, limited bodyweight equipment; not a universal outcome or physical technique verification.",
+  "comparisonResults": [
+    {
+      "label": "before",
+      "counts": {
+        "workouts": 80,
+        "core": 60,
+        "row": 32,
+        "hinge": 64,
+        "returns": 0
+      },
+      "milestones": {
+        "hingePractice": "2026-06-15",
+        "bodyweightRow": "2026-09-03"
+      }
+    },
+    {
+      "label": "after",
+      "counts": {
+        "workouts": 80,
+        "core": 20,
+        "row": 30,
+        "hinge": 50,
+        "returns": 0
+      },
+      "milestones": {
+        "hingePractice": "2026-06-22",
+        "bodyweightRow": "2026-07-23"
+      }
+    }
+  ],
+  "longitudinalScope": "Nine 96-opportunity histories: 30/45/60 minutes by 2/3/5 days weekly; skill expansion, equipment loss/restore, misses, low readiness, partial work and 28-day absence. Each saves 90 actual workouts; reduced returns remain 18/12/7 by frequency. Safety/time/replay acceptance is not proof of sustainable coverage for all curricula.",
+  "remaining": [
+    "Oversized or genuinely distinct foundational cores and already-begun incompatible methods still require longitudinal work.",
+    "No universal movement-specific maintenance frequency or source-complete curriculum is established.",
+    "All ten release-gate areas remain unresolved; missing master-review essays and physical technique/device verification remain explicit."
+  ],
+  "verification": {
+    "node": "92 registered Node/setup commands passed; final corrections/settings/demo and new core acceptance rerun also passed.",
+    "browser": "All 54 registered browser suites plus shared demo generation passed. Run resumed after process interruption; paired-swing paused-clock smooth-scroll timeout repaired via reduced motion with all real touches/assertions retained.",
+    "checks": "Syntax, suite registration, release gate, coaching anchors, synthesis freshness, generated curriculum/integration reports, demo cross-check, review asset completeness and generated source-ledger/passage artifacts passed.",
+    "limits": "Headless Chromium mobile emulation is not real Android or physical technique acceptance. All ten audit areas remain unresolved."
+  }
+}

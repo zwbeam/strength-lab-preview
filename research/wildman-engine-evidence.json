@@ -462,6 +462,23 @@
         "scope": "Full-stage time feasibility for automatic protected ABC variations and complex substitutions; preserve actual begun methods and independent progression.",
         "remaining": "Whole-core recurrence, already-begun incompatible cycles, physical technique and Android acceptance remain unresolved.",
         "verification": "91 Node/setup suites and final complete 53-browser-suite run pass. Runtime fingerprints and initial harness fixes are recorded in the evidence file. Partial audit only; no row closure."
+      },
+      "distinctCoreDayFollowUp": {
+        "date": "2026-12-03",
+        "status": "partial",
+        "baseCommit": "19adaaa2574acc7d6a4a831a53546408621772ec",
+        "sourceIds": [
+          33
+        ],
+        "evidence": "research/core-day-coverage-evidence.json",
+        "enginePaths": [
+          "engine.js"
+        ],
+        "tests": [
+          "tests/core-day-coverage.js",
+          "tests/browser-core-day-coverage.cjs"
+        ],
+        "adaptation": "Distinct confirmed day-content capacity; observed higher recurrence retained. Exact algorithm is Strength Lab adaptation; no audit closure."
       }
     },
     "Movement-specific progression": {

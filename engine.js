@@ -816,6 +816,23 @@ function coreScopeIds(s,block,opts={}){
  const days=Array.from({length:6},(_,n)=>abcDaysFor(s,n,opts).map((d,i)=>abcFallbackFor(s,d,i))).flat();
  return [...new Set(days.flatMap(d=>d.ids))];
 }
+// Count distinct currently confirmed ABC day content, not duplicate labels.
+// Observed physical recurrence can still require more visits than this floor.
+function coreCoverageDays(s,block,opts){
+ const formal=BLOCKS[block].days.length;
+ if(block!=='abc'||s.programComposition?.continuity===false)return formal;
+ const choices=Array.from({length:6},(_,n)=>abcDaysFor(s,n,opts).map((d,i)=>abcFallbackFor(s,d,i)));
+ const known=id=>movementEnabled(s,id)&&(MOVES[id].requires||[]).every(key=>s.skills?.[key]===true);
+ const signature=ids=>[...new Set(ids)].sort().join('|');
+ const groups=Array.from({length:formal},(_,i)=>choices.flatMap(days=>days[i].ids.filter(known)));
+ if(new Set(groups.map(signature).filter(Boolean)).size===formal)return formal;
+ // Only partial/duplicate days need the extra prerequisite-support inspection.
+ const support=new Map();for(const days of choices)for(const [i,day] of days.entries()){
+  const key=signature(day.ids);if(!support.has(key))support.set(key,supportingMoves(s,day.ids,opts).filter(known));
+  groups[i].push(...support.get(key));
+ }
+ return new Set(groups.map(signature).filter(Boolean)).size||formal;
+}
 function blockPlan(s,opts={}){
  opts={...opts,now:opts.now??new Date()};opts.readiness??=readinessFor(s,opts.now);
  const through=opts.evidenceThrough??opts.now,timeline=sessionsThrough(s,through,opts.projection).sort((a,b)=>calendarDay(a.date)-calendarDay(b.date));
@@ -1065,12 +1082,12 @@ function movementCadence(s,ids,now,absenceDays,evidenceThrough){
  }
  return rows.sort((a,b)=>Number(b.repeatedReentry)-Number(a.repeatedReentry)||b.reentries-a.reentries||a.id.localeCompare(b.id));
 }
-// Advisory round-robin program-day recurrence, not movement qualification or a promised schedule.
-function rotationCapacity(s,candidates,trainingDays){
+// Advisory round-robin coverage recurrence, not qualification or a promised schedule.
+function rotationCapacity(s,candidates,trainingDays,opts,allocation){
  const effectiveDaysPerWeek=Math.min(s.trainingPreferences?.daysPerWeek||3,weeklyTrainingLimit(s));
  const ready=candidates.filter(x=>x.p.items.length),observedSpan=trainingDays.length>=4?trainingDays.at(-1)-trainingDays[0]:null;
  // Multiply integer day/visit counts before dividing, avoiding a spurious extra day at whole-week boundaries.
- const programs=ready.map(x=>{const programDays=BLOCKS[x.block].days.length,visits=ready.length*programDays;return{block:x.block,programDays,estimatedReturnDays:Math.ceil(Math.max(7*visits/effectiveDaysPerWeek,observedSpan===null?0:observedSpan*visits/(trainingDays.length-1)))}});
+ const programs=ready.map(x=>{const formalProgramDays=BLOCKS[x.block].days.length,programDays=x.block===s.programComposition?.coreBlock?coreCoverageDays(s,x.block,opts):formalProgramDays,coverageVisits=x.block===s.programComposition?.coreBlock?Math.max(programDays,allocation?.details.requiredCoreVisits||0):programDays,visits=ready.length*coverageVisits;return{block:x.block,programDays,...(coverageVisits!==programDays?{coverageVisits}:{}),...(programDays!==formalProgramDays?{formalProgramDays}:{}),estimatedReturnDays:Math.ceil(Math.max(7*visits/effectiveDaysPerWeek,observedSpan===null?0:observedSpan*visits/(trainingDays.length-1)))}});
  return{basis:observedSpan===null?'configured-capacity':'capacity-and-observed-pace',effectiveDaysPerWeek,readyBlocks:ready.length,blockedBlocks:candidates.length-ready.length,programs,longestReturnDays:programs.length?Math.max(...programs.map(x=>x.estimatedReturnDays)):null};
 }
 function continuityCandidate(s,candidates,history,opts){
@@ -1133,7 +1150,7 @@ function coreAllocation(s,candidates,history,opts){
  const dates=[...new Set(physical.map(x=>calendarDay(x.date)))].sort((a,b)=>a-b);
  const capacity=Math.min(s.trainingPreferences?.daysPerWeek||3,weeklyTrainingLimit(s));
  const observed=dates.length>=4?7*(dates.length-1)/(dates.at(-1)-dates[0]):capacity;
- const pace=Math.min(capacity,observed),returnDays=s.trainingDefaults?.reentryDays??14,programDays=BLOCKS[coreBlock].days.length;
+ const pace=Math.min(capacity,observed),returnDays=s.trainingDefaults?.reentryDays??14,formalProgramDays=BLOCKS[coreBlock].days.length,programDays=coreCoverageDays(s,coreBlock,opts);
  // Deferred work may need more core opportunities than the formal day count.
  // Measure actual recurrence in core visits, never fabricate component credit.
  const coreHistory=physical.filter(x=>physicalBlock(x)===coreBlock),lastSeen=new Map(),returns=new Map();
@@ -1167,7 +1184,7 @@ function coreAllocation(s,candidates,history,opts){
  let run=0;for(let i=visits.length-1;i>=0&&visits[i]===coreBlock;i--)run++;
  const other=candidates.find(x=>x.block!==coreBlock&&x.p.items.length);
  const owed=core?.p.items.length>0&&(share===1||run<3||!other)&&coreVisits+1e-8<Math.ceil((visits.length+1)*share-1e-8);
- return{candidate:owed?core:null,other,details:{coreBlock,programDays,requiredCoreVisits,reservationResetDays:returnDays,reservationStart:new Date(reservationStart*86400000).toISOString().slice(0,10),actualOpportunities:actual.length,actualCoreVisits:actual.filter(x=>x===coreBlock).length,reserved:owed,effectiveDaysPerWeek:pace,targetShare:share,ready:!!core?.p.items.length,capacityLimited:share===1,reason:owed?(coreDates.length&&day-coreDates.at(-1)>returnDays?'Resume the selected core after its training gap before adding developing work.':'Reserve this opportunity for the selected core before adding more rotation gaps.')+(share===1?' At the current pace and observed core coverage, this core uses the full return-window capacity. Other programs remain selected; review available time and program scope.':''):!core?.p.items.length?'The selected core is currently blocked; its gates remain in force.':'Core capacity is reserved; an eligible developing program can use this opportunity.'}};
+ return{candidate:owed?core:null,other,details:{coreBlock,programDays,...(programDays!==formalProgramDays?{formalProgramDays}:{}),requiredCoreVisits,reservationResetDays:returnDays,reservationStart:new Date(reservationStart*86400000).toISOString().slice(0,10),actualOpportunities:actual.length,actualCoreVisits:actual.filter(x=>x===coreBlock).length,reserved:owed,effectiveDaysPerWeek:pace,targetShare:share,ready:!!core?.p.items.length,capacityLimited:share===1,reason:(owed?(coreDates.length&&day-coreDates.at(-1)>returnDays?'Resume the selected core after its training gap before adding developing work.':'Reserve this opportunity for the selected core before adding more rotation gaps.')+(share===1?' At the current pace and observed core coverage, this core uses the full return-window capacity. Other programs remain selected; review available time and program scope.':''):!core?.p.items.length?'The selected core is currently blocked; its gates remain in force.':'Core capacity is reserved; an eligible developing program can use this opportunity.')+(programDays<formalProgramDays?' Current foundation days repeat the same confirmed movements. They remain in training while other eligible practice can use the remaining room.':'')}};
 }
 function protectedMinutes(items){let used=0,previous=null;for(const rx of items){const finalRest=!rx.roundSeconds&&!rx.continuous?(rx.rest||0)/60:0;const transition=previous?(previous.betweenExercises||(!previous.roundSeconds&&!previous.continuous?previous.rest:0)||0)/60:0;used+=minutesFor(rx)-finalRest+transition;previous=rx;}return used;}
 function curatedPlan(plan,allowed){
@@ -1342,7 +1359,7 @@ function plan(s,opts={}){
  const pending=pendingThrough(s,p.block,opts.evidenceThrough??opts.now);
  // Observed cadence is planning feedback, never a progression or medical rule.
  const trainingDays=[...new Set(history.filter(x=>day-calendarDay(x.date)<56&&(x.items||[]).some(y=>y.actualSets>0)).map(x=>calendarDay(x.date)))].sort((a,b)=>a-b);
- const rotation=rotationCapacity(s,candidates,trainingDays),estimatedReturnDays=trainingDays.length>=4&&rotation.readyBlocks?Math.ceil((trainingDays.at(-1)-trainingDays[0])/(trainingDays.length-1)*rotation.readyBlocks):null;
+ const rotation=rotationCapacity(s,candidates,trainingDays,opts,allocation),estimatedReturnDays=trainingDays.length>=4&&rotation.readyBlocks?Math.ceil((trainingDays.at(-1)-trainingDays[0])/(trainingDays.length-1)*rotation.readyBlocks):null;
  const absenceDays=s.trainingDefaults?.reentryDays??14;
  const activeIds=[...new Set(candidates.flatMap(x=>[...(x.block===c.coreBlock?coreScopeIds(s,x.block,opts):BLOCKS[x.block].days.flatMap(d=>d.ids)),...x.p.items.map(rx=>rx.id)]))].filter(id=>movementEnabled(s,id));
  const movementRows=opts.projection?[]:movementCadence(s,activeIds,opts.now,absenceDays,opts.evidenceThrough);
@@ -1353,18 +1370,18 @@ function plan(s,opts={}){
  // Use the observed training pace when it is slower than configured capacity.
  const observedDaysPerWeek=trainingDays.length>=4?7*(trainingDays.length-1)/(trainingDays.at(-1)-trainingDays[0]):rotation.effectiveDaysPerWeek;
  const planningDaysPerWeek=Math.min(rotation.effectiveDaysPerWeek,observedDaysPerWeek);
- const feasiblePrograms=slowest?Math.max(0,Math.floor((absenceDays*planningDaysPerWeek)/(7*slowest.programDays))):0;
+ const feasiblePrograms=slowest?Math.max(0,Math.floor((absenceDays*planningDaysPerWeek)/(7*(slowest.coverageVisits||slowest.programDays)))):0;
  // Preview a single-block reduction without changing the saved program or
  // overriding the athlete's selected curriculum. This is only a capacity estimate.
  const coreBlock=s.programComposition?.coreBlock;
  const coreIsReady=typeof coreBlock==='string'&&rotation.programs.some(x=>x.block===coreBlock);
  const removalOptions=rotation.programs.length>1?rotation.programs.map(removed=>{
   const remaining=rotation.programs.filter(x=>x.block!==removed.block);
-  const longest=Math.max(...remaining.map(x=>Math.ceil(7*remaining.length*x.programDays/planningDaysPerWeek)));
+  const longest=Math.max(...remaining.map(x=>Math.ceil(7*remaining.length*(x.coverageVisits||x.programDays)/planningDaysPerWeek)));
   return{remove:removed.block,remainingLongestReturnDays:longest,withinReturnWindow:longest<=absenceDays,removesProtectedCore:coreIsReady&&removed.block===coreBlock};
  }).sort((a,b)=>Number(a.removesProtectedCore)-Number(b.removesProtectedCore)||a.remainingLongestReturnDays-b.remainingLongestReturnDays||a.remove.localeCompare(b.remove)):[];
  const rotationAdjustment=slowest&&slowest.estimatedReturnDays>absenceDays?{currentLongestReturnDays:rotation.longestReturnDays,returnWindowDays:absenceDays,removalOptions,preferredScenario:removalOptions[0]||null,fastestScenario:[...removalOptions].sort((a,b)=>a.remainingLongestReturnDays-b.remainingLongestReturnDays||a.remove.localeCompare(b.remove))[0]||null}:null;
- const rotationWarning=slowest&&slowest.estimatedReturnDays>absenceDays?'In a simple rotation across '+rotation.readyBlocks+' currently ready programs at '+rotation.effectiveDaysPerWeek+' days/week capacity'+(rotation.basis==='capacity-and-observed-pace'?' and your recorded pace':'')+', '+BLOCKS[slowest.block].name+' has '+slowest.programDays+' program day'+(slowest.programDays===1?'':'s')+' recurring about every '+slowest.estimatedReturnDays+' days. For movements not practiced elsewhere, that can exceed your '+absenceDays+'-day return window. '+' At this pace, approximately '+feasiblePrograms+' program'+(feasiblePrograms===1?'':'s')+' of this length fit the return window; reduce simultaneous programs or choose shorter blocks. This is planning guidance, not an automatic change. Movement overlap and priority scheduling can change this estimate.':null;
+ const rotationWarning=slowest&&slowest.estimatedReturnDays>absenceDays?'In a simple rotation across '+rotation.readyBlocks+' currently ready programs at '+rotation.effectiveDaysPerWeek+' days/week capacity'+(rotation.basis==='capacity-and-observed-pace'?' and your recorded pace':'')+', '+BLOCKS[slowest.block].name+' has '+(slowest.coverageVisits||slowest.programDays)+(slowest.formalProgramDays||slowest.coverageVisits?' coverage visit':' program day')+((slowest.coverageVisits||slowest.programDays)===1?'':'s')+' recurring about every '+slowest.estimatedReturnDays+' days. For movements not practiced elsewhere, that can exceed your '+absenceDays+'-day return window. '+' At this pace, approximately '+feasiblePrograms+' program'+(feasiblePrograms===1?'':'s')+' of this length fit the return window; reduce simultaneous programs or choose shorter blocks. This is planning guidance, not an automatic change. Movement overlap and priority scheduling can change this estimate.':null;
  const cadence={rotation,rotationAdjustment,movements:movementRows.filter(x=>x.repeatedReentry||x.atRisk).slice(0,3),movementSummary:{observed:movementRows.length,repeatedReentry:repeated.length,atRisk:risk.length},retention:retention?{id:retention.id,block:chosen.block}:null,continuity:continuity?{id:continuity.id,block:chosen.block,...(continuity.developing?{developing:true}:{})}:null,sampleDays:trainingDays.length,estimatedReturnDays,absenceDays,warning:movementWarning||rotationWarning||(estimatedReturnDays!==null&&estimatedReturnDays>absenceDays?'At your recent training frequency, revisiting every selected block may take longer than the absence window. Consider fewer active blocks; do not add catch-up work.':null)};
  const reason=!p.items.length?'All selected blocks are currently blocked or do not fit. Review the reasons below.':
   (unfinished?'Continue the last unfinished workout before later blocks.':allocation?.candidate?allocation.details.reason:retention?'Revisit '+MOVES[retention.id].name+' before its configured return window is exceeded, based on your recorded training frequency.':curriculum?.managed?curriculum.details.reason:continuity?continuity.reason+' for '+MOVES[continuity.id].name+'. Existing progression and recovery requirements still apply.':allocation?.other===chosen?allocation.details.reason:chosen.last<0?'This selected block has not yet been practiced.':'This is the least recently practiced selected block that is ready and fits today.')+

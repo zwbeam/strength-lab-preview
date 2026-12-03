@@ -18,6 +18,23 @@ completion counter.
 
 ## Immediate engineering task
 
+
+Distinct foundation coverage (December 3): adaptive protected ABC reserves distinct
+currently confirmed day content rather than counting identical fallback work
+three times. Formal slots, prerequisites, actual histories and higher observed
+recurrence demands remain. Capacity guidance and reduction scenarios use the same
+demand. See research/core-day-coverage-evidence.json. In the scoped two-day/week
+30-minute comparison, row qualification is six weeks earlier and hinge one week
+later; both retain actual practice and neither has reduced returns. Nine changed-
+condition histories retain strict budgets and backup replay but still report
+returns after absences/partials. This is C08-informed app accounting, not a new
+Wildman frequency prescription. No gate is closed.
+
+Next: investigate genuinely distinct crowded foundations and incompatible begun
+cycles against the reconciled specification. Do not restart source cataloging or
+claim broad sustainability from the limited-skill improvement.
+
+
 Automatic ABC variations now use the same full-stage time check as new learning
 programs: paired work, snatch and eligible-complex substitutions wait when their
 unstarted cycle cannot fit. Actual begun work and explicit opt-outs remain intact.

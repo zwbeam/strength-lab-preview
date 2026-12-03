@@ -534,3 +534,15 @@ Chronological follow-up evidence (2026-11-30): planning uses a date-sorted copy 
 filtered history. Imported record order and history date corrections must not
 choose a different latest physical core visit. Saved records and same-day order
 remain intact. See research/core-history-order-evidence.json. All ten areas stay open.
+
+
+Distinct foundation coverage (December 3): adaptive protected ABC reserves distinct
+currently confirmed day content rather than counting identical fallback work
+three times. Formal slots, prerequisites, actual histories and higher observed
+recurrence demands remain. Capacity guidance and reduction scenarios use the same
+demand. See research/core-day-coverage-evidence.json. In the scoped two-day/week
+30-minute comparison, row qualification is six weeks earlier and hinge one week
+later; both retain actual practice and neither has reduced returns. Nine changed-
+condition histories retain strict budgets and backup replay but still report
+returns after absences/partials. This is C08-informed app accounting, not a new
+Wildman frequency prescription. No gate is closed.
