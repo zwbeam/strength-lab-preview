@@ -93,3 +93,28 @@ its existence does not repair the corrupted source.
 Actual artifact identities, fingerprints and import scope are recorded in the
 same reconciliation register. No duplicate transcript-review totals are added.
 Other packets/manuscript sections still require comparison before full closure.
+
+
+## Q&A source-lineage and progression-exception comparison
+
+Read the complete supplied May 26 final review and both complementary May 21
+review files. The May 21 continuation covers 32,000–93,110; its earlier partial
+holds 0–32,000 and must remain part of the source record. In contrast, final
+combined May 13/May 26/June 2 reviews are preferred over their earlier partial
+checkpoints for thematic reuse. Six checkpoint dispositions record that lineage
+without claiming those earlier files were independently reread. Originals remain
+preserved. Historical v49 missing-journal/resume directions and rejected duplicate
+queues are contextual records, not instructions to restart completed work.
+
+Most Q&A content corroborates the model: real work demands, modality-specific
+skills, space/equipment constraints, distributed practice, actual variant identity,
+learning before unrestricted flow, and exclusions for unsupported clinical,
+fasting, improvised apparatus and sport-specific claims. It does not require new
+features for every discussion topic.
+
+G9 adds the explicit get-up exception to timed plateau progression. G10 makes
+hand-tolerance interruption of a numerical target explicit. Relevant original
+passages #557/#481 were checked; no new complete-original review count is added.
+The historical rest, frequency and load examples remain scoped rather than
+merged into a universal formula. Remaining unreconciled material still needs
+comparison before whole-research closure is claimed.

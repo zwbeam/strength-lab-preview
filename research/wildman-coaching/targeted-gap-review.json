@@ -7,7 +7,8 @@
     "Previously reconciled final review packets and source method matrix",
     "Targeted original checks #566/#579/#59/#528/#513",
     "Four further supplied final packets read completely: v22 closeout, v24 interviews, five reviews v20, and continuation v17 (15 usable source reviews plus the excluded-source note); original #596/#674 programming passages checked.",
-    "Four further final packets fully compared: v18 four-source, v19 four-source, v21 two-source and v15 five-source continuation; original #539/#709/#711 relevant passages checked."
+    "Four further final packets fully compared: v18 four-source, v19 four-source, v21 two-source and v15 five-source continuation; original #539/#709/#711 relevant passages checked.",
+    "May 26 final full review read completely; May 21 complementary partial and continuation reviews read completely; historical v49 reconciliation and duplicate-correction notes read. Original #557 get-up and #481 hand-response passages checked."
   ],
   "findings": [
     {
@@ -205,6 +206,45 @@
           "sha256": "499f3945045a25aef4e4601cf792bd118042a918fa3dbc009d52aff32409f572",
           "quote": "we don't have a wheelchair here",
           "offset": 645
+        }
+      ]
+    },
+    {
+      "id": "G9",
+      "gap": "Timed repetition plateau is not a universal get-up load trigger",
+      "resolution": "Preserve the explicit get-up exception: timing success alone does not determine the next weight; structure and confidence remain contextual.",
+      "classification": "explicit source exception to numerical progression",
+      "boundary": "The six-workout/near-zero-change statement is scoped to the named timed-program examples. Three-to-ten-minute get-up development and heavy single reps are examples, not an automatic protocol.",
+      "evidence": [
+        {
+          "sourceId": 557,
+          "url": "https://www.youtube.com/watch?v=cCEWf6UHyJI",
+          "sha256": "16fbe4d5da5a46a3c6e8dec790729492705343a0bd5fc7b1196e456bc50decdb",
+          "quote": "turkish get up is much weirder uh there's not really a good way to determine that that i know of",
+          "offset": 50551
+        },
+        {
+          "sourceId": 557,
+          "url": "https://www.youtube.com/watch?v=cCEWf6UHyJI",
+          "sha256": "16fbe4d5da5a46a3c6e8dec790729492705343a0bd5fc7b1196e456bc50decdb",
+          "quote": "i have people repeat things until they feel confident and they can hold structure the entire time",
+          "offset": 50776
+        }
+      ]
+    },
+    {
+      "id": "G10",
+      "gap": "Planned numbers cannot override actual grip tolerance",
+      "resolution": "Adverse hand response can interrupt the session and defer the numerical target; physical work can justify shorter controlled training or rest.",
+      "classification": "source tolerance boundary plus app recording requirement",
+      "boundary": "The two/three-day retry and recovery examples are not universal buffers; wound-care and clinical recommendations are excluded. Reduced work is recorded honestly.",
+      "evidence": [
+        {
+          "sourceId": 481,
+          "url": "https://www.youtube.com/watch?v=gmLExrElmVk",
+          "sha256": "26ee6d27df7613b8e0846e4bc45a325495bd299ef9958a7c5f451b0180ace2fb",
+          "quote": "you want to complete your numbers for that day but you need to stop and then come back and repeat that workout again in two or three days",
+          "offset": 44546
         }
       ]
     }

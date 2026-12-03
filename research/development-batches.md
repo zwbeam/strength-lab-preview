@@ -2752,3 +2752,19 @@ synthesis freshness/regressions, conservative gate, whitespace and 51-asset
 freeze checks. Original checkout preserves 18 dirty entries. No app changes,
 new original full-review totals or release-gate closures claimed. Remaining
 packet/manuscript substantive comparison continues.
+
+
+## Q&A exception and review-lineage reconciliation
+
+Read full supplied May 26 final and complementary May 21 partial/continuation
+reviews, plus historical v49 and duplicate-correction notes. Original #557/#481
+passages checked. G9/G10 integrate the get-up exception to timed plateau rules
+and stopping numerical targets for adverse hand response. Six earlier Q&A
+checkpoint lineage dispositions avoid duplicate thematic work; these dispositions
+do not claim independent rereading. May 21 earlier partial remains necessary.
+
+Passed all 27 actual-artifact fingerprints, coaching/gap evidence checks,
+synthesis freshness/regressions, conservative gate, diff and runtime-freeze
+checks. All 51 runtime assets unchanged; original 18 dirty entries preserved.
+Remaining thematic comparison active; no whole-archive completion, application
+regressions, clinical verification or gate closure claimed.

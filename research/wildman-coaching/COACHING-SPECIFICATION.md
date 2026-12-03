@@ -165,6 +165,20 @@ No calendar count, weight target or number of prior cycles guarantees permanent
 mastery. Progress can mean more useful control, work, endurance or complexity as
 well as heavier loads. Select changes intentionally rather than harder forever.
 
+### A numerical plateau has method-specific limits
+
+In #557 the near-zero repetition-change signal after repeated timed workouts is
+explicitly contrasted with Turkish get-up load selection: Wildman says he does
+not know a reliable mathematical get-up rule and considers structure/confidence.
+Do not convert that plateau example into a global automatic load trigger. Its
+get-up time-development and heavy-single alternatives are contextual examples,
+not qualification from a completed clock (G9).
+
+The target count cannot override actual tolerance. #481 advises stopping before
+hand damage rather than forcing the day's numbers, with later return to the task.
+This supports recording partial work and adjusting demand; its retry interval is
+not a universal recovery buffer or wound-treatment instruction (G10).
+
 ## 5. Fit the complete session to real time
 
 Count preparation, work, actual prescribed rest, equipment changes, transitions

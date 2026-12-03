@@ -17,7 +17,11 @@ all remaining packets were checked. Four further final packets (v22 closeout,
 v24 interviews, five-review v20 and continuation v17) are now reconciled.
 Four more final packets (v18 four-source, v19 four-source, v21 two-source,
 v15 five-source) are now reconciled; G7/G8 integrate accessible entry and actual
-equipment configuration. Do not repeat these imports.
+equipment configuration. Do not repeat these imports. May 26 final and both complementary May 21
+review files are now reconciled; G9/G10 preserve the get-up plateau exception
+and hand-tolerance boundaries. Six earlier Q&A checkpoints have lineage
+dispositions; May 21 partial is complementary, not superseded. Historical v49
+resume/duplicate notes are not current work instructions.
 G5/G6 preserve purpose-specific club endpoint and recurring/episodic-program
 scope; do not repeat those imports.
 Runtime remains frozen; preserve all user data and history.

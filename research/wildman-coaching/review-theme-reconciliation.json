@@ -305,6 +305,186 @@
         "TARGETED-GAP-REVIEW.md"
       ],
       "status": "reconciled within stated scope; not new whole-original review certification"
+    },
+    {
+      "artifact": "research_notes/Strength_Lab_May26_QA_Full_Review_v3.md",
+      "sha256": "3c41025bae2241a71a9e8f5593fd17b0441e742bd25a2d10d5522f12ed28dd36",
+      "reconciliationScope": "Complete supplied combined review read and compared; original #557 get-up passage checked. Earlier partial checkpoints are included in final combined coverage.",
+      "themes": [
+        "get-up load exception",
+        "physical work and recovery",
+        "interleaving modalities",
+        "individualized cues",
+        "historical proposals"
+      ],
+      "sourceKeys": [
+        "cCEWf6UHyJI"
+      ],
+      "destinations": [
+        "COACHING-SPECIFICATION.md",
+        "TARGETED-GAP-REVIEW.md"
+      ],
+      "status": "reconciled within stated scope; not new whole-original review certification"
+    },
+    {
+      "artifact": "research_notes/Strength_Lab_Live_May21_Full_Review_v2.md",
+      "sha256": "f8dacd83ca001b408cafe72b9c65c303dafb0d50df9eafadba00eeca2ec08b45",
+      "reconciliationScope": "Complete supplied continuation review read; covers 32000\u201393110 and requires the separate earlier partial file. Original #481 hand-response passage checked.",
+      "themes": [
+        "skill depth versus flow",
+        "grip tolerance",
+        "method variants",
+        "plateau scope",
+        "source limitations"
+      ],
+      "sourceKeys": [
+        "gmLExrElmVk"
+      ],
+      "destinations": [
+        "COACHING-SPECIFICATION.md",
+        "TARGETED-GAP-REVIEW.md"
+      ],
+      "status": "reconciled within stated scope; not new whole-original review certification"
+    },
+    {
+      "artifact": "research_notes/Strength_Lab_Live_May21_Partial_Review_v1.md",
+      "sha256": "44b8449242b9a87b76132429b0649a6e8620219a8b2612b72698ff0fc5605864",
+      "reconciliationScope": "Complete supplied partial review read; covers 0\u201332000 and is complementary to, not superseded by, the full-review continuation. No new whole-original review certified.",
+      "themes": [
+        "distributed practice",
+        "substitution limits",
+        "graded learning",
+        "historical method examples"
+      ],
+      "sourceKeys": [
+        "gmLExrElmVk"
+      ],
+      "destinations": [
+        "COACHING-SPECIFICATION.md",
+        "TARGETED-GAP-REVIEW.md"
+      ],
+      "status": "reconciled within stated scope; not new whole-original review certification"
+    },
+    {
+      "artifact": "research_notes/Strength_Lab_v49_Reconciliation_and_Resume.md",
+      "sha256": "e4c3c902383dcc28c43b203b506c01690761c2ced7eaac15ed80a316c042f7b6",
+      "reconciliationScope": "Complete historical reconciliation note read; missing-journal and resume instructions reflect an older checkpoint and do not override the current supplied combined coverage.",
+      "themes": [
+        "historical provenance",
+        "duplicate accounting"
+      ],
+      "sourceKeys": [],
+      "destinations": [
+        "COACHING-SPECIFICATION.md",
+        "TARGETED-GAP-REVIEW.md"
+      ],
+      "status": "historical control note reconciled; not current work order"
+    },
+    {
+      "artifact": "research_notes/Strength_Lab_Deduplication_and_Reviews.md",
+      "sha256": "a729a44a720492101fcba23415d1cf04d3494bf9497c6b346aa7d30937cfe0bf",
+      "reconciliationScope": "Complete correction/supplement note read; duplicate source completions must not be counted again. Technical supplements corroborate existing variant/skill boundaries; no new prescription derived.",
+      "themes": [
+        "duplicate rejection",
+        "supplementary instruction",
+        "excluded captions"
+      ],
+      "sourceKeys": [],
+      "destinations": [
+        "COACHING-SPECIFICATION.md",
+        "TARGETED-GAP-REVIEW.md"
+      ],
+      "status": "reconciled within stated scope; not new whole-original review certification"
+    },
+    {
+      "artifact": "research_notes/Strength_Lab_May13_QA_Partial_Review_v1.md",
+      "sha256": "d85bda909917827408621ecc5a66fd3c0edd9b63c367edf519589db258374d09",
+      "reconciliationScope": "Earlier checkpoint retained. Reuse the already inspected final combined review Strength_Lab_May13_QA_Full_Review_v2.md for thematic comparison. This is a lineage disposition, not an assertion that this partial was independently reread or every sentence compared.",
+      "themes": [
+        "review lineage",
+        "avoid duplicate work"
+      ],
+      "sourceKeys": [],
+      "destinations": [
+        "COACHING-SPECIFICATION.md",
+        "TARGETED-GAP-REVIEW.md"
+      ],
+      "status": "earlier checkpoint; final combined review preferred"
+    },
+    {
+      "artifact": "research_notes/Strength_Lab_May26_QA_Partial_Review_v1.md",
+      "sha256": "2e5d9d9f1c8accda87cc068a43a85863bd58d2191f07223d93ef6ac95dc6db00",
+      "reconciliationScope": "Earlier checkpoint retained. Reuse the already inspected final combined review Strength_Lab_May26_QA_Full_Review_v3.md for thematic comparison. This is a lineage disposition, not an assertion that this partial was independently reread or every sentence compared.",
+      "themes": [
+        "review lineage",
+        "avoid duplicate work"
+      ],
+      "sourceKeys": [],
+      "destinations": [
+        "COACHING-SPECIFICATION.md",
+        "TARGETED-GAP-REVIEW.md"
+      ],
+      "status": "earlier checkpoint; final combined review preferred"
+    },
+    {
+      "artifact": "research_notes/Strength_Lab_May26_QA_Partial_Review_v2.md",
+      "sha256": "cf494253401e183158f8df1e6689914fa414ea513f701dc07e2337172016b196",
+      "reconciliationScope": "Earlier checkpoint retained. Reuse the already inspected final combined review Strength_Lab_May26_QA_Full_Review_v3.md for thematic comparison. This is a lineage disposition, not an assertion that this partial was independently reread or every sentence compared.",
+      "themes": [
+        "review lineage",
+        "avoid duplicate work"
+      ],
+      "sourceKeys": [],
+      "destinations": [
+        "COACHING-SPECIFICATION.md",
+        "TARGETED-GAP-REVIEW.md"
+      ],
+      "status": "earlier checkpoint; final combined review preferred"
+    },
+    {
+      "artifact": "research_notes/Strength_Lab_June_2_QA_Partial_Review_v1.md",
+      "sha256": "df6b9686b4da491a08a92f3fb28443ec47a1f890378f8abfd6b575a4eb1e45a3",
+      "reconciliationScope": "Earlier checkpoint retained. Reuse the already inspected final combined review Strength_Lab_June_2_QA_Combined_Independent_Review.md for thematic comparison. This is a lineage disposition, not an assertion that this partial was independently reread or every sentence compared.",
+      "themes": [
+        "review lineage",
+        "avoid duplicate work"
+      ],
+      "sourceKeys": [],
+      "destinations": [
+        "COACHING-SPECIFICATION.md",
+        "TARGETED-GAP-REVIEW.md"
+      ],
+      "status": "earlier checkpoint; final combined review preferred"
+    },
+    {
+      "artifact": "research_notes/Strength_Lab_June_2_QA_Partial_Review_v2.md",
+      "sha256": "5fb26ab2f91af36892d430a1c757942e40aff7a7b4c54b08c477a60382e39d5c",
+      "reconciliationScope": "Earlier checkpoint retained. Reuse the already inspected final combined review Strength_Lab_June_2_QA_Combined_Independent_Review.md for thematic comparison. This is a lineage disposition, not an assertion that this partial was independently reread or every sentence compared.",
+      "themes": [
+        "review lineage",
+        "avoid duplicate work"
+      ],
+      "sourceKeys": [],
+      "destinations": [
+        "COACHING-SPECIFICATION.md",
+        "TARGETED-GAP-REVIEW.md"
+      ],
+      "status": "earlier checkpoint; final combined review preferred"
+    },
+    {
+      "artifact": "research_notes/Strength_Lab_June_2_QA_Partial_Review_v3.md",
+      "sha256": "36b384cb16c0eb3833a9233b2fcb4b237afc5b2576a9075bd999ab3d39e55a77",
+      "reconciliationScope": "Earlier checkpoint retained. Reuse the already inspected final combined review Strength_Lab_June_2_QA_Combined_Independent_Review.md for thematic comparison. This is a lineage disposition, not an assertion that this partial was independently reread or every sentence compared.",
+      "themes": [
+        "review lineage",
+        "avoid duplicate work"
+      ],
+      "sourceKeys": [],
+      "destinations": [
+        "COACHING-SPECIFICATION.md",
+        "TARGETED-GAP-REVIEW.md"
+      ],
+      "status": "earlier checkpoint; final combined review preferred"
     }
   ],
   "remaining": "Other supplied reviews and manuscript sections still require thematic reconciliation. File presence, source-ID occurrence and title tags do not certify integration."
