@@ -1,5 +1,17 @@
 # Continue Strength Lab integration
 
+## Current deliverable — consolidated model, then one targeted gap review
+
+Read research/wildman-coaching/COACHING-SPECIFICATION.md as the single coaching
+decision reference. Earlier accumulated detail is preserved in
+SUPPORTING-SYNTHESIS-NOTES.md. Do not add more generic philosophy chapters or
+treat growing rule counts as completion. Reconcile remaining supplied reviews
+and manuscript against the consolidated model for substantive additions or
+contradictions, identify which gaps block the bounded coach, and then assess
+readiness for engine comparison. Do not resume sequential transcript rereading.
+Runtime remains frozen; preserve all user data and history.
+
+
 ## Active direction: philosophy synthesis only
 
 The user has frozen feature, interface and programming development at preview

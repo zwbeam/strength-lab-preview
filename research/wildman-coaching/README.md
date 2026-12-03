@@ -23,6 +23,16 @@ reuse existing synthesis by topic; target originals only where verification or
 missing detail requires them. The 622 remaining register entries are not an
 unread-source queue. Keep the supplied raw research private/local.
 
+## Single decision reference
+
+COACHING-SPECIFICATION.md is now the consolidated core model. Prior accumulated
+detail is preserved in SUPPORTING-SYNTHESIS-NOTES.md. Supporting matrices are
+evidence detail, not parallel specifications. The remaining deliverable is one
+targeted thematic gap review of supplied research against the model, with an
+explicit distinction between first-coach blockers and unsupported/out-of-scope
+claims. Do not substitute another rule batch or generic philosophy document for
+that deliverable. Full archive reconciliation is not claimed complete.
+
 ## Research method
 
 1. Read complete archived sources, not just keyword matches. Existing complete

@@ -2689,3 +2689,16 @@ checks. All 51 runtime assets unchanged; original dirty checkout retains 18
 entries. All ten release gates remain open; no browser/physical verification
 claimed for this research-only batch. Next: remaining final-packet/manuscript
 themes, advanced pathways and substitution evidence.
+
+
+## Consolidated coaching decision reference
+
+Reorganized COACHING-SPECIFICATION.md into one coherent core decision model,
+covering purpose, entry, finite composition, method identity, earned progression,
+whole-session time, preparation/cooldown, recovery, foundations and reliable
+records. Preserved earlier detail in SUPPORTING-SYNTHESIS-NOTES.md. Explicitly
+separated source teaching, app adaptations, unresolved evidence and its effect.
+No new rule-count milestone or whole-archive completion is claimed. Current
+continuation now requires a targeted substantive gap review against this one
+reference rather than further generic philosophy chapters or sequential rereads.
+Runtime freeze remains in force.
