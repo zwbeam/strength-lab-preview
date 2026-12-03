@@ -1,0 +1,89 @@
+{
+  "date": "2026-12-03",
+  "baseCommit": "5f3935c",
+  "status": "partial",
+  "sources": [
+    {
+      "id": 404,
+      "file": "sources-13.json",
+      "title": "Kettlebell Program Design for Beginners - Tetris of Training Part 1",
+      "url": "https://www.youtube.com/watch?v=sAcBo4H__hE",
+      "sha256": "0d099957e23306ec84dbcdef69940c869c35b26d50ad8117fa6b5e84204a11b4",
+      "quotes": [
+        "you want to spend the majority of your time developing your fundamentals",
+        "the goal is to try to not repeat two of the exact same things two days in a row in the beginning of training"
+      ],
+      "timestamps": null
+    },
+    {
+      "id": 548,
+      "file": "sources-18.json",
+      "title": "Program Design 4 - Basic Kettlebell, 2 Hand Heavy Club, Single arm Club - Training Tetris",
+      "url": "https://www.youtube.com/watch?v=XYuiOsBAvXI",
+      "sha256": "0cdb4d3f1e34f4c8076a90aa4af3133e4b9b693650bff28c68f6b871c2a7dbb2",
+      "quotes": [
+        "we are going to keep these as fundamental programs",
+        "we tend to push people into kettlebells first"
+      ],
+      "timestamps": null
+    },
+    {
+      "id": 288,
+      "file": "sources-09.json",
+      "title": "Kettlebell -the order of operation of learning",
+      "url": "https://www.youtube.com/watch?v=LH5Na78H1pk",
+      "sha256": "16645fd95114060d7c337a674bd007519fd6b8d0029f8de5c1968c988ecb4713",
+      "quotes": [
+        "normally you're adding steps most people do not skip steps",
+        "we have to go back and shore up a weakness"
+      ],
+      "timestamps": null
+    }
+  ],
+  "sourceClaim": "Maintain fundamentals, develop supported steps and address weaknesses. These sources do not prescribe a uniform maintenance frequency, the following scheduling window, or a three-touch rule.",
+  "appAdaptations": [
+    "After program admission and core selection, allow a recent delivered re-entry or recovery receipt to prioritize a bounded follow-up using spare core capacity. Selecting other programs does not itself disable this opportunity.",
+    "Do not change admission forecasts, selected block preferences, existing non-target prescriptions or maintenance-host capability. Existing actual-touch bounds, continuity opt-out, movement policy/load compatibility and recovery eligibility still apply.",
+    "This scheduling mechanism and numeric bounds are Strength Lab adaptations. The sources support maintaining fundamentals, not this exact algorithm. No progression award, storage migration or method change."
+  ],
+  "enginePaths": [
+    "engine.js: blockPlan coreReturnFollowUp",
+    "engine.js: plan post-selection preservation guard"
+  ],
+  "tests": [
+    "tests/core-follow-up-multiple.js",
+    "tests/browser-core-follow-up-multiple.cjs",
+    "tests/developing-continuity.js",
+    "tests/maintenance-hosts.js"
+  ],
+  "remaining": "This does not establish globally sustainable curriculum admission, prove a reduction in all re-entry counts, or close any Wildman release gate. Broad pre-admission follow-up was rejected because it delayed developing-lane qualification.",
+  "localVerification": {
+    "nodeSetupFiles": 88,
+    "nodeFailures": 0,
+    "browserSuites": 50,
+    "browserFinalFailures": 0,
+    "initialBrowserFailures": [
+      "browser-baseline-cycles.cjs: observed prior baseline during touch Save; added completed-render wait using interval polling under paused clock; final four cases pass",
+      "browser-foundations.cjs: modified row save timed out under concurrent run; unchanged independent rerun passes both widths"
+    ],
+    "additionalChecks": [
+      "workflow JavaScript syntax",
+      "suite coverage",
+      "source anchors SHA-256 and exact quotes",
+      "coaching rule/gap/reconciliation checks",
+      "Wildman gate remains ten open",
+      "curriculum and integration audits",
+      "demo backup/report cross-check",
+      "review package completeness",
+      "git diff --check"
+    ],
+    "runtimeSha256": {
+      "engine.js": "7524a99f56d6fa9368cd349450be620f7d52da08ed31b51bdbc1afbb1c0bfad1",
+      "sw.js": "a6c144e89f6545bd5cf99669696e4df2898bffa4d9161c12577fe30b8eb0a9cb"
+    },
+    "limits": [
+      "Physical technique and real Android device acceptance not performed",
+      "No global re-entry-rate improvement established"
+    ]
+  }
+}

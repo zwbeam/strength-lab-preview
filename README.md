@@ -1,16 +1,15 @@
 # Strength Lab — Primary App
 
-## Active direction: philosophy synthesis only
+## Active direction: apply the reconciled coaching model
 
-The user has frozen feature, interface and programming development at preview
-`b2d5f8ede66052f4766bd344e80c550c2e9ef01b`. Read
-[the synthesis brief](research/wildman-coaching/README.md) and
-[the working coaching specification](research/wildman-coaching/COACHING-SPECIFICATION.md).
-Synthesize the archive as a whole first. Preserve existing code and data; retain or
-revise the engine only after the coherent coaching model is established. Necessary
-data-integrity or research-blocking repairs are the only implementation exception.
-Older engine-phase priorities below are historical and superseded by this direction.
-
+The available-handoff synthesis is reconciled. Use
+[the coaching specification](research/wildman-coaching/COACHING-SPECIFICATION.md)
+as the decision reference and
+[the engine comparison](research/wildman-coaching/ENGINE-COMPARISON.md) for bounded
+implementation priorities. The earlier philosophy-only runtime hold is superseded
+by the user's instruction to continue engine work. Preserve data, independent
+methods, preferences and Git history. All ten release gates remain open; missing
+master-review essays and physical verification limits remain explicit.
 
 Current engine/research completion work: [Completion control](research/COMPLETION-CONTROL.md).
 This distinguishes full-text synthesis, bounded source evidence and implemented behavior.

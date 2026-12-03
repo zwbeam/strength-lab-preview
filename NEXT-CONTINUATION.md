@@ -31,8 +31,10 @@ and four completed baseline suites identify the first priorities:
 Trace actual consumers and write meaningful failing behavior scenarios before
 changing them. These are audit priorities, not four already-proven bugs. Preserve
 independent histories, actual-work credit, user preferences and storage contracts.
-Runtime has remained byte-identical to b2d5f8ede66052f4766bd344e80c550c2e9ef01b
-through this checkpoint. The philosophy-first hold is satisfied for beginning
+Runtime was byte-identical to b2d5f8ede66052f4766bd344e80c550c2e9ef01b
+through synthesis checkpoint 5f3935c. Bounded multi-program return follow-up now
+uses spare capacity after core selection; it does not solve curriculum admission
+or all excessive re-entry. See tests/core-follow-up-multiple.js. The philosophy-first hold is satisfied for beginning
 this bounded engine comparison; no release gate or production approval follows.
 Do not make a broad engine rewrite or UI redesign.
 

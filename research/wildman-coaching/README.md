@@ -6,18 +6,15 @@ limits. The core specification is ready for bounded engine comparison.
 ENGINE-COMPARISON.md is the next working reference; stop general philosophy
 rewrites and packet counting. Missing 505 detailed essays, whole-archive claim
 certification and physical verification remain explicit limits, not falsely
-completed work. Runtime is unchanged; all release gates remain open.
+completed work. All release gates remain open.
 
 
-**The software is frozen at preview `b2d5f8ede66052f4766bd344e80c550c2e9ef01b`.**
-The user's direction is to sort out Wildman's philosophy from the archive as a
-whole first, then retain/revise the engine against that model. Existing software
-behavior is not evidence that a coaching principle is correct.
-
-The only active development deliverable is a source-backed coaching specification,
-its uncertainties and plain-language training journeys. Necessary data-integrity
-or research-blocking repairs may proceed; other engine, feature, interface and
-cosmetic work is held. Do not spend a synthesis batch polishing unrelated code.
+The earlier philosophy-first runtime hold is satisfied for bounded engine work.
+Apply the reconciled specification through behavior regressions and corrections;
+preserve existing data, independent methods and explicit preferences. Existing
+software behavior is not evidence that a coaching principle is correct. Do not
+restart generic synthesis or make a broad engine/UI rewrite. The current user
+instruction is to continue implementation from this model.
 
 Read [COACHING-SPECIFICATION.md](COACHING-SPECIFICATION.md). It is a working
 synthesis, **not a completed archive-wide conclusion**. The document distinguishes

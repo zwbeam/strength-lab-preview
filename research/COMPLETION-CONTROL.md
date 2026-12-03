@@ -1,15 +1,14 @@
 # Strength Lab completion control — philosophy first
 
-The active user direction is to synthesize Wildman's philosophy from the archive
-as a whole before rebuilding the engine. **Runtime development is frozen at
-`b2d5f8ede66052f4766bd344e80c550c2e9ef01b`.** Existing code, data compatibility
-and Git history are preserved. Only necessary data-integrity or research-blocking
-repairs are exceptions. Engine scheduling, feature and interface work are held.
+Apply the reconciled available-handoff coaching model to bounded, tested engine
+corrections. The philosophy-only runtime hold is superseded by the user's
+instruction to continue implementation. Preserve data compatibility and history;
+no broad rewrite, UI redesign or production promotion is authorized.
 
-Read [the research brief](wildman-coaching/README.md) and
-[the working coaching specification](wildman-coaching/COACHING-SPECIFICATION.md).
-The specification is provisional; completing a draft or passing existing tests
-is not permission to treat the archive-wide philosophy as finished.
+Read [the coaching specification](wildman-coaching/COACHING-SPECIFICATION.md)
+and [the engine comparison](wildman-coaching/ENGINE-COMPARISON.md). Available
+material synthesis is not full engine integration or independent revalidation of
+missing master-review essays. All ten release gates remain open.
 
 ## Active checkpoint: supplied-material synthesis reconciled
 
@@ -19,7 +18,8 @@ ready for bounded engine comparison. See wildman-coaching/ENGINE-COMPARISON.md
 for concrete observations and completed baseline tests. Do not resume packet
 cataloging or generic philosophy writing. This does not claim revalidation of
 absent master-review essays or full engine integration; all release gates remain
-open. Runtime remains unchanged at this checkpoint.
+open. Runtime was unchanged through the synthesis checkpoint; bounded scheduler
+implementation follows that baseline.
 
 The historical source-register counts below remain provenance, not an unread queue.
 

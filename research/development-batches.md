@@ -2813,3 +2813,34 @@ Android, clinical or DEV-deployment verification claimed for this research-only
 change. All ten implementation gate areas remain open. Next: concrete scheduler
 behavior regression and correction from ENGINE-COMPARISON.md, not more packet
 counting or a new general philosophy.
+
+
+## Reserved multi-program core return follow-up
+
+Concrete reproduced defect: selecting developing programs disabled the existing
+bounded core follow-up, even when the selected core visit had capacity for recent
+clean return practice. The new regression fails against synthesis checkpoint
+5f3935c and passes with the post-selection correction. Source facts and app-only
+scheduling decisions are separated in core-follow-up-multiple-evidence.json.
+
+The engine now considers this follow-up after admission and core selection,
+retaining selected prescriptions and maintenance-host capability. It respects
+explicit continuity opt-out, actual-touch bounds, current policy/load identity,
+future-date exclusion and the selected time budget. It does not award progression
+or change storage/history. An initial broader candidate was rejected when long
+simulations delayed developing qualification; forecasts remain unchanged in the
+accepted implementation. No global re-entry improvement or release-gate closure
+is claimed. Service-worker cache changes so the corrected engine reaches offline
+clients. New Node and 320/390px browser import/start/offline regressions are wired
+into CI.
+
+Final runtime candidate verification: all 88 Node/setup checks pass, including
+27 two-year composition matrices, developing qualification/maintenance, five-year
+and decade lifecycle checks. All 50 browser suites pass after two reruns: baseline
+cycle assertions now wait for the actual Save render with interval polling under
+the paused clock; the unchanged foundations suite passes independently after a
+concurrent modified-row-save timeout. No assertions were removed. Settings/Train
+synchronization passes at both widths. Source/provenance/gate checks, workflow
+syntax, report audits, demo backup/report consistency and review package checks
+pass. Original dirty checkout retains 18 entries. Physical technique and actual
+Android acceptance remain unverified. Deployment verification is separate.
