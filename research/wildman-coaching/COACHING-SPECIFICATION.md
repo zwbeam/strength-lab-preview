@@ -116,6 +116,22 @@ be part of an exercise even without visible turning. Use the framework to explai
 complementarity, not demand all six directions every workout or claim guaranteed
 sport transfer. Actual curriculum and purpose still govern substitution (#513; G4).
 
+### Context-specific pathways stay identifiable
+
+The deconditioned inside-circle example (#596) uses four sets of five per hand,
+building toward ten sets, then a small load increase and lower-set restart. Its
+twice-weekly recommendation and comfort qualification differ from the longer
+club-volume example in #578. Neither endpoint becomes universal. The coach must
+preserve which pathway is intended rather than merge similar exercise names into
+one cycle (G5 in targeted-gap-review.json).
+
+#674 strongly recommends recurring clean-and-press practice and allows snatch to
+enter and leave the program. Preserve that recommendation alongside #606's
+conditional changes of kettlebell selection within comprehensive combined
+training. This is a scope tension, not proof that every press variation or club
+curriculum is interchangeable. Do not resolve it by awarding unperformed work or
+inventing a universal frequency. The goal and actual coverage remain explicit (G6).
+
 ## 4. Earn changes through actual work and appropriate quality
 
 Use actual completed repetitions, sets or form-valid duration, plus relevant

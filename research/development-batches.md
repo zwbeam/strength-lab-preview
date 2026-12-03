@@ -2719,3 +2719,20 @@ Passed coaching/reconciliation and gap evidence checks, synthesis freshness and
 regressions, conservative gate and diff checks. Runtime assets unchanged (51);
 original checkout retains 18 dirty entries. No engine/browser or physical
 verification claimed. Remaining substantive review comparison stays active.
+
+
+## Remaining final-packet thematic comparison
+
+Read and reconciled four further final packets (v22 four-source closeout, v24
+three interviews, five-source v20 and three-source v17), containing fifteen
+usable prior source reviews plus the repeated exclusion note. Most teaching
+corroborates the core model; no unsupported advanced dose or sport program
+inferred. Original #596/#674 passages checked. G5/G6 integrate a purpose-specific
+introductory club volume endpoint and recurring clean/press versus episodic
+snatch recommendation, preserving tension with combined-program selection.
+No whole-original counts or whole-archive completion claimed.
+
+Passed twelve supplied-artifact fingerprint checks, coaching/gap provenance,
+synthesis freshness/regressions, conservative gate and diff checks. All 51
+runtime assets unchanged; original checkout retains 18 dirty entries. Remaining
+packet/manuscript comparison stays active; no release gates closed.

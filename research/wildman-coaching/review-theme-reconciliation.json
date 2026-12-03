@@ -129,6 +129,94 @@
         "FIRST-COACH-EVIDENCE-MATRIX.md"
       ],
       "status": "reused within stated scope; no whole-archive certification"
+    },
+    {
+      "artifact": "research_notes/Strength_Lab_Independent_Four_Reviews_v22.md",
+      "sha256": "60c81a323af002bb69c229b7646ec89bb1bcaa35385e6277f08a6e282ddd3cad",
+      "reconciliationScope": "Complete supplied review packet read and compared against the core model. Source-specific advanced prescriptions are contextual; side-press packet supplies no complete dose.",
+      "themes": [
+        "squat/halo teaching",
+        "advanced press variants",
+        "method choice by purpose/load",
+        "vest fit and usable equipment"
+      ],
+      "sourceKeys": [
+        "Aik5-BStbnc",
+        "QOTuMN9A0Hc",
+        "7Pnein1QoCk",
+        "BHvw12tqhNM"
+      ],
+      "destinations": [
+        "COACHING-SPECIFICATION.md",
+        "TARGETED-GAP-REVIEW.md"
+      ],
+      "status": "reconciled within stated scope; not new whole-original review certification"
+    },
+    {
+      "artifact": "research_notes/Strength_Lab_Final_Three_Interview_Reviews_v24.md",
+      "sha256": "a761d59fa0290b7bd82bd6c233cfd511ac8270f5097cc0ca2af2b446fed138e8",
+      "reconciliationScope": "Complete supplied review packet read and compared against the core model. Discussion supports context, not standalone exercises or a sport program; excluded-source note stays excluded.",
+      "themes": [
+        "activity specificity",
+        "segmented skill learning",
+        "changing rules and demands",
+        "speaker attribution"
+      ],
+      "sourceKeys": [
+        "Q0Urv82m-A4",
+        "KdV6wVVh3D0",
+        "QXRcPPBYniI"
+      ],
+      "destinations": [
+        "COACHING-SPECIFICATION.md",
+        "TARGETED-GAP-REVIEW.md"
+      ],
+      "status": "reconciled within stated scope; not new whole-original review certification"
+    },
+    {
+      "artifact": "research_notes/Strength_Lab_Independent_Five_Reviews_v20.md",
+      "sha256": "c1b4e04fbc8929fd5b86419ed52e52a8e2c61f7c49922e919cba4bc382b13e00",
+      "reconciliationScope": "Complete supplied review packet read and compared against the core model. Examples corroborate existing principles; advanced ranges and clinical claims are not universal prescriptions.",
+      "themes": [
+        "club preparation",
+        "plane/load alternation",
+        "bodyweight variants",
+        "range/support",
+        "nonclinical pain anecdotes"
+      ],
+      "sourceKeys": [
+        "PwPFgbqn1IQ",
+        "Nw7UP08BD5k",
+        "xVaAbWDpZjI",
+        "lz7uO7Tl2ls",
+        "K83RM7H9WrY"
+      ],
+      "destinations": [
+        "COACHING-SPECIFICATION.md",
+        "TARGETED-GAP-REVIEW.md"
+      ],
+      "status": "reconciled within stated scope; not new whole-original review certification"
+    },
+    {
+      "artifact": "research_notes/Strength_Lab_Continuation_Three_Full_Reviews_v17.md",
+      "sha256": "53672c68ad99539d104fe9803e6c506aaabc6defc2a2b62011c97ecd38de55e7",
+      "reconciliationScope": "Complete supplied review packet read and compared against the core model. Original #596/#674 programming passages checked; announcement is not a complete course.",
+      "themes": [
+        "course announcements",
+        "deconditioned entry",
+        "purpose-specific club endpoint",
+        "recurring versus episodic work"
+      ],
+      "sourceKeys": [
+        "R82K_GmdMvU",
+        "j3K0VByun6w",
+        "fd7p3ooHD_c"
+      ],
+      "destinations": [
+        "COACHING-SPECIFICATION.md",
+        "TARGETED-GAP-REVIEW.md"
+      ],
+      "status": "reconciled within stated scope; not new whole-original review certification"
     }
   ],
   "remaining": "Other supplied reviews and manuscript sections still require thematic reconciliation. File presence, source-ID occurrence and title tags do not certify integration."

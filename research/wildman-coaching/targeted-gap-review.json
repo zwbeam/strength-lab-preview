@@ -5,7 +5,8 @@
     "Consolidated COACHING-SPECIFICATION.md at 9354cbe",
     "Selected Book I v18 passages in chapters 3/5/7/10/13/14/17/18/19",
     "Previously reconciled final review packets and source method matrix",
-    "Targeted original checks #566/#579/#59/#528/#513"
+    "Targeted original checks #566/#579/#59/#528/#513",
+    "Four further supplied final packets read completely: v22 closeout, v24 interviews, five reviews v20, and continuation v17 (15 usable source reviews plus the excluded-source note); original #596/#674 programming passages checked."
   ],
   "findings": [
     {
@@ -99,6 +100,52 @@
         }
       ],
       "boundary": "Six degrees of freedom is an analysis aid; it does not prove transfer or quantitative equivalence between exercises."
+    },
+    {
+      "id": "G5",
+      "gap": "Introductory club pathway has a shorter volume endpoint than the longer general example",
+      "resolution": "Preserve purpose-specific cycle identity; do not force every introductory club route toward twenty sets before a load change.",
+      "classification": "explicit contextual source example",
+      "boundary": "Four-to-ten sets of five and twice-weekly advice apply to the described deconditioned inside-circle pathway; not a universal dose or automatic load increase regardless of quality.",
+      "evidence": [
+        {
+          "sourceId": 596,
+          "url": "https://www.youtube.com/watch?v=j3K0VByun6w",
+          "sha256": "546bb69a72b36f613d08dc50de2970bd7f2a7187a9f262bef890e24932422a78",
+          "quote": "do two workouts a week that way your joints have time to adapt to the load",
+          "offset": 5185
+        },
+        {
+          "sourceId": 596,
+          "url": "https://www.youtube.com/watch?v=j3K0VByun6w",
+          "sha256": "546bb69a72b36f613d08dc50de2970bd7f2a7187a9f262bef890e24932422a78",
+          "quote": "when you get to ten sets of five add weight and start over at four or five sets of five depending on your level of comfortability",
+          "offset": 5546
+        }
+      ]
+    },
+    {
+      "id": "G6",
+      "gap": "Recurring clean-and-press versus episodic snatch requires explicit context",
+      "resolution": "Preserve the strong recurring clean-and-press recommendation and optional snatch emphasis without turning either into automatic substitution credit or a universal calendar.",
+      "classification": "contextual source recommendation with cross-source boundary",
+      "boundary": "Source #674 says clean-and-press twice weekly indefinitely; #606 allows changed kettlebell selection within a comprehensive combined program. Do not erase that scope tension or call every press variant equivalent.",
+      "evidence": [
+        {
+          "sourceId": 674,
+          "url": "https://www.youtube.com/watch?v=fd7p3ooHD_c",
+          "sha256": "023e372e36af73eb46ef791f624207d12487c624d9175d1a61545c8f376e65b6",
+          "quote": "Clean and press will never leave your program. Snatch may come in and come out of your program.",
+          "offset": 7765
+        },
+        {
+          "sourceId": 674,
+          "url": "https://www.youtube.com/watch?v=fd7p3ooHD_c",
+          "sha256": "023e372e36af73eb46ef791f624207d12487c624d9175d1a61545c8f376e65b6",
+          "quote": "You're going to do some version of clean and press twice a week from now until the day you die.",
+          "offset": 7861
+        }
+      ]
     }
   ],
   "remainingAccounting": "Other supplied review/manuscript material still requires scoped reconciliation. No claim that all 61 review files or all 719 usable transcripts were compared here."

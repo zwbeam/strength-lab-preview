@@ -50,3 +50,25 @@ specification—not new generic chapters, another sequential transcript inventor
 or repeated foundational packets. Keep an honest record of materials inspected.
 Then state whether the core model is ready for the concrete engine comparison.
 Runtime remains frozen; all ten implementation release gates remain open.
+
+
+## Further final-packet comparison
+
+Four additional packets were read in full and reconciled: v22 four-source
+closeout, v24 three interviews, v20 five-source packet and v17 three-source
+continuation. These contain fifteen usable source reviews, plus a repeated note
+about the excluded source. This is prior-review reuse, not fifteen newly reviewed
+original transcripts. Their identities and exact reuse scope are recorded in
+review-theme-reconciliation.json.
+
+Most teaching corroborates the core model: suitable setup/range, actual variant,
+method choice by purpose/load, real equipment fit, contextual sport demands and
+qualification of clinical/promotional claims. Interviews and historical event
+information do not supply complete exercise programs. A source with no dose does
+not acquire one merely because the app has a movement route.
+
+Two substantive additions are now integrated: the shorter deconditioned club
+volume pathway (G5) and the recurring clean/press versus episodic snatch advice
+with its remaining combined-program scope tension (G6). Original programming
+passages were checked. No new generic chapter or rule-count milestone was needed.
+Remaining supplied packets/manuscript sections are not claimed reconciled.

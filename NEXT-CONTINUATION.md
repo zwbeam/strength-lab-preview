@@ -13,7 +13,10 @@ The first targeted comparison is in TARGETED-GAP-REVIEW.md: four substantive
 omissions were integrated into the single model with exact evidence. Scope is
 recorded in targeted-gap-review.json. Continue the remaining substantive review
 comparison; do not repeat the range/breath/base/motion additions. Do not claim
-all remaining packets were checked.
+all remaining packets were checked. Four further final packets (v22 closeout,
+v24 interviews, five-review v20 and continuation v17) are now reconciled.
+G5/G6 preserve purpose-specific club endpoint and recurring/episodic-program
+scope; do not repeat those imports.
 Runtime remains frozen; preserve all user data and history.
 
 
