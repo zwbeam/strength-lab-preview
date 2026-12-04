@@ -171,3 +171,14 @@ selection behavior, not physical outcome prediction. Source-rule, product contra
 suite inventory, syntax and whitespace checks passed. Live DEV verification follows
 commit. Five-year curriculum coherence, large-history journal quota and real-device
 acceptance remain open; no production changes or real-data migration.
+
+
+DEV receipt for f6739f1: preview deployment succeeded. All eight checked runtime
+assets (including notebook.js and interface-polish.css) matched committed bytes.
+All ten browser suites passed again on live DEV, plus shared demo generation.
+The new 320/390px Settings/Log cases verify exclusive roles, real main-work selection,
+explicit owned preparation, preserved actual history/skills, active-draft guards and
+offline recovery. GitHub synthetic-history workflow passed; research audit was still
+running at receipt time (47437390100). Original dirty checkout is untouched.
+Train and Workout renderer text was compared with a5082c9 and is unchanged.
+No production change, history migration or claim that five-year defects are fixed.
