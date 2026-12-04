@@ -47,7 +47,7 @@
   ],
   "tests": [
     "tests/cycle-admission.js",
-    "tests/browser-cycle-admission.cjs",
+    "tests/archive/pre-reset/browser-cycle-admission.cjs",
     "tests/time-budget-feasibility.js",
     "tests/maintenance-hosts.js"
   ],

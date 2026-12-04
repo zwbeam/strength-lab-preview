@@ -52,7 +52,7 @@
   ],
   "tests": [
     "tests/maintenance-cadence.js",
-    "tests/browser-maintenance-cadence.cjs"
+    "tests/archive/pre-reset/browser-maintenance-cadence.cjs"
   ],
   "results": {
     "controlledDedicatedReview": {

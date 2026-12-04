@@ -22,7 +22,7 @@
         ],
         "behaviorTests": [
           "tests/core-composition.js",
-          "tests/browser-core-composition.cjs",
+          "tests/archive/pre-reset/browser-core-composition.cjs",
           "tests/rotation-capacity.js"
         ],
         "findings": [
@@ -53,7 +53,7 @@
         ],
         "tests": [
           "tests/optional-admission.js",
-          "tests/browser-optional-admission.cjs",
+          "tests/archive/pre-reset/browser-optional-admission.cjs",
           "tests/core-composition.js"
         ],
         "evidence": "research/optional-admission-evidence.json",
@@ -79,7 +79,7 @@
         ],
         "behaviorTests": [
           "tests/developing-continuity.js",
-          "tests/browser-developing-continuity.cjs"
+          "tests/archive/pre-reset/browser-developing-continuity.cjs"
         ],
         "evidence": "research/developing-continuity-evidence.json",
         "results": "research/developing-continuity-results.json",
@@ -112,7 +112,7 @@
         ],
         "behaviorTests": [
           "tests/developing-continuity.js",
-          "tests/browser-developing-continuity.cjs"
+          "tests/archive/pre-reset/browser-developing-continuity.cjs"
         ],
         "findings": [
           "Latest-session reduced return no longer bypasses cross-core developing peer fairness.",
@@ -138,7 +138,7 @@
         ],
         "behaviorTests": [
           "tests/core-window.js",
-          "tests/browser-core-window.cjs"
+          "tests/archive/pre-reset/browser-core-window.cjs"
         ],
         "evidence": "research/core-window-evidence.json",
         "results": "research/core-window-results.json",
@@ -172,7 +172,7 @@
         ],
         "behaviorTests": [
           "tests/curriculum-strategy.js",
-          "tests/browser-curriculum-strategy.cjs",
+          "tests/archive/pre-reset/browser-curriculum-strategy.cjs",
           "tests/developing-continuity.js",
           "tests/draft-save-regression.js"
         ],
@@ -202,7 +202,7 @@
         ],
         "tests": [
           "tests/time-budget-feasibility.js",
-          "tests/browser-smoke.js",
+          "tests/archive/pre-reset/browser-smoke.js",
           "tests/preparation-routing.js"
         ],
         "claim": "All new strength plans respect selected duration including preparation/recovery, preserve complete intervals, and defer unaffordable targets; existing flexible drafts/history remain valid.",
@@ -219,7 +219,7 @@
         ],
         "tests": [
           "tests/curriculum-strategy.js",
-          "tests/browser-curriculum-strategy.cjs"
+          "tests/archive/pre-reset/browser-curriculum-strategy.cjs"
         ],
         "adaptation": "Primary actual-work ownership determines rotation recency; no new source maintenance frequency or area closure.",
         "implementationCommit": "c6551a1042eb0fe2a00ac26a188ecfc152864e29",
@@ -239,7 +239,7 @@
         ],
         "tests": [
           "tests/rebuild-load-selection.js",
-          "tests/browser-rebuild-load-selection.cjs"
+          "tests/archive/pre-reset/browser-rebuild-load-selection.cjs"
         ],
         "adaptation": "Explicit user-owned lighter baseline after existing repeated-difficulty criteria, with a fresh comparison and stable receipt/day boundary. No new source percentage or gate closure.",
         "implementationCommit": "ad45beb5706b3746bb44766cead4905ab4000cdf",
@@ -262,7 +262,7 @@
         "tests": [
           "tests/alternate-volume-cycle.js",
           "tests/stall-recovery.js",
-          "tests/browser-stall-recovery.cjs"
+          "tests/archive/pre-reset/browser-stall-recovery.cjs"
         ],
         "evidence": "research/alternate-volume-cycle-evidence.json",
         "adaptation": "Lower-rep/add-set principle from #259; eligibility, actual-completion branch, original-endpoint and initial-budget goal cap, one-set steps and exposure gates are app decisions. Independent source methods and all ten gate closures remain open.",
@@ -287,7 +287,7 @@
         ],
         "tests": [
           "tests/core-follow-up.js",
-          "tests/browser-core-follow-up.cjs"
+          "tests/archive/pre-reset/browser-core-follow-up.cjs"
         ],
         "evidence": "research/core-follow-up-evidence.json",
         "adaptation": "Source context supports fundamentals and progressive learning; two-day spacing, the existing return-window gate, actual three-touch bound and ordering rules are Strength Lab decisions. All ten areas remain unresolved.",
@@ -311,7 +311,7 @@
         ],
         "tests": [
           "tests/core-day-capacity.js",
-          "tests/browser-core-day-capacity.cjs"
+          "tests/archive/pre-reset/browser-core-day-capacity.cjs"
         ],
         "evidence": "research/core-day-capacity-evidence.json",
         "adaptation": "Calendar-day aggregation is an app accounting rule consistent with existing declared weekly training days; no source frequency or progression method is changed.",
@@ -336,7 +336,7 @@
         ],
         "tests": [
           "tests/maintenance-cadence.js",
-          "tests/browser-maintenance-cadence.cjs"
+          "tests/archive/pre-reset/browser-maintenance-cadence.cjs"
         ],
         "evidence": "research/maintenance-cadence-evidence.json",
         "adaptation": "#123 describes maintaining familiar kettlebell/club/mace work while shifting toward conventional lifting. It does not prescribe get-up review frequency or a universal maintenance dose. #85/#548 support interlocking programs and keeping fundamentals. The distinction between review eligibility and dedicated scheduling urgency is a Strength Lab adaptation, using the existing configured return window rather than inventing a Wildman numerical interval.",
@@ -362,7 +362,7 @@
         ],
         "tests": [
           "tests/core-scope.js",
-          "tests/browser-core-scope.cjs"
+          "tests/archive/pre-reset/browser-core-scope.cjs"
         ],
         "evidence": "research/core-scope-evidence.json",
         "adaptation": "#85/#548/#606 describe interlocking programs, retaining fundamentals and choosing kettlebell days according to goals. Current-program scope, capacity accounting and the optional A/B/C switches are Strength Lab adaptations. No source-authored frequency or new minimum maintenance interval is asserted.",
@@ -388,7 +388,7 @@
         ],
         "tests": [
           "tests/maintenance-hosts.js",
-          "tests/browser-maintenance-hosts.cjs"
+          "tests/archive/pre-reset/browser-maintenance-hosts.cjs"
         ],
         "evidence": "research/maintenance-host-evidence.json",
         "adaptation": "#85/#548 support interlocking programs and keeping fundamentals. #123 discusses shorter submaximal familiar work while combining with conventional lifting; it does not give a universal get-up maintenance dose or recurrence interval. Actual host-space accounting and admitted-learner continuity are Strength Lab adaptations. Existing movement doses, progression and return rules remain authoritative.",
@@ -434,7 +434,7 @@
         ],
         "tests": [
           "tests/core-history-order.js",
-          "tests/browser-core-follow-up-boundaries.cjs"
+          "tests/archive/pre-reset/browser-core-follow-up-boundaries.cjs"
         ],
         "claim": "Planning uses chronological actual evidence without changing saved history or training methods.",
         "adaptation": "Evidence ordering is an app reliability requirement; no source frequency claim or release closure.",
@@ -457,7 +457,7 @@
         "behaviorTests": [
           "tests/core-cycle-admission.js",
           "tests/core-scope.js",
-          "tests/browser-core-cycle-admission.cjs"
+          "tests/archive/pre-reset/browser-core-cycle-admission.cjs"
         ],
         "scope": "Full-stage time feasibility for automatic protected ABC variations and complex substitutions; preserve actual begun methods and independent progression.",
         "remaining": "Whole-core recurrence, already-begun incompatible cycles, physical technique and Android acceptance remain unresolved.",
@@ -476,7 +476,7 @@
         ],
         "tests": [
           "tests/core-day-coverage.js",
-          "tests/browser-core-day-coverage.cjs"
+          "tests/archive/pre-reset/browser-core-day-coverage.cjs"
         ],
         "adaptation": "Distinct confirmed day-content capacity; observed higher recurrence retained. Exact algorithm is Strength Lab adaptation; no audit closure."
       },
@@ -497,7 +497,7 @@
           ],
           "behaviorTests": [
             "tests/core-retention-order.js",
-            "tests/browser-core-retention-order.cjs",
+            "tests/archive/pre-reset/browser-core-retention-order.cjs",
             "tests/core-follow-up.js",
             "tests/core-composition.js"
           ]
@@ -552,7 +552,7 @@
         ],
         "behaviorTests": [
           "tests/developing-continuity.js",
-          "tests/browser-developing-continuity.cjs"
+          "tests/archive/pre-reset/browser-developing-continuity.cjs"
         ],
         "evidence": "research/developing-continuity-evidence.json",
         "results": "research/developing-continuity-results.json",
@@ -587,7 +587,7 @@
         ],
         "behaviorTests": [
           "tests/curriculum-strategy.js",
-          "tests/browser-curriculum-strategy.cjs",
+          "tests/archive/pre-reset/browser-curriculum-strategy.cjs",
           "tests/developing-continuity.js",
           "tests/draft-save-regression.js"
         ],
@@ -617,7 +617,7 @@
         ],
         "tests": [
           "tests/draft-save-regression.js",
-          "tests/browser-draft-policy.cjs"
+          "tests/archive/pre-reset/browser-draft-policy.cjs"
         ],
         "claim": "Original canonical method/setup snapshots remain loggable after current configuration changes without transferring method credit or consuming another method load choice.",
         "adaptation": "App persistence/validation reliability for existing source-specific methods. No new source numerical protocol, source quotation or gate closure.",
@@ -639,7 +639,7 @@
         "tests": [
           "tests/load-evidence.js",
           "tests/draft-save-regression.js",
-          "tests/browser-load-evidence.cjs"
+          "tests/archive/pre-reset/browser-load-evidence.cjs"
         ],
         "claim": "Load inference, ordinary progress, reduced/light acknowledgement and pending-choice consumption require appropriate completed work in the current dated comparison; physical record success and all original actuals remain separate.",
         "adaptation": "Application evidence/replay safeguards. No new source percentage, cycle method, physical attestation or gate closure.",
@@ -658,7 +658,7 @@
         ],
         "tests": [
           "tests/stall-recovery.js",
-          "tests/browser-stall-recovery.cjs",
+          "tests/archive/pre-reset/browser-stall-recovery.cjs",
           "tests/paired-swing-reps.js",
           "tests/wave-replay.js"
         ],
@@ -678,7 +678,7 @@
         ],
         "tests": [
           "tests/stall-recovery.js",
-          "tests/browser-stall-recovery.cjs"
+          "tests/archive/pre-reset/browser-stall-recovery.cjs"
         ],
         "adaptation": "App handling of existing explicit difficulty feedback, not a newly sourced zero-set prescription. Ordinary skips and empty targets remain distinct; no gate closure.",
         "implementationCommit": "78ec9c8efca2c8063de40fe41f8c0c104d28daa7",
@@ -693,7 +693,7 @@
         ],
         "tests": [
           "tests/load-evidence.js",
-          "tests/browser-load-evidence.cjs"
+          "tests/archive/pre-reset/browser-load-evidence.cjs"
         ],
         "adaptation": "App accounting of comparable written loads and fulfilled nonadvancing time-fit work. Global pain holds, old difficulty, qualification and fresh-review requirements remain; no new source protocol or gate closure.",
         "implementationCommit": "64c28c28ac223e228bd7e18805687ebdfff04255",
@@ -713,7 +713,7 @@
         ],
         "tests": [
           "tests/rebuild-load-selection.js",
-          "tests/browser-rebuild-load-selection.cjs"
+          "tests/archive/pre-reset/browser-rebuild-load-selection.cjs"
         ],
         "adaptation": "Explicit user-owned lighter baseline after existing repeated-difficulty criteria, with a fresh comparison and stable receipt/day boundary. No new source percentage or gate closure.",
         "implementationCommit": "ad45beb5706b3746bb44766cead4905ab4000cdf",
@@ -736,7 +736,7 @@
         "tests": [
           "tests/alternate-volume-cycle.js",
           "tests/stall-recovery.js",
-          "tests/browser-stall-recovery.cjs"
+          "tests/archive/pre-reset/browser-stall-recovery.cjs"
         ],
         "evidence": "research/alternate-volume-cycle-evidence.json",
         "adaptation": "Lower-rep/add-set principle from #259; eligibility, actual-completion branch, original-endpoint and initial-budget goal cap, one-set steps and exposure gates are app decisions. Independent source methods and all ten gate closures remain open.",
@@ -761,7 +761,7 @@
         ],
         "tests": [
           "tests/core-follow-up.js",
-          "tests/browser-core-follow-up.cjs"
+          "tests/archive/pre-reset/browser-core-follow-up.cjs"
         ],
         "evidence": "research/core-follow-up-evidence.json",
         "adaptation": "Source context supports fundamentals and progressive learning; two-day spacing, the existing return-window gate, actual three-touch bound and ordering rules are Strength Lab decisions. All ten areas remain unresolved.",
@@ -785,7 +785,7 @@
         ],
         "tests": [
           "tests/core-day-capacity.js",
-          "tests/browser-core-day-capacity.cjs"
+          "tests/archive/pre-reset/browser-core-day-capacity.cjs"
         ],
         "evidence": "research/core-day-capacity-evidence.json",
         "adaptation": "Calendar-day aggregation is an app accounting rule consistent with existing declared weekly training days; no source frequency or progression method is changed.",
@@ -809,7 +809,7 @@
         ],
         "tests": [
           "tests/cadence-comparison.js",
-          "tests/browser-cadence-comparison.cjs"
+          "tests/archive/pre-reset/browser-cadence-comparison.cjs"
         ],
         "evidence": "research/cadence-comparison-evidence.json",
         "adaptation": "ABC reduced-volume scheduling now respects current method/load/reset identity, like progression. The existing numerical light-day formula remains an app adaptation; no audit closure."
@@ -830,7 +830,7 @@
         ],
         "tests": [
           "tests/inside-circle-intro.js",
-          "tests/browser-inside-circle-intro.cjs",
+          "tests/archive/pre-reset/browser-inside-circle-intro.cjs",
           "tests/draft-save-regression.js",
           "tests/preparation-engine.js",
           "tests/curriculum-integration.js",
@@ -857,7 +857,7 @@
         "behaviorTests": [
           "tests/preparation-education.js",
           "tests/preparation-routing.js",
-          "tests/browser-smoke.js"
+          "tests/archive/pre-reset/browser-smoke.js"
         ],
         "findings": [
           "Eight-minute preparation and movement-aware substitutions are traceable; #550 metadata and transition limitations are now in education."
@@ -879,7 +879,7 @@
         ],
         "tests": [
           "tests/time-budget-feasibility.js",
-          "tests/browser-smoke.js",
+          "tests/archive/pre-reset/browser-smoke.js",
           "tests/preparation-routing.js"
         ],
         "claim": "All new strength plans respect selected duration including preparation/recovery, preserve complete intervals, and defer unaffordable targets; existing flexible drafts/history remain valid.",
@@ -903,7 +903,7 @@
         "tests": [
           "tests/preparation-engine.js",
           "tests/preparation-routing.js",
-          "tests/browser-preparation-engine.cjs"
+          "tests/archive/pre-reset/browser-preparation-engine.cjs"
         ],
         "claim": "Pure engine preparation uses registered patterns and current owned/familiar light-club eligibility; otherwise unload. Whole cooldown slots include both sides, with no strength credit or changed strength targets.",
         "adaptation": "Source format/order is distinguished from app movement substitutions, numerical half-load filter, existing familiarity checks and ten-minute cooldown allocation. No universal percentage, forced hold, rehabilitation protocol or gate closure.",
@@ -924,9 +924,9 @@
         ],
         "tests": [
           "tests/cooldown-fidelity.js",
-          "tests/browser-cooldown-fidelity.cjs",
+          "tests/archive/pre-reset/browser-cooldown-fidelity.cjs",
           "tests/preparation-engine.js",
-          "tests/browser-preparation-engine.cjs"
+          "tests/archive/pre-reset/browser-preparation-engine.cjs"
         ],
         "adaptation": "Source-identified static positions, equal side windows, explicit same-slot choices and truthful transition/allocation disclosure. No universal duration or clinical certification."
       },
@@ -943,7 +943,7 @@
           ],
           "behaviorTests": [
             "tests/retained-club-preparation.js",
-            "tests/browser-retained-club-preparation.cjs",
+            "tests/archive/pre-reset/browser-retained-club-preparation.cjs",
             "tests/preparation-engine.js"
           ],
           "evidence": "research/retained-club-preparation-evidence.json"
@@ -969,7 +969,7 @@
         "behaviorTests": [
           "tests/preparation-education.js",
           "tests/preparation-routing.js",
-          "tests/browser-smoke.js"
+          "tests/archive/pre-reset/browser-smoke.js"
         ],
         "findings": [
           "Stale claims of a shorter current cooldown were corrected; all supported budgets allocate ten minutes."
@@ -990,7 +990,7 @@
         ],
         "tests": [
           "tests/time-budget-feasibility.js",
-          "tests/browser-smoke.js",
+          "tests/archive/pre-reset/browser-smoke.js",
           "tests/preparation-routing.js"
         ],
         "claim": "All new strength plans respect selected duration including preparation/recovery, preserve complete intervals, and defer unaffordable targets; existing flexible drafts/history remain valid.",
@@ -1014,7 +1014,7 @@
         "tests": [
           "tests/preparation-engine.js",
           "tests/preparation-routing.js",
-          "tests/browser-preparation-engine.cjs"
+          "tests/archive/pre-reset/browser-preparation-engine.cjs"
         ],
         "claim": "Pure engine preparation uses registered patterns and current owned/familiar light-club eligibility; otherwise unload. Whole cooldown slots include both sides, with no strength credit or changed strength targets.",
         "adaptation": "Source format/order is distinguished from app movement substitutions, numerical half-load filter, existing familiarity checks and ten-minute cooldown allocation. No universal percentage, forced hold, rehabilitation protocol or gate closure.",
@@ -1041,9 +1041,9 @@
         ],
         "tests": [
           "tests/cooldown-fidelity.js",
-          "tests/browser-cooldown-fidelity.cjs",
+          "tests/archive/pre-reset/browser-cooldown-fidelity.cjs",
           "tests/preparation-engine.js",
-          "tests/browser-preparation-engine.cjs"
+          "tests/archive/pre-reset/browser-preparation-engine.cjs"
         ],
         "adaptation": "Source-identified static positions, equal side windows, explicit same-slot choices and truthful transition/allocation disclosure. No universal duration or clinical certification."
       }
@@ -1094,7 +1094,7 @@
         "tests": [
           "tests/preparation-engine.js",
           "tests/preparation-routing.js",
-          "tests/browser-preparation-engine.cjs"
+          "tests/archive/pre-reset/browser-preparation-engine.cjs"
         ],
         "claim": "Pure engine preparation uses registered patterns and current owned/familiar light-club eligibility; otherwise unload. Whole cooldown slots include both sides, with no strength credit or changed strength targets.",
         "adaptation": "Source format/order is distinguished from app movement substitutions, numerical half-load filter, existing familiarity checks and ten-minute cooldown allocation. No universal percentage, forced hold, rehabilitation protocol or gate closure.",
@@ -1116,7 +1116,7 @@
         "tests": [
           "tests/load-evidence.js",
           "tests/draft-save-regression.js",
-          "tests/browser-load-evidence.cjs"
+          "tests/archive/pre-reset/browser-load-evidence.cjs"
         ],
         "claim": "Load inference, ordinary progress, reduced/light acknowledgement and pending-choice consumption require appropriate completed work in the current dated comparison; physical record success and all original actuals remain separate.",
         "adaptation": "Application evidence/replay safeguards. No new source percentage, cycle method, physical attestation or gate closure.",
@@ -1143,7 +1143,7 @@
           "tests/reentry-load-selection.js",
           "tests/review-return-evidence.js",
           "tests/recovery-dose.js",
-          "tests/browser-reentry-load-selection.cjs"
+          "tests/archive/pre-reset/browser-reentry-load-selection.cjs"
         ],
         "findings": [
           "Explicit return-load choice retains the older load in history; its browser fixture now tests real persistence instead of reseeding over it."
@@ -1169,7 +1169,7 @@
         ],
         "tests": [
           "tests/optional-admission.js",
-          "tests/browser-optional-admission.cjs",
+          "tests/archive/pre-reset/browser-optional-admission.cjs",
           "tests/core-composition.js"
         ],
         "evidence": "research/optional-admission-evidence.json",
@@ -1195,7 +1195,7 @@
         ],
         "behaviorTests": [
           "tests/developing-continuity.js",
-          "tests/browser-developing-continuity.cjs"
+          "tests/archive/pre-reset/browser-developing-continuity.cjs"
         ],
         "evidence": "research/developing-continuity-evidence.json",
         "results": "research/developing-continuity-results.json",
@@ -1228,7 +1228,7 @@
         ],
         "behaviorTests": [
           "tests/developing-continuity.js",
-          "tests/browser-developing-continuity.cjs"
+          "tests/archive/pre-reset/browser-developing-continuity.cjs"
         ],
         "findings": [
           "Latest-session reduced return no longer bypasses cross-core developing peer fairness.",
@@ -1254,7 +1254,7 @@
         ],
         "behaviorTests": [
           "tests/core-window.js",
-          "tests/browser-core-window.cjs"
+          "tests/archive/pre-reset/browser-core-window.cjs"
         ],
         "evidence": "research/core-window-evidence.json",
         "results": "research/core-window-results.json",
@@ -1288,7 +1288,7 @@
         ],
         "behaviorTests": [
           "tests/curriculum-strategy.js",
-          "tests/browser-curriculum-strategy.cjs",
+          "tests/archive/pre-reset/browser-curriculum-strategy.cjs",
           "tests/developing-continuity.js",
           "tests/draft-save-regression.js"
         ],
@@ -1318,7 +1318,7 @@
         ],
         "tests": [
           "tests/draft-save-regression.js",
-          "tests/browser-draft-policy.cjs"
+          "tests/archive/pre-reset/browser-draft-policy.cjs"
         ],
         "claim": "Original canonical method/setup snapshots remain loggable after current configuration changes without transferring method credit or consuming another method load choice.",
         "adaptation": "App persistence/validation reliability for existing source-specific methods. No new source numerical protocol, source quotation or gate closure.",
@@ -1340,7 +1340,7 @@
         "tests": [
           "tests/load-evidence.js",
           "tests/draft-save-regression.js",
-          "tests/browser-load-evidence.cjs"
+          "tests/archive/pre-reset/browser-load-evidence.cjs"
         ],
         "claim": "Load inference, ordinary progress, reduced/light acknowledgement and pending-choice consumption require appropriate completed work in the current dated comparison; physical record success and all original actuals remain separate.",
         "adaptation": "Application evidence/replay safeguards. No new source percentage, cycle method, physical attestation or gate closure.",
@@ -1359,7 +1359,7 @@
         ],
         "tests": [
           "tests/stall-recovery.js",
-          "tests/browser-stall-recovery.cjs",
+          "tests/archive/pre-reset/browser-stall-recovery.cjs",
           "tests/paired-swing-reps.js",
           "tests/wave-replay.js"
         ],
@@ -1379,7 +1379,7 @@
         ],
         "tests": [
           "tests/stall-recovery.js",
-          "tests/browser-stall-recovery.cjs"
+          "tests/archive/pre-reset/browser-stall-recovery.cjs"
         ],
         "adaptation": "App handling of existing explicit difficulty feedback, not a newly sourced zero-set prescription. Ordinary skips and empty targets remain distinct; no gate closure.",
         "implementationCommit": "78ec9c8efca2c8063de40fe41f8c0c104d28daa7",
@@ -1394,7 +1394,7 @@
         ],
         "tests": [
           "tests/load-evidence.js",
-          "tests/browser-load-evidence.cjs"
+          "tests/archive/pre-reset/browser-load-evidence.cjs"
         ],
         "adaptation": "App accounting of comparable written loads and fulfilled nonadvancing time-fit work. Global pain holds, old difficulty, qualification and fresh-review requirements remain; no new source protocol or gate closure.",
         "implementationCommit": "64c28c28ac223e228bd7e18805687ebdfff04255",
@@ -1414,7 +1414,7 @@
         ],
         "tests": [
           "tests/rebuild-load-selection.js",
-          "tests/browser-rebuild-load-selection.cjs"
+          "tests/archive/pre-reset/browser-rebuild-load-selection.cjs"
         ],
         "adaptation": "Explicit user-owned lighter baseline after existing repeated-difficulty criteria, with a fresh comparison and stable receipt/day boundary. No new source percentage or gate closure.",
         "implementationCommit": "ad45beb5706b3746bb44766cead4905ab4000cdf",
@@ -1437,7 +1437,7 @@
         "tests": [
           "tests/alternate-volume-cycle.js",
           "tests/stall-recovery.js",
-          "tests/browser-stall-recovery.cjs"
+          "tests/archive/pre-reset/browser-stall-recovery.cjs"
         ],
         "evidence": "research/alternate-volume-cycle-evidence.json",
         "adaptation": "Lower-rep/add-set principle from #259; eligibility, actual-completion branch, original-endpoint and initial-budget goal cap, one-set steps and exposure gates are app decisions. Independent source methods and all ten gate closures remain open.",
@@ -1462,7 +1462,7 @@
         ],
         "tests": [
           "tests/core-follow-up.js",
-          "tests/browser-core-follow-up.cjs"
+          "tests/archive/pre-reset/browser-core-follow-up.cjs"
         ],
         "evidence": "research/core-follow-up-evidence.json",
         "adaptation": "Source context supports fundamentals and progressive learning; two-day spacing, the existing return-window gate, actual three-touch bound and ordering rules are Strength Lab decisions. All ten areas remain unresolved.",
@@ -1486,7 +1486,7 @@
         ],
         "tests": [
           "tests/core-day-capacity.js",
-          "tests/browser-core-day-capacity.cjs"
+          "tests/archive/pre-reset/browser-core-day-capacity.cjs"
         ],
         "evidence": "research/core-day-capacity-evidence.json",
         "adaptation": "Calendar-day aggregation is an app accounting rule consistent with existing declared weekly training days; no source frequency or progression method is changed.",
@@ -1546,7 +1546,7 @@
         ],
         "tests": [
           "tests/optional-admission.js",
-          "tests/browser-optional-admission.cjs",
+          "tests/archive/pre-reset/browser-optional-admission.cjs",
           "tests/core-composition.js"
         ],
         "evidence": "research/optional-admission-evidence.json",
@@ -1575,7 +1575,7 @@
         ],
         "behaviorTests": [
           "tests/curriculum-strategy.js",
-          "tests/browser-curriculum-strategy.cjs",
+          "tests/archive/pre-reset/browser-curriculum-strategy.cjs",
           "tests/developing-continuity.js",
           "tests/draft-save-regression.js"
         ],
@@ -1605,7 +1605,7 @@
         ],
         "tests": [
           "tests/draft-save-regression.js",
-          "tests/browser-draft-policy.cjs"
+          "tests/archive/pre-reset/browser-draft-policy.cjs"
         ],
         "claim": "Original canonical method/setup snapshots remain loggable after current configuration changes without transferring method credit or consuming another method load choice.",
         "adaptation": "App persistence/validation reliability for existing source-specific methods. No new source numerical protocol, source quotation or gate closure.",
@@ -1628,7 +1628,7 @@
         "tests": [
           "tests/preparation-engine.js",
           "tests/preparation-routing.js",
-          "tests/browser-preparation-engine.cjs"
+          "tests/archive/pre-reset/browser-preparation-engine.cjs"
         ],
         "claim": "Pure engine preparation uses registered patterns and current owned/familiar light-club eligibility; otherwise unload. Whole cooldown slots include both sides, with no strength credit or changed strength targets.",
         "adaptation": "Source format/order is distinguished from app movement substitutions, numerical half-load filter, existing familiarity checks and ten-minute cooldown allocation. No universal percentage, forced hold, rehabilitation protocol or gate closure.",
@@ -1650,7 +1650,7 @@
         "tests": [
           "tests/load-evidence.js",
           "tests/draft-save-regression.js",
-          "tests/browser-load-evidence.cjs"
+          "tests/archive/pre-reset/browser-load-evidence.cjs"
         ],
         "claim": "Load inference, ordinary progress, reduced/light acknowledgement and pending-choice consumption require appropriate completed work in the current dated comparison; physical record success and all original actuals remain separate.",
         "adaptation": "Application evidence/replay safeguards. No new source percentage, cycle method, physical attestation or gate closure.",
@@ -1666,7 +1666,7 @@
         ],
         "tests": [
           "tests/load-evidence.js",
-          "tests/browser-load-evidence.cjs"
+          "tests/archive/pre-reset/browser-load-evidence.cjs"
         ],
         "adaptation": "App accounting of comparable written loads and fulfilled nonadvancing time-fit work. Global pain holds, old difficulty, qualification and fresh-review requirements remain; no new source protocol or gate closure.",
         "implementationCommit": "64c28c28ac223e228bd7e18805687ebdfff04255",
@@ -1686,7 +1686,7 @@
         ],
         "tests": [
           "tests/rebuild-load-selection.js",
-          "tests/browser-rebuild-load-selection.cjs"
+          "tests/archive/pre-reset/browser-rebuild-load-selection.cjs"
         ],
         "adaptation": "Explicit user-owned lighter baseline after existing repeated-difficulty criteria, with a fresh comparison and stable receipt/day boundary. No new source percentage or gate closure.",
         "implementationCommit": "ad45beb5706b3746bb44766cead4905ab4000cdf",
@@ -1709,7 +1709,7 @@
         "tests": [
           "tests/alternate-volume-cycle.js",
           "tests/stall-recovery.js",
-          "tests/browser-stall-recovery.cjs"
+          "tests/archive/pre-reset/browser-stall-recovery.cjs"
         ],
         "evidence": "research/alternate-volume-cycle-evidence.json",
         "adaptation": "Lower-rep/add-set principle from #259; eligibility, actual-completion branch, original-endpoint and initial-budget goal cap, one-set steps and exposure gates are app decisions. Independent source methods and all ten gate closures remain open.",
@@ -1734,7 +1734,7 @@
         ],
         "tests": [
           "tests/core-follow-up.js",
-          "tests/browser-core-follow-up.cjs"
+          "tests/archive/pre-reset/browser-core-follow-up.cjs"
         ],
         "evidence": "research/core-follow-up-evidence.json",
         "adaptation": "Source context supports fundamentals and progressive learning; two-day spacing, the existing return-window gate, actual three-touch bound and ordering rules are Strength Lab decisions. All ten areas remain unresolved.",
@@ -1791,7 +1791,7 @@
         ],
         "tests": [
           "tests/time-budget-feasibility.js",
-          "tests/browser-smoke.js",
+          "tests/archive/pre-reset/browser-smoke.js",
           "tests/preparation-routing.js"
         ],
         "claim": "All new strength plans respect selected duration including preparation/recovery, preserve complete intervals, and defer unaffordable targets; existing flexible drafts/history remain valid.",
@@ -1809,7 +1809,7 @@
         ],
         "tests": [
           "tests/draft-save-regression.js",
-          "tests/browser-draft-policy.cjs"
+          "tests/archive/pre-reset/browser-draft-policy.cjs"
         ],
         "claim": "Original canonical method/setup snapshots remain loggable after current configuration changes without transferring method credit or consuming another method load choice.",
         "adaptation": "App persistence/validation reliability for existing source-specific methods. No new source numerical protocol, source quotation or gate closure.",
@@ -1832,7 +1832,7 @@
         "tests": [
           "tests/preparation-engine.js",
           "tests/preparation-routing.js",
-          "tests/browser-preparation-engine.cjs"
+          "tests/archive/pre-reset/browser-preparation-engine.cjs"
         ],
         "claim": "Pure engine preparation uses registered patterns and current owned/familiar light-club eligibility; otherwise unload. Whole cooldown slots include both sides, with no strength credit or changed strength targets.",
         "adaptation": "Source format/order is distinguished from app movement substitutions, numerical half-load filter, existing familiarity checks and ten-minute cooldown allocation. No universal percentage, forced hold, rehabilitation protocol or gate closure.",
@@ -1854,7 +1854,7 @@
         "tests": [
           "tests/load-evidence.js",
           "tests/draft-save-regression.js",
-          "tests/browser-load-evidence.cjs"
+          "tests/archive/pre-reset/browser-load-evidence.cjs"
         ],
         "claim": "Load inference, ordinary progress, reduced/light acknowledgement and pending-choice consumption require appropriate completed work in the current dated comparison; physical record success and all original actuals remain separate.",
         "adaptation": "Application evidence/replay safeguards. No new source percentage, cycle method, physical attestation or gate closure.",
@@ -1873,7 +1873,7 @@
         ],
         "tests": [
           "tests/stall-recovery.js",
-          "tests/browser-stall-recovery.cjs",
+          "tests/archive/pre-reset/browser-stall-recovery.cjs",
           "tests/paired-swing-reps.js",
           "tests/wave-replay.js"
         ],
@@ -1893,7 +1893,7 @@
         ],
         "tests": [
           "tests/stall-recovery.js",
-          "tests/browser-stall-recovery.cjs"
+          "tests/archive/pre-reset/browser-stall-recovery.cjs"
         ],
         "adaptation": "App handling of existing explicit difficulty feedback, not a newly sourced zero-set prescription. Ordinary skips and empty targets remain distinct; no gate closure.",
         "implementationCommit": "78ec9c8efca2c8063de40fe41f8c0c104d28daa7",
@@ -1908,7 +1908,7 @@
         ],
         "tests": [
           "tests/load-evidence.js",
-          "tests/browser-load-evidence.cjs"
+          "tests/archive/pre-reset/browser-load-evidence.cjs"
         ],
         "adaptation": "App accounting of comparable written loads and fulfilled nonadvancing time-fit work. Global pain holds, old difficulty, qualification and fresh-review requirements remain; no new source protocol or gate closure.",
         "implementationCommit": "64c28c28ac223e228bd7e18805687ebdfff04255",
@@ -1928,7 +1928,7 @@
         ],
         "tests": [
           "tests/rebuild-load-selection.js",
-          "tests/browser-rebuild-load-selection.cjs"
+          "tests/archive/pre-reset/browser-rebuild-load-selection.cjs"
         ],
         "adaptation": "Explicit user-owned lighter baseline after existing repeated-difficulty criteria, with a fresh comparison and stable receipt/day boundary. No new source percentage or gate closure.",
         "implementationCommit": "ad45beb5706b3746bb44766cead4905ab4000cdf",
@@ -1951,7 +1951,7 @@
         "tests": [
           "tests/alternate-volume-cycle.js",
           "tests/stall-recovery.js",
-          "tests/browser-stall-recovery.cjs"
+          "tests/archive/pre-reset/browser-stall-recovery.cjs"
         ],
         "evidence": "research/alternate-volume-cycle-evidence.json",
         "adaptation": "Lower-rep/add-set principle from #259; eligibility, actual-completion branch, original-endpoint and initial-budget goal cap, one-set steps and exposure gates are app decisions. Independent source methods and all ten gate closures remain open.",
@@ -1976,7 +1976,7 @@
         ],
         "tests": [
           "tests/core-follow-up.js",
-          "tests/browser-core-follow-up.cjs"
+          "tests/archive/pre-reset/browser-core-follow-up.cjs"
         ],
         "evidence": "research/core-follow-up-evidence.json",
         "adaptation": "Source context supports fundamentals and progressive learning; two-day spacing, the existing return-window gate, actual three-touch bound and ordering rules are Strength Lab decisions. All ten areas remain unresolved.",
@@ -2006,7 +2006,7 @@
         "behaviorTests": [
           "tests/instruction-coverage-regression.js",
           "tests/research-coverage.js",
-          "tests/browser-curriculum.cjs"
+          "tests/archive/pre-reset/browser-curriculum.cjs"
         ],
         "findings": [
           "Inventory remains 54 operational paths, 38 reviewed outlines and 16 partial lessons."
@@ -2039,7 +2039,7 @@
         "behaviorTests": [
           "scripts/audit-curriculum.cjs",
           "scripts/audit-integration.cjs",
-          "tests/wildman-gate.js"
+          "tests/archive/pre-reset/wildman-gate.js"
         ],
         "findings": [
           "Generated ledger and passage/review queues reproduce successfully: 720 unique records, 719 usable, #441 excluded, 214 independent journal keys matched.",
@@ -2067,7 +2067,7 @@
         ],
         "tests": [
           "tests/synthesis-reconciliation.js",
-          "tests/browser-synthesis.cjs"
+          "tests/archive/pre-reset/browser-synthesis.cjs"
         ],
         "limits": "Eight full-text dispositions and ten reconciled principles do not close archive accounting or any other release area.",
         "commit": "fba7b670c407d0376ee10c2ce2f91699cb097d04"

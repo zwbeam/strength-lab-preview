@@ -49,7 +49,7 @@
   "tests": [
     "tests/core-cycle-admission.js",
     "tests/core-scope.js",
-    "tests/browser-core-cycle-admission.cjs",
+    "tests/archive/pre-reset/browser-core-cycle-admission.cjs",
     "tests/cycle-admission.js",
     "tests/developing-continuity.js"
   ],

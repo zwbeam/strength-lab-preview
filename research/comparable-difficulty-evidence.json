@@ -11,7 +11,7 @@
   "change": "After legitimate delivered-load inference, undelivered other-written-load records interrupt the streak but do not import difficulty into the current comparison. Current written-target failures remain valid; pain still holds the entire movement independently of load or date.",
   "tests": [
     "tests/load-evidence.js",
-    "tests/browser-load-evidence.cjs"
+    "tests/archive/pre-reset/browser-load-evidence.cjs"
   ],
   "coverage": [
     "Four difficult/unfinished foreign-load types; 16 ordinary, timed, continuous and paired profile comparisons.",

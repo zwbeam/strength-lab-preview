@@ -1,3 +1,5 @@
+> Superseded as a governing roadmap by PRODUCT-DIRECTION.md. Retained below as historical research accounting, not an active feature/release checklist.
+
 # Strength Lab completion control — philosophy first
 
 Apply the reconciled available-handoff coaching model to bounded, tested engine

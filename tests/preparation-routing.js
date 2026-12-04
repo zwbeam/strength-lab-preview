@@ -13,7 +13,10 @@ const duration=between('function durationDisclosure(plan){','function prepSectio
 assert.match(duration,/planned>target/);
 assert.match(duration,/target extended to/);
 assert.match(app,/durationDisclosure\(p\)/);
-assert.equal((app.match(/durationDisclosure\(p\)/g)||[]).length,2,'Both preview and active workout must disclose extension');
+assert.equal((app.match(/durationDisclosure\(p\)/g)||[]).length,1,'Recovered legacy workout must still disclose an extended original target');
+const focused=between('function renderToday(){','function setEditor(');
+assert.match(focused,/prepSection\(p,'warmup'\)/);assert.match(focused,/prepSection\(p,'cooldown'\)/);
+const Q=require('../coach'),fixture=require('./focused-coach').fresh;for(const minutes of [30,45,60]){const p=Q.plan(fixture(minutes),{now:'2026-01-05'});assert.ok(p.total<=minutes,'New coach never extends the selected duration');assert.equal(p.budget.warmup+p.budget.cooldown,18);}
 
 const durationContext={};require('node:vm').createContext(durationContext);
 require('node:vm').runInContext(duration+';this.formatDuration=durationDisclosure;',durationContext);
@@ -119,9 +122,9 @@ for(const [elapsedMs,shouldConfirm] of [[0,false],[59999,false],[60000,true],[30
 const todayRender=between('function renderToday(){','function render(');
 assert.equal((todayRender.match(/mobilityPanel\(/g)||[]).length,1,'Train must render one shared mobility panel');
 assert.doesNotMatch(todayRender,/p\.mobilityOnly\?mobilityPanel\(\)/);
-assert.match(todayRender,/d\.today\?mobilityPanel\(/);
-assert.match(todayRender,/mobilityStartedAt\?'<p class="small muted" role="status">Mobility workout in progress/);
-assert.match(todayRender,/<button class="button full" id="start" disabled>Start Workout<\/button>/);
+assert.match(focused,/mobilityPanel\(\)/,'Mobility remains available without a curriculum day selector');
+assert.match(focused,/available&&!mobilityStartedAt\?'':'disabled'/,'Strength start is disabled while mobility is active');
+assert.match(mobilityPanelSource,/role="timer"/,'Active mobility has its own visible clock');
 
 
 const resetHandler=between("if(b.id==='reset-confirm'){","document.addEventListener('change',e=>{if(e.target?.id==='reset-backup-confirmed')");
@@ -178,8 +181,8 @@ assert.match(app,/updateTimer\(\);if\(mobilityStartedAt\)updateMobilityClock\(\)
 
 const mobilityRoutineSource=between('function mobilityRoutine(){','function mobilityPanel(');
 assert.match(mobilityRoutineSource,/const stages=/);
-assert.match(mobilityRoutineSource,/return stages\.map/);
-const mobilityStageMinutes=[2,2,2,2,4,2,2,2,2];
+assert.match(mobilityRoutineSource,/return stages;/,'New mobility sessions retain the full twenty-minute sequence');
+const mobilityStageMinutes=[...mobilityRoutineSource.matchAll(/\{min:(\d+),title:/g)].map(x=>Number(x[1]));
 assert.equal(mobilityStageMinutes.reduce((sum,n)=>sum+n,0),20);
 
 console.log('Source-aware warmup and cooldown behavior checks passed');

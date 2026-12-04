@@ -53,8 +53,8 @@
     "tests/preparation-engine.js",
     "tests/preparation-routing.js",
     "tests/preparation-education.js",
-    "tests/browser-preparation-engine.cjs",
-    "tests/browser-smoke.js"
+    "tests/archive/pre-reset/browser-preparation-engine.cjs",
+    "tests/archive/pre-reset/browser-smoke.js"
   ],
   "regression": "The exact baseline warmup for Alternating-lead bodyweight step-up omits ankle motion because it searches the display name for squat/lunge. Engine registry-based selection corrects it. The old club template could suggest an unspecified lighter familiar club without checking owned inventory.",
   "limits": [

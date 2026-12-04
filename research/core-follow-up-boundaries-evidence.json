@@ -52,7 +52,7 @@
   "tests": [
     "tests/core-follow-up-boundaries.js",
     "tests/core-follow-up.js",
-    "tests/browser-core-follow-up-boundaries.cjs"
+    "tests/archive/pre-reset/browser-core-follow-up-boundaries.cjs"
   ],
   "remaining": "Sustainable multi-program composition and the other ten release-gate areas remain unresolved. A broader multi-program follow-up experiment was rejected after long-term simulations delayed developing work.",
   "regressionScope": [

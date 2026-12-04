@@ -28,7 +28,7 @@
   },
   "tests": [
     "tests/rebuild-load-selection.js",
-    "tests/browser-rebuild-load-selection.cjs"
+    "tests/archive/pre-reset/browser-rebuild-load-selection.cjs"
   ],
   "longitudinalResult": {
     "workouts": 120,

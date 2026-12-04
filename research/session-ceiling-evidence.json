@@ -23,7 +23,7 @@
   ],
   "tests": [
     "tests/time-budget-feasibility.js",
-    "tests/browser-smoke.js",
+    "tests/archive/pre-reset/browser-smoke.js",
     "tests/preparation-routing.js",
     "tests/core-composition.js",
     "tests/curriculum-strategy.js"

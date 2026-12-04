@@ -1,0 +1,241 @@
+{
+  "checkpoint": "pre-fundamental-reset-2026-12-04",
+  "tests": [
+    {
+      "file": "tests/archive/pre-reset/browser-smoke.js",
+      "reason": "Pre-reset UI/program contract; preserved with recovery checkpoint. Retained interaction/data assertions are being covered in focused product suites."
+    },
+    {
+      "file": "tests/archive/pre-reset/browser-curriculum.cjs",
+      "reason": "Pre-reset UI/program contract; preserved with recovery checkpoint. Retained interaction/data assertions are being covered in focused product suites."
+    },
+    {
+      "file": "tests/archive/pre-reset/browser-integration.cjs",
+      "reason": "Pre-reset UI/program contract; preserved with recovery checkpoint. Retained interaction/data assertions are being covered in focused product suites."
+    },
+    {
+      "file": "tests/archive/pre-reset/browser-settings-sync.cjs",
+      "reason": "Pre-reset UI/program contract; preserved with recovery checkpoint. Retained interaction/data assertions are being covered in focused product suites."
+    },
+    {
+      "file": "tests/archive/pre-reset/browser-row-wave.cjs",
+      "reason": "Pre-reset UI/program contract; preserved with recovery checkpoint. Retained interaction/data assertions are being covered in focused product suites."
+    },
+    {
+      "file": "tests/archive/pre-reset/browser-dated-evidence.cjs",
+      "reason": "Pre-reset UI/program contract; preserved with recovery checkpoint. Retained interaction/data assertions are being covered in focused product suites."
+    },
+    {
+      "file": "tests/archive/pre-reset/browser-single-arm-swing.cjs",
+      "reason": "Pre-reset UI/program contract; preserved with recovery checkpoint. Retained interaction/data assertions are being covered in focused product suites."
+    },
+    {
+      "file": "tests/archive/pre-reset/browser-hand-changes.cjs",
+      "reason": "Pre-reset UI/program contract; preserved with recovery checkpoint. Retained interaction/data assertions are being covered in focused product suites."
+    },
+    {
+      "file": "tests/archive/pre-reset/browser-double-hinge.cjs",
+      "reason": "Pre-reset UI/program contract; preserved with recovery checkpoint. Retained interaction/data assertions are being covered in focused product suites."
+    },
+    {
+      "file": "tests/archive/pre-reset/browser-paired-swing-reps.cjs",
+      "reason": "Pre-reset UI/program contract; preserved with recovery checkpoint. Retained interaction/data assertions are being covered in focused product suites."
+    },
+    {
+      "file": "tests/archive/pre-reset/browser-endpoint-reviews.cjs",
+      "reason": "Pre-reset UI/program contract; preserved with recovery checkpoint. Retained interaction/data assertions are being covered in focused product suites."
+    },
+    {
+      "file": "tests/archive/pre-reset/browser-prerequisite-evidence.cjs",
+      "reason": "Pre-reset UI/program contract; preserved with recovery checkpoint. Retained interaction/data assertions are being covered in focused product suites."
+    },
+    {
+      "file": "tests/archive/pre-reset/browser-wave-replay.cjs",
+      "reason": "Pre-reset UI/program contract; preserved with recovery checkpoint. Retained interaction/data assertions are being covered in focused product suites."
+    },
+    {
+      "file": "tests/archive/pre-reset/browser-deload-cadence.cjs",
+      "reason": "Pre-reset UI/program contract; preserved with recovery checkpoint. Retained interaction/data assertions are being covered in focused product suites."
+    },
+    {
+      "file": "tests/archive/pre-reset/browser-recovery-dose.cjs",
+      "reason": "Pre-reset UI/program contract; preserved with recovery checkpoint. Retained interaction/data assertions are being covered in focused product suites."
+    },
+    {
+      "file": "tests/archive/pre-reset/browser-stall-recovery.cjs",
+      "reason": "Pre-reset UI/program contract; preserved with recovery checkpoint. Retained interaction/data assertions are being covered in focused product suites."
+    },
+    {
+      "file": "tests/archive/pre-reset/browser-core-follow-up.cjs",
+      "reason": "Pre-reset UI/program contract; preserved with recovery checkpoint. Retained interaction/data assertions are being covered in focused product suites."
+    },
+    {
+      "file": "tests/archive/pre-reset/browser-core-retention-order.cjs",
+      "reason": "Pre-reset UI/program contract; preserved with recovery checkpoint. Retained interaction/data assertions are being covered in focused product suites."
+    },
+    {
+      "file": "tests/archive/pre-reset/browser-core-follow-up-boundaries.cjs",
+      "reason": "Pre-reset UI/program contract; preserved with recovery checkpoint. Retained interaction/data assertions are being covered in focused product suites."
+    },
+    {
+      "file": "tests/archive/pre-reset/browser-core-follow-up-multiple.cjs",
+      "reason": "Pre-reset UI/program contract; preserved with recovery checkpoint. Retained interaction/data assertions are being covered in focused product suites."
+    },
+    {
+      "file": "tests/archive/pre-reset/browser-cycle-admission.cjs",
+      "reason": "Pre-reset UI/program contract; preserved with recovery checkpoint. Retained interaction/data assertions are being covered in focused product suites."
+    },
+    {
+      "file": "tests/archive/pre-reset/browser-synthesis.cjs",
+      "reason": "Pre-reset UI/program contract; preserved with recovery checkpoint. Retained interaction/data assertions are being covered in focused product suites."
+    },
+    {
+      "file": "tests/archive/pre-reset/browser-core-day-capacity.cjs",
+      "reason": "Pre-reset UI/program contract; preserved with recovery checkpoint. Retained interaction/data assertions are being covered in focused product suites."
+    },
+    {
+      "file": "tests/archive/pre-reset/browser-core-scope.cjs",
+      "reason": "Pre-reset UI/program contract; preserved with recovery checkpoint. Retained interaction/data assertions are being covered in focused product suites."
+    },
+    {
+      "file": "tests/archive/pre-reset/browser-core-cycle-admission.cjs",
+      "reason": "Pre-reset UI/program contract; preserved with recovery checkpoint. Retained interaction/data assertions are being covered in focused product suites."
+    },
+    {
+      "file": "tests/archive/pre-reset/browser-core-day-coverage.cjs",
+      "reason": "Pre-reset UI/program contract; preserved with recovery checkpoint. Retained interaction/data assertions are being covered in focused product suites."
+    },
+    {
+      "file": "tests/archive/pre-reset/browser-cadence-comparison.cjs",
+      "reason": "Pre-reset UI/program contract; preserved with recovery checkpoint. Retained interaction/data assertions are being covered in focused product suites."
+    },
+    {
+      "file": "tests/archive/pre-reset/browser-inside-circle-intro.cjs",
+      "reason": "Pre-reset UI/program contract; preserved with recovery checkpoint. Retained interaction/data assertions are being covered in focused product suites."
+    },
+    {
+      "file": "tests/archive/pre-reset/browser-cooldown-fidelity.cjs",
+      "reason": "Pre-reset UI/program contract; preserved with recovery checkpoint. Retained interaction/data assertions are being covered in focused product suites."
+    },
+    {
+      "file": "tests/archive/pre-reset/browser-retained-club-preparation.cjs",
+      "reason": "Pre-reset UI/program contract; preserved with recovery checkpoint. Retained interaction/data assertions are being covered in focused product suites."
+    },
+    {
+      "file": "tests/archive/pre-reset/browser-load-setup.cjs",
+      "reason": "Pre-reset UI/program contract; preserved with recovery checkpoint. Retained interaction/data assertions are being covered in focused product suites."
+    },
+    {
+      "file": "tests/archive/pre-reset/browser-baseline-cycles.cjs",
+      "reason": "Pre-reset UI/program contract; preserved with recovery checkpoint. Retained interaction/data assertions are being covered in focused product suites."
+    },
+    {
+      "file": "tests/archive/pre-reset/browser-weekly-limits.cjs",
+      "reason": "Pre-reset UI/program contract; preserved with recovery checkpoint. Retained interaction/data assertions are being covered in focused product suites."
+    },
+    {
+      "file": "tests/archive/pre-reset/browser-reduced-evidence.cjs",
+      "reason": "Pre-reset UI/program contract; preserved with recovery checkpoint. Retained interaction/data assertions are being covered in focused product suites."
+    },
+    {
+      "file": "tests/archive/pre-reset/browser-return-continuity.cjs",
+      "reason": "Pre-reset UI/program contract; preserved with recovery checkpoint. Retained interaction/data assertions are being covered in focused product suites."
+    },
+    {
+      "file": "tests/archive/pre-reset/browser-reentry-load-review.cjs",
+      "reason": "Pre-reset UI/program contract; preserved with recovery checkpoint. Retained interaction/data assertions are being covered in focused product suites."
+    },
+    {
+      "file": "tests/archive/pre-reset/browser-reentry-load-selection.cjs",
+      "reason": "Pre-reset UI/program contract; preserved with recovery checkpoint. Retained interaction/data assertions are being covered in focused product suites."
+    },
+    {
+      "file": "tests/archive/pre-reset/browser-rebuild-load-selection.cjs",
+      "reason": "Pre-reset UI/program contract; preserved with recovery checkpoint. Retained interaction/data assertions are being covered in focused product suites."
+    },
+    {
+      "file": "tests/archive/pre-reset/browser-emphasis-evidence.cjs",
+      "reason": "Pre-reset UI/program contract; preserved with recovery checkpoint. Retained interaction/data assertions are being covered in focused product suites."
+    },
+    {
+      "file": "tests/archive/pre-reset/browser-station-light.cjs",
+      "reason": "Pre-reset UI/program contract; preserved with recovery checkpoint. Retained interaction/data assertions are being covered in focused product suites."
+    },
+    {
+      "file": "tests/archive/pre-reset/browser-review-return.cjs",
+      "reason": "Pre-reset UI/program contract; preserved with recovery checkpoint. Retained interaction/data assertions are being covered in focused product suites."
+    },
+    {
+      "file": "tests/archive/pre-reset/browser-wave-cycles.cjs",
+      "reason": "Pre-reset UI/program contract; preserved with recovery checkpoint. Retained interaction/data assertions are being covered in focused product suites."
+    },
+    {
+      "file": "tests/archive/pre-reset/browser-hip-timed.cjs",
+      "reason": "Pre-reset UI/program contract; preserved with recovery checkpoint. Retained interaction/data assertions are being covered in focused product suites."
+    },
+    {
+      "file": "tests/archive/pre-reset/browser-developing-continuity.cjs",
+      "reason": "Pre-reset UI/program contract; preserved with recovery checkpoint. Retained interaction/data assertions are being covered in focused product suites."
+    },
+    {
+      "file": "tests/archive/pre-reset/browser-optional-admission.cjs",
+      "reason": "Pre-reset UI/program contract; preserved with recovery checkpoint. Retained interaction/data assertions are being covered in focused product suites."
+    },
+    {
+      "file": "tests/archive/pre-reset/browser-curriculum-strategy.cjs",
+      "reason": "Pre-reset UI/program contract; preserved with recovery checkpoint. Retained interaction/data assertions are being covered in focused product suites."
+    },
+    {
+      "file": "tests/archive/pre-reset/browser-maintenance-cadence.cjs",
+      "reason": "Pre-reset UI/program contract; preserved with recovery checkpoint. Retained interaction/data assertions are being covered in focused product suites."
+    },
+    {
+      "file": "tests/archive/pre-reset/browser-maintenance-hosts.cjs",
+      "reason": "Pre-reset UI/program contract; preserved with recovery checkpoint. Retained interaction/data assertions are being covered in focused product suites."
+    },
+    {
+      "file": "tests/archive/pre-reset/browser-maintenance-host-timing.cjs",
+      "reason": "Pre-reset UI/program contract; preserved with recovery checkpoint. Retained interaction/data assertions are being covered in focused product suites."
+    },
+    {
+      "file": "tests/archive/pre-reset/browser-draft-policy.cjs",
+      "reason": "Pre-reset UI/program contract; preserved with recovery checkpoint. Retained interaction/data assertions are being covered in focused product suites."
+    },
+    {
+      "file": "tests/archive/pre-reset/browser-preparation-engine.cjs",
+      "reason": "Pre-reset UI/program contract; preserved with recovery checkpoint. Retained interaction/data assertions are being covered in focused product suites."
+    },
+    {
+      "file": "tests/archive/pre-reset/browser-load-evidence.cjs",
+      "reason": "Pre-reset UI/program contract; preserved with recovery checkpoint. Retained interaction/data assertions are being covered in focused product suites."
+    },
+    {
+      "file": "tests/archive/pre-reset/browser-core-window.cjs",
+      "reason": "Pre-reset UI/program contract; preserved with recovery checkpoint. Retained interaction/data assertions are being covered in focused product suites."
+    },
+    {
+      "file": "tests/archive/pre-reset/browser-core-composition.cjs",
+      "reason": "Pre-reset UI/program contract; preserved with recovery checkpoint. Retained interaction/data assertions are being covered in focused product suites."
+    },
+    {
+      "file": "tests/archive/pre-reset/browser-rotation-capacity.cjs",
+      "reason": "Pre-reset UI/program contract; preserved with recovery checkpoint. Retained interaction/data assertions are being covered in focused product suites."
+    },
+    {
+      "file": "tests/archive/pre-reset/browser-step-ups.cjs",
+      "reason": "Pre-reset UI/program contract; preserved with recovery checkpoint. Retained interaction/data assertions are being covered in focused product suites."
+    },
+    {
+      "file": "tests/archive/pre-reset/browser-foundations.cjs",
+      "reason": "Pre-reset UI/program contract; preserved with recovery checkpoint. Retained interaction/data assertions are being covered in focused product suites."
+    },
+    {
+      "file": "tests/archive/pre-reset/browser-continuity.cjs",
+      "reason": "Pre-reset UI/program contract; preserved with recovery checkpoint. Retained interaction/data assertions are being covered in focused product suites."
+    },
+    {
+      "file": "tests/archive/pre-reset/browser-demo-history.js",
+      "reason": "Pre-reset UI/program contract; preserved with recovery checkpoint. Retained interaction/data assertions are being covered in focused product suites."
+    }
+  ]
+}

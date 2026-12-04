@@ -1,0 +1,16 @@
+'use strict';
+const fs=require('node:fs'),assert=require('node:assert/strict'),Q=require('../coach'),E=require('../engine');
+function check({release=false}={}){
+const direction=fs.readFileSync('PRODUCT-DIRECTION.md','utf8'),gate=fs.readFileSync('WILDMAN-ENGINE-GATE.md','utf8'),app=fs.readFileSync('app.js','utf8');
+assert.match(direction,/Fundamental Project Reset/);assert.match(gate,/exhaustive integration gate/);assert.match(direction,/pre-fundamental-reset-2026-12-04/);
+const settings=app.slice(app.indexOf('function renderSettings()'),app.indexOf("document.addEventListener('change',e=>{if(e.target?.dataset?.programProfile"));
+for(const id of ['program-block','composition-enabled','gear-row-bar','gear-step-platform','gear-crawl-space','data-program-profile'])assert.ok(!settings.includes(id),'Retired control in active settings: '+id);
+for(const id of ['bearCrawl','catCrawl','bodyweightRow','boxStepUp','staticStepUp','kneeSlidingPlank','hoverSlidingPlank','hipDropTwoHand','hipDropSingleHand','bearSquat'])assert.equal(Q.active(id),false,id);
+for(const id of ['squat','doublePress','clubInside','doubleClubTechnicalSwipe','pushup','bodyweightSquat','stepBackLunge'])assert.equal(Q.active(id),true,id);
+for(const file of ['coach.js','tests/focused-coach.js','tests/browser-focused-product.cjs','tests/browser-focused-storage.cjs','tests/browser-focused-preparation.cjs'])assert.ok(fs.existsSync(file),file);
+assert.ok(Object.keys(E.MOVES).includes('bearCrawl'),'Archived identity must remain readable for historical data');
+if(release)throw Error('PRODUCT RELEASE PENDING: custom-complex construction, remaining focused progression adapters and device acceptance are unfinished.');
+return true;
+}
+module.exports=check;
+if(require.main===module){try{check({release:process.argv.includes('--release')});console.log('PASS focused product direction, recovery reference, active curriculum and removed administration controls');}catch(error){console.error(error.message);process.exitCode=1;}}

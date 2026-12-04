@@ -8,7 +8,7 @@
   "change": "Within the existing method/load/track/reset/date comparison, positive written targets with explicit Hard/Breakdown feedback remain eligible unfinished evidence even with zero completed sets. Ordinary clean skips and empty legacy targets remain excluded.",
   "tests": [
     "tests/stall-recovery.js",
-    "tests/browser-stall-recovery.cjs"
+    "tests/archive/pre-reset/browser-stall-recovery.cjs"
   ],
   "coverage": [
     "Genuine mixed records include positive actual work in another movement; no all-zero workout is manufactured or admitted.",

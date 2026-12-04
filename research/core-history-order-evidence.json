@@ -51,7 +51,7 @@
   ],
   "tests": [
     "tests/core-history-order.js",
-    "tests/browser-core-follow-up-boundaries.cjs"
+    "tests/archive/pre-reset/browser-core-follow-up-boundaries.cjs"
   ],
   "remaining": "Crowded short curricula and broader source-to-engine integration remain unresolved; this repair does not establish a complete rotation strategy.",
   "results": "research/core-history-order-results.json",

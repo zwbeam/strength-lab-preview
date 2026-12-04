@@ -70,7 +70,7 @@
     "fixture": "Actual engine-generated user-selected receipts, including explicitly reduced return practice, surplus core work and interleaved developing turns; not an automatically generated coordinated history.",
     "tests": [
       "tests/developing-continuity.js",
-      "tests/browser-developing-continuity.cjs"
+      "tests/archive/pre-reset/browser-developing-continuity.cjs"
     ],
     "limits": [
       "Existing source facts are unchanged; the numeric fairness bound remains a Strength Lab adaptation.",

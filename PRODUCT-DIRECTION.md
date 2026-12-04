@@ -1,0 +1,81 @@
+# Strength Lab — governing product direction
+
+The user's Fundamental Project Reset of December 4, 2026 supersedes conflicting
+roadmaps, exhaustive-integration gates and architectural decisions. The product
+helps the user open Train, complete an appropriate workout and trust the next one.
+It is a training companion, not an encyclopedia or program-administration tool.
+
+## Coaching philosophy
+
+1. Start with manageable tasks, usable equipment and familiar controlled loads.
+2. Develop technique through appropriate practice, not ownership or elapsed time.
+3. Build repeatable volume with the method belonging to that movement.
+4. Develop density where the method supports it; retain its work/rest structure.
+5. Increase load when actual controlled work earns it and an owned increment fits.
+6. Introduce complexity and complexes through familiar component movements and
+   manageable loads. A complex has its own history; it awards no component credit.
+7. Maintain useful capabilities without accumulating independently managed programs.
+8. Repeat, reduce or rebuild when actual performance and recovery warrant it.
+9. Protect warmup and cooldown within the complete selected session duration.
+10. Adapt to training, equipment and life over years; heavier is not the only goal.
+
+Source foundations include #539/#666 (manageable volume development), #410/#411
+(snatch volume/density), #228/#403 (heavy/light), #3/#363 (complexity/combination),
+#496/#674 with #606's context (foundations/retention), and #550/#130/#136
+(preparation/cooldown). Scheduling, qualification counts, conservative increments
+and software decisions remain identified Strength Lab adaptations. Existing
+COACHING-SPECIFICATION.md preserves the detailed reconciled source boundaries.
+
+## Active product
+
+- Primary modalities: single/double kettlebell and single/double heavy club.
+- Bodyweight is support only: stationary squats, push-ups, lunges and simple
+  unloaded preparation within approximately 8 × 8 feet. No dedicated bodyweight
+  programs, crawls, sliding-plank pathways, bars or step-platform stations.
+- One automatic coach selects work; users do not configure competing blocks.
+- Normal controls: equipment, experience, frequency, default 30/45/60-minute
+  duration, modalities and relevant familiar starting loads.
+- Warmup and cooldown remain protected and task-relevant; retain 20-minute mobility.
+- Weight changes during work remain manual. Record actual changed loads without
+  claiming the original heavier prescription was earned.
+- Built-in complexes become natural development; custom saved complexes need
+  supported components, compatibility checks and independent progression.
+- Preserve Train/Workout strengths, a useful log, practical Learn and simple Settings.
+- Equipment supports fixed and adjustable tools. The owner's four adjustable
+  kettlebells are 12–32 kg in 2 kg increments; one club tops out near 17 lb.
+  Do not invent club increments or matched club pairs.
+
+## Minimum architecture and preservation
+
+One coach chooses tasks and progression actions. Method-specific progression and
+actual-work records remain separate services. Calendar offers opportunities, not
+another curriculum coordinator. Workout/timers, storage/transactions, backups,
+history corrections and offline/PWA remain established services.
+
+Recovery checkpoint: tag `pre-fundamental-reset-2026-12-04` at `4b95660` on origin;
+verified Git bundle in `/workspace/strength-lab-reset-archive/`. The unshipped
+squat-depth experiment is parked there and is not an active product feature.
+
+Preserve all stored history, completed/unfinished work, research and source archives.
+Retired IDs remain readable for legacy records; they must not reappear as new
+training selections. Prefer read-only planning views over destructive migrations.
+Any necessary migration must be tested and reversible. Preview work only; production
+replacement requires explicit approval. Never force-push or merge into main.
+
+## Delivery order and completion
+
+1. Audit and checkpoint; classify retained, simplified and archived systems.
+2. Activate one automatic tool-focused coach; simplify cycling/continuity.
+3. Verify complete 30/45/60-minute generation and months/years of actual-work replay.
+4. Simplify Train, Settings, Learn and Log around the retained product.
+5. Verify custom/built-in complexes, data compatibility, timers, backups and offline;
+   archive obsolete active code/tests with a recoverable reference.
+
+A usable focused DEV build is the immediate delivery goal. Completion means the
+user can configure equipment/experience/loads/frequency/time, then train and
+progress without administering programs. Exhaustively implementing 719 transcripts
+is not a release requirement. Deliberate exclusions are product decisions, not
+research failures. No complete-product or physical-technique claim follows from
+an inventory count or a passing isolated test.
+
+Automatic load offers remain earned and use only the smallest eligible owned increment. The coach retains a 25% kettlebell jump ceiling and allows club increments up to 100% because small fixed club inventories can otherwise strand an earned cycle. These ceilings are Strength Lab scheduling adaptations, not Wildman prescriptions or proof that a particular increase is appropriate. Get-up and intermediate club methods retain their contextual load review. Manual lighter actual work starts a fresh comparison without heavier-target credit.

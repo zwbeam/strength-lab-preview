@@ -53,7 +53,7 @@
   ],
   "tests": [
     "tests/maintenance-hosts.js",
-    "tests/browser-maintenance-hosts.cjs"
+    "tests/archive/pre-reset/browser-maintenance-hosts.cjs"
   ],
   "results": {
     "controlled": {

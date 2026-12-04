@@ -252,7 +252,7 @@
       ],
       "tests": [
         "tests/reentry-load-selection.js",
-        "tests/browser-reentry-load-selection.cjs"
+        "tests/archive/pre-reset/browser-reentry-load-selection.cjs"
       ],
       "status": "partial",
       "adaptation": "Explicit owned lighter-load return review already exists. App thresholds and reduced doses remain heuristics, not a source formula; contextual adaptation remains incomplete.",
@@ -367,7 +367,7 @@
       "evidence": "research/alternate-volume-cycle-evidence.json",
       "tests": [
         "tests/alternate-volume-cycle.js",
-        "tests/browser-core-follow-up.cjs"
+        "tests/archive/pre-reset/browser-core-follow-up.cjs"
       ]
     }
   ],

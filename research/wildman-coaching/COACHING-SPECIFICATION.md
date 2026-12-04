@@ -1,3 +1,5 @@
+> Product scope is governed by ../../PRODUCT-DIRECTION.md. This detailed synthesis is a research foundation, not a requirement to implement every pathway or numerical example.
+
 # Strength Lab coaching specification
 
 Status: available-handoff core synthesis reconciled; ready for bounded engine

@@ -24,7 +24,7 @@
   ],
   "tests": [
     "tests/stall-recovery.js",
-    "tests/browser-stall-recovery.cjs"
+    "tests/archive/pre-reset/browser-stall-recovery.cjs"
   ],
   "limits": [
     "No new setting, history rewrite, storage migration or automatic load increase.",

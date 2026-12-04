@@ -720,7 +720,7 @@
   ],
   "behaviorTests": [
     "tests/core-retention-order.js",
-    "tests/browser-core-retention-order.cjs",
+    "tests/archive/pre-reset/browser-core-retention-order.cjs",
     "tests/core-follow-up.js",
     "tests/core-composition.js"
   ],

@@ -52,7 +52,7 @@
   ],
   "tests": [
     "tests/draft-save-regression.js",
-    "tests/browser-draft-policy.cjs",
+    "tests/archive/pre-reset/browser-draft-policy.cjs",
     "tests/bodyweight-row.js",
     "tests/step-ups.js",
     "tests/double-hinge.js",

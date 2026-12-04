@@ -40,7 +40,7 @@
   ],
   "behaviorTests": [
     "tests/retained-club-preparation.js",
-    "tests/browser-retained-club-preparation.cjs",
+    "tests/archive/pre-reset/browser-retained-club-preparation.cjs",
     "tests/preparation-engine.js"
   ],
   "remaining": [

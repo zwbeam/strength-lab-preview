@@ -42,7 +42,7 @@
   ],
   "tests": [
     "tests/inside-circle-intro.js",
-    "tests/browser-inside-circle-intro.cjs",
+    "tests/archive/pre-reset/browser-inside-circle-intro.cjs",
     "tests/draft-save-regression.js",
     "tests/preparation-engine.js",
     "tests/curriculum-integration.js",

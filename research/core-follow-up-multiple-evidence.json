@@ -52,7 +52,7 @@
   ],
   "tests": [
     "tests/core-follow-up-multiple.js",
-    "tests/browser-core-follow-up-multiple.cjs",
+    "tests/archive/pre-reset/browser-core-follow-up-multiple.cjs",
     "tests/developing-continuity.js",
     "tests/maintenance-hosts.js"
   ],

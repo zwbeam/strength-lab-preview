@@ -52,7 +52,7 @@
   ],
   "tests": [
     "tests/core-follow-up.js",
-    "tests/browser-core-follow-up.cjs"
+    "tests/archive/pre-reset/browser-core-follow-up.cjs"
   ],
   "controlledResults": {
     "baseline": {

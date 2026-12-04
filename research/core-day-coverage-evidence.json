@@ -38,7 +38,7 @@
   ],
   "tests": [
     "tests/core-day-coverage.js",
-    "tests/browser-core-day-coverage.cjs",
+    "tests/archive/pre-reset/browser-core-day-coverage.cjs",
     "tests/rotation-capacity.js",
     "tests/core-window.js",
     "tests/core-scope.js",

@@ -785,3 +785,6 @@ details.preparation .prep-exercise .rx,details.preparation .prep-exercise .rx *{
 #movement-library .movement-library-items .learn-list-row{margin:0 0 7px}
 #movement-library .movement-pathways-disclosure{margin-top:14px;padding:11px;border:1px solid #52686b;border-radius:10px}
 #movement-library .movement-pathways-disclosure>summary{cursor:pointer;font-weight:700}
+
+/* Focused Train utilities must never cover the persistent navigation. */
+.shell .bottom{z-index:60}

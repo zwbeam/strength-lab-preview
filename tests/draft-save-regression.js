@@ -14,7 +14,7 @@ for(const failed of [false,true]){
  if(failed){assert.equal(JSON.stringify(draft),initial,'failed save restores entire draft');assert.equal(renders,0);}else{assert.equal(draft.items[0].sets[0].done,true);assert.equal(draft.items[0].sets[0].bothSides,true);assert.equal(renders,1);}
  checks+=3;
 }
-assert.ok(src.includes("if(!saveDraft()){draft=null;return;}render();"),'failed initial draft save is not presented as started');checks++;
+assert.ok(src.includes("if(!persistTraining(next,draft)){draft=null;return;}state=next;render();"),'failed initial draft save is not presented as started');checks++;
 console.log('PASS '+checks+' draft-persistence invariants');
 // Execute the real save path with an immutable old-load draft and a legitimate
 // newer load selection. The completed old target cannot consume that selection.
@@ -24,7 +24,7 @@ let date;for(let i=0;i<40;i++){date=C.add('2026-01-05',Math.floor(i/3)*7+[0,2,4]
 const workDate=C.add(date,3),plan=E.plan(state,{now:workDate}),written=JSON.stringify(plan),draft={id:'old-load-draft',date:workDate,started:workDate+'T12:00:00Z',stage:'work',calendarVersion:1,notebookVersion:1,plan,items:actual(plan),notes:''};
 state=E.selectLoad(state,'press',13,{now:workDate});assert.equal(state.nextWeights.press,13);
 const saveSource=src.slice(src.indexOf('function saveWorkout(){'),src.indexOf('\nfunction timeText(',src.indexOf('function saveWorkout(){')));
-const runSave=new Function('state','draft','E','N','checkWriter','$','newIdentity','persistTraining','clearInterval','timerInterval','render','alert',"let historyView,correctionNotice,finishPanel,selectedWorkout,cyclePage,todayMinutes,readiness,tab;"+saveSource+';saveWorkout();return state;');
+const runSave=new Function('Q','state','draft','E','N','checkWriter','$','newIdentity','persistTraining','clearInterval','timerInterval','render','alert',"const today=()=>draft.date;let historyView,correctionNotice,finishPanel,selectedWorkout,cyclePage,todayMinutes,readiness,tab;"+saveSource+';saveWorkout();return state;').bind(null,require('../coach'));
 const saved=runSave(state,draft,E,N,()=>true,()=>null,()=> 'new-load-test',()=>true,()=>{},0,()=>{},message=>{throw Error(message);});
 assert.equal(saved.nextWeights.press,13);assert.equal(saved.sessions.at(-1).items.find(x=>x.id==='press').weight,12);assert.equal(JSON.stringify(saved.sessions.at(-1).plan),written);assert.equal(E.stateFor(saved,'press',{now:workDate}).weight,13);assert.equal(E.stateFor(saved,'press',{now:workDate}).stage,0);E.validateBackup(saved);
 console.log('PASS immutable old-load draft save preserves a newer earned load selection without awarding progress at that load');

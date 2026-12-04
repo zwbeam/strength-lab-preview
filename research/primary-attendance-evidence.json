@@ -8,7 +8,7 @@
   "correction": "Candidate recency requires actual primary work. Genuine maintenance actuals, saved debt, primary-day counts, progression and immutable plans retain their independent ownership.",
   "tests": [
     "tests/curriculum-strategy.js",
-    "tests/browser-curriculum-strategy.cjs"
+    "tests/archive/pre-reset/browser-curriculum-strategy.cjs"
   ],
   "redEvidence": "The exact 8094444 engine selects bodyweightFoundations instead of the untouched abc host in the genuine maintenance-only fixture. The same assertion passes after correcting primary attendance.",
   "coverage": [

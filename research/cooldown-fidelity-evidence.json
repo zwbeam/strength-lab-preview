@@ -114,9 +114,9 @@
   ],
   "tests": [
     "tests/cooldown-fidelity.js",
-    "tests/browser-cooldown-fidelity.cjs",
+    "tests/archive/pre-reset/browser-cooldown-fidelity.cjs",
     "tests/preparation-engine.js",
-    "tests/browser-preparation-engine.cjs"
+    "tests/archive/pre-reset/browser-preparation-engine.cjs"
   ],
   "compatibility": {
     "command": "git show 50649d8:engine.js > /tmp/prior-engine.js; STRENGTH_LAB_BASELINE_ENGINE=/tmp/prior-engine.js node tests/preparation-engine.js",

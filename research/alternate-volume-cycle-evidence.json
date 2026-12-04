@@ -29,7 +29,7 @@
   "tests": [
     "tests/alternate-volume-cycle.js",
     "tests/stall-recovery.js",
-    "tests/browser-stall-recovery.cjs"
+    "tests/archive/pre-reset/browser-stall-recovery.cjs"
   ],
   "results": {
     "actualGeneratedLongitudinalWorkouts": 156,

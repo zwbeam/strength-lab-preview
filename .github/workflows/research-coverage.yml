@@ -11,6 +11,7 @@ on:
       - source-index.json
       - training-settings.js
       - engine.js
+      - coach.js
       - movement-instruction.js
       - rolling-calendar.js
       - session-timer.js
@@ -37,6 +38,7 @@ on:
       - source-index.json
       - training-settings.js
       - engine.js
+      - coach.js
       - movement-instruction.js
       - rolling-calendar.js
       - session-timer.js
@@ -69,6 +71,7 @@ jobs:
           node --check app.js
           node --check training-settings.js
           node --check engine.js
+          node --check coach.js
           node --check notebook.js
           node --check movement-instruction.js
           node --check rolling-calendar.js
@@ -78,8 +81,8 @@ jobs:
           node --check sw.js
           for file in tests/*.js; do node --check "$file"; done
           for file in tests/*.cjs; do [ -f "$file" ] && node --check "$file"; done
-      - name: Validate Wildman engine release-gate tracking
-        run: node scripts/check-wildman-gate.cjs
+      - name: Validate focused product direction
+        run: node scripts/check-product-contract.cjs
       - name: Ensure every Node and browser regression suite is executed
         run: node scripts/check-suite-coverage.cjs
       - name: Run additional history correction regression tests
@@ -136,7 +139,8 @@ jobs:
           node tests/maintenance-host-timing.js
           node tests/core-window.js
           node tests/core-composition.js
-          node tests/wildman-gate.js
+          node tests/product-contract.js
+          node tests/focused-coach.js
           node tests/preparation-education.js
           node tests/rotation-capacity.js
           node tests/row-wave.js
@@ -314,66 +318,10 @@ jobs:
             fi
             sleep 1
           done
-          node tests/browser-smoke.js
-          node tests/browser-curriculum.cjs
-          node tests/browser-integration.cjs
-          node tests/browser-settings-sync.cjs
-          node tests/browser-row-wave.cjs
-          node tests/browser-dated-evidence.cjs
-          node tests/browser-single-arm-swing.cjs
-          node tests/browser-hand-changes.cjs
-          node tests/browser-double-hinge.cjs
-          node tests/browser-paired-swing-reps.cjs
-          node tests/browser-endpoint-reviews.cjs
-          node tests/browser-prerequisite-evidence.cjs
-          node tests/browser-wave-replay.cjs
-          node tests/browser-deload-cadence.cjs
-          node tests/browser-recovery-dose.cjs
-          node tests/browser-stall-recovery.cjs
-          node tests/browser-core-follow-up.cjs
-          node tests/browser-core-retention-order.cjs
-          node tests/browser-core-follow-up-boundaries.cjs
-          node tests/browser-core-follow-up-multiple.cjs
-          node tests/browser-cycle-admission.cjs
-          node tests/browser-synthesis.cjs
-          node tests/browser-core-day-capacity.cjs
-          node tests/browser-core-scope.cjs
-          node tests/browser-core-cycle-admission.cjs
-          node tests/browser-core-day-coverage.cjs
-          node tests/browser-cadence-comparison.cjs
-          node tests/browser-inside-circle-intro.cjs
-          node tests/browser-cooldown-fidelity.cjs
-          node tests/browser-retained-club-preparation.cjs
-          node tests/browser-load-setup.cjs
-          node tests/browser-baseline-cycles.cjs
-          node tests/browser-weekly-limits.cjs
-          node tests/browser-reduced-evidence.cjs
-          node tests/browser-return-continuity.cjs
-          node tests/browser-reentry-load-review.cjs
-          node tests/browser-reentry-load-selection.cjs
-          node tests/browser-rebuild-load-selection.cjs
-          node tests/browser-emphasis-evidence.cjs
-          node tests/browser-station-light.cjs
-          node tests/browser-review-return.cjs
-          node tests/browser-wave-cycles.cjs
-          node tests/browser-hip-timed.cjs
-          node tests/browser-developing-continuity.cjs
-          node tests/browser-optional-admission.cjs
-          node tests/browser-curriculum-strategy.cjs
-          node tests/browser-maintenance-cadence.cjs
-          node tests/browser-maintenance-hosts.cjs
-          node tests/browser-maintenance-host-timing.cjs
-          node tests/browser-draft-policy.cjs
-          node tests/browser-preparation-engine.cjs
-          node tests/browser-load-evidence.cjs
-          node tests/browser-core-window.cjs
-          node tests/browser-core-composition.cjs
-          node tests/browser-rotation-capacity.cjs
-          node tests/browser-step-ups.cjs
-          node tests/browser-foundations.cjs
-          node tests/browser-continuity.cjs
+          node tests/browser-focused-product.cjs
+          node tests/browser-focused-storage.cjs
+          node tests/browser-focused-preparation.cjs
           node tests/generate-demo-backup.cjs strength-lab-engine-demo-backup.json
-          node tests/browser-demo-history.js
       - name: Publish UI review handoff summary
         if: always()
         run: |

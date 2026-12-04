@@ -37,7 +37,7 @@
     "after": "The new method receives its own initial full prescription. One genuine current-method exposure still earns the existing light turn; three clean full exposures remain required for progression.",
     "tests": [
       "tests/cadence-comparison.js",
-      "tests/browser-cadence-comparison.cjs"
+      "tests/archive/pre-reset/browser-cadence-comparison.cjs"
     ],
     "scope": "Method/config changes, wave-to-legacy, retained method return, legacy keys, cross-block actuals, partials, future records, correction/undo, explicit equipment/load replacement, same-load reset, low readiness and consecutive-day recovery; 30/45/60-minute budgets, backups and real mobile Settings/Train/offline actual recording. Unanchored legacy load changes are covered explicitly."
   },

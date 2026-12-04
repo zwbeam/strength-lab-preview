@@ -1,20 +1,12 @@
-# Strength Lab — Primary App
+# Strength Lab — focused training companion
 
-## Active direction: apply the reconciled coaching model
+## Governing direction
 
-The available-handoff synthesis is reconciled. Use
-[the coaching specification](research/wildman-coaching/COACHING-SPECIFICATION.md)
-as the decision reference and
-[the engine comparison](research/wildman-coaching/ENGINE-COMPARISON.md) for bounded
-implementation priorities. The earlier philosophy-only runtime hold is superseded
-by the user's instruction to continue engine work. Preserve data, independent
-methods, preferences and Git history. All ten release gates remain open; missing
-master-review essays and physical verification limits remain explicit.
-
-Current engine/research completion work: [Completion control](research/COMPLETION-CONTROL.md).
-This distinguishes full-text synthesis, bounded source evidence and implemented behavior.
-
-This repository's `preview` branch contains the rebuilt Strength Lab app. The retired interface was removed from the working branch after an archive was created.
+[PRODUCT-DIRECTION.md](PRODUCT-DIRECTION.md) implements the user’s Fundamental
+Project Reset. It supersedes the previous exhaustive-integration roadmap and
+conflicting block/curriculum architecture. Focus: single/double kettlebells and
+heavy clubs, simple stationary bodyweight support, automatic programming and
+protected preparation/cooldown. Preserve training data and research.
 
 ## Recovery checkpoint
 
@@ -35,7 +27,7 @@ Local storage is scoped to an origin; deploying the same code to a different dom
 
 ## Engine and knowledge integration
 
-**Release gate:** [Wildman-to-engine evidence matrix](WILDMAN-ENGINE-GATE.md). Research fidelity and behavior tests take priority over cosmetic UI work. Do not promote preview while gate rows remain unresolved.
+**Product acceptance:** [Focused product requirements](WILDMAN-ENGINE-GATE.md). Relevant source fidelity and retained behavior govern release; exhaustive transcript implementation is no longer required. Production replacement still requires approval.
 
 The [capacity-aware curriculum strategy](CURRICULUM-STRATEGY.md) describes protected
 foundations, focused learning, earned maintenance and queued saved programs. Its

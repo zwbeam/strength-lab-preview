@@ -45,7 +45,7 @@
   ],
   "tests": [
     "tests/maintenance-host-timing.js",
-    "tests/browser-maintenance-host-timing.cjs",
+    "tests/archive/pre-reset/browser-maintenance-host-timing.cjs",
     "tests/maintenance-cadence.js",
     "tests/maintenance-hosts.js"
   ],

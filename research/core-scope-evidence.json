@@ -57,7 +57,7 @@
   ],
   "tests": [
     "tests/core-scope.js",
-    "tests/browser-core-scope.cjs"
+    "tests/archive/pre-reset/browser-core-scope.cjs"
   ],
   "results": {
     "controlled": {

@@ -45,7 +45,7 @@
   "tests": [
     "tests/load-evidence.js",
     "tests/draft-save-regression.js",
-    "tests/browser-load-evidence.cjs",
+    "tests/archive/pre-reset/browser-load-evidence.cjs",
     "tests/reduced-evidence.js",
     "tests/reentry-load-selection.js",
     "tests/progression-history.js"

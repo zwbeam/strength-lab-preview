@@ -37,7 +37,7 @@
   ],
   "tests": [
     "tests/core-day-capacity.js",
-    "tests/browser-core-day-capacity.cjs"
+    "tests/archive/pre-reset/browser-core-day-capacity.cjs"
   ],
   "results": {
     "controlled": {

@@ -43,7 +43,7 @@
   ],
   "tests": [
     "tests/core-window.js",
-    "tests/browser-core-window.cjs"
+    "tests/archive/pre-reset/browser-core-window.cjs"
   ],
   "fixture": "18 actual engine-generated user-selected block receipts: foundation block first, then developing-only work. This reproduces changed goals/imported history, not a claim the automatic scheduler generated the old selection.",
   "limits": [
