@@ -143,6 +143,7 @@ jobs:
           node tests/core-window.js
           node tests/core-composition.js
           node tests/product-contract.js
+          node tests/coaching-preferences.js
           node tests/focused-coach.js
           node tests/focused-load-review.js
           node tests/contextual-load-review.js
@@ -329,6 +330,7 @@ jobs:
             fi
             sleep 1
           done
+          node tests/browser-coaching-settings.cjs
           node tests/browser-focused-product.cjs
           node tests/browser-focused-load-review.cjs
           node tests/browser-contextual-load-review.cjs

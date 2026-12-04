@@ -79,3 +79,17 @@ by headless Chromium or Node. Perform the focused workflow usability pass before
 calling the product finished. Check the effort of bilateral/set confirmation as
 well as prescription accuracy. Production replacement still requires approval.
 Unused historical coordinator/calendar code is cleanup, not a new research gate.
+
+
+## Settings/Log refinement
+
+The exclusive club role is a user product choice. #550 supports familiar light
+preparation; #606 supports club training as a progressive modality alongside
+kettlebells. Neither supplies this settings UI or an automatic warmup weight.
+The saved role, explicit easy owned-load confirmation and conditioning selection
+cadence are Strength Lab adaptations. #674 supports distinct snatch conditioning
+and clean/press foundations; it does not prescribe this app's alternate-opportunity
+priority. Existing movement-specific methods and component/complex credit separation
+remain unchanged. See tests/coaching-preferences.js and
+ tests/browser-coaching-settings.cjs, including a 12-week comparative selection replay.
+The five-year continuity and storage defects remain open.

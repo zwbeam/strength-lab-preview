@@ -792,3 +792,12 @@ details.preparation .prep-exercise .rx,details.preparation .prep-exercise .rx *{
 #saved-complexes{min-width:0;max-width:100%;overflow-wrap:anywhere}
 #saved-complexes .list-item{display:block;min-width:0}
 #saved-complexes input,#saved-complexes select{min-width:0;max-width:100%;width:100%}
+
+/* Focused setup and evidence-based Log; Train/Workout layout is unchanged. */
+.settings-hub fieldset{border:1px solid var(--line,#33464c);border-radius:10px;padding:12px;margin:14px 0;min-width:0}
+.settings-hub legend{padding:0 6px;font-weight:650}
+.settings-hub fieldset[hidden]{display:none}
+.settings-hub fieldset:disabled{opacity:.55}
+.settings-hub .card>details{margin:14px 0}
+.training-overview-group+ .training-overview-group{border-top:1px solid var(--line,#33464c);margin-top:18px;padding-top:8px}
+#app[data-active-tab="progress"] .overview-movement>summary>.small{display:block;margin-top:5px}

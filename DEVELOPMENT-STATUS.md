@@ -143,3 +143,31 @@ state, and imports/starts/saves successfully. This is not a runtime fix.
 No training-engine or storage-runtime code changed in this diagnostic batch.
 The tests correct earlier confidence: long-term coaching/storage acceptance remains
 open despite previously green 106-file Node and nine-browser CI suites.
+
+
+## Focused Settings and Training Log rebuild
+
+Added balanced/conditioning selection, exclusive club training/warmup roles and
+explicit familiar easy owned warmup-load confirmation. These affect actual coach
+selection/preparation while preserving methods, histories, skills and immutable
+active drafts. No loaded club preparation under saved training-only settings;
+no club strength, development or load-review proposals under warmup-only settings.
+Legacy backups remain readable; saving setup opts into the additive preferences.
+
+Settings groups the ordinary choices and tucks equipment/reference loads behind
+simple disclosures. Log groups selected tools separately from preserved history,
+shows cycle status in collapsed rows and reports actual sessions, sets, last date,
+first/latest/peak actual loads. Peaks use performed sets, including mixed loads;
+future work and selected-but-unperformed loads are not reported as achievements.
+Train/Workout renderers/layout are retained; warmup explanatory wording reflects
+club roles. The conditioning cadence is a Strength Lab adaptation, not a sourced
+Wildman universal schedule. Existing heavy/light and other methods are unchanged.
+
+All 107 Node/setup files and ten browser suites passed locally. Targeted final
+checks cover setup/preparation, mobile settings/Log, wave display and storage.
+A same-user 12-week replay produced 31 snatch/complex records under conditioning
+versus 29 balanced, retaining 69 foundation records (balanced 74); this demonstrates
+selection behavior, not physical outcome prediction. Source-rule, product contract,
+suite inventory, syntax and whitespace checks passed. Live DEV verification follows
+commit. Five-year curriculum coherence, large-history journal quota and real-device
+acceptance remain open; no production changes or real-data migration.

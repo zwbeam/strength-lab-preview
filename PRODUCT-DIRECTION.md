@@ -123,3 +123,33 @@ Retained movements with missing historical technique confirmations can be review
 from their instruction dialog at the current or a lighter owned load. Reconfirmation
 never creates work/exposures, never grants unrelated skills, and a lighter reference
 starts a fresh comparison without reviving old progression.
+
+
+## Saved coaching choices — Settings and Training Log
+
+The user requested an exclusive club role and a focused Settings/Training Log
+rebuild while preserving Train and Workout layouts. Normal choices are balanced
+strength/skill or conditioning emphasis, experience, days/week, duration, owned
+single/matched equipment and relevant starting references. Do not expose raw
+method profiles, competing program blocks or numerical cycle parameters.
+
+Club role is mutually exclusive after setup is saved:
+- Training only: eligible club main work retains its own progression; preparation
+  uses unloaded movements, not loaded club warmup.
+- Warmup only: clubs are excluded from main-work/development/load-review choices.
+  A loaded two-hand cast requires an explicit familiar easy owned-load confirmation;
+  otherwise use unloaded preparation. Warmup grants no recorded training credit.
+
+Conditioning is a selection emphasis in the same coach. On alternate opportunities
+it prioritizes one eligible snatch/complex task while retaining foundation slots;
+it does not bypass skill gates, invent technique, change per-movement methods or
+award component credit. This cadence and the exclusive-role setting are app
+adaptations, not universal Wildman prescriptions. It does not automatically convert
+legacy methods into heavy/light cycles or resolve the five-year coaching defects.
+
+Existing histories, method identities and skills are preserved. Older backups
+without these additive preference fields remain readable; their preparation routing
+is retained until the user explicitly saves the new setup. No storage migration.
+Active drafts cannot have their setup rewritten. The Log separates selected training
+from preserved history and labels actual performed work separately from working
+references; mixed-load peaks come from performed sets, not prescriptions.

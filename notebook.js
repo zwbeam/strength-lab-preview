@@ -48,6 +48,10 @@ function finishItems(d,choice){
  });return actual;});
 }
 function records(plan,items){return plan.items.map((rx,i)=>({...E.completeRecord(rx,items[i].sets,items[i].quality,items[i].pain),prescription:copy(rx),note:items[i].note||''}));}
+function progressSummary(s,id,opts={}){
+ E.useState?.(s);const rows=E.records(s,id,opts).filter(r=>r.actualSets>0),latest=rows.at(-1);
+ return{sessions:rows.length,sets:rows.reduce((n,r)=>n+r.actualSets,0),lastDate:latest?.date||null,lastWeight:latest?.weight??null,firstWeight:rows[0]?.weight??null,peakWeight:rows.length?Math.max(...rows.flatMap(r=>Array.isArray(r.sets)&&r.sets.some(x=>x.done&&!x.skipped)?r.sets.filter(x=>x.done&&!x.skipped).map(x=>x.weight):[r.weight])):null,cleanPrescriptions:rows.filter(r=>E.progressionCredit(r)).length};
+}
 function status(items,outcome='complete'){
  if(!items.some(x=>x.actualSets>0))return 'No work recorded';
  if(outcome==='partial')return 'Partially completed';
@@ -85,5 +89,5 @@ function undo(s,id,at=new Date().toISOString()){
  Object.assign(target,copy(revision.before));target.lastEdited=at;target.corrections.push({at,reason:'Restore previous version',before});
  return reconcile(next,target.items.map(x=>x.id));
 }
-return{copy,structure,differences,cycle,adjusted,newItems,prescribedSets,confirmPrescribedSets,finishItems,records,status,prescription,historyDraft,reconcile,correct,undo};
+return{copy,structure,differences,cycle,adjusted,newItems,prescribedSets,confirmPrescribedSets,finishItems,records,progressSummary,status,prescription,historyDraft,reconcile,correct,undo};
 });

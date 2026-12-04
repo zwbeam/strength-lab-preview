@@ -8,6 +8,13 @@ Checkpoint: origin tag pre-fundamental-reset-2026-12-04 at 4b95660. Verified bun
 and unshipped squat-depth experiment are in /workspace/strength-lab-reset-archive.
 Preserve the separate dirty /workspace/strength-lab-preview checkout.
 
+Settings/Log rebuild is implemented: coaching-preferences.js and
+browser-coaching-settings.cjs verify exclusive club roles, explicit easy-load prep,
+conditioning selection and actual-only progress summaries. Keep Train/Workout
+layouts intact. Settings apply to future work only and retain original histories,
+methods and skill reports; no raw block/profile administration is reintroduced.
+Conditioning is not a claim that the five-year curriculum defects are fixed.
+
 New highest priority after the user's five-year beginner stress test: read
 research/beginner-five-year-stress-test.md and reproduce its two failures before
 further cosmetic work. The full 671-workout backup imports but cannot start a new
