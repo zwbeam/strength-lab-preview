@@ -1,6 +1,7 @@
 /* Strength Lab prescription engine. Pure functions, no browser dependencies. */
-(function(root,factory){const api=factory();if(typeof module==='object'&&module.exports)module.exports=api;else root.StrengthEngine=api;})(typeof globalThis!=='undefined'?globalThis:this,function(){
+(function(root,factory){const api=factory();api.create=customMoves=>factory(customMoves);if(typeof module==='object'&&module.exports)module.exports=api;else root.StrengthEngine=api;})(typeof globalThis!=='undefined'?globalThis:this,function(customMoves){
 'use strict';
+customMoves=customMoves||{};
 const MOVES={
  swing:{name:'Two-hand swing',gear:'kb',unit:'kg',family:'hinge',method:'volume',reps:10,start:3,end:6,rest:90,sec:25,side:1,cues:['Hinge at the hips; keep your back stable.','Drive with the hips; arms guide the bell.','Stop when the bell no longer floats from hip power.'],avoid:'Do not turn the swing into a squat or shoulder raise.'},
  squat:{name:'Goblet squat',gear:'kb',unit:'kg',family:'squat',method:'volume',reps:6,start:3,end:5,rest:105,sec:30,side:1,cues:['Hold the bell close and brace.','Sit between the hips with heels planted.','Stand tall without leaning backward.'],avoid:'Reduce depth or load if you lose control.'},
@@ -160,6 +161,8 @@ MOVES.handToHandSwing={name:'Hand-to-hand kettlebell swing',gear:'kb',unit:'kg',
 // #67 introductory thumb-back single-arm swing; not soft-style endurance or hand changes.
 SKILLS.singleArmSwing={name:'Familiar introductory thumb-back single-arm swing on both sides and controlled parking',sources:[67]};
 MOVES.singleArmSwing={name:'Introductory single-arm kettlebell swing',gear:'kb',unit:'kg',family:'hinge',side:2,reps:5,start:2,end:4,rest:90,sec:40,repSeconds:4,defaultProfile:'swingSkill',foundationPractice:true,requires:['swing','singleArmSwing'],practicePrereqs:['swing'],teachingSources:[67,446],sequenceDescription:'Complete the prescribed reps with one hand, park under control, then repeat with the other hand. Five per side means ten total; no airborne hand change is prescribed.',cues:['Use the introductory thumb-down/back grip, engage the lat and start with small swings.','Drive with the hips; keep the introductory arm path low, about 45 degrees, without raising the ribs.','Inhale down, exhale up; park gently before repeating on the other side.'],avoid:'Do not substitute thumb-up, soft-style double-dip or overhead technique; stop when trunk, grip or parking control deteriorates.'};
+// Optional state-local compiled custom complexes; default engine remains unchanged.
+for(const [id,m] of Object.entries(customMoves)){if(Object.hasOwn(MOVES,id)||!id.startsWith('customComplex_')||!m?.complex||!m.custom)throw Error('Invalid custom movement identity');MOVES[id]=m;}
 const DAYS=[{name:'A · Squat / Press / Pull',focus:'Kettlebell strength',ids:['squat','press','row']},{name:'B · Hinge / Cast / Carry',focus:'Hinge and club control',ids:['swing','cast','carry']},{name:'C · Clean / Club / Squat',focus:'Skill and balanced strength',ids:['clean','front','circles']}];
 const LOADS={kb:[4,6,8,10,12,14,16,18,20,22,24,28,32,36,40,44,48],club:[2,3,4,5,7,10,12,15,17,20,25,30,35]};
 const clamp=(n,a,b)=>Math.min(b,Math.max(a,n));

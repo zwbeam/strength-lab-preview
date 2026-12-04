@@ -11,10 +11,12 @@ Preserve the separate dirty /workspace/strength-lab-preview checkout.
 Current implementation starts with coach.js: one automatic tool-focused planner,
 legacy method-specific prescriptions and validation retained as services; no active
 bodyweight programs or competing block coordinator. The focused interface and built-in complex entry now have regression coverage.
-Next implement custom saved complexes, complete the remaining load/complexity
-review adapters, then extract unused legacy UI/coordinator code. In particular,
-keep a simple owned-load review path when changed inventory invalidates an
-established working load; do not restore the old programming-settings screen.
+Saved custom complexes and owned-load inventory review are implemented. Read
+complexes.js and tests/saved-complexes.js: definitions compile isolated registries;
+sequence identities cannot change underneath old actuals. Preserve canceled-backup
+catalog isolation and recovery exports for invalid stored definitions. Next finish
+context-specific load review (get-ups/intermediate clubs) without restoring the old
+programming-settings screen, then extract unused legacy UI/coordinator code.
 
 Do not migrate/delete history or restore old program selectors to make old UI tests
 pass. Retain relevant behavior assertions; archive superseded product tests with a

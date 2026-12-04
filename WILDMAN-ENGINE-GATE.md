@@ -17,6 +17,7 @@ Required for the simplified product:
 - Preserved records, unfinished drafts, corrections, backups, timers and offline/PWA.
 
 Current reset batch: automatic coach and first interface simplification implemented,
-verification in progress. Custom-complex construction and the full simplified
-progression/complexity audit remain unfinished. Physical and Android acceptance
+with verified saved-complex construction and inventory-load review. The remaining
+context-specific progression/complexity review and code extraction are unfinished.
+Physical and Android acceptance
 remain explicit external checks. This is not a production-release approval.

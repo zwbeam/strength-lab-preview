@@ -1,5 +1,5 @@
 /* Training notebook: presentation/actuals only; movement programming stays in engine.js. */
-(function(root,factory){const api=factory(typeof module==='object'&&module.exports?require('./engine.js'):root.StrengthEngine);if(typeof module==='object'&&module.exports)module.exports=api;else root.TrainingNotebook=api;})(typeof globalThis!=='undefined'?globalThis:this,function(E){
+(function(root,factory){const api=factory(typeof module==='object'&&module.exports?require('./engine.js'):root.StrengthEngine);api.create=factory;if(typeof module==='object'&&module.exports)module.exports=api;else root.TrainingNotebook=api;})(typeof globalThis!=='undefined'?globalThis:this,function(E){
 'use strict';
 const copy=x=>JSON.parse(JSON.stringify(x));
 const reduced=rx=>['baseline','recovery','reentry','rebuild','deload','time-fit','review','prerequisite'].includes(rx.mode);

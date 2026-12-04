@@ -38,7 +38,7 @@ COACHING-SPECIFICATION.md preserves the detailed reconciled source boundaries.
 - Warmup and cooldown remain protected and task-relevant; retain 20-minute mobility.
 - Weight changes during work remain manual. Record actual changed loads without
   claiming the original heavier prescription was earned.
-- Built-in complexes become natural development; custom saved complexes need
+- Built-in and saved complexes develop naturally; custom saved complexes use
   supported components, compatibility checks and independent progression.
 - Preserve Train/Workout strengths, a useful log, practical Learn and simple Settings.
 - Equipment supports fixed and adjustable tools. The owner's four adjustable
@@ -79,3 +79,12 @@ research failures. No complete-product or physical-technique claim follows from
 an inventory count or a passing isolated test.
 
 Automatic load offers remain earned and use only the smallest eligible owned increment. The coach retains a 25% kettlebell jump ceiling and allows club increments up to 100% because small fixed club inventories can otherwise strand an earned cycle. These ceilings are Strength Lab scheduling adaptations, not Wildman prescriptions or proof that a particular increase is appropriate. Get-up and intermediate club methods retain their contextual load review. Manual lighter actual work starts a fresh comparison without heavier-target credit.
+
+Saved complex implementation uses a fixed set of compatible component groups,
+explicit user-selected sequences and independent conservative volume cycles.
+These compatibility groups, one-sequence reps, two-to-four-set progression and
+timing estimates are app adaptations. They do not certify transitions or replace
+component instruction. Pausing preserves definitions and history; changing a
+sequence creates a different identity. Missing heavy/light equipment requires an
+explicit familiar owned replacement, with old configuration archived and a fresh
+volume comparison; ownership alone never selects a new heavy maximum.

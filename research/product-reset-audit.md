@@ -19,7 +19,7 @@ pre-fundamental-reset-2026-12-04 at 4b95660 and verified local Git bundle.
 | Historical UI suites | Archive old product contract | Original files/checkpoint preserved; retained interaction assertions ported into focused suites |
 | Existing Node compatibility tests | Retain during extraction | Method/history/timer/backup checks remain meaningful, even for retired IDs |
 | Built-in complex development | Implement/verify | Existing compatible combinations, component evidence and independent records |
-| Custom saved complexes | Next required implementation | Not marked complete; needs compatibility and independent identity/storage tests |
+| Custom saved complexes | Implemented and tested | Compatible handling groups, immutable sequence identities, independent credit, pause, backup and offline |
 | Old unused UI/coordinator code and assets | Cleanup phase | Do not re-expose; remove after focused behavior is verified |
 
 The new coach never calls the former block/curriculum planner. It reuses the
@@ -29,8 +29,7 @@ when a new workout is started. No source-authored universal scheduling algorithm
 or physical technique certification is claimed. Familiarity/spacing/breadth and
 conservative load-offer thresholds remain software adaptations.
 
-Remaining focused-coach review: changed inventory with an established unavailable
-working reference needs a simple replacement control, including old heavy/light
-configuration. Custom saved complexes and broader movement-complexity admission
-remain required follow-up work. These are product gaps, not transcript-accounting
+Changed inventory now has a focused replacement control, including old heavy/light
+configuration preservation. Saved complexes are implemented; context-specific
+load/complexity reviews and legacy extraction remain follow-up work. These are product gaps, not transcript-accounting
 failures. No storage migration was introduced in this batch.

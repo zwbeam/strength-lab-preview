@@ -1,6 +1,6 @@
 /* Focused product coach. The legacy engine supplies method-specific progression
  * and historical-data validation; its block/curriculum coordinator is not used. */
-(function(root,factory){const api=factory(typeof module==='object'&&module.exports?require('./engine.js'):root.StrengthEngine);if(typeof module==='object'&&module.exports)module.exports=api;else{root.StrengthCoach=api;root.StrengthEngine={...root.StrengthEngine,plan:api.plan};}})(typeof globalThis!=='undefined'?globalThis:this,function(E){
+(function(root,factory){const api=factory(typeof module==='object'&&module.exports?require('./complexes.js').facade():root.StrengthEngine);if(typeof module==='object'&&module.exports)module.exports=api;else{root.StrengthCoach=api;root.StrengthEngine.plan=api.plan;}})(typeof globalThis!=='undefined'?globalThis:this,function(E){
 'use strict';
 const SUPPORT=new Set(['bodyweightSquat','stepBackLunge','pushup','hingePractice']);
 const BASE=['squat','press','row','swing','clean','carry','front','cast','circles'];
@@ -11,7 +11,7 @@ function active(id){const m=E.MOVES[id];return !!m&&(!m.bodyweight||SUPPORT.has(
 function modality(id){const m=E.MOVES[id];return m?.gear==='kb'?(m.pair?'doubleKb':'singleKb'):m?.gear==='club'?(m.clubPair?'doubleClub':'singleClub'):'support';}
 function view(s){return{...s,programBlock:'abc',calendarMoves:{},programComposition:{...s.programComposition,enabled:false},trainingDefaults:{...s.trainingDefaults,maxTrainingDays:s.trainingPreferences?.daysPerWeek??3,minGapDays:0},trainingPreferences:{...s.trainingPreferences,focus:'balanced',useBodyweight:false,skillSessions:false,crawlSpace:false,useComplexes:true}};}
 function history(s,opts){const through=iso(opts.evidenceThrough??opts.now);return(s.sessions||[]).filter(x=>x.date<=through&&(x.items||[]).some(y=>y.actualSets>0)).sort((a,b)=>a.date.localeCompare(b.date));}
-function enabled(s,id){const m=E.MOVES[id],p=s.trainingPreferences||{};return active(id)&&!m.bodyweight&&(m.gear==='kb'?p.useKb!==false&&(!m.pair||p.useDoubleKb===true):p.useClub!==false&&(!m.clubPair||p.useDoubleClub===true))&&E.availableWorkingLoads(s,id).length>0;}
+function enabled(s,id){const m=E.MOVES[id];if(m?.custom&&!s.customComplexes?.some(x=>x.id===id&&x.enabled))return false;const p=s.trainingPreferences||{};return active(id)&&!m.bodyweight&&(m.gear==='kb'?p.useKb!==false&&(!m.pair||p.useDoubleKb===true):p.useClub!==false&&(!m.clubPair||p.useDoubleClub===true))&&E.availableWorkingLoads(s,id).length>0;}
 function starters(s){return BASE.filter(id=>enabled(s,id)&&E.stateFor(s,id).weight<=0);}
 function cost(rx){return E.minutesFor(rx)-(!rx.roundSeconds&&!rx.continuous?(rx.rest||0)/60:0);}
 function transition(rx){return(rx?.betweenExercises||(!rx?.roundSeconds&&!rx?.continuous?rx?.rest:0)||0)/60;}
@@ -30,7 +30,7 @@ function nextPrescription(s,id,opts){
  return{rx:E.prescription(next,id,opts),action};
 }
 function plan(state,opts={}){
- opts={...opts,now:iso(opts.now)};opts.readiness??=E.readinessFor(state,opts.now);
+ E.useState?.(state);opts={...opts,now:iso(opts.now)};opts.readiness??=E.readinessFor(state,opts.now);
  let s=view(state);const budget=E.timeBudget(opts.minutes??s.defaultMinutes??45),past=history(s,opts),today=day(opts.now),pref=s.trainingPreferences||{},items=[],actions=[],blocked=[],timeBlocked=[];
  const result=()=>({block:'abc',slot:past.length%3,coachVersion:1,day:{name:'Kettlebell & club training',focus:'Repeatable practice, earned progression and recovery',ids:items.map(x=>x.id)},items,deferred:[],timeBlocked,held:blocked.filter(x=>E.stateFor(s,x.id,opts).hold).map(x=>x.id),unavailable:blocked.filter(x=>/not currently available/.test(x.reason)).map(x=>x.id),prerequisite:blocked.map(x=>x.id),requirements:blocked,scheduled:[],restDay:false,spacingRecommended:false,spacingReason:'',paused:E.trainingPaused(s,opts.now),estimated:Math.ceil(used-1e-8),total:budget.warmup+budget.cooldown+Math.ceil(used-1e-8),cap:budget.main,budget,reentry:items.some(x=>x.mode==='reentry'),extended:false,coach:{actions,modalities:[...new Set(items.filter(x=>!E.MOVES[x.id].bodyweight).map(x=>modality(x.id)))],reason:'One automatic workout. Methods keep independent actual-work histories; warmup and cooldown are protected.'}});
  let used=0;
@@ -64,7 +64,8 @@ function plan(state,opts={}){
   if(E.prescription(trial,id,opts).sets>0){s=trial;initialComplex.set(id,{id,type:'initialLoad',weight});}
  }
  if(extra&&E.advancementReview(s,extra.id,opts).eligible){const at=ids.indexOf(extra.id);if(at>=0)ids.splice(at,1);ids.unshift(extra.id);}
- const options=pref.useComplexes===false?[]:E.complexityOptions(s,opts).filter(x=>x.ready&&enabled(s,x.id));
+ const custom=Object.entries(E.MOVES).filter(([id,m])=>m.custom&&enabled(s,id)&&m.practicePrereqs.every(p=>E.practiceEvidence(s,p,opts).ready)&&E.prescription(s,id,opts).sets>0&&E.stateFor(s,id,opts).weight>0).map(([id])=>({id,ready:true}));
+ const options=pref.useComplexes===false?[]:[...custom,...E.complexityOptions(s,opts)].filter(x=>x.ready&&enabled(s,x.id));
  if(options.length&&past.length%3===2){options.sort((a,b)=>last(a.id)-last(b.id));ids.unshift(options[0].id);}
  const breadth=BASE.filter(id=>E.practiceEvidence(s,id,opts).ready).length;
  const beginner=(pref.experience||(!past.length?'beginner':'familiar'))==='beginner'&&breadth<3;
@@ -84,13 +85,13 @@ function plan(state,opts={}){
  return result();
 }
 function prepare(s,p,opts={}){
- opts={...opts,now:iso(opts.now)};opts.readiness??=E.readinessFor(s,opts.now);
+ E.useState?.(s); opts={...opts,now:iso(opts.now)};opts.readiness??=E.readinessFor(s,opts.now);
  let next=s;for(const a of p.coach?.actions||[]){if(!p.items.some(x=>x.id===a.id))throw Error('Progression action must belong to prescribed work');if(a.type==='density')next=E.chooseCycle(next,a.id,'density',opts);else if(a.type==='load')next=selectOfferedLoad(next,a.id,a.weight,opts);else if(a.type==='initialLoad')next=E.setInitialLoad(next,a.id,a.weight);else throw Error('Unknown coach action');const written=p.items.find(x=>x.id===a.id),expected=E.prescription(next,a.id,opts);if(['weight','sets','reps','rest','profile','policyKey'].some(k=>written[k]!==expected[k]))throw Error('Coach action disagrees with the written method');}return next;
 }
 // A manual lower load is not earned progression. Begin a fresh comparison and
 // retain every original prescription/actual; never re-award an old lower cycle.
 function recordedLoads(s,sessionId,opts={}){
- const session=s.sessions.find(x=>x.id===sessionId);if(!session)return s;let next=s;
+ E.useState?.(s); const session=s.sessions.find(x=>x.id===sessionId);if(!session)return s;let next=s;
  for(const r of session.items||[]){
   const rx=r.prescription,m=E.MOVES[r.id];if(!rx||!m||m.bodyweight||r.quality!=='clean'||r.pain||r.setupChanged||r.actualSets<rx.sets||rx.sets<1)continue;
   const sets=(r.sets||[]).filter(x=>x.done&&!x.skipped),owned=E.availableWorkingLoads(next,r.id);
@@ -108,8 +109,34 @@ function recordedLoads(s,sessionId,opts={}){
  }
  return next;
 }
+// Inventory edits never imply earned progress. Require an explicit familiar
+// replacement and retain the old method configuration for recoverability.
+function loadReview(s,id,opts={}){
+ E.useState?.(s); const m=E.MOVES[id];if(!m||m.bodyweight||!active(id))return null;
+ const p=s.trainingPreferences||{};if(m.gear==='kb'?(p.useKb===false||m.pair&&p.useDoubleKb!==true):(p.useClub===false||m.clubPair&&p.useDoubleClub!==true))return null;
+ if(m.custom&&!s.customComplexes?.some(x=>x.id===id&&x.enabled))return null;
+ if(!BASE.includes(id)&&!m.complex&&!E.records(s,id).some(x=>x.actualSets>0)&&!(PAIRS.includes(id)&&E.prerequisites(s,id,opts).length===0))return null;
+ const st=E.stateFor(s,id,opts),owned=E.availableWorkingLoads(s,id),policy=st.policy;
+ const missing=policy.profile==='wave'?[policy.config.lightWeight,policy.config.heavyWeight].filter(w=>!owned.includes(w)):st.weight>0&&!owned.includes(st.weight)?[st.weight]:[];
+ return missing.length?{id,currentWeight:st.weight,missing:[...new Set(missing)],options:owned,held:!!st.hold,profile:policy.profile}:null;
+}
+function replaceLoad(s,id,weight,opts={}){
+ if(s.workoutDraft)throw Error('Finish or discard the active workout before changing its working weight');
+ const review=loadReview(s,id,opts);if(!review)throw Error('The working load is still available');
+ if(review.held)throw Error('Resolve the pain review before changing a working load');
+ if(!review.options.includes(weight))throw Error('Choose a familiar owned replacement load');
+ let next=s;
+ if(review.profile==='wave'){
+  // Do not invent a new heavy/light pair or infer a new maximum from ownership.
+  const previous={...s.programming[id]};next={...s,programmingArchive:[...(s.programmingArchive||[]),{id,date:iso(opts.now),reason:'Unavailable heavy/light inventory',config:previous}]};
+  next=E.configureMovement(next,id,{profile:'legacy'});
+ }
+ const known=E.records(s,id),anchor=known.at(-1)?._key||'__start__';
+ next={...next,weights:{...next.weights,[id]:weight},nextWeights:{...next.nextWeights,[id]:weight},loadResetAfter:{...next.loadResetAfter,[id]:anchor},loadComparisonStarts:{...next.loadComparisonStarts,[id]:{anchor,from:iso(opts.now),priorKeys:known.map(x=>x._key)}}};
+ return E.validateBackup(next);
+}
 function configure(s,c){
- const unique=xs=>[...new Set(xs)].sort((a,b)=>a-b),valid=xs=>Array.isArray(xs)&&xs.every(x=>Number.isFinite(x)&&x>0&&x<=100);
+ E.useState?.(s); const unique=xs=>[...new Set(xs)].sort((a,b)=>a-b),valid=xs=>Array.isArray(xs)&&xs.every(x=>Number.isFinite(x)&&x>0&&x<=100);
  for(const key of ['kb','pairs','club','clubPairs'])if(!valid(c[key]))throw Error('Enter positive owned loads up to 100 in the stated units');
  if(c.pairs.some(x=>!c.kb.includes(x))||c.clubPairs.some(x=>!c.club.includes(x)))throw Error('Matched pair weights must also be owned single-tool loads');
  if(!['beginner','familiar','experienced'].includes(c.experience)||!Number.isInteger(c.daysPerWeek)||c.daysPerWeek<1||c.daysPerWeek>7)throw Error('Choose experience and 1–7 training days');
@@ -124,5 +151,5 @@ function configure(s,c){
 }
 function calendar(C){return{...C,project:(s,...args)=>C.project(view(s),...args),week:(s,...args)=>C.week(view(s),...args),key:(s,...args)=>C.key(view(s),...args)};}
 function notebook(N){return{...N,cycle:(s,...args)=>N.cycle(view(s),...args)};}
-return{active,modality,view,plan,prepare,recordedLoads,configure,starters,calendar,notebook};
+return{active,modality,view,plan,prepare,recordedLoads,loadReview,replaceLoad,configure,starters,calendar,notebook};
 });

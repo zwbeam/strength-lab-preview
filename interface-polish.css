@@ -788,3 +788,7 @@ details.preparation .prep-exercise .rx,details.preparation .prep-exercise .rx *{
 
 /* Focused Train utilities must never cover the persistent navigation. */
 .shell .bottom{z-index:60}
+/* Saved combinations stay vertical and tappable on narrow training screens. */
+#saved-complexes{min-width:0;max-width:100%;overflow-wrap:anywhere}
+#saved-complexes .list-item{display:block;min-width:0}
+#saved-complexes input,#saved-complexes select{min-width:0;max-width:100%;width:100%}

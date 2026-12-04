@@ -12,6 +12,7 @@ on:
       - training-settings.js
       - engine.js
       - coach.js
+      - complexes.js
       - movement-instruction.js
       - rolling-calendar.js
       - session-timer.js
@@ -39,6 +40,7 @@ on:
       - training-settings.js
       - engine.js
       - coach.js
+      - complexes.js
       - movement-instruction.js
       - rolling-calendar.js
       - session-timer.js
@@ -72,6 +74,7 @@ jobs:
           node --check training-settings.js
           node --check engine.js
           node --check coach.js
+          node --check complexes.js
           node --check notebook.js
           node --check movement-instruction.js
           node --check rolling-calendar.js
@@ -141,6 +144,8 @@ jobs:
           node tests/core-composition.js
           node tests/product-contract.js
           node tests/focused-coach.js
+          node tests/focused-load-review.js
+          node tests/saved-complexes.js
           node tests/preparation-education.js
           node tests/rotation-capacity.js
           node tests/row-wave.js
@@ -319,6 +324,8 @@ jobs:
             sleep 1
           done
           node tests/browser-focused-product.cjs
+          node tests/browser-focused-load-review.cjs
+          node tests/browser-saved-complexes.cjs
           node tests/browser-focused-storage.cjs
           node tests/browser-focused-preparation.cjs
           node tests/generate-demo-backup.cjs strength-lab-engine-demo-backup.json

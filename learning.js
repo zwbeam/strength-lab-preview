@@ -3,8 +3,8 @@
 'use strict';
 function create(E,content){
  const gearLabels={kb:'Kettlebells',club:'Heavy clubs',bodyweight:'Bodyweight'};
- const familyLabels={hinge:'Hinge',squat:'Squat',press:'Press',pull:'Pull',carry:'Carry',rotation:'Rotation',getup:'Get-up',ground:'Ground movement'};
- const catalog={...E.MOVES,...content.references};
+ const familyLabels={hinge:'Hinge',squat:'Squat',press:'Press',pull:'Pull',carry:'Carry',rotation:'Rotation',getup:'Get-up',ground:'Ground movement',complex:'Complex'};
+ const catalog=new Proxy({},{get:(_,id)=>E.MOVES[id]||content.references?.[id],ownKeys:()=>[...new Set([...Object.keys(E.MOVES),...Object.keys(content.references||{})])],getOwnPropertyDescriptor:()=>({enumerable:true,configurable:true})});
  const move=id=>catalog[id];
  function instruction(id){if(!catalog[id])throw Error('Unknown movement');return content.entries[id]||content.references?.[id]||{purpose:E.MOVES[id].complex?'Combined practice of the named component movements. A complete source-reviewed combination lesson is not available yet.':'Movement instruction has not yet been source-reviewed.',setup:[],steps:[],bracing:[],mistakes:[],sourceIds:[],videoSourceIds:[],evidence:[],coverage:'pending: instructional coverage not yet verified; do not infer technique from a program name'};}
  function videos(id){const entry=instruction(id);return(entry.videoSourceIds||[]).slice(0,2).map(sourceId=>({...content.sources[sourceId],role:entry.videoRole||'instruction',label:entry.videoLabels?.[sourceId]||null,mapping:'Exact indexed transcript URL; no verified timestamps'}));}
