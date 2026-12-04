@@ -8,6 +8,21 @@ Checkpoint: origin tag pre-fundamental-reset-2026-12-04 at 4b95660. Verified bun
 and unshipped squat-depth experiment are in /workspace/strength-lab-reset-archive.
 Preserve the separate dirty /workspace/strength-lab-preview checkout.
 
+New highest priority after the user's five-year beginner stress test: read
+research/beginner-five-year-stress-test.md and reproduce its two failures before
+further cosmetic work. The full 671-workout backup imports but cannot start a new
+workout because localStorage journaling duplicates history; preserve transactional
+rollback and all real data when fixing it. A compact synthetic preview works but
+is not a runtime repair. Significant real-data migrations still need deliberate,
+reversible tests and user approval under the governing instructions.
+
+The same scenario has 507/1394 re-entry records, no snatch development and only six
+complex workouts. Investigate actual recurrence and qualification in this mixed
+single-tool scenario, including mobility weeks and manually reduced heavier offers.
+Do not merely raise recency limits, fake technique flags or delete foundations.
+The earlier automated suites remain passing, but this real-shaped stress case
+shows why engine coherence and large-history acceptance are still open.
+
 Current implementation starts with coach.js: one automatic tool-focused planner,
 legacy method-specific prescriptions and validation retained as services; no active
 bodyweight programs or competing block coordinator. The focused interface and built-in complex entry now have regression coverage.

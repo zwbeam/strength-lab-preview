@@ -1,5 +1,12 @@
 # Focused engine status
 
+
+**New stress-test finding:** the five-year beginner scenario reproduces excessive
+re-entry, absent snatch development, sparse complexes and a large-history save
+failure in DEV. See research/beginner-five-year-stress-test.md. Passing existing
+suites is not sufficient to claim long-term engine acceptance. These are current
+engineering priorities, not unresolved exhaustive-transcript requirements.
+
 The governing scope is PRODUCT-DIRECTION.md. The prior matrix and detailed source
 status are historical research, preserved under research/archive/pre-reset.
 

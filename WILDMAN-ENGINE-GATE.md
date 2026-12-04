@@ -22,7 +22,9 @@ independent modality choices; protected preparation; built-in/custom complexes;
 maintenance and recovery; both-track heavy/light advancement; backups/history/offline.
 See research/focused-coach-evidence.md for source boundaries and test receipts.
 
-Remaining acceptance: hands-on workflow usability and installed Android/PWA behavior.
+Remaining acceptance includes the reproduced five-year beginner continuity and
+large-history persistence defects in research/beginner-five-year-stress-test.md,
+plus hands-on workflow usability and installed Android/PWA behavior.
 Physical technique cannot be certified by automated tests. Production still requires
 explicit approval. Unused compatibility-code extraction is nonblocking cleanup;
 it must not replace behavior verification or become an exhaustive-research gate.

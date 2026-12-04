@@ -127,3 +127,19 @@ manual lower-load preservation, partial credit, Settings/Train synchronization,
 offline drafts, backup/storage and independent complex histories passed. GitHub
 workflows were triggered; inspect runtime commit 4791ffb for final CI conclusions.
 No production change; clean continuation checkout and preview history preserved.
+
+
+## Five-year beginner stress test — acceptance remains open
+
+Reproducible scenario and receipts: research/beginner-five-year-stress-test.md,
+scripts/simulate-beginner-five-years.cjs and scripts/check-five-year-browser.cjs.
+671 strength sessions plus 111 mobility activities; 111 short strength workouts;
+all protected budgets and lower-load credit assertions pass. However 507/1394
+movement records are return/rebuild work, snatch is never reached and complexes
+are not sustained. Full-backup import succeeds but subsequent workout start fails
+at localStorage journal quota; previous history is retained. The synthetic preview
+omits display duplication, preserves all actual sets and next-plan/progression
+state, and imports/starts/saves successfully. This is not a runtime fix.
+No training-engine or storage-runtime code changed in this diagnostic batch.
+The tests correct earlier confidence: long-term coaching/storage acceptance remains
+open despite previously green 106-file Node and nine-browser CI suites.
