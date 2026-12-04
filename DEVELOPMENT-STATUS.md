@@ -213,3 +213,11 @@ plus shared demo generation. The complex-resume suite was rerun successfully aft
 its explicit Resume navigation update. Focus-cost purity, source-rule anchors,
 transcript reconciliation, product contract, full suite inventory, syntax and
 staged whitespace checks pass. No real user history or programming method changed.
+
+DEV receipt for 5c2a365: Pages deployment succeeded and all eight checked runtime
+assets matched committed bytes. All eleven browser suites passed again on live
+DEV, plus shared demo generation. The real 358 KB synthetic backup imported at
+320/390px; calendar/history/focus inspection, Resume/Back, reload and offline work
+all preserved original sessions, written targets and the one recorded draft set.
+GitHub synthetic-history workflow passed; research audit was still running at
+receipt time (47441062754). No production change or real-data migration.
