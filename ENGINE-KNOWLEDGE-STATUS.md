@@ -24,7 +24,19 @@ with explicit familiar-control selection and fresh comparisons. No automatic
 get-up formula or technique certification is inferred. Retired advanced-programming
 and encyclopedic Learn rendering/saving code has been archived and removed.
 
-Not complete: verify natural entry into developing single-tool skills and density
-from a fresh setup; extract remaining unused legacy coordinator/calendar UI;
-real-device/physical acceptance.
-Do not claim full product completion from this first implementation batch.
+Implemented natural entry: actual supporting practice plus one explicit familiar
+technique/load review. The four modality choices work independently; necessary
+single-implement foundations for paired tools are labeled supporting practice.
+Variants use foundation slots, older capabilities receive maintenance, and bounded
+real-work follow-up prevents clean returns being stranded by rotation. Maintenance
+does not auto-increase its load. No skill, load or component credit is inferred.
+
+Fresh setup reaches real recorded snatch volume/density and all three core matched
+kettlebell/club skills in longitudinal simulations. Existing wave methods can
+progress after BOTH actual endpoint tracks qualify. Large fixed-load increments
+require explicit familiar-control review; selections start fresh comparisons.
+
+Remaining acceptance: hands-on first-use/workout/log/backup usability review,
+Android installed-PWA behavior and physical technique/instruction acceptance.
+Unused legacy coordinator/calendar extraction remains nonblocking cleanup.
+Automated coverage does not establish physical coaching or device certification.

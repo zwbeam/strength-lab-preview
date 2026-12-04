@@ -43,3 +43,12 @@ source reading, historical draft compatibility and immutable actuals are retaine
 An instruction regression exposed a retired-renderer-only warning assertion.
 The active library/dialog now visibly disclose incomplete lessons; the test
 executes those active functions and retains all source/provenance checks.
+
+Natural development now has behavior proof from fresh setup, not just registered
+profiles: two-year volume/density/load/retention replays plus paired-only modality
+courses. Real supporting work and movement-specific explicit technique/load reviews
+replace bulk familiarity controls. Maintenance/return follow-up preserve independent
+actual histories. Existing heavy/light cycles now require both actual endpoints
+before an automatic owned-pair step; larger fixed jumps require familiar-control
+review. See focused-coach-evidence.md. Remaining acceptance is workflow/device work,
+not exhaustive transcript implementation.

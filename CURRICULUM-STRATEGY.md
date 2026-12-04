@@ -1,3 +1,5 @@
+> Superseded for active development by [PRODUCT-DIRECTION.md](PRODUCT-DIRECTION.md). This document records the prior coordinator, retained for history and compatibility; coach.js now owns active selection.
+
 # Capacity-aware lifelong curriculum
 
 This is the implemented Strength Lab strategy, not a claim that the Wildman

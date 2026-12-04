@@ -1,0 +1,9 @@
+// Inert fragments removed during natural-development implementation.
+// Original previous app is recoverable at Git commit 8650985.
+// Stored skills remain intact; current setup no longer bulk confirms/revokes them.
+
+ const groups=[['single-kb','Familiar single-kettlebell swing, clean, rack and snatch technique',['hingePattern','swing','clean','rack','overhead']],['double-kb','Familiar single and double rack, clean, press, squat, deadlift and swing technique',['hingePattern','deadliftTechnique','doubleKbReadiness','rack','singleRackSquat','doubleDeadlift','doubleSwing','doubleClean','doublePress','doubleSquat']],['single-club','Familiar inside/outside circles and shield foundations',['clubGrip','clubTwoHandFoundation','clubInside','clubOutside','clubShield']],['double-club','Familiar double-club breakdowns, order, pullover and overhead swipe technique',['clubGrip','clubTwoHandFoundation','doubleClubOrder','doubleClubOverhead','doubleClubPullover','doubleClubSwipe']]];
+
+${groups.map(([id,label,keys])=>{const all=keys.every(k=>state.skills?.[k]);return `<label class="row small">${label}<input type="checkbox" data-familiar-group="${id}" data-keys="${keys.join(',')}" data-was-confirmed="${all}" ${all?'checked':''}></label>`;}).join('')}<p class="small muted">Confirm only techniques you already control. Experience and ownership do not certify technique; advanced combinations also need actual component practice.</p>
+
+document.querySelectorAll('[data-familiar-group]').forEach(el=>{if(el.checked||el.dataset.wasConfirmed==='true')for(const key of el.dataset.keys.split(','))confirmations[key]=el.checked;});

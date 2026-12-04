@@ -3081,3 +3081,24 @@ and checking complete-stage sharing capacity. Curriculum/wave browser harnesses
 now open enclosing editors and wait for effective saved profiles; original actual
 work, revision and history assertions remain. Runtime rc96-core-retention-order.
 No storage migration or whole-audit closure.
+
+
+## Fundamental reset — natural tool development and earned cycle transitions
+
+This batch follows PRODUCT-DIRECTION.md, not the superseded exhaustive-integration
+roadmap. Four modality preferences are independent; paired-only beginners receive
+labeled supporting foundations. A bounded actual-practice-based development course
+substitutes variants into foundation slots and maintains prior useful work. One
+movement-specific technique/load review replaces four bulk Settings skill groups;
+stored confirmations and all original training data remain intact.
+
+Heavy/light advancement now checks actual completed endpoint work on both tracks,
+archives the previous configuration and starts a fresh comparison. Large fixed-load
+steps require explicit familiar-control review. Logging a recovered older workout
+at a lighter actual load cannot overwrite a newer method/reference. Each movement
+and complex retains independent actual-work credit. No storage migration.
+
+Source and adaptation boundaries are recorded in research/focused-coach-evidence.md.
+Final test and preview deployment receipts are recorded in DEVELOPMENT-STATUS.md
+and the development report. Installed Android/PWA and hands-on workflow acceptance
+remain distinct from automated engine/browser coverage.

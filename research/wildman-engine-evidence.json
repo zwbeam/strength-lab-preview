@@ -1,5 +1,7 @@
 {
   "version": 1,
+  "supersededBy": "PRODUCT-DIRECTION.md and research/focused-coach-evidence.md",
+  "scopeNote": "Historical exhaustive audit evidence is preserved unchanged below. The Fundamental Project Reset governs relevant product acceptance; unresolved historical areas are not a feature checklist.",
   "note": "Unresolved means no complete source-to-engine-to-test proof has been accepted. Do not equate existing tests or archive inventory with closure.",
   "areas": {
     "Sustainable program rotation": {

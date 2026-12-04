@@ -16,15 +16,13 @@ Required for the simplified product:
 - Natural built-in and custom saved complexes with compatibility and independent history.
 - Preserved records, unfinished drafts, corrections, backups, timers and offline/PWA.
 
-Current reset batch: automatic coach and first interface simplification implemented,
-with verified saved-complex construction and inventory-load review. The remaining
-fresh-setup developing-skill/density reachability and remaining coordinator/calendar
-extraction are unfinished. Contextual load review and retired programming/encyclopedia
-UI extraction have behavior coverage.
-Physical and Android acceptance
-remain explicit external checks. This is not a production-release approval.
+Core implementation has behavior coverage: automatic selection; movement-specific
+volume/density/load cycles; natural, explicitly reviewed skill entry; all four
+independent modality choices; protected preparation; built-in/custom complexes;
+maintenance and recovery; both-track heavy/light advancement; backups/history/offline.
+See research/focused-coach-evidence.md for source boundaries and test receipts.
 
-Unused compatibility-code extraction is cleanup, not by itself a usability or
-research-fidelity release blocker. First-use skill development and real-device
-acceptance remain behavior/acceptance work; do not substitute inventory totals
-or internal source-file cleanliness for those outcomes.
+Remaining acceptance: hands-on workflow usability and installed Android/PWA behavior.
+Physical technique cannot be certified by automated tests. Production still requires
+explicit approval. Unused compatibility-code extraction is nonblocking cleanup;
+it must not replace behavior verification or become an exhaustive-research gate.

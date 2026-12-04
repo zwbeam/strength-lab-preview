@@ -10,6 +10,8 @@ protected preparation/cooldown. Preserve training data and research.
 
 ## Recovery checkpoint
 
+The fundamental-reset recovery tag is `pre-fundamental-reset-2026-12-04` (`4b95660`). Later verified preview commits remain recoverable through Git. These code checkpoints do not contain personal browser training data.
+
 The GitHub branch `archive/rebuilt-preview-qa-2026-11` preserves the earlier source tree, including the retired legacy interface. Do not delete that branch during the primary-version migration.
 
 ## Data safety
@@ -29,9 +31,7 @@ Local storage is scoped to an origin; deploying the same code to a different dom
 
 **Product acceptance:** [Focused product requirements](WILDMAN-ENGINE-GATE.md). Relevant source fidelity and retained behavior govern release; exhaustive transcript implementation is no longer required. Production replacement still requires approval.
 
-The [capacity-aware curriculum strategy](CURRICULUM-STRATEGY.md) describes protected
-foundations, focused learning, earned maintenance and queued saved programs. Its
-app adaptations and remaining source/physical limits are explicit.
+The active coach is described in [focused engine evidence](research/focused-coach-evidence.md): one workout, movement-specific cycles, natural skill development and independent complex history. The older capacity/curriculum strategy is historical compatibility research, not the active product roadmap.
 
 Run `node scripts/check-wildman-gate.cjs` to validate audit tracking, and `node scripts/check-wildman-gate.cjs --release` to require closure before promotion. The normal CI check does not certify the engine: unresolved rows are deliberately permitted during development.
 

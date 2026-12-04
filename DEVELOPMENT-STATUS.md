@@ -15,12 +15,11 @@ that retired program screens still exist. Focused suites must cover retained
 workout, storage, backup, timer and offline behavior. Existing Node service tests
 remain valuable compatibility coverage while the legacy implementation is extracted.
 
-Next concrete work: verify automatic developing-skill/density entry from a fresh
-setup. Existing methods alone do not prove new-user reachability. Contextual
-get-up/drill/intermediate-club review is implemented. Unused advanced-programming
-and encyclopedic Learn renderers/save handlers are archived and removed; remaining
-legacy coordinator/calendar code still needs extraction. Saved complexes and
-equipment-change review are implemented, not pending architecture tasks.
+Next concrete work: focused workflow usability/acceptance, then demonstrated UI
+friction (especially clear, efficient actual bilateral completion). Natural skill
+entry and density reachability are implemented; do not restart that audit. Core
+paired-only setup and earned heavy/light progression are covered. Remaining legacy
+coordinator/calendar code is nonblocking cleanup.
 No production changes or main merge.
 
 Verified reset batch: 98 retained Node/setup commands passed, including the new
@@ -62,3 +61,25 @@ video links. The instruction regression executes the real dialog rather than
 matching warning text in an unused renderer. All 101 Node/setup checks passed;
 six browser suites passed after extraction, with final notice placement rechecked
 before the preview commit.
+
+Current engine batch: one actual-practice-based development review at a time,
+foundation-slot variants, bounded real-work return follow-up and maintenance without
+automatic load increases. Preferred single/double modalities work independently;
+necessary foundation work for paired tools is labeled. Bulk skill switches are
+removed while stored skills are preserved. Natural-entry and both-track wave
+progression use existing method histories and create no completed work on selection.
+
+Evidence and source/app boundaries: research/focused-coach-evidence.md. The final
+Node/browser and DEV receipt follows verification of this batch. Physical technique,
+installed Android/PWA and workflow usability acceptance remain open.
+
+
+Final local receipt for the natural-development batch: all 105 Node/setup commands
+and all eight browser suites (plus shared demo generation) passed on the final
+runtime. This includes the real-save older-draft/lower-weight protection, retained
+technique review, two-year cold-start volume/density replays, paired-only starts,
+both-track wave progression and offline/backup/storage coverage. Product contract,
+suite inventory, source-rule anchors, transcript reconciliation, curriculum and
+integration checks passed; JavaScript syntax and staged whitespace checks passed.
+The separate dirty checkout remains untouched. No migration or production change.
+Preview deployment and live browser verification follow the verified commit.

@@ -78,7 +78,7 @@ is not a release requirement. Deliberate exclusions are product decisions, not
 research failures. No complete-product or physical-technique claim follows from
 an inventory count or a passing isolated test.
 
-Automatic load offers remain earned and use only the smallest eligible owned increment. The coach retains a 25% kettlebell jump ceiling and allows club increments up to 100% because small fixed club inventories can otherwise strand an earned cycle. These ceilings are Strength Lab scheduling adaptations, not Wildman prescriptions or proof that a particular increase is appropriate. Get-up and intermediate club methods retain their contextual load review. Manual lighter actual work starts a fresh comparison without heavier-target credit.
+Automatic load offers remain earned and use only the smallest eligible owned increment. The coach retains a 25% kettlebell jump ceiling and allows club increments up to 50% while larger fixed-load gaps use explicit familiar-control review. These ceilings are Strength Lab scheduling adaptations, not Wildman prescriptions or proof that a particular increase is appropriate. Get-up and intermediate club methods retain their contextual load review. Manual lighter actual work starts a fresh comparison without heavier-target credit.
 
 Saved complex implementation uses a fixed set of compatible component groups,
 explicit user-selected sequences and independent conservative volume cycles.
@@ -95,3 +95,31 @@ load unless the user explicitly selects a familiar controlled owned load after
 eligible actual endpoint work. Applying that review pattern to get-up drills and
 intermediate clubs is a Strength Lab adaptation. Selection starts a fresh comparison
 and preserves method/weak-side configuration; it creates no actual-work credit.
+
+The coach now offers one relevant development review after actual supporting work.
+It uses the movement's existing method, an explicitly familiar owned starting load
+and the specific technique conditions for that movement. Equipment, experience,
+viewing a lesson or elapsed time never confirm technique. Bulk familiarity switches
+are removed from Settings; stored confirmations remain intact. Preferred single
+and double modalities work independently, with necessary single-tool foundations
+clearly labeled as supporting practice for paired tools.
+
+Introduced variants use corresponding foundational slots. One older task can receive
+maintenance, and a clean return can receive a bounded real-work follow-up before
+rotation resumes. Maintenance does not automatically increase its load. Exposure
+thresholds, ordering, substitution and return follow-up are app adaptations; no
+component progress is transferred from variants or complexes.
+
+Snatch volume/density remains its source-specific method. Existing heavy/light
+methods retain their separate paired cadence and weighted-volume constraint. After
+both tracks have the required clean actual endpoint records, the coach can begin
+a fresh wave at the smallest permitted owned increments. The paired increment rule,
+25% automatic ceiling and endpoint count are app choices, not Wildman numerical
+mandates. A larger owned increment requires an explicit familiar-control review;
+for a wave that review keeps the established light load and changes the heavy
+reference. No selection creates workout credit or revives older cycles.
+
+Retained movements with missing historical technique confirmations can be reviewed
+from their instruction dialog at the current or a lighter owned load. Reconfirmation
+never creates work/exposures, never grants unrelated skills, and a lighter reference
+starts a fresh comparison without reviving old progression.
