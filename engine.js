@@ -934,7 +934,9 @@ function blockPlan(s,opts={}){
  // Prioritize eligible deferred work before accessories; never override recovery or prerequisites.
  // A deferred movement must not starve merely because an earlier accessory repeatedly fits first.
  const pendingOrder=new Map(pending.filter(id=>allowed.has(id)).map((id,i)=>[id,i]));
- const writtenPending=new Set(coreFollowUp?pending.filter(id=>{const last=coreVisits.flatMap(primaryRecords).findLast(x=>x.id===id);return last?!last.performed&&!setupOnly(last):!coreVisits.some(x=>x.plan?.timeBlocked?.some(y=>y.id===id)||x.plan?.deferred?.includes(id));}):[]);
+ const retainCore=block==='abc'&&block===s.programComposition?.coreBlock&&s.programComposition?.continuity!==false&&!opts.projection&&coreVisits.length>0;
+ const coreDebtHistory=timeline.filter(x=>(x.block||'abc')===block);
+ const writtenPending=new Set(coreFollowUp||retainCore?pending.filter(id=>{const last=coreDebtHistory.flatMap(primaryRecords).findLast(x=>x.id===id);return last?!last.performed&&!setupOnly(last):!coreDebtHistory.some(x=>x.plan?.timeBlocked?.some(y=>y.id===id)||x.plan?.deferred?.includes(id));}):[]);
  const progressRank=id=>{const st=stateFor(s,id,opts),p=st.policy;return st.phase==='ready'&&!st.alternateVolume?-1:st.stage/(Math.max(1,(st.stagePhase==='density'?p.density:p.stages).length-1));};
  // Track completed exposures rather than calendar days: mobility and rest never
  // make a strength movement artificially overdue or advance its progression.
@@ -959,11 +961,37 @@ function blockPlan(s,opts={}){
   const weightTotal=Object.values(priority).reduce((a,b)=>a+b,0);
   return (total+1)*priority[family]/Math.max(1,weightTotal)-familyExposure[family];
  };
+ // Reuse the existing app return window/cadence, rather than letting a
+ // time-only queue manufacture absence. Actual prescribed debt stays first.
+ const dueCore=new Map();
+ if(retainCore){
+  const interval=retentionInterval(s,timeline),absence=defaults.reentryDays??14;
+  for(const id of candidateIds){
+   if(optional.has(id))continue;
+   const gap=movementGap(s,id,opts.now,through),rx=prescription(s,id,opts);
+   if(gap>0&&gap<=absence&&gap+interval>absence&&rx.sets>0&&['volume','light','density','milestone'].includes(rx.mode)){
+    const required=cycleRequiredMinutes(s,id);
+    // Require room for complete method stages, not just today's light dose.
+    // One-pattern capacity keeps the existing bounded progression strategy.
+    const canShare=candidateIds.some(other=>{
+     if(other===id||optional.has(other))return false;
+     const companion=prescription(s,other,opts);
+     return companion.sets>0&&['volume','light','density','milestone'].includes(companion.mode)&&required+cycleRequiredMinutes(s,other)+(rx.betweenExercises||(!rx.roundSeconds&&!rx.continuous?rx.rest:0)||0)/60<=maxMain+1e-8;
+    });
+    if(canShare)dueCore.set(id,gap);
+   }
+  }
+ }
  const ids=[...candidateIds].sort((a,b)=>{
   if(optional.has(a)!==optional.has(b))return optional.has(a)?1:-1;
   if(coreFollowUp){
    const aw=writtenPending.has(a),bw=writtenPending.has(b);if(aw!==bw)return aw?-1:1;
    if(!aw&&!bw&&(a===coreFollowUp.id||b===coreFollowUp.id))return a===coreFollowUp.id?-1:1;
+  }
+  if(dueCore.size){
+   const aw=writtenPending.has(a),bw=writtenPending.has(b);if(aw!==bw)return aw?-1:1;
+   const ad=dueCore.has(a),bd=dueCore.has(b);if(ad!==bd)return ad?-1:1;
+   if(ad&&bd&&dueCore.get(a)!==dueCore.get(b))return dueCore.get(b)-dueCore.get(a);
   }
   const ap=pendingOrder.has(a),bp=pendingOrder.has(b);
   if(ap!==bp)return ap?-1:1;
@@ -1146,10 +1174,13 @@ function continuityCandidate(s,candidates,history,opts){
  const direct=followUp(physical);if(direct||!core)return direct;
  return followUp(physical.filter(x=>(x.block||'abc')!==core&&s.programComposition.blocks.includes(x.block||'abc')),true);
 }
+function retentionInterval(s,history){
+ const days=[...new Set(history.filter(x=>(x.items||[]).some(y=>y.actualSets>0)).map(x=>calendarDay(x.date)))].slice(-8);
+ return days.length>=3?Math.max(1,Math.ceil((days.at(-1)-days[0])/(days.length-1))):Math.ceil(7/Math.min(s.trainingPreferences?.daysPerWeek||3,weeklyTrainingLimit(s)));
+}
 function retentionCandidate(s,candidates,history,opts){
  if(opts.projection||s.programComposition?.continuity===false)return null;
- const days=[...new Set(history.filter(x=>(x.items||[]).some(y=>y.actualSets>0)).map(x=>calendarDay(x.date)))].slice(-8);
- const interval=days.length>=3?Math.max(1,Math.ceil((days.at(-1)-days[0])/(days.length-1))):Math.ceil(7/Math.min(s.trainingPreferences?.daysPerWeek||3,weeklyTrainingLimit(s)));
+ const interval=retentionInterval(s,history);
  const physical=history.filter(x=>(x.items||[]).some(y=>y.actualSets>0));
  const absence=s.trainingDefaults?.reentryDays??14,latest=physical.at(-1),block=latest?.block||'abc';
  let run=0;for(let i=physical.length-1;i>=0&&(physical[i].block||'abc')===block;i--)run++;
@@ -1264,12 +1295,15 @@ function appendMaintenance(s,plan,curriculum,opts){
 // prescription or treats forecast work as physical evidence.
 // Necessary time feasibility, not a promise of sustainable recurrence. Preserve
 // each method's complete stages and intervals; never shorten its endpoint to fit.
+function cycleRequiredMinutes(s,id){
+  const policy=policyFor(id,s),heavy=policy.profile==='wave'?policy.stages.map(x=>({sets:waveHeavySets(x.sets*x.reps*policy.config.lightWeight,policy.heavyReps,policy.config.heavyWeight),reps:policy.heavyReps,rest:policy.volume.rest})):[];
+  const stages=[...policy.stages,...heavy,...(policy.higherStages||[]),...(policy.density||[]).map(x=>({...x,rest:0}))];
+  return Math.max(...stages.map(stage=>protectedMinutes([{id,...stage,rest:stage.rest??policy.volume.rest,roundSeconds:policy.roundSeconds,continuous:policy.continuous,secondsPerSet:targetSeconds(id,stage.reps,policy)}])));
+}
 function cycleTimeBarriers(s,ids,opts){
  const budget=timeBudget(opts.minutes??s.defaultMinutes??45);
  return ids.flatMap(id=>{
-  const policy=policyFor(id,s),heavy=policy.profile==='wave'?policy.stages.map(x=>({sets:waveHeavySets(x.sets*x.reps*policy.config.lightWeight,policy.heavyReps,policy.config.heavyWeight),reps:policy.heavyReps,rest:policy.volume.rest})):[];
-  const stages=[...policy.stages,...heavy,...(policy.higherStages||[]),...(policy.density||[]).map(x=>({...x,rest:0}))];
-  const required=Math.max(...stages.map(stage=>protectedMinutes([{id,...stage,rest:stage.rest??policy.volume.rest,roundSeconds:policy.roundSeconds,continuous:policy.continuous,secondsPerSet:targetSeconds(id,stage.reps,policy)}])));
+  const required=cycleRequiredMinutes(s,id);
   return required>budget.main+1e-8?[{id,requiredMainMinutes:Math.ceil(required-1e-8),minimumTotalMinutes:Math.ceil(required+budget.warmup+budget.cooldown-1e-8)}]:[];
  });
 }

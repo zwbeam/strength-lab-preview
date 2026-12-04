@@ -19,6 +19,25 @@ completion counter.
 ## Immediate engineering task
 
 
+Core retention queue ordering (December 3): eligible already-candidate foundations
+approaching the existing app return window can precede time-only ABC deferrals.
+Genuinely prescribed unfinished work remains first, including wholly unattempted
+workouts. Preserve bounded progression follow-ups and require capacity to share complete
+method stages. Reuse the existing retention cadence; do not infer
+Wildman-authored universal movement frequencies. No new main movements, altered
+doses, shared qualification or threshold suppression. Clean 96-workout histories
+at 45/60 minutes and 2/3/5 appointments per week reduce total re-entry records
+from 23 to 4 in the pressured 45-minute twice-weekly case; the other five remain
+zero. Four swing/carry returns remain. See research/core-retention-order-evidence.json;
+this is bounded progress, not sustainable-curriculum audit closure.
+
+Next: continue the movement-specific protocol audit and multi-program
+foundation/learning roles at 45/60 minutes. Keep the four remaining swing/carry
+returns visible; do not make their elimination a prerequisite for other supported
+source integration. Preserve source methods and user preferences.
+
+
+
 Retained club foundations (December 3): preparation first prefers an eligible
 written simple club drill, then may retain a familiar registered prerequisite of
 written advanced club work. It requires its own comparable recent clean work,

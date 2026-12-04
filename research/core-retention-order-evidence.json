@@ -1,0 +1,748 @@
+{
+  "date": "2026-12-03",
+  "baseCommit": "919c0e647f94520bb06e6fe792c3a9d6868839a3",
+  "status": "bounded adaptation; sustainable-rotation gate remains unresolved",
+  "sources": [
+    {
+      "id": 404,
+      "file": "sources-13.json",
+      "title": "Kettlebell Program Design for Beginners - Tetris of Training Part 1",
+      "url": "https://www.youtube.com/watch?v=sAcBo4H__hE",
+      "sha256": "0d099957e23306ec84dbcdef69940c869c35b26d50ad8117fa6b5e84204a11b4",
+      "quotes": [
+        "you want to spend the majority of your time developing your fundamentals",
+        "the goal is to try to not repeat two of the exact same things two days in a row in the beginning of training"
+      ],
+      "timestamps": null
+    },
+    {
+      "id": 548,
+      "file": "sources-18.json",
+      "title": "Program Design 4 - Basic Kettlebell, 2 Hand Heavy Club, Single arm Club - Training Tetris",
+      "url": "https://www.youtube.com/watch?v=XYuiOsBAvXI",
+      "sha256": "0cdb4d3f1e34f4c8076a90aa4af3133e4b9b693650bff28c68f6b871c2a7dbb2",
+      "quotes": [
+        "we are going to keep these as fundamental programs",
+        "we tend to push people into kettlebells first"
+      ],
+      "timestamps": null
+    },
+    {
+      "id": 288,
+      "file": "sources-09.json",
+      "title": "Kettlebell -the order of operation of learning",
+      "url": "https://www.youtube.com/watch?v=LH5Na78H1pk",
+      "sha256": "16645fd95114060d7c337a674bd007519fd6b8d0029f8de5c1968c988ecb4713",
+      "quotes": [
+        "normally you're adding steps most people do not skip steps",
+        "we have to go back and shore up a weakness"
+      ],
+      "timestamps": null
+    }
+  ],
+  "sourceBoundary": "#404 prioritizes fundamental development in a beginner-to-snatch context; #548 explicitly rearranges fundamental programs when introducing two-hand club training; #288 discusses retaining steps and addressing weaknesses. None prescribes a universal 14-day movement frequency, this queue order, or mandatory lifelong retention of all eight app ABC movements.",
+  "problem": "Time-only ABC deferrals could outrank a due foundation until the existing app return threshold was crossed despite every appointment being completed. Fully unattempted written debt was omitted when consulting actual-only core visits.",
+  "correction": "Within existing protected ABC core visits, preserve actual prescribed debt and bounded clean-exposure follow-ups, then prioritize eligible already-candidate foundations approaching the existing return window. Reuse the existing cadence and complete method-stage capacity calculations; reorder only when two full methods can share the visit. No new movements, dose changes, qualification or progression credit.",
+  "scope": [
+    "Continuity opt-out and projections retain their existing behavior. Main-program selection and movement prerequisites remain authoritative.",
+    "Actual absences still trigger reduced return. No suppression or widening of the return threshold.",
+    "The helper reuses the previous program-retention interval calculation; no new training frequency is attributed to Wildman.",
+    "Broader multi-program composition, physical acceptance and instructional gaps remain open.",
+    "Earlier unconditional deadline priority interrupted established progression follow-ups. Final ordering preserves those follow-ups and checks complete-stage sharing capacity; original boundary and imported-history regressions remain required."
+  ],
+  "comparison": [
+    {
+      "minutes": 45,
+      "frequency": 2,
+      "beforeReturns": 23,
+      "afterReturns": 4,
+      "before": {
+        "press": {
+          "visits": 32,
+          "returns": 3,
+          "completed": 19
+        },
+        "squat": {
+          "visits": 37,
+          "returns": 0,
+          "completed": 33
+        },
+        "row": {
+          "visits": 29,
+          "returns": 5,
+          "completed": 21
+        },
+        "hipDropTwoHand": {
+          "visits": 7,
+          "returns": 0,
+          "completed": 4
+        },
+        "cast": {
+          "visits": 33,
+          "returns": 0,
+          "completed": 31
+        },
+        "swing": {
+          "visits": 30,
+          "returns": 2,
+          "completed": 21
+        },
+        "carry": {
+          "visits": 30,
+          "returns": 9,
+          "completed": 8
+        },
+        "front": {
+          "visits": 33,
+          "returns": 0,
+          "completed": 30
+        },
+        "clean": {
+          "visits": 29,
+          "returns": 4,
+          "completed": 22
+        },
+        "bodyweightSquat": {
+          "visits": 3,
+          "returns": 0,
+          "completed": 2
+        }
+      },
+      "after": {
+        "press": {
+          "visits": 31,
+          "returns": 0,
+          "completed": 23
+        },
+        "squat": {
+          "visits": 32,
+          "returns": 0,
+          "completed": 27
+        },
+        "row": {
+          "visits": 27,
+          "returns": 0,
+          "completed": 24
+        },
+        "hipDropTwoHand": {
+          "visits": 7,
+          "returns": 0,
+          "completed": 4
+        },
+        "cast": {
+          "visits": 27,
+          "returns": 0,
+          "completed": 25
+        },
+        "swing": {
+          "visits": 28,
+          "returns": 2,
+          "completed": 22
+        },
+        "carry": {
+          "visits": 27,
+          "returns": 2,
+          "completed": 18
+        },
+        "front": {
+          "visits": 27,
+          "returns": 0,
+          "completed": 25
+        },
+        "clean": {
+          "visits": 27,
+          "returns": 0,
+          "completed": 23
+        },
+        "bodyweightSquat": {
+          "visits": 3,
+          "returns": 0,
+          "completed": 2
+        }
+      }
+    },
+    {
+      "minutes": 45,
+      "frequency": 3,
+      "beforeReturns": 0,
+      "afterReturns": 0,
+      "before": {
+        "press": {
+          "visits": 31,
+          "returns": 0,
+          "completed": 23
+        },
+        "squat": {
+          "visits": 31,
+          "returns": 0,
+          "completed": 27
+        },
+        "row": {
+          "visits": 28,
+          "returns": 0,
+          "completed": 23
+        },
+        "hipDropTwoHand": {
+          "visits": 7,
+          "returns": 0,
+          "completed": 4
+        },
+        "cast": {
+          "visits": 28,
+          "returns": 0,
+          "completed": 26
+        },
+        "swing": {
+          "visits": 26,
+          "returns": 0,
+          "completed": 24
+        },
+        "carry": {
+          "visits": 25,
+          "returns": 0,
+          "completed": 20
+        },
+        "front": {
+          "visits": 26,
+          "returns": 0,
+          "completed": 23
+        },
+        "clean": {
+          "visits": 26,
+          "returns": 0,
+          "completed": 22
+        },
+        "bodyweightSquat": {
+          "visits": 3,
+          "returns": 0,
+          "completed": 2
+        }
+      },
+      "after": {
+        "press": {
+          "visits": 32,
+          "returns": 0,
+          "completed": 23
+        },
+        "squat": {
+          "visits": 31,
+          "returns": 0,
+          "completed": 27
+        },
+        "row": {
+          "visits": 27,
+          "returns": 0,
+          "completed": 23
+        },
+        "hipDropTwoHand": {
+          "visits": 7,
+          "returns": 0,
+          "completed": 4
+        },
+        "cast": {
+          "visits": 27,
+          "returns": 0,
+          "completed": 25
+        },
+        "swing": {
+          "visits": 26,
+          "returns": 0,
+          "completed": 24
+        },
+        "carry": {
+          "visits": 25,
+          "returns": 0,
+          "completed": 20
+        },
+        "front": {
+          "visits": 26,
+          "returns": 0,
+          "completed": 23
+        },
+        "clean": {
+          "visits": 26,
+          "returns": 0,
+          "completed": 22
+        },
+        "bodyweightSquat": {
+          "visits": 3,
+          "returns": 0,
+          "completed": 2
+        }
+      }
+    },
+    {
+      "minutes": 45,
+      "frequency": 5,
+      "beforeReturns": 0,
+      "afterReturns": 0,
+      "before": {
+        "press": {
+          "visits": 35,
+          "returns": 0,
+          "completed": 6
+        },
+        "squat": {
+          "visits": 57,
+          "returns": 0,
+          "completed": 36
+        },
+        "row": {
+          "visits": 32,
+          "returns": 0,
+          "completed": 9
+        },
+        "hipDropTwoHand": {
+          "visits": 41,
+          "returns": 0,
+          "completed": 5
+        },
+        "cast": {
+          "visits": 33,
+          "returns": 0,
+          "completed": 11
+        },
+        "swing": {
+          "visits": 33,
+          "returns": 0,
+          "completed": 7
+        },
+        "carry": {
+          "visits": 32,
+          "returns": 0,
+          "completed": 5
+        },
+        "front": {
+          "visits": 32,
+          "returns": 0,
+          "completed": 12
+        },
+        "clean": {
+          "visits": 32,
+          "returns": 0,
+          "completed": 7
+        },
+        "bodyweightSquat": {
+          "visits": 23,
+          "returns": 0,
+          "completed": 8
+        }
+      },
+      "after": {
+        "press": {
+          "visits": 35,
+          "returns": 0,
+          "completed": 6
+        },
+        "squat": {
+          "visits": 57,
+          "returns": 0,
+          "completed": 36
+        },
+        "row": {
+          "visits": 32,
+          "returns": 0,
+          "completed": 9
+        },
+        "hipDropTwoHand": {
+          "visits": 41,
+          "returns": 0,
+          "completed": 5
+        },
+        "cast": {
+          "visits": 33,
+          "returns": 0,
+          "completed": 11
+        },
+        "swing": {
+          "visits": 33,
+          "returns": 0,
+          "completed": 7
+        },
+        "carry": {
+          "visits": 32,
+          "returns": 0,
+          "completed": 5
+        },
+        "front": {
+          "visits": 32,
+          "returns": 0,
+          "completed": 12
+        },
+        "clean": {
+          "visits": 32,
+          "returns": 0,
+          "completed": 7
+        },
+        "bodyweightSquat": {
+          "visits": 23,
+          "returns": 0,
+          "completed": 8
+        }
+      }
+    },
+    {
+      "minutes": 60,
+      "frequency": 2,
+      "beforeReturns": 0,
+      "afterReturns": 0,
+      "before": {
+        "press": {
+          "visits": 34,
+          "returns": 0,
+          "completed": 21
+        },
+        "squat": {
+          "visits": 64,
+          "returns": 0,
+          "completed": 59
+        },
+        "row": {
+          "visits": 32,
+          "returns": 0,
+          "completed": 27
+        },
+        "hipDropTwoHand": {
+          "visits": 65,
+          "returns": 0,
+          "completed": 60
+        },
+        "cast": {
+          "visits": 32,
+          "returns": 0,
+          "completed": 27
+        },
+        "swing": {
+          "visits": 32,
+          "returns": 0,
+          "completed": 25
+        },
+        "carry": {
+          "visits": 32,
+          "returns": 0,
+          "completed": 27
+        },
+        "front": {
+          "visits": 32,
+          "returns": 0,
+          "completed": 27
+        },
+        "clean": {
+          "visits": 32,
+          "returns": 0,
+          "completed": 27
+        },
+        "bodyweightSquat": {
+          "visits": 31,
+          "returns": 0,
+          "completed": 26
+        }
+      },
+      "after": {
+        "press": {
+          "visits": 34,
+          "returns": 0,
+          "completed": 21
+        },
+        "squat": {
+          "visits": 64,
+          "returns": 0,
+          "completed": 59
+        },
+        "row": {
+          "visits": 32,
+          "returns": 0,
+          "completed": 27
+        },
+        "hipDropTwoHand": {
+          "visits": 65,
+          "returns": 0,
+          "completed": 60
+        },
+        "cast": {
+          "visits": 32,
+          "returns": 0,
+          "completed": 27
+        },
+        "swing": {
+          "visits": 32,
+          "returns": 0,
+          "completed": 25
+        },
+        "carry": {
+          "visits": 32,
+          "returns": 0,
+          "completed": 27
+        },
+        "front": {
+          "visits": 32,
+          "returns": 0,
+          "completed": 27
+        },
+        "clean": {
+          "visits": 32,
+          "returns": 0,
+          "completed": 27
+        },
+        "bodyweightSquat": {
+          "visits": 31,
+          "returns": 0,
+          "completed": 26
+        }
+      }
+    },
+    {
+      "minutes": 60,
+      "frequency": 3,
+      "beforeReturns": 0,
+      "afterReturns": 0,
+      "before": {
+        "press": {
+          "visits": 34,
+          "returns": 0,
+          "completed": 21
+        },
+        "squat": {
+          "visits": 64,
+          "returns": 0,
+          "completed": 59
+        },
+        "row": {
+          "visits": 32,
+          "returns": 0,
+          "completed": 27
+        },
+        "hipDropTwoHand": {
+          "visits": 65,
+          "returns": 0,
+          "completed": 60
+        },
+        "cast": {
+          "visits": 32,
+          "returns": 0,
+          "completed": 27
+        },
+        "swing": {
+          "visits": 32,
+          "returns": 0,
+          "completed": 25
+        },
+        "carry": {
+          "visits": 32,
+          "returns": 0,
+          "completed": 27
+        },
+        "front": {
+          "visits": 32,
+          "returns": 0,
+          "completed": 27
+        },
+        "clean": {
+          "visits": 32,
+          "returns": 0,
+          "completed": 27
+        },
+        "bodyweightSquat": {
+          "visits": 31,
+          "returns": 0,
+          "completed": 26
+        }
+      },
+      "after": {
+        "press": {
+          "visits": 34,
+          "returns": 0,
+          "completed": 21
+        },
+        "squat": {
+          "visits": 64,
+          "returns": 0,
+          "completed": 59
+        },
+        "row": {
+          "visits": 32,
+          "returns": 0,
+          "completed": 27
+        },
+        "hipDropTwoHand": {
+          "visits": 65,
+          "returns": 0,
+          "completed": 60
+        },
+        "cast": {
+          "visits": 32,
+          "returns": 0,
+          "completed": 27
+        },
+        "swing": {
+          "visits": 32,
+          "returns": 0,
+          "completed": 25
+        },
+        "carry": {
+          "visits": 32,
+          "returns": 0,
+          "completed": 27
+        },
+        "front": {
+          "visits": 32,
+          "returns": 0,
+          "completed": 27
+        },
+        "clean": {
+          "visits": 32,
+          "returns": 0,
+          "completed": 27
+        },
+        "bodyweightSquat": {
+          "visits": 31,
+          "returns": 0,
+          "completed": 26
+        }
+      }
+    },
+    {
+      "minutes": 60,
+      "frequency": 5,
+      "beforeReturns": 0,
+      "afterReturns": 0,
+      "before": {
+        "press": {
+          "visits": 34,
+          "returns": 0,
+          "completed": 7
+        },
+        "squat": {
+          "visits": 64,
+          "returns": 0,
+          "completed": 43
+        },
+        "row": {
+          "visits": 32,
+          "returns": 0,
+          "completed": 9
+        },
+        "hipDropTwoHand": {
+          "visits": 66,
+          "returns": 0,
+          "completed": 49
+        },
+        "cast": {
+          "visits": 32,
+          "returns": 0,
+          "completed": 9
+        },
+        "swing": {
+          "visits": 32,
+          "returns": 0,
+          "completed": 6
+        },
+        "carry": {
+          "visits": 32,
+          "returns": 0,
+          "completed": 9
+        },
+        "front": {
+          "visits": 32,
+          "returns": 0,
+          "completed": 11
+        },
+        "clean": {
+          "visits": 32,
+          "returns": 0,
+          "completed": 11
+        },
+        "bodyweightSquat": {
+          "visits": 30,
+          "returns": 0,
+          "completed": 9
+        }
+      },
+      "after": {
+        "press": {
+          "visits": 34,
+          "returns": 0,
+          "completed": 7
+        },
+        "squat": {
+          "visits": 64,
+          "returns": 0,
+          "completed": 43
+        },
+        "row": {
+          "visits": 32,
+          "returns": 0,
+          "completed": 9
+        },
+        "hipDropTwoHand": {
+          "visits": 66,
+          "returns": 0,
+          "completed": 49
+        },
+        "cast": {
+          "visits": 32,
+          "returns": 0,
+          "completed": 9
+        },
+        "swing": {
+          "visits": 32,
+          "returns": 0,
+          "completed": 6
+        },
+        "carry": {
+          "visits": 32,
+          "returns": 0,
+          "completed": 9
+        },
+        "front": {
+          "visits": 32,
+          "returns": 0,
+          "completed": 11
+        },
+        "clean": {
+          "visits": 32,
+          "returns": 0,
+          "completed": 11
+        },
+        "bodyweightSquat": {
+          "visits": 30,
+          "returns": 0,
+          "completed": 9
+        }
+      }
+    }
+  ],
+  "remaining": "Four re-entry records remain (two swing, two carry) in the pressured 45-minute twice-weekly history; the other five clean histories have zero. This is not complete curriculum acceptance.",
+  "enginePaths": [
+    "engine.js:blockPlan",
+    "engine.js:retentionInterval",
+    "engine.js:retentionCandidate"
+  ],
+  "behaviorTests": [
+    "tests/core-retention-order.js",
+    "tests/browser-core-retention-order.cjs",
+    "tests/core-follow-up.js",
+    "tests/core-composition.js"
+  ],
+  "verification": {
+    "nodeSetupCommands": 97,
+    "browserSuites": 59,
+    "sharedDemoGeneration": "passed",
+    "failures": 0,
+    "prescriptionComparison": "110 normal/reduced prescriptions unchanged against the base commit",
+    "newMobileCases": "320/390px at 45/60 minutes; imported valid synthetic history, due work before time-only queue, unchanged state/draft on offline reload",
+    "harnessCorrections": "Open all enclosing set-editor sections; use a fixed date with UI timers running and wait for effective saved wave profiles. Original unilateral, revision, actual-work and offline assertions retained.",
+    "additionalChecks": [
+      "coaching rules and exact source hashes/quotes",
+      "release gate remains unresolved",
+      "synthesis freshness",
+      "suite registration",
+      "JavaScript syntax",
+      "demo report crosscheck",
+      "generated curriculum/integration reports unchanged",
+      "review package completeness",
+      "git diff --check"
+    ],
+    "storage": "No storage key/version migration, history rewrite or new progression credit."
+  }
+}

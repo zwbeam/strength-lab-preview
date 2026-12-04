@@ -3057,3 +3057,27 @@ plus shared demo generation. Four new mobile cases cover 45/60 minutes at
 prescriptions and 450 generated plans; 5,280 preparation cases pass. Source, gate,
 freshness, syntax, generated reports and review packaging checks pass.
 Runtime rc95-retained-club-preparation; no storage migration.
+
+
+Core retention queue ordering (December 3): eligible already-candidate foundations
+approaching the existing app return window can precede time-only ABC deferrals.
+Genuinely prescribed unfinished work remains first, including wholly unattempted
+workouts. Preserve bounded progression follow-ups and require capacity to share complete
+method stages. Reuse the existing retention cadence; do not infer
+Wildman-authored universal movement frequencies. No new main movements, altered
+doses, shared qualification or threshold suppression. Clean 96-workout histories
+at 45/60 minutes and 2/3/5 appointments per week reduce total re-entry records
+from 23 to 4 in the pressured 45-minute twice-weekly case; the other five remain
+zero. Four swing/carry returns remain. See research/core-retention-order-evidence.json;
+this is bounded progress, not sustainable-curriculum audit closure.
+
+Verified final candidate: 97 Node/setup commands and all 59 browser suites pass,
+plus shared demo generation. Four new mobile cases exercise 45/60 minutes at
+320/390px, valid history import and immutable offline drafts. All 110 compared
+normal/reduced prescriptions remain unchanged. Source, gate, freshness, syntax,
+generated-report and review-package checks pass. The original follow-up, boundary
+and imported-history regressions pass after preserving earned follow-up priority
+and checking complete-stage sharing capacity. Curriculum/wave browser harnesses
+now open enclosing editors and wait for effective saved profiles; original actual
+work, revision and history assertions remain. Runtime rc96-core-retention-order.
+No storage migration or whole-audit closure.

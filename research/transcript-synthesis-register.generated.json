@@ -6823,6 +6823,7 @@
         "core-follow-up-evidence.json",
         "core-follow-up-multiple-evidence.json",
         "core-history-order-evidence.json",
+        "core-retention-order-evidence.json",
         "developing-continuity-evidence.json"
       ],
       "boundedExcerptEvidence": [
@@ -6830,6 +6831,7 @@
         "core-follow-up-evidence.json",
         "core-follow-up-multiple-evidence.json",
         "core-history-order-evidence.json",
+        "core-retention-order-evidence.json",
         "developing-continuity-evidence.json"
       ]
     },
@@ -8121,6 +8123,7 @@
         "core-follow-up-evidence.json",
         "core-follow-up-multiple-evidence.json",
         "core-history-order-evidence.json",
+        "core-retention-order-evidence.json",
         "core-window-evidence.json",
         "curriculum-strategy-evidence.json",
         "cycle-admission-evidence.json",
@@ -8136,6 +8139,7 @@
         "core-follow-up-evidence.json",
         "core-follow-up-multiple-evidence.json",
         "core-history-order-evidence.json",
+        "core-retention-order-evidence.json",
         "core-window-evidence.json",
         "curriculum-strategy-evidence.json",
         "cycle-admission-evidence.json",
@@ -9742,6 +9746,7 @@
         "core-follow-up-evidence.json",
         "core-follow-up-multiple-evidence.json",
         "core-history-order-evidence.json",
+        "core-retention-order-evidence.json",
         "core-scope-evidence.json",
         "core-window-evidence.json",
         "curriculum-strategy-evidence.json",
@@ -9762,6 +9767,7 @@
         "core-follow-up-evidence.json",
         "core-follow-up-multiple-evidence.json",
         "core-history-order-evidence.json",
+        "core-retention-order-evidence.json",
         "core-scope-evidence.json",
         "core-window-evidence.json",
         "curriculum-strategy-evidence.json",

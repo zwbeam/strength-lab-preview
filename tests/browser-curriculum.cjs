@@ -3,7 +3,7 @@ const assert=require('node:assert/strict'),{chromium}=require('playwright'),E=re
 (async()=>{
  const browser=await chromium.launch({headless:true,...(process.env.PLAYWRIGHT_CHROMIUM_EXECUTABLE_PATH?{executablePath:process.env.PLAYWRIGHT_CHROMIUM_EXECUTABLE_PATH}:{})});
  try{for(const width of [320,390]){
-  const context=await browser.newContext({viewport:{width,height:844},hasTouch:true,isMobile:true});const page=await context.newPage(),errors=[];
+  const context=await browser.newContext({viewport:{width,height:844},hasTouch:true,isMobile:true,reducedMotion:'reduce'});const page=await context.newPage(),errors=[];
   page.on('pageerror',e=>errors.push(e.message));page.on('dialog',async d=>{errors.push('Unexpected dialog: '+d.message());await d.dismiss();});
   await page.goto('http://127.0.0.1:8765/');await page.waitForFunction(()=>storageReady);
   await page.locator('[data-tab="learn"]').tap();assert.equal(await page.locator('.book-volume').count(),8);
@@ -35,7 +35,7 @@ const assert=require('node:assert/strict'),{chromium}=require('playwright'),E=re
   assert.deepEqual(errors,[]);await page.screenshot({path:'demo-'+width+'-curriculum.png',fullPage:true});
   await context.close();console.log('Touch curriculum lessons, exact video mappings, reachable programming, actual partial workout and reload passed at '+width+'px');
  }
- const paired=await browser.newContext({viewport:{width:390,height:844},hasTouch:true,isMobile:true});
+ const paired=await browser.newContext({viewport:{width:390,height:844},hasTouch:true,isMobile:true,reducedMotion:'reduce'});
  const pairState={version:33,defaultMinutes:45,programBlock:'abc',sessions:[],weights:{clean:12,doubleClean:12},nextWeights:{},equipment:{kb:[12],club:[],pairs:[12]},skills:{rack:true,doubleClean:true},trainingPreferences:{daysPerWeek:3,useKb:true,useClub:false,useBodyweight:true,useDoubleKb:true}};
  for(let i=0;i<2;i++){const date=new Date(Date.now()-3*86400000).toISOString().slice(0,10),rx=E.prescription(pairState,'clean',{now:date});pairState.sessions.push({id:'single-clean-'+i,title:'Prior single clean',date,items:[E.completeRecord(rx,Array.from({length:rx.sets},()=>({done:true,weight:12,reps:rx.reps,leftReps:rx.reps,rightReps:rx.reps,bothSides:true})),'clean',false)]});}
  await paired.addInitScript(fixture=>{if(!localStorage.getItem('sl-dev-preview-data-v33'))localStorage.setItem('sl-dev-preview-data-v33',JSON.stringify(fixture));},pairState);
@@ -51,7 +51,7 @@ const assert=require('node:assert/strict'),{chromium}=require('playwright'),E=re
  await paired.close();console.log('Actual paired-clean workout save and removed-pair equipment restriction passed at 390px');
  const now=new Date().toISOString().slice(0,10),rackState={version:33,defaultMinutes:45,programBlock:'rackSquatPractice',sessions:[],weights:{squat:12,singleRackSquat:12},nextWeights:{},equipment:{kb:[12],club:[],pairs:[]},skills:{rack:true,singleRackSquat:true},trainingPreferences:{daysPerWeek:3,useKb:true,useClub:false,useBodyweight:true}};
  for(const days of [6,3]){const date=new Date(Date.now()-days*86400000).toISOString().slice(0,10),rx=E.prescription(rackState,'squat',{now:date});rackState.sessions.push({id:'goblet-'+days,title:'Reviewed prior goblet practice',date,items:[E.completeRecord(rx,Array.from({length:rx.sets},()=>({done:true,weight:12,reps:rx.reps})),'clean',false)]});}
- E.validateBackup(rackState);const rackContext=await browser.newContext({viewport:{width:390,height:844},hasTouch:true,isMobile:true});
+ E.validateBackup(rackState);const rackContext=await browser.newContext({viewport:{width:390,height:844},hasTouch:true,isMobile:true,reducedMotion:'reduce'});
  await rackContext.addInitScript(fixture=>{if(!localStorage.getItem('sl-dev-preview-data-v33'))localStorage.setItem('sl-dev-preview-data-v33',JSON.stringify(fixture));},rackState);
  const rackPage=await rackContext.newPage(),rackDialogs=[];rackPage.on('dialog',async d=>{rackDialogs.push(d.message());await d.dismiss();});await rackPage.goto('http://127.0.0.1:8765/');await rackPage.waitForFunction(()=>storageReady);
  assert.match(await rackPage.locator('#app').innerText(),/Single-rack kettlebell front squat/);await rackPage.locator('#start').tap();
@@ -60,7 +60,7 @@ const assert=require('node:assert/strict'),{chromium}=require('playwright'),E=re
  await rackPage.locator('[data-edit-movement="active:0"]').tap();
  const count=await rackPage.evaluate(()=>draft.items[0].sets.length);
  for(let j=0;j<count;j++)for(const side of ['leftReps','rightReps']){
-  const input=rackPage.locator('[data-set="0:'+j+':'+side+'"]');await input.evaluate(el=>el.closest('details').open=true);
+  const input=rackPage.locator('[data-set="0:'+j+':'+side+'"]');await input.evaluate(el=>{for(let p=el.parentElement;p;p=p.parentElement)if(p.tagName==='DETAILS')p.open=true;});
   assert.equal(await input.inputValue(),'','Unrecorded side must not look like an actual result');await input.fill('3');await input.press('Tab');
  }
  await rackPage.locator('#save-workout').tap();await rackPage.waitForFunction(()=>state.sessions.length===3);

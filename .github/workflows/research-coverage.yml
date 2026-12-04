@@ -199,6 +199,7 @@ jobs:
           node tests/stall-recovery.js
           node tests/alternate-volume-cycle.js
           node tests/core-follow-up.js
+          node tests/core-retention-order.js
           node tests/core-follow-up-boundaries.js
           node tests/core-follow-up-multiple.js
           node tests/cycle-admission.js
@@ -330,6 +331,7 @@ jobs:
           node tests/browser-recovery-dose.cjs
           node tests/browser-stall-recovery.cjs
           node tests/browser-core-follow-up.cjs
+          node tests/browser-core-retention-order.cjs
           node tests/browser-core-follow-up-boundaries.cjs
           node tests/browser-core-follow-up-multiple.cjs
           node tests/browser-cycle-admission.cjs

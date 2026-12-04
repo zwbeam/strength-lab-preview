@@ -479,7 +479,30 @@
           "tests/browser-core-day-coverage.cjs"
         ],
         "adaptation": "Distinct confirmed day-content capacity; observed higher recurrence retained. Exact algorithm is Strength Lab adaptation; no audit closure."
-      }
+      },
+      "partialFollowups": [
+        {
+          "date": "2026-12-03",
+          "scope": "Preserve actual prescribed debt and bounded progression follow-ups, then prioritize due existing ABC candidates only with complete-method sharing capacity. Existing return thresholds, cadence and progression remain independent.",
+          "sourceIds": [
+            404,
+            548,
+            288
+          ],
+          "evidence": "research/core-retention-order-evidence.json",
+          "enginePaths": [
+            "engine.js:blockPlan",
+            "engine.js:retentionInterval",
+            "engine.js:retentionCandidate"
+          ],
+          "behaviorTests": [
+            "tests/core-retention-order.js",
+            "tests/browser-core-retention-order.cjs",
+            "tests/core-follow-up.js",
+            "tests/core-composition.js"
+          ]
+        }
+      ]
     },
     "Movement-specific progression": {
       "status": "unresolved",

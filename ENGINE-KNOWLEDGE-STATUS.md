@@ -591,3 +591,16 @@ within the existing #550-based eight-minute format. No extra main movement,
 time, foundation qualification or progression credit. See
 research/retained-club-preparation-evidence.json. This does not close long-term
 rotation, warmup or source-specific-method audit areas.
+
+
+Core retention queue ordering (December 3): eligible already-candidate foundations
+approaching the existing app return window can precede time-only ABC deferrals.
+Genuinely prescribed unfinished work remains first, including wholly unattempted
+workouts. Preserve bounded progression follow-ups and require capacity to share complete
+method stages. Reuse the existing retention cadence; do not infer
+Wildman-authored universal movement frequencies. No new main movements, altered
+doses, shared qualification or threshold suppression. Clean 96-workout histories
+at 45/60 minutes and 2/3/5 appointments per week reduce total re-entry records
+from 23 to 4 in the pressured 45-minute twice-weekly case; the other five remain
+zero. Four swing/carry returns remain. See research/core-retention-order-evidence.json;
+this is bounded progress, not sustainable-curriculum audit closure.

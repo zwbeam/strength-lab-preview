@@ -22,6 +22,16 @@ not a full foundation curriculum or progression receipt. See
 ../cooldown-fidelity-evidence.json and ../retained-club-preparation-evidence.json.
 Long-term curriculum retention and the broad audit areas remain unresolved.
 
+Protected ABC queue ordering now distinguishes actual unattempted prescriptions
+from time-only deferrals and reuses the existing retention window/cadence to
+prioritize due candidates. In six clean 96-workout 45/60-minute histories at
+2/3/5 appointments weekly, the pressured 45-minute twice-weekly case improves
+from 23 re-entry records to four; the other five remain zero. Bounded progression
+follow-ups stay protected and complete-method sharing capacity is required.
+The four swing/carry returns and broader curriculum audit remain open. See
+../core-retention-order-evidence.json. This is an app scheduling adaptation,
+not a source-authored universal movement frequency.
+
 ## Concrete observations
 
 | Area | Actual retained behavior | Decision |
