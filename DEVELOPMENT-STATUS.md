@@ -83,3 +83,13 @@ suite inventory, source-rule anchors, transcript reconciliation, curriculum and
 integration checks passed; JavaScript syntax and staged whitespace checks passed.
 The separate dirty checkout remains untouched. No migration or production change.
 Preview deployment and live browser verification follow the verified commit.
+
+
+DEV receipt: runtime commit 639d607 was pushed to preview and Pages deployment
+succeeded. index.html, app.js, coach.js, engine.js, complexes.js and sw.js matched
+local committed bytes. All eight browser suites passed again against the live DEV
+URL, including offline restore; shared demo generation also passed. The synthetic
+history GitHub workflow passed. The research-coverage workflow was still running
+at receipt time (run 47402872427); all 105 local Node commands passed. Production
+and main are unchanged. Next priority: focused workout-recording usability, then
+real installed Android/PWA acceptance; preserve actual-work integrity.
