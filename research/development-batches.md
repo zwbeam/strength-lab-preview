@@ -3102,3 +3102,16 @@ Source and adaptation boundaries are recorded in research/focused-coach-evidence
 Final test and preview deployment receipts are recorded in DEVELOPMENT-STATUS.md
 and the development report. Installed Android/PWA and hands-on workflow acceptance
 remain distinct from automated engine/browser coverage.
+
+
+## Focused workout usability — explicit bilateral actual report
+
+Added a pure notebook operation and an active-workout confirmation for untouched
+bilateral rep sets, reducing repeated side-count entry while retaining explicit
+actual-work reporting. Modified, skipped, completed and nonstandard sets remain
+unchanged; timed work never implies repetition counts. Method progression, history,
+custom-complex identity, backups and storage schema are unchanged. Tests exercise
+cancellation, real UI/save rollback, 20-round entry, mobile/offline restoration,
+partial lighter work and shared Settings/Train duration/readiness. This is a UI
+adaptation, not a new Wildman programming rule. Full-suite receipt is recorded in
+DEVELOPMENT-STATUS.md and the commit report after verification.

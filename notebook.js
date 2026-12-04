@@ -25,6 +25,17 @@ function cycle(s,opts={}){
 }
 function adjusted(s,opts={}){const readiness=opts.readiness??E.readinessFor(s,opts.now);const original=E.plan(s,{now:opts.now,minutes:s.defaultMinutes||45,readiness:'normal'}),plan=E.plan(s,{now:opts.now,minutes:opts.minutes??s.defaultMinutes??45,readiness:readiness==='low'?'low':'normal'});return{original,plan,adjustments:{normalMinutes:s.defaultMinutes||45,minutes:plan.budget.total,readiness,changes:differences(original,plan)}};}
 function newItems(plan){return plan.items.map(rx=>({id:rx.id,sets:Array.from({length:rx.sets},()=>({done:false,reps:rx.reps,weight:rx.weight,...(rx.station?{stationHeightCm:rx.station.heightCm,...(rx.station.kind==='rowBar'?{legPosition:rx.station.legPosition}:{stepPattern:rx.station.stepPattern})}:{})})),quality:'clean',pain:false}));}
+// Only untouched rep-based bilateral sets can use the explicit whole-dose report.
+// A timer, completion flag or prescribed duration never supplies side counts.
+function prescribedSets(rx,item){
+ if(rx.side!==2||rx.timed||rx.durationScope||rx.station||rx.legacyTargetUnverified||!Number.isInteger(rx.reps)||rx.reps<=0||item.id!==rx.id||item.sets.length!==rx.sets)return [];
+ return item.sets.flatMap((set,i)=>set.done===false&&set.reps===rx.reps&&set.weight===rx.weight&&Object.keys(set).every(k=>['done','reps','weight'].includes(k))?[i]:[]);
+}
+function confirmPrescribedSets(rx,item,opts={}){
+ if(opts.confirmed!==true)throw Error('Confirm the actual prescribed work before recording sets');
+ const indices=prescribedSets(rx,item);if(!indices.length)throw Error('No untouched prescribed sets remain; record changed actuals individually');
+ const next=copy(item);for(const i of indices)next.sets[i]={...next.sets[i],done:true,skipped:false,leftReps:rx.reps,rightReps:rx.reps,bothSides:true,...(rx.roundSeconds?{roundSeconds:rx.roundSeconds,timingValid:true}:{}),...(rx.continuous?{continuous:true}:{})};return next;
+}
 function finishItems(d,choice){
  if(!['all','partial'].includes(choice))throw Error('Choose how this workout was completed');
  return d.items.map((item,i)=>{const rx=d.plan.items[i],actual=copy(item);actual.sets.forEach(set=>{
@@ -74,5 +85,5 @@ function undo(s,id,at=new Date().toISOString()){
  Object.assign(target,copy(revision.before));target.lastEdited=at;target.corrections.push({at,reason:'Restore previous version',before});
  return reconcile(next,target.items.map(x=>x.id));
 }
-return{copy,structure,differences,cycle,adjusted,newItems,finishItems,records,status,prescription,historyDraft,reconcile,correct,undo};
+return{copy,structure,differences,cycle,adjusted,newItems,prescribedSets,confirmPrescribedSets,finishItems,records,status,prescription,historyDraft,reconcile,correct,undo};
 });

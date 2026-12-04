@@ -33,6 +33,11 @@ see tests/automatic-wave-progression.js. Preserve original configurations, immut
 history, fresh comparison boundaries and explicit review for larger fixed-load gaps.
 The initial wave ready flag alone is insufficient for an automatic new pair.
 
+Explicit bilateral rep reporting is implemented in notebook.js/app.js; read
+tests/prescribed-set-confirmation.js and tests/browser-prescribed-sets.cjs. It requires
+a user report and never infers side counts from timers or timed prescriptions.
+Preserve changed/skipped/done actuals and transaction rollback.
+
 Next: run the complete first-use/workout/log/backup usability acceptance pass, then
 address demonstrated usability defects. Prioritize the effort of recording actual
 bilateral sets/repetitions: long density prescriptions should not require needless

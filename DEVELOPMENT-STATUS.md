@@ -93,3 +93,28 @@ history GitHub workflow passed. The research-coverage workflow was still running
 at receipt time (run 47402872427); all 105 local Node commands passed. Production
 and main are unchanged. Next priority: focused workout-recording usability, then
 real installed Android/PWA acceptance; preserve actual-work integrity.
+
+
+## Explicit bilateral actual-work report
+
+The prior natural-development runtime (639d607) completed all GitHub workflows
+successfully. The next batch reduces repetition entry without changing progression:
+Train offers an explicit report for untouched bilateral rep sets, showing the dose,
+load and method before confirmation. Only the user confirmation supplies left/right
+actuals. Existing done, skipped, edited or unknown-field sets remain untouched;
+added/removed set layouts and timed/station/unknown historical targets are excluded.
+Technique quality/pain remain unchanged. Cancellation, stale-writer rejection and
+failed storage preserve the prior draft. No migration, programming-rule change or
+new credit path; ordinary actual-work validation still determines completion.
+
+Regression coverage includes a 20-round bilateral report, mixed changed loads,
+partial actual credit, mobile confirmation/cancellation, offline draft recovery and
+Train/Settings duration/readiness synchronization through persisted engine inputs.
+Final full-suite and DEV receipts follow verification.
+
+
+Final local receipt: all 106 Node/setup commands and all nine browser suites
+(plus shared demo generation) passed on the final runtime. Product contract,
+complete suite inventory, source-rule anchors and transcript reconciliation passed;
+JavaScript syntax and staged whitespace checks passed. The original dirty checkout
+still has its 18 preserved entries. No data migration or production change.

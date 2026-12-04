@@ -146,6 +146,7 @@ jobs:
           node tests/focused-coach.js
           node tests/focused-load-review.js
           node tests/contextual-load-review.js
+          node tests/prescribed-set-confirmation.js
           node tests/natural-development.js
           node tests/modality-preferences.js
           node tests/automatic-wave-progression.js
@@ -331,6 +332,7 @@ jobs:
           node tests/browser-focused-product.cjs
           node tests/browser-focused-load-review.cjs
           node tests/browser-contextual-load-review.cjs
+          node tests/browser-prescribed-sets.cjs
           node tests/browser-natural-development.cjs
           node tests/browser-automatic-wave.cjs
           node tests/browser-saved-complexes.cjs
