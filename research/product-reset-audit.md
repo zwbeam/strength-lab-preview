@@ -30,6 +30,16 @@ or physical technique certification is claimed. Familiarity/spacing/breadth and
 conservative load-offer thresholds remain software adaptations.
 
 Changed inventory now has a focused replacement control, including old heavy/light
-configuration preservation. Saved complexes are implemented; context-specific
-load/complexity reviews and legacy extraction remain follow-up work. These are product gaps, not transcript-accounting
+configuration preservation. Saved complexes are implemented; contextual
+load reviews are now implemented. Fresh-setup skill/density reachability and
+remaining coordinator/calendar extraction are follow-up work. These are product gaps, not transcript-accounting
 failures. No storage migration was introduced in this batch.
+
+Retired advanced programming, weight/equipment override savers and encyclopedic
+Learn renderers have been extracted from app.js into an inert reference archive.
+The source and original Git commit remain recoverable. Active movement instruction,
+source reading, historical draft compatibility and immutable actuals are retained.
+
+An instruction regression exposed a retired-renderer-only warning assertion.
+The active library/dialog now visibly disclose incomplete lessons; the test
+executes those active functions and retains all source/provenance checks.

@@ -145,6 +145,7 @@ jobs:
           node tests/product-contract.js
           node tests/focused-coach.js
           node tests/focused-load-review.js
+          node tests/contextual-load-review.js
           node tests/saved-complexes.js
           node tests/preparation-education.js
           node tests/rotation-capacity.js
@@ -325,6 +326,7 @@ jobs:
           done
           node tests/browser-focused-product.cjs
           node tests/browser-focused-load-review.cjs
+          node tests/browser-contextual-load-review.cjs
           node tests/browser-saved-complexes.cjs
           node tests/browser-focused-storage.cjs
           node tests/browser-focused-preparation.cjs

@@ -15,10 +15,12 @@ that retired program screens still exist. Focused suites must cover retained
 workout, storage, backup, timer and offline behavior. Existing Node service tests
 remain valuable compatibility coverage while the legacy implementation is extracted.
 
-Next concrete work: finish the context-specific review adapters (including get-up
-and intermediate club load review) in the focused interface; extract unused legacy
-program/settings/coordinator code. Saved complexes and equipment-change review
-are implemented, not pending architecture tasks.
+Next concrete work: verify automatic developing-skill/density entry from a fresh
+setup. Existing methods alone do not prove new-user reachability. Contextual
+get-up/drill/intermediate-club review is implemented. Unused advanced-programming
+and encyclopedic Learn renderers/save handlers are archived and removed; remaining
+legacy coordinator/calendar code still needs extraction. Saved complexes and
+equipment-change review are implemented, not pending architecture tasks.
 No production changes or main merge.
 
 Verified reset batch: 98 retained Node/setup commands passed, including the new
@@ -43,3 +45,20 @@ cover the focused product, preparation, storage, inventory review and saved
 complexes; all five passed on the final local runtime, including canceled-backup
 catalog isolation and raw recovery export. Preview deployment verification follows
 the verified commit.
+
+Current follow-up: explicit controlled-load review after genuine eligible endpoint
+work; cancellation and low readiness preserve current programming. Fresh comparison
+boundaries prevent historical work at a selected load from being re-awarded.
+Method/weak-side configuration, skills and all original actuals remain unchanged.
+The #557 get-up structural/confidence distinction is source-supported; applying
+this explicit review pattern to drills/intermediate clubs is an app adaptation.
+
+Archived ~38 KB of unused programming/encyclopedia fragments as inert reference
+under research/archive/retired-programming-ui (original commit 787c448). Historical
+station/bodyweight drafts and actual-work correction/storage remain active services.
+
+The active Learn library and movement dialog now flag incomplete lessons before
+video links. The instruction regression executes the real dialog rather than
+matching warning text in an unused renderer. All 101 Node/setup checks passed;
+six browser suites passed after extraction, with final notice placement rechecked
+before the preview commit.

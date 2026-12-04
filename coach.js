@@ -111,6 +111,23 @@ function recordedLoads(s,sessionId,opts={}){
 }
 // Inventory edits never imply earned progress. Require an explicit familiar
 // replacement and retain the old method configuration for recoverability.
+// #557 explicitly rejects a universal numerical get-up load rule. The completed
+// cycle permits a user review, never inferred confidence or an automatic jump.
+function contextualLoadReview(s,id,opts={}){
+ E.useState?.(s);opts={...opts,now:iso(opts.now)};opts.readiness??=E.readinessFor(s,opts.now);
+ const m=E.MOVES[id];if(!m||!enabled(s,id)||E.trainingPaused(s,opts.now)||opts.readiness==='low')return null;
+ const profile=E.policyFor(id,s).profile;if(!['getup','getupDrill','clubIntermediate'].includes(profile)||!E.advancementReview(s,id,opts).eligible)return null;
+ const st=E.stateFor(s,id,opts),options=E.availableWorkingLoads(s,id).filter(w=>w>st.weight);
+ return options.length?{id,currentWeight:st.weight,options,profile:st.policy.profile,reason:st.policy.profile==='getup'?'A completed time goal cannot establish structural control or confidence for a heavier get-up.':'A completed cycle does not certify technique, transitions or control at another load.'}:null;
+}
+function chooseContextualLoad(s,id,weight,opts={}){
+ if(s.workoutDraft)throw Error('Finish or discard the active workout before changing its working weight');
+ if(opts.confirmedControl!==true)throw Error('Confirm familiar controlled practice at the chosen load');
+ const review=contextualLoadReview(s,id,opts);if(!review)throw Error('Record a current controlled endpoint and resolve recovery before load review');
+ if(!review.options.includes(weight))throw Error('Choose a familiar owned heavier load, or keep the current weight');
+ const known=E.records(s,id),anchor=known.at(-1)?._key||'__start__';
+ return E.validateBackup({...s,weights:{...s.weights,[id]:weight},nextWeights:{...s.nextWeights,[id]:weight},loadResetAfter:{...s.loadResetAfter,[id]:anchor},loadComparisonStarts:{...s.loadComparisonStarts,[id]:{anchor,from:iso(opts.now),priorKeys:known.map(x=>x._key)}}});
+}
 function loadReview(s,id,opts={}){
  E.useState?.(s); const m=E.MOVES[id];if(!m||m.bodyweight||!active(id))return null;
  const p=s.trainingPreferences||{};if(m.gear==='kb'?(p.useKb===false||m.pair&&p.useDoubleKb!==true):(p.useClub===false||m.clubPair&&p.useDoubleClub!==true))return null;
@@ -151,5 +168,5 @@ function configure(s,c){
 }
 function calendar(C){return{...C,project:(s,...args)=>C.project(view(s),...args),week:(s,...args)=>C.week(view(s),...args),key:(s,...args)=>C.key(view(s),...args)};}
 function notebook(N){return{...N,cycle:(s,...args)=>N.cycle(view(s),...args)};}
-return{active,modality,view,plan,prepare,recordedLoads,loadReview,replaceLoad,configure,starters,calendar,notebook};
+return{active,modality,view,plan,prepare,recordedLoads,contextualLoadReview,chooseContextualLoad,loadReview,replaceLoad,configure,starters,calendar,notebook};
 });

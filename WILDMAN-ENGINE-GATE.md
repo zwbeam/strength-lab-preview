@@ -18,6 +18,13 @@ Required for the simplified product:
 
 Current reset batch: automatic coach and first interface simplification implemented,
 with verified saved-complex construction and inventory-load review. The remaining
-context-specific progression/complexity review and code extraction are unfinished.
+fresh-setup developing-skill/density reachability and remaining coordinator/calendar
+extraction are unfinished. Contextual load review and retired programming/encyclopedia
+UI extraction have behavior coverage.
 Physical and Android acceptance
 remain explicit external checks. This is not a production-release approval.
+
+Unused compatibility-code extraction is cleanup, not by itself a usability or
+research-fidelity release blocker. First-use skill development and real-device
+acceptance remain behavior/acceptance work; do not substitute inventory totals
+or internal source-file cleanliness for those outcomes.

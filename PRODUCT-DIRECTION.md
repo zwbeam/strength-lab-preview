@@ -88,3 +88,10 @@ component instruction. Pausing preserves definitions and history; changing a
 sequence creates a different identity. Missing heavy/light equipment requires an
 explicit familiar owned replacement, with old configuration archived and a fresh
 volume comparison; ownership alone never selects a new heavy maximum.
+
+Get-up load review respects #557: a completed numeric time goal does not establish
+structural control or confidence for a heavier load. The coach keeps the current
+load unless the user explicitly selects a familiar controlled owned load after
+eligible actual endpoint work. Applying that review pattern to get-up drills and
+intermediate clubs is a Strength Lab adaptation. Selection starts a fresh comparison
+and preserves method/weak-side configuration; it creates no actual-work credit.

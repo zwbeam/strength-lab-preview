@@ -5,11 +5,13 @@ const app=fs.readFileSync(path.join(__dirname,'../app.js'),'utf8');
 const data=require('../movement-instruction.js');
 const partial=Object.entries(data.entries).filter(([,entry])=>entry.coverage!=='reviewed outline');
 assert.equal(partial.length,16,'review coverage count changed; review notice and audit');
-assert.ok(app.includes("entry.coverage!=='reviewed outline'"),'Learn must flag every incomplete lesson, not only missing sources');
-assert.ok(app.includes('This page is not a complete technique lesson'),'Learn must explain limitations');
-assert.ok(app.includes('Instruction incomplete · ${esc(entry.coverage)}'),'Learn finder and pathway links must reveal incomplete coverage before opening a lesson');
-assert.ok(app.includes("Learning.instruction(step.id).coverage!=='reviewed outline'"),'Pathway steps must independently display incomplete lesson status');
-assert.ok(app.indexOf('Incomplete lesson:')<app.indexOf('Learning.videos(id).map',app.indexOf('function renderInstruction(')),'incomplete lesson notice must appear before instructional video links');
+// Exercise the active dialog, not text in a retired encyclopedia renderer.
+const vm=require('node:vm'),engineForDialog=require('../engine'),learningForDialog=require('../learning').create(engineForDialog,data),nodes={'#movement-dialog-title':{},'#movement-dialog-body':{},'#movement-dialog':{showModal(){}}};
+const context={E:engineForDialog,Learning:learningForDialog,esc:x=>String(x??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c])),$:id=>nodes[id]};vm.createContext(context);
+const start=app.indexOf('function lessonNotice('),end=app.indexOf('\nfunction ',app.indexOf('function openMovement(id){')+1);assert.ok(start>=0&&end>start);vm.runInContext(app.slice(start,end),context);
+const library=app.slice(app.indexOf('function renderLearn(){'),app.indexOf('function renderSettings(){'));assert.match(library,/lessonNotice\(id,true\)/,'Active library must reveal incomplete instruction before opening');
+for(const [id] of partial){context.openMovement(id);const html=nodes['#movement-dialog-body'].innerHTML;assert.match(html,/Instruction incomplete/);assert.match(html,/not a complete technique lesson/);assert.ok(html.indexOf('Instruction incomplete')<html.indexOf('buttonrow'),'Notice precedes video links');assert.match(context.lessonNotice(id,true),/Instruction incomplete/);}
+for(const [id,entry] of Object.entries(data.entries))if(entry.coverage==='reviewed outline')assert.equal(context.lessonNotice(id,true),'');
 for(const [id,entry] of partial)assert.ok(typeof entry.coverage==='string'&&entry.coverage.length>0,'missing coverage label '+id);
 // Preserve evidence provenance when instructional copy is expanded.
 for (const id of ['cast','getup','doublePress','pushup','snatch']) {

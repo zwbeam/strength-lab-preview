@@ -14,9 +14,18 @@ bodyweight programs or competing block coordinator. The focused interface and bu
 Saved custom complexes and owned-load inventory review are implemented. Read
 complexes.js and tests/saved-complexes.js: definitions compile isolated registries;
 sequence identities cannot change underneath old actuals. Preserve canceled-backup
-catalog isolation and recovery exports for invalid stored definitions. Next finish
-context-specific load review (get-ups/intermediate clubs) without restoring the old
-programming-settings screen, then extract unused legacy UI/coordinator code.
+catalog isolation and recovery exports for invalid stored definitions. Contextual
+get-up/drill/intermediate-club load review is now implemented and tested. Retired
+advanced-programming and encyclopedic Learn renderers/save handlers are archived
+in research/archive/retired-programming-ui and removed from app.js.
+
+Next verify fresh-setup automatic skill/density entry: the current candidate set
+starts from foundations and paired paths; other single-tool skills mainly return
+from existing history. Do not mistake a supported profile for a reachable new-user
+experience. Add a bounded natural development opportunity using actual supporting
+practice and truthful technique confirmation, without adding program administration.
+Then extract the remaining unused legacy coordinator/calendar UI. Keep the active
+coach, method-specific services, historical drafts and immutable records intact.
 
 Do not migrate/delete history or restore old program selectors to make old UI tests
 pass. Retain relevant behavior assertions; archive superseded product tests with a

@@ -19,6 +19,12 @@ use. They are user-built/app-adapted combinations, not verified source recipes.
 Changed inventory now has explicit owned-load review, including missing wave tracks;
 old methods and all actual records remain recoverable.
 
-Not complete: remaining context-specific load/complexity reviews, legacy dead-code/
-asset cleanup and real-device/physical acceptance.
+Implemented follow-up: earned contextual get-up/drill/intermediate-club load review,
+with explicit familiar-control selection and fresh comparisons. No automatic
+get-up formula or technique certification is inferred. Retired advanced-programming
+and encyclopedic Learn rendering/saving code has been archived and removed.
+
+Not complete: verify natural entry into developing single-tool skills and density
+from a fresh setup; extract remaining unused legacy coordinator/calendar UI;
+real-device/physical acceptance.
 Do not claim full product completion from this first implementation batch.
