@@ -182,3 +182,34 @@ offline recovery. GitHub synthetic-history workflow passed; research audit was s
 running at receipt time (47437390100). Original dirty checkout is untouched.
 Train and Workout renderer text was compared with a5082c9 and is unchanged.
 No production change, history migration or claim that five-year defects are fixed.
+
+
+## Restored Train overview and importable interface sample
+
+Restored the rolling calendar and focus bar graph using the existing calendar
+layout and focused coach. Past dates link to actual history; future opportunities
+remain provisional and cannot start early. Bars reflect selected main-work time
+using the coach's own work/rest/transition cost calculation, not old inactive
+major/minor settings. Chart/calendar navigation is pure and creates no progress.
+
+Train now opens as an overview with a Resume Workout action for a saved draft.
+Back to Train preserves written targets and actual sets; a fresh Start still enters
+Workout immediately. Existing Workout execution, timers and actual-work validation
+remain. Setup changes stay blocked during an active workout. Updated browser tests
+explicitly Resume after reload while retaining original history/identity assertions.
+
+scripts/generate-interface-sample.cjs generates a separate synthetic backup with
+49 strength sessions, four partial sessions, two mobility activities, one easy ride
+and an unfinished workout with one recorded set. The generator validates the full
+V33 backup. Mobile tests import the actual file, browse calendar/history, exercise
+resume/back and verify unchanged offline records. Sample is inspection data, never
+real user history; restore replaces data, so export real backups first.
+
+No programming or storage migration; the five-year coaching and large-history
+storage defects remain open. Full suite and DEV receipts follow verification.
+
+Final local receipt: all 108 Node/setup commands and eleven browser suites passed,
+plus shared demo generation. The complex-resume suite was rerun successfully after
+its explicit Resume navigation update. Focus-cost purity, source-rule anchors,
+transcript reconciliation, product contract, full suite inventory, syntax and
+staged whitespace checks pass. No real user history or programming method changed.

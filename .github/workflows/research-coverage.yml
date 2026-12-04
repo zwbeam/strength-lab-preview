@@ -143,6 +143,7 @@ jobs:
           node tests/core-window.js
           node tests/core-composition.js
           node tests/product-contract.js
+          node tests/train-overview.js
           node tests/coaching-preferences.js
           node tests/focused-coach.js
           node tests/focused-load-review.js
@@ -330,6 +331,9 @@ jobs:
             fi
             sleep 1
           done
+          node scripts/generate-interface-sample.cjs /tmp/strength-lab-interface-sample.json
+          export STRENGTH_LAB_SAMPLE_FILE=/tmp/strength-lab-interface-sample.json
+          node tests/browser-train-overview.cjs
           node tests/browser-coaching-settings.cjs
           node tests/browser-focused-product.cjs
           node tests/browser-focused-load-review.cjs

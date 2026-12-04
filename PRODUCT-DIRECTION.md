@@ -153,3 +153,16 @@ is retained until the user explicitly saves the new setup. No storage migration.
 Active drafts cannot have their setup rewritten. The Log separates selected training
 from preserved history and labels actual performed work separately from working
 references; mixed-load peaks come from performed sets, not prescriptions.
+
+
+## Restore the familiar Train overview
+
+The user explicitly requested restoration of the calendar and training-focus bar
+graph after the Settings/Log rebuild. Restore those visual/navigation elements
+without restoring competing program configuration. Train opens as an overview even
+with an unfinished workout; Resume opens the existing written workout and Back to
+Train preserves its actual sets. Starting a fresh workout still opens execution.
+Calendar dates are read-only opportunities/history views; future plans are provisional
+and cannot be started early. Focus bars show the selected workout's main-work time
+including its rest/transitions, not obsolete priority settings or earned progress.
+The new Settings/Log choices and movement-specific engine methods remain intact.

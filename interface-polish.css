@@ -801,3 +801,11 @@ details.preparation .prep-exercise .rx,details.preparation .prep-exercise .rx *{
 .settings-hub .card>details{margin:14px 0}
 .training-overview-group+ .training-overview-group{border-top:1px solid var(--line,#33464c);margin-top:18px;padding-top:8px}
 #app[data-active-tab="progress"] .overview-movement>summary>.small{display:block;margin-top:5px}
+
+/* Restored Train overview: familiar calendar and honest main-work focus bars. */
+.train-emphasis-summary .emphasis-bar-row{display:grid;grid-template-columns:minmax(85px,120px) minmax(30px,1fr) 38px;gap:8px;align-items:center;margin:10px 0}
+.train-emphasis-summary .emphasis-bar-row>span:last-child{text-align:right}
+.train-emphasis-summary .focus-track{display:block;height:10px;overflow:hidden;border-radius:8px;background:#344549}
+.train-emphasis-summary .focus-track>span{display:block;height:100%;background:#9ce1ce;border-radius:8px}
+#training-calendar .calendar-day>span{font-size:10px;line-height:1.2}
+#training-calendar .calendar-day{min-height:78px}

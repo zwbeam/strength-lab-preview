@@ -1,0 +1,20 @@
+/* Synthetic UI inspection data. Never merge with real training history. */
+'use strict';
+const fs=require('node:fs'),path=require('node:path'),assert=require('node:assert/strict'),E=require('../engine'),Q=require('../coach'),N=require('../notebook'),C=require('../rolling-calendar');
+const output=path.resolve(process.argv[2]||'/workspace/shared/strength-lab-SYNTHETIC-interface-sample.json'),anchor=process.argv[3]||'2026-12-04';
+let s=Q.configure({version:33,sessions:[],weights:{},nextWeights:{},equipment:{},skills:{},workoutDraft:null},{kb:[12,14,16,18,20],pairs:[12,14,16],club:[5,10,15,17.5,20],clubPairs:[],useKb:true,useDoubleKb:false,useClub:true,useDoubleClub:false,experience:'familiar',daysPerWeek:3,minutes:45,startKb:12,startClub:10,coachGoal:'conditioning',clubRole:'training',confirmations:{}});
+s.simulation={synthetic:true,purpose:'Interface sample, not real training or an outcome prediction',anchor};
+function actual(p){return N.newItems(p).map((item,i)=>({...item,sets:item.sets.map(x=>({...x,done:true,...(p.items[i].side===2?{bothSides:true,leftReps:x.reps,rightReps:x.reps}:{}),...(p.items[i].continuous?{continuous:true}:{}),...(p.items[i].roundSeconds?{timingValid:true,roundSeconds:p.items[i].roundSeconds}:{})}))}));}
+const begin=C.add(anchor,-120);let count=0;
+for(let i=0;i<120;i++){const now=C.add(begin,i),dow=new Date(now+'T12:00:00Z').getUTCDay();if(![1,3,5].includes(dow))continue;
+ if(i%29===0&&now!==C.add(anchor,-4)||now===C.add(anchor,-2)){s=C.activity(s,{id:'sample-mobility-'+now,date:now,type:'mobility',duration:20,effort:'easy',status:'completed',replacesStrength:true,notes:'SYNTHETIC · guided mobility, no lifting credit'});continue;}
+ if(now>C.add(anchor,-4))continue;
+ const d=Q.development(s,{now});if(d&&!d.requirements.some(x=>x.key==='clubTwoHandFoundation'))s=Q.beginDevelopment(s,d.id,d.loads[0],{now,confirmedTechnique:true});
+ const minutes=count%9===8?30:45,p=Q.plan(s,{now,minutes,readiness:'normal'});if(!p.items.length)continue;assert.ok(p.total<=minutes);s=Q.prepare(s,p,{now});const work=actual(p),partial=count%11===10;
+ if(partial){const set=work.at(-1).sets.at(-1);set.done=false;set.skipped=true;}
+ const items=N.records(p,work),id='synthetic-ui-'+now;s.sessions.push({id,date:now,calendarVersion:1,notebookVersion:1,slot:p.slot,block:'abc',title:'SYNTHETIC · '+p.day.name,plan:p,items,status:N.status(items,partial?'partial':'complete'),finishOutcome:partial?'partial':'complete',notes:'SYNTHETIC UI SAMPLE · '+minutes+' minutes. '+(partial?'Stopped before the last set.':'Reported prescribed work.')});s=E.consumeLoadSelections(s,id,{now});s=Q.recordedLoads(s,id,{now});count++;
+}
+s=C.activity(s,{id:'sample-easy-ride',date:C.add(anchor,-3),type:'road',duration:35,effort:'easy',status:'completed',replacesStrength:false,notes:'SYNTHETIC · easy ride'});
+const plan=Q.plan(s,{now:anchor,minutes:45});assert.ok(plan.items.length);s=Q.prepare(s,plan,{now:anchor});const items=N.newItems(plan),rx=plan.items[0];Object.assign(items[0].sets[0],actual(plan)[0].sets[0]);
+s.workoutDraft={id:'synthetic-ui-unfinished',date:anchor,started:anchor+'T07:00:00Z',stage:'work',calendarVersion:1,notebookVersion:1,timerVersion:3,timerMode:'manual',plan,originalPlan:N.copy(plan),items,notes:'SYNTHETIC · unfinished sample. One set recorded; no completed session or progression credit added.'};
+s=E.validateBackup(s);assert.ok(s.sessions.some(x=>x.finishOutcome==='partial'));assert.ok(s.activities.some(x=>x.type==='mobility'));assert.ok(s.sessions.length>30);fs.mkdirSync(path.dirname(output),{recursive:true});fs.writeFileSync(output,JSON.stringify(s)+'\n');console.log(JSON.stringify({output,bytes:Buffer.byteLength(JSON.stringify(s)),strengthSessions:s.sessions.length,mobilitySessions:s.activities.filter(x=>x.type==='mobility').length,otherActivities:s.activities.filter(x=>x.type!=='mobility').length,partialSessions:s.sessions.filter(x=>x.finishOutcome==='partial').length,unfinishedWorkout:true,dates:[s.sessions[0].date,s.sessions.at(-1).date]},null,2));

@@ -78,6 +78,9 @@ function beginDevelopment(s,id,weight,opts={}){
  const known=E.records(s,id),anchor=known.at(-1)?._key||'__start__';
  return E.validateBackup({...s,skills,learnedMovements:{...s.learnedMovements,[id]:true},weights:{...s.weights,[id]:weight},nextWeights:{...s.nextWeights,[id]:weight},loadResetAfter:{...s.loadResetAfter,[id]:anchor},loadComparisonStarts:{...s.loadComparisonStarts,[id]:{anchor,from:iso(opts.now),priorKeys:known.map(x=>x._key)}}});
 }
+function focusBreakdown(s,p){
+ E.useState?.(s);const groups=new Map();for(let i=0;i<(p?.items||[]).length;i++){const rx=p.items[i],m=E.MOVES[rx.id],key=m.complex?'complex':m.bodyweight?'support':modality(rx.id),minutes=cost(rx)+transition(p.items[i-1]);groups.set(key,(groups.get(key)||0)+minutes);}const total=[...groups.values()].reduce((a,b)=>a+b,0);return [...groups].map(([key,minutes])=>({key,minutes,share:total?minutes/total:0}));
+}
 function cost(rx){return E.minutesFor(rx)-(!rx.roundSeconds&&!rx.continuous?(rx.rest||0)/60:0);}
 function transition(rx){return(rx?.betweenExercises||(!rx?.roundSeconds&&!rx?.continuous?rx?.rest:0)||0)/60;}
 function offerState(s,id){return{...s,trainingDefaults:{...s.trainingDefaults,maxLoadJump:E.MOVES[id].gear==='club'?0.5:0.25}};}
@@ -277,5 +280,5 @@ function configure(s,c){
 }
 function calendar(C){return{...C,project:(s,...args)=>C.project(view(s),...args),week:(s,...args)=>C.week(view(s),...args),key:(s,...args)=>C.key(view(s),...args)};}
 function notebook(N){return{...N,cycle:(s,...args)=>N.cycle(view(s),...args)};}
-return{trainingEnabled:(s,id)=>{E.useState?.(s);return enabled(s,id);},DEVELOPMENT,development,beginDevelopment,techniqueReview,confirmTechnique,active,modality,view,plan,prepare,recordedLoads,contextualLoadReview,chooseContextualLoad,loadReview,replaceLoad,configure,starters,calendar,notebook};
+return{focusBreakdown,trainingEnabled:(s,id)=>{E.useState?.(s);return enabled(s,id);},DEVELOPMENT,development,beginDevelopment,techniqueReview,confirmTechnique,active,modality,view,plan,prepare,recordedLoads,contextualLoadReview,chooseContextualLoad,loadReview,replaceLoad,configure,starters,calendar,notebook};
 });

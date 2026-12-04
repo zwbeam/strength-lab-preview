@@ -15,6 +15,13 @@ layouts intact. Settings apply to future work only and retain original histories
 methods and skill reports; no raw block/profile administration is reintroduced.
 Conditioning is not a claim that the five-year curriculum defects are fixed.
 
+The user also requested the old Train calendar/focus layout back and a sample
+backup. Those are restored without reverting the focused coach or Settings/Log.
+Train/Workout now have explicit overview/resume/back navigation. Read
+train-overview.js and browser-train-overview.cjs; imports/reloads with a draft show
+the overview and must Resume before editing actual sets. The sample generator is
+scripts/generate-interface-sample.cjs; keep its data strictly synthetic/separate.
+
 New highest priority after the user's five-year beginner stress test: read
 research/beginner-five-year-stress-test.md and reproduce its two failures before
 further cosmetic work. The full 671-workout backup imports but cannot start a new
