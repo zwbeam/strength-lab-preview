@@ -712,14 +712,20 @@ function preparationFor(s,plan,opts={}){
  const patterns={hinge:has((m,id)=>m.family==='hinge'||id==='row'||id==='doublePress'),squat:has((m,id)=>m.family==='squat'||id==='bearSquat'),overhead:has((m,id)=>overheadIds.has(id)),ground:has(m=>m.family==='ground'||m.family==='getup'),club:has(m=>m.gear==='club'),pull:has(m=>m.family==='pull'),grip:has((m,id)=>movementDemands(id).includes('grip')||['pushup','bearCrawl','catCrawl','kneeSlidingPlank','hoverSlidingPlank'].includes(id)),complex:has(m=>!!m.complex)};
  const finiteMinutes=value=>Number.isFinite(Number(value))?Math.max(0,Number(value)):0;
  const warmMinutes=finiteMinutes(plan.budget?.warmup??8),coolMinutes=finiteMinutes(plan.budget?.cooldown??0);
- // Use only an already-written simple club movement with current comparable
- // familiarity, an owned single club and no unresolved hold. Otherwise unload.
+ // Prefer written simple movements. Otherwise retain a familiar registered
+ // prerequisite of the written club work, never an unrelated same-gear drill.
+ // #496 supports retaining basics in a mill context; this ancestry-based
+ // selection within #550's existing format is a Strength Lab adaptation.
  const clubs=items.filter(x=>MOVES[x.id]?.gear==='club'),working=clubs.length&&clubs.every(x=>Number.isFinite(x.weight)&&x.weight>0)?Math.min(...clubs.map(x=>x.weight)):0;
  let light=null;
+ const basics=['circles','cast','clubInside','clubOutside','clubShield','clubInsideIntro'];
  if(patterns.club&&s.trainingPreferences?.useClub!==false&&s.skills?.clubGrip===true&&working>0){
-  for(const id of ['circles','cast','clubInside','clubOutside','clubShield','clubInsideIntro']){
-   if(!clubs.some(x=>x.id===id))continue;
-   const loads=availableWorkingLoads(s,id).filter(w=>w<=working*.5).sort((a,b)=>a-b);
+  const written=basics.filter(id=>clubs.some(x=>x.id===id));
+  const retained=basics.filter(id=>!written.includes(id)&&clubs.some(x=>gatedDescendant(x.id,id)));
+  for(const id of [...written,...retained]){
+   if(!movementEnabled(s,id))continue;
+   const own=stateFor(s,id,opts).weight,limit=written.includes(id)?working:Math.min(working,own);
+   const loads=availableWorkingLoads(s,id).filter(w=>Number.isFinite(limit)&&limit>0&&w<=limit*.5).sort((a,b)=>a-b);
    if(loads.length&&practiceEvidence(s,id,opts).ready){light={id,weight:loads[0],unit:MOVES[id].unit};break;}
   }
  }
@@ -742,7 +748,7 @@ function preparationFor(s,plan,opts={}){
   return{...d,minutes,phases,alternatives:d.alternatives.map(x=>({...x,minutes,phases:x.sides===2?[{label:'First side',seconds:minutes*30},{label:'Other side',seconds:minutes*30}]:[{label:'Chosen alternative',seconds:minutes*60}]}))};
  });
  const focus=patterns.overhead?'upper back and shoulders':patterns.squat?'hips and ankles':patterns.hinge?'posterior chain and hips':patterns.grip?'forearms and shoulders':patterns.ground?'hips and floor transitions':'comfortable spinal and hip movement';
- return{patterns,warmup:{minutes:warmMinutes,rounds:2,stations,light,sourceTransitionMinutes:2,transitionNote:'The #550 example adds a separate two-minute transition. Strength Lab includes an equipment-setup allowance in its work estimates; that app estimate is not the source’s full transition prescription.'},cooldown:{minutes:coolMinutes,stages,focus},adaptation:'Movement selection, optional owned load at no more than half the written club working load, comparable familiarity, task-specific alternatives and cooldown slot allocation are Strength Lab decisions. Cooldown times include position changes and rest; equal side windows do not certify actual hold time or justify forcing range. Preparation grants no strength, skill or progression credit.'};
+ return{patterns,warmup:{minutes:warmMinutes,rounds:2,stations,light,sourceTransitionMinutes:2,transitionNote:'The #550 example adds a separate two-minute transition. Strength Lab includes an equipment-setup allowance in its work estimates; that app estimate is not the source’s full transition prescription.'},cooldown:{minutes:coolMinutes,stages,focus},adaptation:'Movement selection, optional owned load at no more than half the written club working load (and retained foundation’s own working load), registered prerequisite selection, comparable familiarity, task-specific alternatives and cooldown slot allocation are Strength Lab decisions. Cooldown times include position changes and rest; equal side windows do not certify actual hold time or justify forcing range. Preparation grants no strength, skill or progression credit.'};
 }
 function calendarDay(value){const text=typeof value==='string'&&/^\d{4}-\d{2}-\d{2}$/.test(value)?value:new Date(value??Date.now()).toLocaleDateString('sv-SE');return Date.parse(text+'T12:00:00Z')/86400000;}
 function trainingPaused(s,now){const day=typeof now==='string'?now:new Date(now??Date.now()).toLocaleDateString('sv-SE');return !!s.paused&&(!s.pauseStarted||day>=s.pauseStarted)&&(!s.pauseUntil||day<s.pauseUntil);}

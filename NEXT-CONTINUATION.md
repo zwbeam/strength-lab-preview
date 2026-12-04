@@ -19,6 +19,23 @@ completion counter.
 ## Immediate engineering task
 
 
+Retained club foundations (December 3): preparation first prefers an eligible
+written simple club drill, then may retain a familiar registered prerequisite of
+written advanced club work. It requires its own comparable recent clean work,
+confirmed skills, enabled gear and no hold. Its owned load cannot exceed half
+either its own or the written club working load. This ancestry-based selection
+is an app adaptation of #496's contextual advice to retain foundations for mills,
+within the existing #550-based eight-minute format. No extra main movement,
+time, foundation qualification or progression credit. See
+research/retained-club-preparation-evidence.json. This does not close long-term
+rotation, warmup or source-specific-method audit areas.
+
+Next: evaluate remaining source-specific preparation contexts and foundational
+retention across 45/60-minute long-term programs. Keep the scoped evidence limits;
+do not treat a retained warmup drill as a full foundation progression curriculum.
+
+
+
 Cooldown source fidelity (December 3): default extension/flexion/rotation/hip
 slots now retain distinct pose citations and static instructions. Bilateral
 positions and hip alternatives expose equal side windows. Overhead, grip and

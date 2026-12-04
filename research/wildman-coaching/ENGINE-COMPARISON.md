@@ -14,6 +14,14 @@ See ../inside-circle-intro-evidence.json. Earlier observations below describe th
 historical baseline. Current user priority is 45–60-minute source integration;
 30-minute progression optimization is deferred.
 
+Cooldown source fidelity now preserves the four cited static poses and equal-side
+windows, with alternatives inside existing slots. Preparation may also retain a
+currently qualified registered club prerequisite when advanced work is written.
+That ancestry selection is an explicit adaptation of #496’s mill-context advice,
+not a full foundation curriculum or progression receipt. See
+../cooldown-fidelity-evidence.json and ../retained-club-preparation-evidence.json.
+Long-term curriculum retention and the broad audit areas remain unresolved.
+
 ## Concrete observations
 
 | Area | Actual retained behavior | Decision |

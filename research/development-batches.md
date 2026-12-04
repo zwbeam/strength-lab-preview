@@ -3038,3 +3038,22 @@ demo generation. Compatibility comparison preserves 110 strength prescriptions
 and 450 generated plans; 5,280 preparation cases pass. Browser smoke assertions
 now check source identities/equal sides, and step-up setup waits for saved state.
 Runtime rc94-cooldown-source-fidelity; no storage migration.
+
+
+Retained club foundations (December 3): preparation first prefers an eligible
+written simple club drill, then may retain a familiar registered prerequisite of
+written advanced club work. It requires its own comparable recent clean work,
+confirmed skills, enabled gear and no hold. Its owned load cannot exceed half
+either its own or the written club working load. This ancestry-based selection
+is an app adaptation of #496's contextual advice to retain foundations for mills,
+within the existing #550-based eight-minute format. No extra main movement,
+time, foundation qualification or progression credit. See
+research/retained-club-preparation-evidence.json. This does not close long-term
+rotation, warmup or source-specific-method audit areas.
+
+Verified final candidate: 96 Node/setup commands and all 58 browser suites pass,
+plus shared demo generation. Four new mobile cases cover 45/60 minutes at
+320/390px and offline reload. Compatibility comparison preserves 110 strength
+prescriptions and 450 generated plans; 5,280 preparation cases pass. Source, gate,
+freshness, syntax, generated reports and review packaging checks pass.
+Runtime rc95-retained-club-preparation; no storage migration.

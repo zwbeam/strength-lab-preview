@@ -561,3 +561,15 @@ See research/cooldown-fidelity-evidence.json. Strength prescriptions, budgets,
 records and progress remain intact; no range or duration is earned by a timer.
 Time allocations and substitutions remain explicit app adaptations. Wider
 context-specific formats and physical acceptance remain open.
+
+
+Retained club foundations (December 3): preparation first prefers an eligible
+written simple club drill, then may retain a familiar registered prerequisite of
+written advanced club work. It requires its own comparable recent clean work,
+confirmed skills, enabled gear and no hold. Its owned load cannot exceed half
+either its own or the written club working load. This ancestry-based selection
+is an app adaptation of #496's contextual advice to retain foundations for mills,
+within the existing #550-based eight-minute format. No extra main movement,
+time, foundation qualification or progression credit. See
+research/retained-club-preparation-evidence.json. This does not close long-term
+rotation, warmup or source-specific-method audit areas.

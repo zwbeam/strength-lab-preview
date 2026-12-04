@@ -1,0 +1,74 @@
+{
+  "date": "2026-12-03",
+  "baseCommit": "1f63f5164ef84e52495dd2b4ab1a818c569903df",
+  "status": "bounded adaptation; no audit-area closure",
+  "sources": [
+    {
+      "id": 496,
+      "file": "sources-16.json",
+      "url": "https://www.youtube.com/watch?v=Jut85_e-xAk",
+      "sha256": "7eeb5ae40bd3ae3c9eb5586c37ad84f4387ebac04951865c836cafb6897d6030",
+      "hashBasis": "raw source.text UTF-8",
+      "quotes": [
+        "I never replace inside circles and outside circles they are part of my training all the time",
+        "I think you should work out for an extra four minutes and put more into your warm-up"
+      ]
+    },
+    {
+      "id": 550,
+      "file": "sources-18.json",
+      "url": "https://www.youtube.com/watch?v=HbFuRSv_gD0",
+      "sha256": "392cb065c3a2d72ed057141a36ceeef635ee3bc92282c658c9401a506777335b",
+      "hashBasis": "raw source.text UTF-8",
+      "quotes": [
+        "this is not exactly the warm up this is the warm up format",
+        "if you repeat it twice it's exactly eight minutes on the clock"
+      ]
+    }
+  ],
+  "sourceBoundary": "Source #496 answers replacing inside/outside circles with 180-turn mills. It does not prescribe this app algorithm for pendulums/pullovers or make one drill a complete foundation curriculum.",
+  "adaptations": [
+    "Prefer an eligible already-written simple club movement, otherwise select a familiar registered prerequisite ancestor of actual written club work. Same gear alone is insufficient.",
+    "Retained foundations require their own current comparable clean exposures, explicit skills, enabled equipment/preferences and no unresolved hold. Introductory and established routes remain independent.",
+    "Choose only an owned single-club load no greater than half both the lightest written club working load and the retained foundation working load. The conservative half-load ceiling is an app decision.",
+    "Use the existing eight-minute preparation format; neither the contextual extra four minutes from #496 nor all its foundational drills are reproduced. No added main movement or strength/progression receipt."
+  ],
+  "enginePaths": [
+    "engine.js:preparationFor",
+    "engine.js:gatedDescendant",
+    "engine.js:practiceEvidence"
+  ],
+  "behaviorTests": [
+    "tests/retained-club-preparation.js",
+    "tests/browser-retained-club-preparation.cjs",
+    "tests/preparation-engine.js"
+  ],
+  "remaining": [
+    "This preparation choice does not solve complete long-term foundation scheduling or establish mill programming.",
+    "Actual technique, physical tolerance and real-device acceptance remain distinct."
+  ],
+  "compatibility": {
+    "baseline": "1f63f5164ef84e52495dd2b4ab1a818c569903df",
+    "result": "110 normal/reduced strength prescriptions and 450 generated plans unchanged; 5,280 preparation cases pass.",
+    "storage": "No schema, storage-key, history, load or credit migration."
+  },
+  "verification": {
+    "nodeSetupCommands": 96,
+    "browserSuites": 58,
+    "sharedDemoGeneration": "passed",
+    "failures": 0,
+    "mobileCases": "320/390px at 45/60 minutes, real intermediate prescriptions, source-independent foundation history and immutable offline drafts",
+    "additionalChecks": [
+      "source hashes and quotes",
+      "coaching rules",
+      "release gate remains open",
+      "synthesis freshness",
+      "CI suite registration",
+      "JavaScript syntax",
+      "demo report crosscheck",
+      "generated curriculum/integration reports unchanged",
+      "review package completeness",
+      "git diff --check"
+    ]
+  }
+}

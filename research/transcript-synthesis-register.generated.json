@@ -9157,10 +9157,12 @@
       "usable": true,
       "wholeTranscriptDisposition": "pending-full-content-disposition",
       "identityEvidence": [
-        "programming-synthesis-evidence.json"
+        "programming-synthesis-evidence.json",
+        "retained-club-preparation-evidence.json"
       ],
       "boundedExcerptEvidence": [
-        "programming-synthesis-evidence.json"
+        "programming-synthesis-evidence.json",
+        "retained-club-preparation-evidence.json"
       ]
     },
     {
@@ -9799,6 +9801,7 @@
         "optional-admission-evidence.json",
         "preparation-engine-evidence.json",
         "preparation-fulltext-synthesis-evidence.json",
+        "retained-club-preparation-evidence.json",
         "session-ceiling-evidence.json"
       ],
       "boundedExcerptEvidence": [
@@ -9808,6 +9811,7 @@
         "optional-admission-evidence.json",
         "preparation-engine-evidence.json",
         "preparation-fulltext-synthesis-evidence.json",
+        "retained-club-preparation-evidence.json",
         "session-ceiling-evidence.json"
       ]
     },

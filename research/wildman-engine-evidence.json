@@ -906,7 +906,26 @@
           "tests/browser-preparation-engine.cjs"
         ],
         "adaptation": "Source-identified static positions, equal side windows, explicit same-slot choices and truthful transition/allocation disclosure. No universal duration or clinical certification."
-      }
+      },
+      "partialFollowups": [
+        {
+          "date": "2026-12-03",
+          "scope": "Retain a familiar registered club prerequisite within existing preparation; contextual #496 adaptation, not complete warmup or rotation audit",
+          "sourceIds": [
+            496,
+            550
+          ],
+          "enginePaths": [
+            "engine.js:preparationFor"
+          ],
+          "behaviorTests": [
+            "tests/retained-club-preparation.js",
+            "tests/browser-retained-club-preparation.cjs",
+            "tests/preparation-engine.js"
+          ],
+          "evidence": "research/retained-club-preparation-evidence.json"
+        }
+      ]
     },
     "Cooldown philosophy": {
       "status": "unresolved",
