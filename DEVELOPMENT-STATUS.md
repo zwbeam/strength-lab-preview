@@ -118,3 +118,12 @@ Final local receipt: all 106 Node/setup commands and all nine browser suites
 complete suite inventory, source-rule anchors and transcript reconciliation passed;
 JavaScript syntax and staged whitespace checks passed. The original dirty checkout
 still has its 18 preserved entries. No data migration or production change.
+
+
+DEV receipt for 4791ffb: preview Pages deployment succeeded; all seven checked runtime
+files (including notebook.js) match committed bytes. All nine browser suites passed
+again against live DEV, plus shared demo generation. Confirmation/cancellation,
+manual lower-load preservation, partial credit, Settings/Train synchronization,
+offline drafts, backup/storage and independent complex histories passed. GitHub
+workflows were triggered; inspect runtime commit 4791ffb for final CI conclusions.
+No production change; clean continuation checkout and preview history preserved.

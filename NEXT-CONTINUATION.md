@@ -39,10 +39,11 @@ a user report and never infers side counts from timers or timed prescriptions.
 Preserve changed/skipped/done actuals and transaction rollback.
 
 Next: run the complete first-use/workout/log/backup usability acceptance pass, then
-address demonstrated usability defects. Prioritize the effort of recording actual
-bilateral sets/repetitions: long density prescriptions should not require needless
-repeated input, but timers must never fabricate completed work. Check manual load
-changes and Settings/Train synchronization in that same workflow.
+address demonstrated usability defects. The explicit bilateral rep shortcut now
+has local/live mobile coverage, including manual lower loads and shared
+Settings/Train duration/readiness. Next review the clarity of quick completion,
+per-set editing and timer controls together; preserve separate actual counts for
+timed bilateral work. Timers must never fabricate completed work.
 Remaining unused legacy coordinator/calendar
 code is cleanup, not a reason to postpone a usable app. Real Android/PWA and physical
 technique acceptance remain unverified by headless browser tests. No broad visual
