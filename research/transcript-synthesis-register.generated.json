@@ -8,8 +8,8 @@
       441
     ],
     "archiveWords": 954966,
-    "identityLinkedSources": 117,
-    "boundedExcerptLinkedSources": 115,
+    "identityLinkedSources": 119,
+    "boundedExcerptLinkedSources": 117,
     "fullTextDispositions": 97,
     "remainingFullTextDispositions": 622,
     "wholeTranscriptIntegrationCertified": 0,
@@ -4975,9 +4975,11 @@
       "usable": true,
       "wholeTranscriptDisposition": "pending-full-content-disposition",
       "identityEvidence": [
+        "mobility-engine-evidence.json",
         "preparation-engine-evidence.json"
       ],
       "boundedExcerptEvidence": [
+        "mobility-engine-evidence.json",
         "preparation-engine-evidence.json"
       ]
     },
@@ -5029,11 +5031,13 @@
       "wholeTranscriptDisposition": "full-text-synthesized-not-integration-certified",
       "identityEvidence": [
         "cooldown-fidelity-evidence.json",
+        "mobility-engine-evidence.json",
         "preparation-engine-evidence.json",
         "preparation-fulltext-synthesis-evidence.json"
       ],
       "boundedExcerptEvidence": [
         "cooldown-fidelity-evidence.json",
+        "mobility-engine-evidence.json",
         "preparation-engine-evidence.json",
         "preparation-fulltext-synthesis-evidence.json"
       ]
@@ -5059,10 +5063,12 @@
       "wholeTranscriptDisposition": "pending-full-content-disposition",
       "identityEvidence": [
         "cooldown-fidelity-evidence.json",
+        "mobility-engine-evidence.json",
         "preparation-engine-evidence.json"
       ],
       "boundedExcerptEvidence": [
-        "cooldown-fidelity-evidence.json"
+        "cooldown-fidelity-evidence.json",
+        "mobility-engine-evidence.json"
       ]
     },
     {
@@ -7215,8 +7221,12 @@
       "words": 768,
       "usable": true,
       "wholeTranscriptDisposition": "pending-full-content-disposition",
-      "identityEvidence": [],
-      "boundedExcerptEvidence": []
+      "identityEvidence": [
+        "mobility-engine-evidence.json"
+      ],
+      "boundedExcerptEvidence": [
+        "mobility-engine-evidence.json"
+      ]
     },
     {
       "id": 323,
@@ -9813,6 +9823,7 @@
         "automatic-core-cycle-evidence.json",
         "cooldown-fidelity-evidence.json",
         "cycle-admission-evidence.json",
+        "mobility-engine-evidence.json",
         "optional-admission-evidence.json",
         "preparation-engine-evidence.json",
         "preparation-fulltext-synthesis-evidence.json",
@@ -9823,6 +9834,7 @@
         "automatic-core-cycle-evidence.json",
         "cooldown-fidelity-evidence.json",
         "cycle-admission-evidence.json",
+        "mobility-engine-evidence.json",
         "optional-admission-evidence.json",
         "preparation-engine-evidence.json",
         "preparation-fulltext-synthesis-evidence.json",
@@ -10374,8 +10386,12 @@
       "words": 639,
       "usable": true,
       "wholeTranscriptDisposition": "pending-full-content-disposition",
-      "identityEvidence": [],
-      "boundedExcerptEvidence": []
+      "identityEvidence": [
+        "mobility-engine-evidence.json"
+      ],
+      "boundedExcerptEvidence": [
+        "mobility-engine-evidence.json"
+      ]
     },
     {
       "id": 600,
@@ -11172,9 +11188,11 @@
       "usable": true,
       "wholeTranscriptDisposition": "pending-full-content-disposition",
       "identityEvidence": [
+        "mobility-engine-evidence.json",
         "preparation-engine-evidence.json"
       ],
       "boundedExcerptEvidence": [
+        "mobility-engine-evidence.json",
         "preparation-engine-evidence.json"
       ]
     },

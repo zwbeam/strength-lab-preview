@@ -1,0 +1,122 @@
+{
+  "date": "2026-12-05",
+  "baseCommit": "139a38d",
+  "sources": [
+    {
+      "id": 126,
+      "title": "Cool Down 6 - Static Shin box  - Everyone should do it, but it can be specific to Jujitsu Athletes",
+      "file": "sources-04.json",
+      "url": "https://www.youtube.com/watch?v=4YJEoDMlB3w",
+      "sha256": "9ddfa4378cf5885d66e0e4d1c1fc909233043d991e87f46f1b4bc6be0adfad46",
+      "hashBasis": "raw source.text UTF-8",
+      "quotes": [
+        "when we do it as a warm up we move from side to side",
+        "but we also can do this as a static cool down exercise"
+      ]
+    },
+    {
+      "id": 130,
+      "title": "Cool down postures 1 - the Sphinx for spinal extension. Crucial for heavy lifters",
+      "file": "sources-04.json",
+      "url": "https://www.youtube.com/watch?v=9tC6sVlnpqY",
+      "sha256": "9fac734dd2578a00c9665c856a5d944fd6e911d4472cbda1384f1754028fae62",
+      "hashBasis": "raw source.text UTF-8",
+      "quotes": [
+        "the simplest ones are extend the spine flex the spine rotate the spine and stretch the hip"
+      ]
+    },
+    {
+      "id": 132,
+      "title": "Cooldown 13 - kneeling wrist and elbow cool down for grip intensive exercise",
+      "file": "sources-04.json",
+      "url": "https://www.youtube.com/watch?v=rLcQCrG_SK0",
+      "sha256": "9fdb02da7ed24512eb5520cea40fd95f0cf0211530446b447c1954defb1d95a5",
+      "hashBasis": "raw source.text UTF-8",
+      "quotes": [
+        "get into a reverse palm quadruped position"
+      ]
+    },
+    {
+      "id": 322,
+      "title": "Kettlebell 40: spinal rock - a bridge movement to build toward the deck squat",
+      "file": "sources-10.json",
+      "url": "https://www.youtube.com/watch?v=gHXlPcStsgQ",
+      "sha256": "5f58d052cd1e0ddd2bb31312f00d891ffa4779015bf48e7686953f77c7e4c8a4",
+      "hashBasis": "raw source.text UTF-8",
+      "quotes": [
+        "first without weight and then in later videos with weight",
+        "do not slam your skull into the ground"
+      ]
+    },
+    {
+      "id": 550,
+      "title": "Program Design 8 - Basic Warmup",
+      "file": "sources-18.json",
+      "url": "https://www.youtube.com/watch?v=HbFuRSv_gD0",
+      "sha256": "392cb065c3a2d72ed057141a36ceeef635ee3bc92282c658c9401a506777335b",
+      "hashBasis": "raw source.text UTF-8",
+      "quotes": [
+        "this is not exactly the warm up this is the warm up format"
+      ]
+    },
+    {
+      "id": 599,
+      "title": "Strong and fit mobility program announcement",
+      "file": "sources-19.json",
+      "url": "https://www.youtube.com/watch?v=kOtP_KsyHiU",
+      "sha256": "a6864b4eadd8cbd53070233e7ddb6e6068e7f7e9a9a7fa3301b6756580f338c8",
+      "hashBasis": "raw source.text UTF-8",
+      "quotes": [
+        "the mobility program is a simple idea it is a 12 minute a day program",
+        "it focuses on the big joints of the body usually the neck the shoulders the hips and the core"
+      ]
+    },
+    {
+      "id": 670,
+      "title": "Warm Up design considerations overview : Nerd Math Adjacent",
+      "file": "sources-22.json",
+      "url": "https://www.youtube.com/watch?v=gREzS95HR9Y",
+      "sha256": "bab2633d5cce6b63aa5e3a284abe2dcd73fcadf090d7ec913699ec9eb0853ebf",
+      "hashBasis": "raw source.text UTF-8",
+      "quotes": [
+        "prime the patterns used in the workout"
+      ]
+    }
+  ],
+  "sourcePrinciples": [
+    "Simple repeatable mobility addresses large joints: neck, shoulders, hips and core (#599). That announcement describes a separate twelve-minute paid follow-along program, not the app routine.",
+    "Gentle spinal articulation can be practiced unloaded; avoid striking the head or thumping the back (#322).",
+    "Dynamic hip switches and static shin-box holds serve different preparation/cooldown roles (#126).",
+    "Keep extension, flexion, rotation and hips in relaxed cooldown; grip-intensive work makes basic wrist/forearm work relevant (#130/#132)."
+  ],
+  "appAdaptations": [
+    "Use the last seven calendar days, through the requested evidence cutoff, of actualSets>0 records. Partial physically performed work contributes; planned/future/zero/stale sessions and activities do not fabricate strength exposure.",
+    "Rank areas by min(actualSets,10)*(7-ageInDays); prefer big joints when tied. This is a selection heuristic, not a fatigue/diagnostic formula or a Wildman numeric rule. Registry patterns and complex components inform relevant areas without creating component progression credit.",
+    "Standalone mobility is twenty minutes: eight minutes of unloaded dynamic mobility and twelve minutes of relaxed holds. This is not a reproduction of the twelve-minute #599 program or a mandatory source-authored order/dose.",
+    "Keep simple full-body joint work and spinal/hip foundations. Recent demand changes the targeted dynamic drill, optional wrist slot and hip position. No recent work uses general full-body mobility; the next workout does not invent tightness.",
+    "All work is unloaded and fits the existing small-space curriculum. Club-role preferences for strength warmups remain unchanged; a mobility day is not another club strength session.",
+    "Ankle rocks, supported squat/hinge rehearsal, supported seated spinal fallback, exact time windows and implementation priorities are app adaptations. No claim that any one source provides this entire routine.",
+    "The interface shows names and doses; local instructions open on tap. Starting freezes the actual routine for reload/offline recovery, including old nine-stage checkpoints. The timer announces bilateral midpoint changes.",
+    "No physical tightness is inferred or diagnosed, no therapy/outcomes are promised, and mobility timers never award strength/load/skill/range progression."
+  ],
+  "enginePaths": [
+    "engine.js:mobilityFor",
+    "engine.js:preparationPatterns",
+    "engine.js:preparationFor",
+    "app.js:mobilityRoutine",
+    "app.js:mobilityPanel",
+    "app.js:recoverMobilityCheckpoint",
+    "app.js:updateMobilityClock"
+  ],
+  "tests": [
+    "tests/mobility-engine.js",
+    "tests/browser-mobility-engine.cjs",
+    "tests/preparation-engine.js",
+    "tests/preparation-routing.js",
+    "tests/preparation-year-replay.js"
+  ],
+  "limits": [
+    "The user must judge comfortable range. A log cannot report actual felt tightness or certify technique.",
+    "This batch does not close the separate five-year recurrence or large-history persistence findings."
+  ]
+}

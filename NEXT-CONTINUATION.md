@@ -1,5 +1,10 @@
 # Continue the fundamental product reset
 
+Mobility now delegates to engine.mobilityFor: recent seven-day actual-work focus,
+unloaded twenty-minute movement/hold routine, concise clickable instructions,
+equal-side cues and frozen offline recovery. Read research/mobility-engine-review.md
+for source boundaries and tests; no tightness diagnosis or strength credit.
+
 Flexible cooldown follow-up: ten-minute baseline plus optional longer hold ranges.
 New drafts snapshot per-pose pacing; first-side extensions mirror to the other
 side and remain optional/capped, with no training credit. Old drafts retain their

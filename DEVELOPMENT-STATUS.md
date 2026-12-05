@@ -1,5 +1,10 @@
 # Development status — fundamental reset
 
+Mobility now delegates to engine.mobilityFor: recent seven-day actual-work focus,
+unloaded twenty-minute movement/hold routine, concise clickable instructions,
+equal-side cues and frozen offline recovery. Read research/mobility-engine-review.md
+for source boundaries and tests; no tightness diagnosis or strength credit.
+
 Preparation now has an active eight-scenario 52-week replay: 1,000 actual generated
 workouts covering all four tool modalities, limited gear, interruptions and optional
 cooldown pacing. See research/preparation-year-replay-results.json; physical and

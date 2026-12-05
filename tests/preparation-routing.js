@@ -130,7 +130,7 @@ assert.match(mobilityRecovery,/sessionStorage\.setItem\(MOBILITY_SESSION/);
 assert.match(mobilityRecovery,/sessionStorage\.removeItem\(MOBILITY_SESSION/);
 assert.match(mobilityRecovery,/saved\.startedAt>Date\.now\(\)/);
 assert.match(mobilityRecovery,/24\*60\*60\*1000/);
-assert.match(mobilityRecovery,/routine\.length!==9/);
+assert.match(mobilityRecovery,/routine\.length>12/);
 assert.doesNotMatch(mobilityRecovery,/recoverMobilityCheckpoint\(\);/,'Recovery must run after authoritative draft loading, not at declaration');
 
 {
@@ -167,11 +167,8 @@ assert.match(app,/updateTimer\(\);if\(mobilityStartedAt\)updateMobilityClock\(\)
 
 
 const mobilityRoutineSource=between('function mobilityRoutine(){','function mobilityPanel(');
-assert.match(mobilityRoutineSource,/const stages=/);
-assert.match(mobilityRoutineSource,/return stages;/,'New mobility sessions retain the full twenty-minute sequence');
-const mobilityStageMinutes=[...mobilityRoutineSource.matchAll(/\{min:(\d+),title:/g)].map(x=>Number(x[1]));
-assert.equal(mobilityStageMinutes.reduce((sum,n)=>sum+n,0),20);
-
+assert.match(mobilityRoutineSource,/E\.mobilityFor\(state,\{now:today\(\)\}\)\.stages/);
+assert.doesNotMatch(mobilityRoutineSource,/E\.plan|labels|press\|snatch/,'Interface delegates actual-work selection to the engine');
 console.log('Source-aware warmup and cooldown behavior checks passed');
 
 console.log('Active preparation routing checks passed');

@@ -29,3 +29,10 @@ is an app choice, frozen in saved coach plans. The ten-minute cooldown includes
 both sides, transitions and rests; it is not Wildman's full preferred hold dose
 for every pose. Preparation never awards strength or technical progression.
 See research/warmup-cooldown-review-2026-12-05.md for source boundaries.
+
+Standalone mobility uses recent actual work to select relevant gentle joint work,
+with a general full-body fallback. Keep simple dynamic movement distinct from
+relaxed static holds; preserve spinal/hip foundations and equal sides. The seven-day
+lookback, unloaded twenty-minute allocation and selection scores are app choices,
+not a source-authored Wildman program or diagnosis of felt tightness. Freeze an
+active routine through reload; never award strength or technique credit for it.

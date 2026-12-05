@@ -708,11 +708,15 @@ function movementDemands(id){if(MOVES[id]?.clubPair)return ['lower','shoulder','
 // Preparation is advisory, never a strength prescription or progression receipt.
 // #550 supplies the four-category/two-round format; selection and load limits
 // below are app adaptations. Names are presentation, not programming evidence.
-function preparationFor(s,plan,opts={}){
- const items=plan.items||[],ids=new Set(),visit=id=>{if(!Object.hasOwn(MOVES,id)||ids.has(id))return;const m=MOVES[id];ids.add(id);for(const part of m.sequence||[])visit(part);};items.forEach(x=>visit(x.id));
+function preparationPatterns(items){
+ const ids=new Set(),visit=id=>{if(!Object.hasOwn(MOVES,id)||ids.has(id))return;const m=MOVES[id];ids.add(id);for(const part of m.sequence||[])visit(part);};items.forEach(x=>visit(x.id));
  const has=predicate=>[...ids].some(id=>predicate(MOVES[id],id));
  const overheadIds=new Set(['press','doublePress','snatch','getup','cast','clubShield','clubFrontPullover','clubOutsidePullover','clubInsidePullover','doubleClubPullover','doubleClubTechnicalSwipe']);
  const patterns={hinge:has((m,id)=>m.family==='hinge'||id==='row'||id==='doublePress'),squat:has((m,id)=>m.family==='squat'||id==='bearSquat'),overhead:has((m,id)=>overheadIds.has(id)),ground:has(m=>m.family==='ground'||m.family==='getup'),club:has(m=>m.gear==='club'),pull:has(m=>m.family==='pull'),grip:has((m,id)=>movementDemands(id).includes('grip')||['pushup','bearCrawl','catCrawl','kneeSlidingPlank','hoverSlidingPlank'].includes(id)),complex:has(m=>!!m.complex)};
+ return patterns;
+}
+function preparationFor(s,plan,opts={}){
+ const items=plan.items||[],patterns=preparationPatterns(items);
  // A saved coach prescription freezes this ordinal. Legacy plans use only
  // dated actual strength work; calendar previews and mobility do not advance it.
  const ordinal=Number.isSafeInteger(plan.coach?.preparationOrdinal)&&plan.coach.preparationOrdinal>=0?plan.coach.preparationOrdinal:(s.sessions||[]).filter(x=>calendarDay(x.date)<=evidenceDay({...opts,now:opts.now??new Date()})&&(x.items||[]).some(y=>y.actualSets>0)).length;
@@ -777,6 +781,34 @@ function preparationFor(s,plan,opts={}){
  });
  const focus=patterns.overhead?'upper back and shoulders':patterns.squat?'hips and ankles':patterns.hinge?'posterior chain and hips':patterns.grip?'forearms and shoulders':patterns.ground?'hips and floor transitions':'comfortable spinal and hip movement';
  return{patterns,warmup:{minutes:warmMinutes,rounds:2,stations,light,primer,sourceTransitionMinutes:2,transitionNote:'The #550 example adds a separate two-minute transition. Strength Lab includes an equipment-setup allowance in its work estimates; that app estimate is not the source’s full transition prescription.'},cooldown:{minutes:coolMinutes,stages,focus},adaptation:s.trainingPreferences?.clubRole!==undefined?'Exclusive club roles, explicit familiar owned warmup load, owned familiar kettlebell priming, actual-session hip selection and cooldown allocation are Strength Lab decisions. Preparation grants no strength, skill or progression credit.':'Movement selection, optional owned load at no more than half the written club working load (and retained foundation’s own working load), registered prerequisite selection, comparable familiarity, task-specific alternatives and cooldown slot allocation are Strength Lab decisions. Cooldown times include position changes and rest; equal side windows do not certify actual hold time or justify forcing range. Preparation grants no strength, skill or progression credit.'};
+}
+// Standalone mobility: relevant joint exposure from actual work, not a claim
+// that logs diagnose tightness or reproduce the paid #599 follow-along program.
+function mobilityFor(s,opts={}){
+ const now=opts.now??new Date(),day=calendarDay(now),through=evidenceDay({...opts,now}),rows=[],scores={shoulders:0,hips:0,forearms:0};
+ let ordinal=0;
+ for(const session of s.sessions||[]){
+  if(typeof session.date!=='string'||!/^\d{4}-\d{2}-\d{2}$/.test(session.date))continue;
+  const date=calendarDay(session.date);if(!Number.isFinite(date)||date>through)continue;
+  const actual=(session.items||[]).filter(x=>Object.hasOwn(MOVES,x.id)&&Number.isInteger(x.actualSets)&&x.actualSets>0);
+  if(actual.length)ordinal++;
+  const age=day-date;if(age<0||age>=7)continue;
+  for(const x of actual){const p=preparationPatterns([x]),score=(7-age)*Math.min(10,x.actualSets);rows.push({id:x.id,weight:0});if(p.overhead||p.pull||p.club)scores.shoulders+=score;if(p.hinge||p.squat||p.ground||movementDemands(x.id).includes('lower'))scores.hips+=score;if(p.grip)scores.forearms+=score;}
+ }
+ const areaOrder=['hips','shoulders','forearms'],areas=Object.keys(scores).filter(k=>scores[k]>0).sort((a,b)=>scores[b]-scores[a]||areaOrder.indexOf(a)-areaOrder.indexOf(b)),focus=areas.length?areas.slice(0,2).join(' and '):'Full body';
+ // Mobility is unloaded. Explicit familiar club warmup choices remain available
+ // for strength preparation, never become an extra loaded recovery session.
+ const view={...s,trainingPreferences:{...s.trainingPreferences,clubRole:'training'}},prep=preparationFor(view,{items:rows,budget:{warmup:8,cooldown:12},coach:{preparationOrdinal:ordinal}},{...opts,now});
+ const stages=[
+  {min:2,title:'Neck and shoulder mobility',detail:'Slow comfortable neck turns and shoulder circles. Spend about one minute on each; reverse direction and rest as needed. Do not force end range.',sourceIds:[599,550]},
+  {min:2,title:areas[0]==='hips'?(prep.patterns.hinge?'Easy hip-hinge movement':prep.patterns.squat?'Supported squat movement':'Hip rotations'):areas[0]==='forearms'?'Wrist and forearm circles':'Easy shoulder movement',detail:areas[0]==='hips'?(prep.patterns.hinge?'With no weight, soften the knees, move the hips back and stand tall. Use a few slow repetitions, then rest. Keep the back comfortable and avoid fatigue.':prep.patterns.squat?'Use support if needed for gentle unloaded squats within comfortable range. Use a few slow repetitions, then rest; do not force depth.':'Use comfortable seated or supported standing hip rotations. Move slowly, alternate sides and keep the knee and hip range easy; rest as needed.'):areas[0]==='forearms'?'Gently circle the wrists, turn the forearms and open and close the hands. Change direction halfway, with relaxed shoulders and no weight.':prep.patterns.overhead?'Use slow scapular movement and unloaded press-path reaches within comfortable range. Rest rather than forcing overhead motion.':'Gently move the shoulders and arms through comfortable unloaded reaches. Keep the neck relaxed and rest as needed.',sourceIds:[550,670]},
+  {min:2,title:'Spinal rocks',detail:'Gently round the back and rock smoothly, then sit tall. Keep the chin tucked; do not strike the head or thump the back. If rolling is uncomfortable, stay seated and gently rock the pelvis instead.',sourceIds:[322,550]},
+  {min:2,title:prep.patterns.squat?'Hip switches and ankle rocks':'Hip switches',detail:prep.patterns.squat?'One minute of comfortable seated hip switches, using hands for support; then one minute of easy supported ankle rocks, alternating sides. Keep the feet planted and reduce range as needed.':'Sit with knees bent and feet on the floor. Gently lower the knees side to side with hands supporting you. Move smoothly; do not force the hips or knees.',sourceIds:[126,550]}
+ ];
+ const names={130:'Sphinx',129:'Forward fold',137:'Seated twist',135:'Hip-flexor stretch',126:'Static shin-box hold',132:'Wrist and forearm stretch'};
+ for(const x of prep.cooldown.stages)stages.push({min:x.minutes,title:names[x.sourceId]||x.label,detail:x.text,sides:x.sides,sourceIds:[x.sourceId]});
+ stages[0].focus=focus;
+ return{minutes:20,focus,lookbackDays:7,recordCount:rows.length,movementIds:[...new Set(rows.map(x=>x.id))],scores,patterns:prep.patterns,stages,adaptation:'Seven-day actual-work selection, capped recency/set scores, unloaded drills and the 8+12-minute allocation are Strength Lab adaptations. Logs suggest relevant areas; they do not diagnose tightness or prescribe treatment. No preparation earns strength, load, skill or range progression.'};
 }
 function calendarDay(value){const text=typeof value==='string'&&/^\d{4}-\d{2}-\d{2}$/.test(value)?value:new Date(value??Date.now()).toLocaleDateString('sv-SE');return Date.parse(text+'T12:00:00Z')/86400000;}
 function trainingPaused(s,now){const day=typeof now==='string'?now:new Date(now??Date.now()).toLocaleDateString('sv-SE');return !!s.paused&&(!s.pauseStarted||day>=s.pauseStarted)&&(!s.pauseUntil||day<s.pauseUntil);}
@@ -1764,5 +1796,5 @@ function validateBackup(input){
  const workoutDraft=validateDraft(input.workoutDraft,input);
  return JSON.parse(JSON.stringify({...input,workoutDraft,nextWeights:input.nextWeights||{},defaultMinutes:input.defaultMinutes??45,deferredIds:input.deferredIds||[]}));
 }
-return{waveHeavySets,rebuildLoadReview,chooseRebuildLoad,consumeLoadSelections,preparationFor,deferredBlocksAfter,primaryRecords,weeklyTrainingLimit,deloadStatus,advancementReview,readinessFor,retestRowWave,trainingEmphasis,validateTrainingEmphasis,emphasisDistribution,mobilityOnlyPlan,COMPLEX_PATHWAYS,complexityOptions,repairMissingLoadAnchor,setInitialLoad,replaceUnavailableLoad,chooseReentryLoad,availableWorkingLoads,trainingPaused,activityRecovery,validateActivity,movementCadence,MOVES,SKILLS,DAYS,BLOCKS,LOADS,PROFILE_NAMES,describeProgression,policyFor,availableProfiles,configureMovement,practiceEvidence,supportingMoves,requirementLabel,prerequisites,chooseCycle,loadOptions,selectLoad,retestPushup,validWorkingWeight,validateProgramming,validateDraft,validateBackup,records,successful,progressionCredit,stateFor,prescription,minutesFor,timeBudget,plan,completeRecord,nextRest,deferredAfter,resolvePain,movementGap,movementDemands};
+return{mobilityFor,waveHeavySets,rebuildLoadReview,chooseRebuildLoad,consumeLoadSelections,preparationFor,deferredBlocksAfter,primaryRecords,weeklyTrainingLimit,deloadStatus,advancementReview,readinessFor,retestRowWave,trainingEmphasis,validateTrainingEmphasis,emphasisDistribution,mobilityOnlyPlan,COMPLEX_PATHWAYS,complexityOptions,repairMissingLoadAnchor,setInitialLoad,replaceUnavailableLoad,chooseReentryLoad,availableWorkingLoads,trainingPaused,activityRecovery,validateActivity,movementCadence,MOVES,SKILLS,DAYS,BLOCKS,LOADS,PROFILE_NAMES,describeProgression,policyFor,availableProfiles,configureMovement,practiceEvidence,supportingMoves,requirementLabel,prerequisites,chooseCycle,loadOptions,selectLoad,retestPushup,validWorkingWeight,validateProgramming,validateDraft,validateBackup,records,successful,progressionCredit,stateFor,prescription,minutesFor,timeBudget,plan,completeRecord,nextRest,deferredAfter,resolvePain,movementGap,movementDemands};
 });
