@@ -1,15 +1,15 @@
 'use strict';
 const assert=require('node:assert/strict'),fs=require('node:fs'),vm=require('node:vm'),E=require('../engine'),N=require('../notebook'),{fresh,actual}=require('./fixtures/core-window.cjs');
 const src=fs.readFileSync(require.resolve('../app'),'utf8'),code=src.slice(src.indexOf('function warmup(plan){'),src.indexOf('function emptyPlanMessage('));
-const state=fresh(30),context={E,state,esc:x=>String(x),today:()=> '2026-01-05'};vm.createContext(context);vm.runInContext(code+';this.warm=warmup;this.cool=cooldown;',context);
+const state=fresh(30),context={E,N,state,esc:x=>String(x),today:()=> '2026-01-05'};vm.createContext(context);vm.runInContext(code+';this.warm=warmup;this.cool=cooldown;',context);
 const plan=id=>({items:[{id,name:E.MOVES[id].name,weight:5}],budget:E.timeBudget(30)});
-assert.match(context.warm(plan('boxStepUp')),/ankle motion/,'Step-up preparation must use the movement pattern, independent of its display name');
+assert.match(context.warm(plan('boxStepUp')),/Supported squat practice/,'Step-up preparation must use the movement pattern, independent of its display name');
 assert.equal(typeof E.preparationFor,'function');
 console.log('PASS step-up preparation follows engine movement semantics rather than display-name matching');
 const opts={now:'2026-01-05'},empty=fresh(30),before=JSON.stringify(empty);let cases=0;
 for(const id of Object.keys(E.MOVES))for(let minutes=25;minutes<=120;minutes++){
  const p={items:[{id,name:'Presentation text only',weight:E.MOVES[id].gear==='club'?5:E.MOVES[id].bodyweight?0:12}],budget:E.timeBudget(minutes)},snapshot=JSON.stringify(p),prep=E.preparationFor(empty,p,opts);
- assert.equal(prep.warmup.rounds*prep.warmup.stations.reduce((n,x)=>n+x.seconds,0),480);assert.equal(prep.cooldown.stages.reduce((n,x)=>n+x.minutes,0),10);assert.equal(prep.warmup.light,null);assert.equal(JSON.stringify(p),snapshot);cases++;
+ assert.equal(prep.warmup.rounds*prep.warmup.stations.reduce((n,x)=>n+x.seconds,0),480);assert.equal(prep.cooldown.stages.reduce((n,x)=>n+x.minutes,0),10);assert.equal(prep.warmup.light,null);const view=N.warmupMovements(empty,p,opts);assert.equal(view.rows.length,4);assert.equal(view.rows.reduce((n,x)=>n+x.seconds,0)*view.rounds,480);assert.ok(view.rows.every(x=>x.name&&x.instructions&&!x.weight));assert.equal(JSON.stringify(p),snapshot);cases++;
 }
 assert.equal(JSON.stringify(empty),before);assert.equal(cases,Object.keys(E.MOVES).length*96);
 for(const id of ['boxStepUp','staticStepUp','bearSquat'])assert.equal(E.preparationFor(empty,plan(id),opts).patterns.squat,true);
@@ -36,9 +36,9 @@ const missing={...written,items:[{id:'circles',name:'Circles'}]};assert.equal(E.
 E.validateBackup(familiar);for(const id of ['circles','cast','press'])assert.deepEqual(E.stateFor(familiar,id,opts),E.stateFor(JSON.parse(original),id,opts));
 console.log('PASS owned/familiar light-club choice, limited gear, current skills, disabled gear, future/expired/changed-method evidence, pain holds, mixed units and zero preparation credit');
 for(const [warmup,cooldown] of [[0,0],[0,.5],[5,2.5],[5,3],[8,10],[10,7]]){
- const p={...plan('getup'),budget:{warmup,cooldown}},prep=E.preparationFor(empty,p,opts);assert.equal(prep.warmup.rounds*prep.warmup.stations.reduce((n,x)=>n+x.seconds,0),warmup*60);assert.equal(prep.cooldown.stages.reduce((n,x)=>n+x.minutes,0),cooldown);assert.match(context.cool(p),/whole slots, including both sides/);
+ const p={...plan('getup'),budget:{warmup,cooldown}},prep=E.preparationFor(empty,p,opts);assert.equal(prep.warmup.rounds*prep.warmup.stations.reduce((n,x)=>n+x.seconds,0),warmup*60);assert.equal(prep.cooldown.stages.reduce((n,x)=>n+x.minutes,0),cooldown);const model=N.warmupMovements(empty,p,opts);assert.equal(model.rows.reduce((n,x)=>n+x.seconds,0)*model.rounds,warmup*60);assert.match(context.cool(p),/whole slots, including both sides/);
 }
-assert.match(context.warm({...plan('press'),budget:{warmup:5,cooldown:3}}),/5 minutes total/);
+assert.match(context.warm({...plan('press'),budget:{warmup:5,cooldown:3}}),/37\.5 sec/);
 console.log('PASS existing alternative snapshot allocations remain exact; cooldown slots include both sides and substitutions');
 const crypto=require('node:crypto');for(const source of require('../research/preparation-engine-evidence.json').sources){const record=require('../'+source.file).find(x=>x.id===source.id);assert.equal(source.url,record.url);assert.equal(source.sha256,crypto.createHash('sha256').update(record.text).digest('hex'));for(const quote of source.quotes)assert.ok(record.text.includes(quote));assert.notEqual(source.id,441);}
 console.log('PASS bounded #550/#130/#136 source claims, actual text hashes and app-vs-source allocation boundaries');

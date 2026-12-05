@@ -259,3 +259,26 @@ the detailed review choices and all return-load/progression rules are unchanged.
 The mobile overview, coaching-settings and focused-product browser suites pass at
 320/390px. Targeted preparation, re-entry load selection, draft-save, product and
 suite-inventory checks pass. No engine/history/storage changes.
+
+
+## Concise warmup and inline return-weight action
+
+Replaced the long return reminder with one inline button, retaining the existing
+load-review handler. Warmup shows its total, two rounds and four movement/time rows;
+no inline source links or provenance paragraphs. Each movement opens a local detail
+dialog with dose and brief practical instructions, including offline. Cooldown is
+unchanged. notebook.warmupMovements presents named selections from the existing
+station patterns without changing engine budgets, available light-load selection,
+actual-work records or progression. No preparation credit is added.
+
+Updated preparation-render tests to check the new concise UI and clickable names
+instead of requiring the removed prose. Raw engine/source checks remain intact;
+5,280 movement/duration cases also verify presentation allocation, plus legacy
+variable budgets and pure state/plan preservation. Targeted preparation education,
+re-entry load, immutable draft save, source anchors, product contract and inventory
+checks pass. Full mobile/browser and DEV receipts follow verification.
+
+Final local browser receipt: all eleven suites pass, plus shared demo generation.
+The new warmup detail dialogs work on 320/390px screens and offline, preserving
+sessions, saved targets and recorded draft sets. Cooldown source/side-window tests
+remain unchanged and passing. Syntax and staged whitespace checks pass.

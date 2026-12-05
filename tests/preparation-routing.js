@@ -25,13 +25,13 @@ assert.equal(durationContext.formatDuration({budget:{total:30},total:40}),' · 3
 assert.equal(durationContext.formatDuration({budget:{total:45},total:49}),' · 45-min target extended to ~49 min');
 
 const prepPanel=between('function prepSection(plan,kind,','function compactPrescription(');
-assert.match(prepPanel,/Wildman Program Design 8/);
+assert.doesNotMatch(prepPanel,/Wildman Program Design 8/);
 assert.match(prepPanel,/Clean & Press: 8–10 minutes/);
 assert.match(prepPanel,/Snatch: about 10 minutes/);
 const warm=between('function warmup(plan){','function cooldown(plan){');
 const cool=between('function cooldown(plan){','function emptyPlanMessage(');
-assert.match(warm,/data-open-source="550"/);
-assert.match(warm,/E\.preparationFor\(state,plan/);
+assert.doesNotMatch(warm,/data-open-source/);
+assert.match(warm,/N\.warmupMovements\(state,plan/);
 assert.match(cool,/data-open-source="130"/);
 assert.match(cool,/E\.preparationFor\(state,plan/);
 
@@ -39,26 +39,21 @@ const vm=require('node:vm');
 const source=between('function warmup(plan){','function emptyPlanMessage(');
 const E=require('../engine'),N=require('../notebook'),{fresh,actual}=require('./fixtures/core-window.cjs'),state=fresh(60);state.weights.circles=10;state.equipment.club=[5,10];
 for(let i=0;i<2;i++){const rx=E.prescription(state,'circles',{now:'2026-01-05'}),p={items:[rx]};state.sessions.push({id:'prep-'+i,title:'Familiar practice',date:'2026-01-05',items:N.records(p,actual(p))});}
-const context={E,state,today:()=> '2026-01-05',esc:x=>String(x)};
+const context={E,N,state,today:()=> '2026-01-05',esc:x=>String(x)};
 vm.createContext(context);
 vm.runInContext(source+';this.renderWarmup=warmup;this.renderCooldown=cooldown;',context);
 const plan=(id,cooldown=10)=>({items:[{id,name:context.E.MOVES[id].name,weight:state.weights[id]||0}],budget:{warmup:8,cooldown}});
 const swing=context.renderWarmup(plan('singleArmSwing'));
 const club=context.renderWarmup(plan('circles'));
 const squat=context.renderWarmup(plan('bodyweightSquat'));
-assert.match(swing,/hip-hinge patterning/);
-assert.match(club,/light club circle/);
-assert.match(squat,/Supported squat-range exploration/);
+assert.match(swing,/Hip-hinge practice/);
+assert.match(club,/Two-hand club circles/);
+assert.match(squat,/Supported squat practice/);
 assert.notEqual(swing,club,'Different training families need distinct preparation');
-assert.equal((swing.match(/<li><strong>Minute /g)||[]).length,4,'Eight-minute warmup needs four one-minute stations repeated twice');
-assert.match(swing,/Two easy rounds/);
-
-assert.match(swing,/Minute 1 and 5/);
-assert.match(swing,/Minute 2 and 6/);
-assert.match(swing,/Minute 3 and 7/);
-assert.match(swing,/Minute 4 and 8/);
-assert.match(swing,/data-open-source="550"/);
-assert.match(swing,/not presented as a universal mandatory sequence/);
+assert.equal((swing.match(/data-warmup-movement=/g)||[]).length,4);
+assert.match(swing,/2 rounds/);assert.equal((swing.match(/<strong>1 min/g)||[]).length,4);
+assert.doesNotMatch(swing,/data-open-source|Wildman|adapted|guarantee/);
+for(const id of ['singleArmSwing','circles','press','bodyweightSquat'])for(const minutes of [4,6,8,10]){const p=plan(id);p.budget.warmup=minutes;const before=JSON.stringify(state),written=JSON.stringify(p),model=N.warmupMovements(state,p,{now:'2026-01-05'});assert.equal(model.rows.length,4);assert.equal(model.rows.reduce((n,r)=>n+r.seconds,0)*model.rounds,minutes*60);assert.ok(model.rows.every(r=>r.name&&r.instructions));assert.equal(JSON.stringify(state),before);assert.equal(JSON.stringify(p),written);const selected=E.preparationFor(state,p,{now:'2026-01-05'}).warmup.light;assert.equal(model.rows[0].weight,selected?.weight);}
 
 const pressCool=context.renderCooldown(plan('press'));
 const swingCool=context.renderCooldown(plan('singleArmSwing'));

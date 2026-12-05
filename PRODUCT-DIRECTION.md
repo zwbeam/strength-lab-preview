@@ -172,3 +172,12 @@ Train cleanup: calendar and training-focus panels are collapsed disclosures by
 default and remain accessible on demand. Remove the overview's redundant explanatory
 sentences and bottom interval-timer panel. Retain Workout timers and all engine,
 preparation, history and saved-workout behavior. This is presentation only.
+
+
+Warmup presentation is concise: Warmup plus total time, round count and four
+clickable movement/time rows. Movement details open locally when tapped; source
+links, provenance paragraphs and programming explanations stay out of the routine.
+Keep source evidence in Learn/research and preserve the engine's station budgets,
+owned familiar-load selection and no-credit preparation behavior. The Train return
+review is one inline button: It’s been a while, review weight. Keep the existing
+movement-specific selection safeguards and detailed choices behind that action.
