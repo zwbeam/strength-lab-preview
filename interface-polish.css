@@ -826,3 +826,9 @@ details.preparation .prep-exercise .rx,details.preparation .prep-exercise .rx *{
 .atlas-edge.choice{stroke-dasharray:2 7;stroke-linecap:round}
 
 .atlas-map-picker button:last-child{grid-column:1/-1}
+
+/* Tool colors identify each web; route colors identify connections inside it. */
+[data-atlas-tool="single-kb"]{--web-color:#70ccff}[data-atlas-tool="one-club"]{--web-color:#93e3ad}[data-atlas-tool="double-kb"]{--web-color:#ffd278}[data-atlas-tool="double-club"]{--web-color:#c4a5ff}.atlas-teachings{--web-color:#78dfd4}
+.training-atlas>.hub-tile{border-left:5px solid var(--web-color)}.training-atlas>.hub-tile>summary{color:var(--web-color);background:color-mix(in srgb,var(--web-color) 9%,transparent)}.atlas-instruction{margin:20px 0;padding-top:12px;border-top:1px solid #59645d}.atlas-instruction h4{margin-bottom:6px}
+.training-atlas>.hub-tile>summary{border-left:5px solid var(--web-color)}.training-atlas>.hub-tile>summary strong{color:var(--web-color)}
+#app[data-active-tab="learn"] .training-atlas>.hub-tile>summary strong{color:var(--web-color)}

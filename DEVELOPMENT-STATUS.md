@@ -1,10 +1,12 @@
 # Development status — fundamental reset
 
-Learn refinement: all four tool webs and a sixteen-topic teaching web have visible
-selectors, colored routes and one-open-web browsing. Boxes show teaching stage,
-incoming connections and only curated direct videos. Broad video dumps and the
-duplicate principles page are removed; written instructions/skill reviews remain.
-See research/training-atlas-review.md; do not restore broad per-box video matching.
+Learn consolidation: the page begins with “Movement Webs” and four distinctly
+colored tool dropdowns, then “Wildman Teachings Web.” Written instructions and
+technique-review controls live inside their movement boxes; there is no separate
+library. Every retained active non-bodyweight movement has an instruction route,
+including supporting drills. Videos remain topic-specific and come last. Reference
+and partial lessons retain explicit limits; teaching arrows are not readiness gates.
+See research/training-atlas-review.md; do not restore broad video matching.
 
 Learn now includes two movement webs (four handling branches), Tetris/heavy-light
 visuals and original-title YouTube dropdowns. Read research/training-atlas-review.md:

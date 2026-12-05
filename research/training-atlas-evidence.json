@@ -173,7 +173,7 @@
     },
     {
       "id": 472,
-      "title": "Kettlebell workmanâ€™s deadlift row. A combination movement",
+      "title": "Kettlebell workman\u00e2\u20ac\u2122s deadlift row. A combination movement",
       "file": "sources-15.json",
       "url": "https://www.youtube.com/watch?v=MRXE9Ppiu_Q",
       "sha256": "7032a3a19c97014036427ecb84e5e97080c6a2b5b2785e555fa51b1e5cd1ba45",
@@ -484,22 +484,22 @@
   "principles": [
     "Six fundamental kettlebell families (#631/#288); drill breakdowns build toward more complex versions without requiring every possible variation.",
     "Two hands on one club and one-hand club work have different methods (#3/#578/#581). The seven-family two-hand program is not the same thing as the three single-arm basics.",
-    "Double clubs have documented swing-clean and pullover components that combine into technical and performance swipes (#205–207). The source has a later wording slip about counts; the initial explicit technical four-count/performance two-count descriptions govern these educational labels.",
+    "Double clubs have documented swing-clean and pullover components that combine into technical and performance swipes (#205\u2013207). The source has a later wording slip about counts; the initial explicit technical four-count/performance two-count descriptions govern these educational labels.",
     "Tetris selects complementary priorities within finite time and recovery. #404/#548/#606 present different example layouts; their weekday counts are not universal prescriptions.",
     "Heavy/light varies demand, with lower total work on the heavy exposure for the same movement (#403/#228). #227 describes learned complexity as an option with only one weight; this is not a blanket substitution rule.",
     "Density, load and complexity are distinct choices at a cycle endpoint (#410/#578). Monster combinations require established component control and appropriate doses/rest (#483); randomness is not the programming purpose.",
-    "Double clean–squat–press (#335) and clean–press–squat (#623) are separately documented combinations. Source support for a sequence does not verify every current app programming parameter."
+    "Double clean\u2013squat\u2013press (#335) and clean\u2013press\u2013squat (#623) are separately documented combinations. Source support for a sequence does not verify every current app programming parameter."
   ],
   "appDecisions": [
-    "Keep two map groups: single implements and paired implements, with four distinct handling views. The arrangement, broad family grouping, related-variation lines and responsive presentation are editorial navigation, not new source-authored exercises or engine gates.",
+    "Four distinct tool/handling disclosures. Arrangement, family grouping, related lines and presentation are editorial navigation, not new source-authored exercises or readiness gates.",
     "Directed teaching/component connections use exact transcript anchors. Related-variation lines have no prerequisite arrow. Cross-source examples are kept separate instead of invented universal ladders.",
     "Implementation badges identify current coach families and source-supported combinations with app doses; advanced reference branches do not silently become prescriptions. Existing histories, settings, timers and workout algorithms are unchanged.",
     "References open YouTube only on user action. Map data, diagrams and explanatory text remain available offline. Diagram size is an ephemeral reading control, not a training setting.",
     "Retain the complete source index as research data, while removing broad family/video dumps from the Learn dialogs. A box explains its teaching role and incoming learning/component connections, followed by a small visible list of directly related videos.",
-    "Expose all four tool maps through a prominent picker and single-level map cards, so club and double-club webs are not hidden under paired/single parent disclosures.",
+    "Expose all four tool maps directly as colored dropdowns under Movement Webs, without a duplicate picker or nested parent groups.",
     "Programming topics use their own interactive sixteen-box teaching web: Tetris, heavy/light, fundamentals, volume, density, complexity, load, recovery, mobility, warmup, cooldown, equipment, time under tension, club methods, breathing and supporting/back-burner work.",
     "Arrows and their arrowheads match the source box color; line style preserves progression/component/choice/related semantics. Pointer and keyboard focus emphasize connected routes. The color/level display never changes training state.",
-    "Keep existing written movement instruction and its skill-review controls in one secondary disclosure, preserving practical instruction and saved custom-complex support without duplicating a long principles page."
+    "Consolidate existing written movement instruction inside relevant web boxes, with collapsed supporting variants and explicit per-movement skill review. Saved custom combinations remain accessible in their tool-family combination box and are labeled app adaptations."
   ],
   "artifacts": [
     "research/training-atlas-spec.cjs",
@@ -518,10 +518,12 @@
     "No physical technique or real-device acceptance is inferred. Separate five-year recurrence and large-history persistence findings remain open."
   ],
   "learningPresentation": {
-    "revision": 2,
+    "revision": 3,
     "teachingTopics": 16,
     "teachingConnections": 13,
     "curation": "Each movement or teaching box displays only its explicitly curated videoIds. Family keyword matching and the full archive index never expand the dialog video list.",
-    "stages": "Editorial teaching-stage labels describe foundational families, drills, intermediate/advanced branches and combinations; they are not a new personal readiness or calendar gate."
+    "stages": "Editorial teaching-stage labels describe foundational families, drills, intermediate/advanced branches and combinations; they are not a new personal readiness or calendar gate.",
+    "instructions": "All active non-bodyweight instruction routes are consolidated inside family boxes; supplementary variants are collapsible. Reviewed outlines and explicit partial/app-authored boundaries are preserved. Topic-specific videos appear last.",
+    "navigation": "Four distinctly colored native tool disclosures under Movement Webs, followed by Wildman Teachings Web; no duplicate picker or separate written library."
   }
 }

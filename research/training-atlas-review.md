@@ -129,3 +129,31 @@ source-arrow color/arrowhead checks, stage explanations, incoming navigation,
 visible club selectors, one-open-web behavior and all sixteen teaching boxes.
 The first browser attempt had no local HTTP server; after starting it, all browser
 suites were rerun. This was test setup, not a suppressed application failure.
+
+## Consolidated Learn follow-up
+
+The main page now contains only Movement Webs (four colored tool dropdowns) and
+Wildman Teachings Web. Removed the duplicate picker, hero copy, group headings
+and separate written-instruction library. Box dialogs retain the existing reviewed
+setup, execution, bracing, cues, common errors and explicit technique-review
+controls. Supporting variants fold inside their family box; relevant variant videos
+join the curated list at the bottom. Every active non-bodyweight movement is
+accounted for by an instructionIds route; this is UI reachability, not a claim of
+complete technique verification. Carry guidance remains app-authored and partial
+double-club lessons retain their warnings. Reference-only branches explicitly defer
+to the relevant source videos instead of fabricating missing written technique.
+
+Review scope: checked all 44 movement connections and 13 teaching connections
+against their existing exact source anchors, preserved reviewed instruction records
+without rewriting technique, and tested complete retained instruction reachability.
+Stages and colors organize teaching; they neither qualify a person nor prescribe
+new progression. No engine, storage, research archive or training history migration.
+
+Consolidation verification: 111 Node/setup commands and all 13 browser suites
+passed. Updated old-library assertions to exercise the corresponding web box,
+retained-technique review and saved-complex navigation; no checks were suppressed.
+The browser suite checks actual dropdown text colors, mobile/desktop layout,
+inline snatch instruction, focused video lists, unchanged state and offline reload.
+Instruction-coverage regression exercises all 16 partial notices in both the web
+renderer and standalone movement dialog. Coaching anchors, source hashes,
+generation, reconciliation, product contract and suite coverage checks passed.

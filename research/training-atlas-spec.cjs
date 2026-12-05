@@ -117,4 +117,13 @@ const teaching={id:'teachings',group:'teaching',title:'How Wildman training fits
  edge('breathing','fundamentals','variation',579,'specific breathing techniques depending on what you want to accomplish')
  ]};
 for(const n of teaching.nodes){n.kind='teaching';n.level='Programming principle';n.videoIds=n.sourceIds.slice();}
+// Written drill variants belong inside their movement-family box, not a second library.
+const supplementalInstructions={
+ 'single-kb:swing':['handToHandSwing'], 'single-kb:getup':['getupFloor','getupElbow','getupHand','getupHipPass'], 'single-kb:support':['carry'],
+ 'one-club:shield2':['circles'], 'one-club:basics':['clubInsideIntro'], 'one-club:intermediate':['clubOutsidePullover','clubInsidePullover'],
+ 'double-kb:setup':['doubleSwing'], 'double-club:circles':['doubleClubInside','doubleClubOutside']
+};
+const outlines=require('../movement-instruction').entries;
+for(const map of maps)for(const n of map.nodes){n.supplementalIds=supplementalInstructions[map.id+':'+n.id]||[];n.instructionIds=[...new Set([...n.engineIds,...n.supplementalIds])];n.videoIds=[...new Set([...n.videoIds,...n.supplementalIds.flatMap(id=>outlines[id]?.videoSourceIds||[])])];}
+maps.find(m=>m.id==='single-kb').nodes.find(n=>n.id==='support').label='Rows & carries';
 module.exports={maps,teaching};
