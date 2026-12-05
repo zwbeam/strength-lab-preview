@@ -181,3 +181,11 @@ Keep source evidence in Learn/research and preserve the engine's station budgets
 owned familiar-load selection and no-credit preparation behavior. The Train return
 review is one inline button: It’s been a while, review weight. Keep the existing
 movement-specific selection safeguards and detailed choices behind that action.
+
+
+Cooldown follows the same concise presentation: total time and clickable named
+movement/time rows, with instructions and relevant alternatives behind each name.
+Keep the consistent four-movement default and engine's ten-minute/equal-side
+allocation. Alternatives are views of existing same-slot options, not automatic
+rotation, extra time or a new recorded progression. Include brief rest-as-needed
+guidance; full source/provenance detail belongs in Learn/research, not the routine.

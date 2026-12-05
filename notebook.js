@@ -15,6 +15,11 @@ function warmupMovements(s,plan,opts={}){
  ];
  return{minutes:w.minutes,rounds:w.rounds,rows:choices.map(([name,instructions],i)=>({name,instructions,seconds:w.stations[i].seconds,...(i===0&&w.light?{weight:w.light.weight,unit:w.light.unit}:{})}))};
 }
+function cooldownMovements(s,plan,opts={}){
+ E.useState?.(s);const cool=E.preparationFor(s,plan,opts).cooldown,names={130:'Sphinx',129:'Forward fold',137:'Seated twist',135:'Hip-flexor stretch',139:'Supported upper-back stretch',132:'Wrist and forearm stretch',136:'Supported hip stretch'};
+ const row=d=>({name:names[d.sourceId]||d.label,sourceId:d.sourceId,instructions:d.text,seconds:d.minutes*60,sides:d.sides||1,secondsPerSide:d.minutes*60/(d.sides||1),note:d.note?'Alternative for this same time slot.':'',alternatives:(d.alternatives||[]).map(row)});
+ return{minutes:cool.minutes,focus:cool.focus,rows:cool.stages.map(row)};
+}
 function differences(original,adjusted){const lines=[];for(const rx of original.items){const next=adjusted.items.find(x=>x.id===rx.id);if(!next)lines.push(`${rx.name}: deferred; not counted as completed`);else if(['sets','reps','weight','rest'].some(k=>next[k]!==rx[k])||next.mode!==rx.mode)lines.push(`${rx.name}: ${rx.sets} × ${rx.reps} → ${next.sets} × ${next.reps}${next.timed?' sec':''}${reduced(next)?'; reduced practice, no advancement credit':''}`);}for(const rx of adjusted.items)if(!original.items.some(x=>x.id===rx.id))lines.push(`${rx.name}: included as eligible work that fits`);return lines;}
 function cycle(s,opts={}){
  const through=typeof opts.now==='string'?opts.now:new Date(opts.now??Date.now()).toLocaleDateString('sv-SE');
@@ -100,5 +105,5 @@ function undo(s,id,at=new Date().toISOString()){
  Object.assign(target,copy(revision.before));target.lastEdited=at;target.corrections.push({at,reason:'Restore previous version',before});
  return reconcile(next,target.items.map(x=>x.id));
 }
-return{copy,structure,warmupMovements,differences,cycle,adjusted,newItems,prescribedSets,confirmPrescribedSets,finishItems,records,progressSummary,status,prescription,historyDraft,reconcile,correct,undo};
+return{copy,structure,warmupMovements,cooldownMovements,differences,cycle,adjusted,newItems,prescribedSets,confirmPrescribedSets,finishItems,records,progressSummary,status,prescription,historyDraft,reconcile,correct,undo};
 });

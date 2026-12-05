@@ -26,14 +26,14 @@ assert.equal(durationContext.formatDuration({budget:{total:45},total:49}),' · 4
 
 const prepPanel=between('function prepSection(plan,kind,','function compactPrescription(');
 assert.doesNotMatch(prepPanel,/Wildman Program Design 8/);
-assert.match(prepPanel,/Clean & Press: 8–10 minutes/);
-assert.match(prepPanel,/Snatch: about 10 minutes/);
+assert.doesNotMatch(prepPanel,/Clean & Press: 8–10 minutes/);
+assert.doesNotMatch(prepPanel,/Snatch: about 10 minutes/);
 const warm=between('function warmup(plan){','function cooldown(plan){');
 const cool=between('function cooldown(plan){','function emptyPlanMessage(');
 assert.doesNotMatch(warm,/data-open-source/);
 assert.match(warm,/N\.warmupMovements\(state,plan/);
-assert.match(cool,/data-open-source="130"/);
-assert.match(cool,/E\.preparationFor\(state,plan/);
+assert.doesNotMatch(cool,/data-open-source/);
+assert.match(cool,/N\.cooldownMovements\(state,plan/);
 
 const vm=require('node:vm');
 const source=between('function warmup(plan){','function emptyPlanMessage(');
@@ -57,20 +57,12 @@ for(const id of ['singleArmSwing','circles','press','bodyweightSquat'])for(const
 
 const pressCool=context.renderCooldown(plan('press'));
 const swingCool=context.renderCooldown(plan('singleArmSwing'));
-assert.match(pressCool,/upper back and shoulders/);
-assert.match(swingCool,/posterior chain and hips/);
-for(const id of ['singleArmSwing','circles','press','bodyweightSquat']){
- for(const duration of [30,45,60]){
-  const html=context.renderCooldown(plan(id,10));
-  const minutes=[...html.matchAll(/<li>(\d+) min:/g)].reduce((sum,x)=>sum+Number(x[1]),0);
-  assert.equal(minutes,10,'Cooldown minutes must sum to reserved budget for '+id+' / '+duration);
- }
-}
-assert.doesNotMatch(pressCool,/advance|progression credit/i);
-assert.match(pressCool,/not a universal Wildman prescription/);
-assert.match(pressCool,/data-open-source="130"/);
-assert.match(pressCool,/data-open-source="139"/);
-assert.match(swingCool,/data-open-source="135"/);
+assert.equal(pressCool,swingCool,'Foundational default stays consistent; task-specific alternatives live in details');
+assert.match(pressCool,/Sphinx/);assert.match(pressCool,/Seated twist/);assert.match(pressCool,/1 min \/ side/);
+assert.equal((pressCool.match(/data-cooldown-movement=/g)||[]).length,4);
+for(const id of ['singleArmSwing','circles','press','bodyweightSquat'])for(const duration of [30,45,60]){const p=plan(id,10),model=N.cooldownMovements(state,p,{now:'2026-01-05'});assert.equal(model.rows.reduce((n,r)=>n+r.seconds,0),600);for(const row of model.rows){assert.equal(row.secondsPerSide*row.sides,row.seconds);for(const alternative of row.alternatives){assert.equal(alternative.seconds,row.seconds);assert.equal(alternative.secondsPerSide*alternative.sides,row.seconds);}}}
+assert.doesNotMatch(pressCool,/data-open-source|Wildman|allocation|progression credit/);
+assert.deepEqual(N.cooldownMovements(state,plan('press'),{now:'2026-01-05'}).rows.map(r=>r.sourceId),[130,129,137,135]);
 
 
 const mobilityPanelSource=between('function mobilityPanel(timeBlocked=false){','let mobilitySignalKey=');

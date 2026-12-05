@@ -36,7 +36,7 @@ const missing={...written,items:[{id:'circles',name:'Circles'}]};assert.equal(E.
 E.validateBackup(familiar);for(const id of ['circles','cast','press'])assert.deepEqual(E.stateFor(familiar,id,opts),E.stateFor(JSON.parse(original),id,opts));
 console.log('PASS owned/familiar light-club choice, limited gear, current skills, disabled gear, future/expired/changed-method evidence, pain holds, mixed units and zero preparation credit');
 for(const [warmup,cooldown] of [[0,0],[0,.5],[5,2.5],[5,3],[8,10],[10,7]]){
- const p={...plan('getup'),budget:{warmup,cooldown}},prep=E.preparationFor(empty,p,opts);assert.equal(prep.warmup.rounds*prep.warmup.stations.reduce((n,x)=>n+x.seconds,0),warmup*60);assert.equal(prep.cooldown.stages.reduce((n,x)=>n+x.minutes,0),cooldown);const model=N.warmupMovements(empty,p,opts);assert.equal(model.rows.reduce((n,x)=>n+x.seconds,0)*model.rounds,warmup*60);assert.match(context.cool(p),/whole slots, including both sides/);
+ const p={...plan('getup'),budget:{warmup,cooldown}},prep=E.preparationFor(empty,p,opts);assert.equal(prep.warmup.rounds*prep.warmup.stations.reduce((n,x)=>n+x.seconds,0),warmup*60);assert.equal(prep.cooldown.stages.reduce((n,x)=>n+x.minutes,0),cooldown);const model=N.warmupMovements(empty,p,opts);assert.equal(model.rows.reduce((n,x)=>n+x.seconds,0)*model.rounds,warmup*60);assert.equal(N.cooldownMovements(empty,p,opts).rows.reduce((n,x)=>n+x.seconds,0),cooldown*60);
 }
 assert.match(context.warm({...plan('press'),budget:{warmup:5,cooldown:3}}),/37\.5 sec/);
 console.log('PASS existing alternative snapshot allocations remain exact; cooldown slots include both sides and substitutions');

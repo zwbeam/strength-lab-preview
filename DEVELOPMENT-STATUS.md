@@ -282,3 +282,28 @@ Final local browser receipt: all eleven suites pass, plus shared demo generation
 The new warmup detail dialogs work on 320/390px screens and offline, preserving
 sessions, saved targets and recorded draft sets. Cooldown source/side-window tests
 remain unchanged and passing. Syntax and staged whitespace checks pass.
+
+
+## Concise cooldown and movement details
+
+Cooldown now matches warmup: a total-time header and four clickable movement/time
+rows. Defaults remain Sphinx, forward fold, seated twist and hip-flexor stretch;
+main times retain the original 3/3/2/2-minute windows, with the last two shown as
+one minute per side. Instructions note setup/rest and shorter comfortable holds.
+Workout-specific upper-back, wrist/forearm and hip options remain available inside
+the relevant movement detail. No inline source links or programming/provenance wall.
+The defaults do not rotate automatically; the former app only varied its focus
+label and optional alternatives. No engine, budget, record, progression or storage
+change; the new notebook helper is a pure presentation adapter.
+
+Targeted raw/preparation presentation, cooldown fidelity, source/hash, education,
+legacy-budget, immutable draft and coaching-preference checks pass. Browser tests
+now verify practical local instructions/alternatives and equal-side doses rather
+than requiring the removed source links; original immutable state/plan/offline
+assertions remain. Full browser and DEV receipts follow verification.
+
+Final local receipt: all eleven browser suites pass, plus shared demo generation.
+Practical cooldown dialogs, relevant alternatives and equal-side timing pass at
+320/390px for 45/60-minute overhead and grip workouts, including offline reload.
+Syntax and staged whitespace checks pass. Source identities remain verified in the
+engine/tests; no source/provenance text is required in the workout UI.
