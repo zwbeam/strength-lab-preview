@@ -237,3 +237,14 @@ Targeted Node checks pass for overview cost/purity, active preparation routing,
 timer-clear persistence, immutable draft save, product contract and suite inventory.
 Workout renderer compared byte-for-byte with 335b165 and is unchanged. Syntax and
 whitespace checks pass. No engine, progression, history or storage changes.
+
+## Compact Train duration/readiness controls
+
+Duration and readiness are inline in one 44px row, with a 62px close-fitting card.
+Short visible labels/values avoid clipping at 320/390px; full accessible control
+labels and the original saved values remain. Settings retains its full wording.
+Scoped Train CSS preserves touch-size native selects and does not alter Settings
+or Workout layout. Targeted mobile overview, coaching-settings and focused-product
+browser suites pass, including 30/45/60-minute setup, shared preferences, immutable
+work, backups and offline recovery. Preparation routing, product contract, syntax
+and whitespace checks pass. No engine, history or storage changes.
