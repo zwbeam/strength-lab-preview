@@ -166,3 +166,9 @@ Calendar dates are read-only opportunities/history views; future plans are provi
 and cannot be started early. Focus bars show the selected workout's main-work time
 including its rest/transitions, not obsolete priority settings or earned progress.
 The new Settings/Log choices and movement-specific engine methods remain intact.
+
+
+Train cleanup: calendar and training-focus panels are collapsed disclosures by
+default and remain accessible on demand. Remove the overview's redundant explanatory
+sentences and bottom interval-timer panel. Retain Workout timers and all engine,
+preparation, history and saved-workout behavior. This is presentation only.

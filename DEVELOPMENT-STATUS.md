@@ -221,3 +221,19 @@ DEV, plus shared demo generation. The real 358 KB synthetic backup imported at
 all preserved original sessions, written targets and the one recorded draft set.
 GitHub synthetic-history workflow passed; research audit was still running at
 receipt time (47441062754). No production change or real-data migration.
+
+
+## Train presentation cleanup
+
+Removed the four user-specified explanatory sentences. Calendar and focus now use
+collapsed details/summary controls; same-view disclosure state remains preserved.
+Removed custom interval-timer UI only from the Train overview. Workout timer and
+prescribed pacing remain unchanged. Mobile sample-import/navigation regression
+checks collapsed defaults, removed text, expand/browse behavior, retained Workout
+timer, resume/back and unchanged offline history. No engine or storage changes.
+
+Local verification: all eleven browser suites pass, plus shared demo generation.
+Targeted Node checks pass for overview cost/purity, active preparation routing,
+timer-clear persistence, immutable draft save, product contract and suite inventory.
+Workout renderer compared byte-for-byte with 335b165 and is unchanged. Syntax and
+whitespace checks pass. No engine, progression, history or storage changes.
