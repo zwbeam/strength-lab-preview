@@ -1,12 +1,13 @@
 # Development status — fundamental reset
 
-Learn consolidation: the page begins with “Movement Webs” and four distinctly
-colored tool dropdowns, then “Wildman Teachings Web.” Written instructions and
-technique-review controls live inside their movement boxes; there is no separate
-library. Every retained active non-bodyweight movement has an instruction route,
-including supporting drills. Videos remain topic-specific and come last. Reference
-and partial lessons retain explicit limits; teaching arrows are not readiness gates.
-See research/training-atlas-review.md; do not restore broad video matching.
+Learn interaction update: all four tool webs and the teaching web start collapsed.
+Opening fits the whole web to the available width. Pinch to zoom locally; pan the
+scaled surface. Sizing buttons are removed; keyboard +/-/0 and trackpad pinch
+remain supported. Movement dialogs use coach-style copy without transcript IDs,
+separate supported breathing cues, and source-anchored basic-movement setup and
+successful-rep checkpoints. Videos remain below instruction. The 16 partial lesson
+warnings and all source evidence remain; no new personal readiness or training rule.
+See research/training-atlas-review.md.
 
 Learn now includes two movement webs (four handling branches), Tetris/heavy-light
 visuals and original-title YouTube dropdowns. Read research/training-atlas-review.md:

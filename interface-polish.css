@@ -832,3 +832,5 @@ details.preparation .prep-exercise .rx,details.preparation .prep-exercise .rx *{
 .training-atlas>.hub-tile{border-left:5px solid var(--web-color)}.training-atlas>.hub-tile>summary{color:var(--web-color);background:color-mix(in srgb,var(--web-color) 9%,transparent)}.atlas-instruction{margin:20px 0;padding-top:12px;border-top:1px solid #59645d}.atlas-instruction h4{margin-bottom:6px}
 .training-atlas>.hub-tile>summary{border-left:5px solid var(--web-color)}.training-atlas>.hub-tile>summary strong{color:var(--web-color)}
 #app[data-active-tab="learn"] .training-atlas>.hub-tile>summary strong{color:var(--web-color)}
+
+.atlas-scroll{touch-action:pan-x pan-y;overscroll-behavior:contain;overflow:auto}.atlas-surface{position:relative;overflow:hidden}.atlas-scroll:focus-visible{outline:3px solid #70ccff}

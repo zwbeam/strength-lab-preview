@@ -173,7 +173,7 @@
     },
     {
       "id": 472,
-      "title": "Kettlebell workman\u00e2\u20ac\u2122s deadlift row. A combination movement",
+      "title": "Kettlebell workmanâ€™s deadlift row. A combination movement",
       "file": "sources-15.json",
       "url": "https://www.youtube.com/watch?v=MRXE9Ppiu_Q",
       "sha256": "7032a3a19c97014036427ecb84e5e97080c6a2b5b2785e555fa51b1e5cd1ba45",
@@ -469,6 +469,88 @@
       "quotes": [
         "prime the patterns used in the workout"
       ]
+    },
+    {
+      "id": 275,
+      "title": "Improve Your Throwing Patterns - single arm heavy club 2 - inside circle",
+      "file": "sources-09.json",
+      "url": "https://www.youtube.com/watch?v=-gtRj1KEUmw",
+      "sha256": "e14bb1e0cd8b2d329cc5f72124206ff4c1b51e0c50d080ca8aa9086bc6df4827",
+      "hashBasis": "raw source.text UTF-8",
+      "quotes": [
+        "push swing pull catch",
+        "straightening your legs heels on the ground feet pointing Straight Ahead squeeze your glutes"
+      ]
+    },
+    {
+      "id": 290,
+      "title": "Kettlebell 12 - introduction to Kettlebell Swing Clean - the second most important movement",
+      "file": "sources-09.json",
+      "url": "https://www.youtube.com/watch?v=_nIsSXWs5iU",
+      "sha256": "0f1f734f4a90bd308c4d2ab97f306532b0d100bc4f087e8e8eb255aa7906cafe",
+      "hashBasis": "raw source.text UTF-8",
+      "quotes": [
+        "flat wrist is key to your catch",
+        "elbow close to hip forearm vertical"
+      ]
+    },
+    {
+      "id": 292,
+      "title": "Kettlebell 14 - intro to the Single arm Kettlebell overhead press - essential athletic development",
+      "file": "sources-09.json",
+      "url": "https://www.youtube.com/watch?v=XHkI03S6Pls",
+      "sha256": "6e468bf7383f854c58aa23f31357b6ccb379d3e1ce0d15ea740034aed8b4db6a",
+      "hashBasis": "raw source.text UTF-8",
+      "quotes": [
+        "you make your body the bench",
+        "thumb back to collarbone height"
+      ]
+    },
+    {
+      "id": 299,
+      "title": "Kettlebell 2 - 2hand swing - the most important movement you will ever learn",
+      "file": "sources-09.json",
+      "url": "https://www.youtube.com/watch?v=m-S9H2XVvYg",
+      "sha256": "3d9110c340ed64dc7883213473aa368d32cbd88cdc8c1eeecc0e52e11347e3fe",
+      "hashBasis": "raw source.text UTF-8",
+      "quotes": [
+        "feet shoulder width apart feet pointed straight ahead",
+        "we are not lifting the weight with our shoulders"
+      ]
+    },
+    {
+      "id": 304,
+      "title": "Kettlebell 22 - goblet squat and halo squat - restore full squat range of movement",
+      "file": "sources-10.json",
+      "url": "https://www.youtube.com/watch?v=cnZ8Mx8NQPE",
+      "sha256": "8cca9daa9fc3daf9b29ea85c232d9ca64bb1966704c672ab04eae2e71284f1c0",
+      "hashBasis": "raw source.text UTF-8",
+      "quotes": [
+        "if our glutes are not on at the top we have not completed the rep"
+      ]
+    },
+    {
+      "id": 413,
+      "title": "Kettlebell Snatch Technique",
+      "file": "sources-13.json",
+      "url": "https://www.youtube.com/watch?v=xQqCyl-2ixQ",
+      "sha256": "d345705b0b59936397e52ac78b371f0fb0c66bcd2f5537a46d3fa464095f4b26",
+      "hashBasis": "raw source.text UTF-8",
+      "quotes": [
+        "the kettlebell is not going over the top of our hand"
+      ]
+    },
+    {
+      "id": 648,
+      "title": "Train Like A Warrior & Reduce Back Pain With Ancient Training Techniques - Single Arm Heavy Club 3",
+      "file": "sources-21.json",
+      "url": "https://www.youtube.com/watch?v=Mf2QuZvRtQ4",
+      "sha256": "7ec2f6f941e9f165230eced1612cfb6e8f2d6d77f0a9933ee68aff611e5a00ef",
+      "hashBasis": "raw source.text UTF-8",
+      "quotes": [
+        "shoulder down arms straight elbow lock",
+        "come back to Center stand all the way up squeeze the glutes"
+      ]
     }
   ],
   "summary": {
@@ -484,11 +566,11 @@
   "principles": [
     "Six fundamental kettlebell families (#631/#288); drill breakdowns build toward more complex versions without requiring every possible variation.",
     "Two hands on one club and one-hand club work have different methods (#3/#578/#581). The seven-family two-hand program is not the same thing as the three single-arm basics.",
-    "Double clubs have documented swing-clean and pullover components that combine into technical and performance swipes (#205\u2013207). The source has a later wording slip about counts; the initial explicit technical four-count/performance two-count descriptions govern these educational labels.",
+    "Double clubs have documented swing-clean and pullover components that combine into technical and performance swipes (#205–207). The source has a later wording slip about counts; the initial explicit technical four-count/performance two-count descriptions govern these educational labels.",
     "Tetris selects complementary priorities within finite time and recovery. #404/#548/#606 present different example layouts; their weekday counts are not universal prescriptions.",
     "Heavy/light varies demand, with lower total work on the heavy exposure for the same movement (#403/#228). #227 describes learned complexity as an option with only one weight; this is not a blanket substitution rule.",
     "Density, load and complexity are distinct choices at a cycle endpoint (#410/#578). Monster combinations require established component control and appropriate doses/rest (#483); randomness is not the programming purpose.",
-    "Double clean\u2013squat\u2013press (#335) and clean\u2013press\u2013squat (#623) are separately documented combinations. Source support for a sequence does not verify every current app programming parameter."
+    "Double clean–squat–press (#335) and clean–press–squat (#623) are separately documented combinations. Source support for a sequence does not verify every current app programming parameter."
   ],
   "appDecisions": [
     "Four distinct tool/handling disclosures. Arrangement, family grouping, related lines and presentation are editorial navigation, not new source-authored exercises or readiness gates.",
@@ -518,12 +600,14 @@
     "No physical technique or real-device acceptance is inferred. Separate five-year recurrence and large-history persistence findings remain open."
   ],
   "learningPresentation": {
-    "revision": 3,
+    "revision": 4,
     "teachingTopics": 16,
     "teachingConnections": 13,
     "curation": "Each movement or teaching box displays only its explicitly curated videoIds. Family keyword matching and the full archive index never expand the dialog video list.",
     "stages": "Editorial teaching-stage labels describe foundational families, drills, intermediate/advanced branches and combinations; they are not a new personal readiness or calendar gate.",
     "instructions": "All active non-bodyweight instruction routes are consolidated inside family boxes; supplementary variants are collapsible. Reviewed outlines and explicit partial/app-authored boundaries are preserved. Topic-specific videos appear last.",
-    "navigation": "Four distinctly colored native tool disclosures under Movement Webs, followed by Wildman Teachings Web; no duplicate picker or separate written library."
+    "navigation": "Four distinctly colored native tool disclosures under Movement Webs, followed by Wildman Teachings Web; no duplicate picker or separate written library.",
+    "gestures": "All webs start collapsed and fit the viewport on opening. Two-finger pinch zooms around its midpoint; one-finger scroll pans the scaled surface. No sizing buttons. Keyboard +/-/0 and trackpad pinch remain available.",
+    "coaching": "Display copy removes transcript-number references while retaining immutable archived source records. Reviewed basic-movement setup and rep checkpoints use same-movement exact anchors. Breathing cues are separated when supported; no universal cadence is invented."
   }
 }

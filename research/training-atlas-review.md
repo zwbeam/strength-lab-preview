@@ -157,3 +157,30 @@ inline snatch instruction, focused video lists, unchanged state and offline relo
 Instruction-coverage regression exercises all 16 partial notices in both the web
 renderer and standalone movement dialog. Coaching anchors, source hashes,
 generation, reconciliation, product contract and suite coverage checks passed.
+
+## Collapsed webs, pinch zoom and practical coaching
+
+All five webs now start closed and fit to width when opened. No sizing buttons.
+Local two-finger zoom anchors at the gesture midpoint, pans with ordinary scroll,
+and clamps between overview and 2.5x. A scaled surface provides accurate scroll
+bounds without page overflow. Post-pinch taps cannot accidentally open a movement.
+Keyboard +/-/0 and trackpad pinch provide alternate access. Nothing is persisted.
+
+Coaching presentation removes numbered transcript references without changing
+archived text or audit IDs. Existing instructional boundaries remain visible.
+Breathing cues appear separately when supported; absent cadence is not fabricated.
+Revisited the swing, clean, press, goblet squat, inside circle and outside circle
+lessons for setup, stance, order/rack, trunk control and successful endpoints.
+Added same-movement setup and rep checkpoints, plus snatch endpoint checks from
+its existing staged lesson. Exact anchors and hashes live in the evidence ledger.
+The presentation is an app-authored paraphrase of the teachings, not a quotation
+or a claim of technique certification. Source records and the 16 partial flags stay.
+
+Pinch/coaching receipt: all 111 Node/setup checks and 13 browser suites passed.
+Chromium multi-touch events verify spreading and pinching inward, initial fit,
+no accidental dialog after a pinch, keyboard reset, no page overflow, unchanged
+training data, and offline maps at 320/390/1200px. Coaching tests reject numbered
+transcript references in displayed instruction fields and preserve underlying
+review records/partial notices. Source-anchor, source-hash, generation, coaching,
+product, reconciliation and suite-coverage checks passed. Physical installed-device
+acceptance remains separate from headless multi-touch verification.

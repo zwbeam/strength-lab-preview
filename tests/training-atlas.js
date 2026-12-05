@@ -24,3 +24,7 @@ console.log('PASS curated per-box videos only, teaching-stage explanations, pare
 const integrated=A.detail('single-kb:snatch',E,id=>'<section data-test-instruction>'+id+'</section>');assert.ok(integrated.html.indexOf('data-test-instruction')<integrated.html.indexOf('<h3>Videos</h3>'));
 
 const mapped=new Set(D.maps.flatMap(m=>m.nodes.flatMap(n=>n.instructionIds)));for(const id of Object.keys(E.MOVES).filter(id=>Q.active(id)&&!E.MOVES[id].bodyweight))assert.ok(mapped.has(id),'Retained instruction missing from webs: '+id);
+
+assert.doesNotMatch(html,/data-atlas-size=|<details[^>]* open/);assert.ok(html.includes('atlas-surface'));
+const Learn=require('../learning').create(E,require('../movement-instruction'));for(const id of Object.keys(E.MOVES)){const raw=JSON.stringify(Learn.instruction(id)),coach=Learn.coachingInstruction(id);assert.doesNotMatch(JSON.stringify([coach.purpose,coach.setup,coach.steps,coach.bracing,coach.breathing,coach.mistakes]),/#\d+/);assert.equal(JSON.stringify(Learn.instruction(id)),raw);}
+assert.ok(Learn.coachingInstruction('snatch').breathing.some(x=>/double exhale/.test(x)));
