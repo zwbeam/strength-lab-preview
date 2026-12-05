@@ -116,7 +116,8 @@
     "The ten-minute cooldown retains extension, flexion, rotation and hips. Grip-demanding work adds the basic wrist/forearm position as a fifth slot rather than replacing flexion. Total time remains ten minutes, bilateral slot time includes both sides, and rests/transitions are included. One-minute side windows are a shorter-start app allocation, not the full two-to-three-minute-per-side preferred source dose.",
     "Club or squat work alternates hip-flexor and static shin-box positions on successive completed strength-session ordinals. This simple selection rule is an app adaptation; neither a prescribed Wildman A/B cooldown nor earned stretch progression is claimed. Static shin-box includes a same-slot hip-flexor fallback.",
     "The coach freezes preparationOrdinal in each written plan. Calendar forecasts, previewing, timers and mobility do not count as completed strength work. No preparation routine creates movement progression or skill credit.",
-    "Puppy-dog extension remains an optional detail requiring firm stable support, never an automatic assumption that a support is owned. Advanced seal/elbow stretches, elevated-box variants, specialty tools and unsupported universal halo doses are excluded from automatic prescription."
+    "Puppy-dog extension remains an optional detail requiring firm stable support, never an automatic assumption that a support is owned. Advanced seal/elbow stretches, elevated-box variants, specialty tools and unsupported universal halo doses are excluded from automatic prescription.",
+    "User-approved optional longer cooldown holds: lower windows retain the ten-minute budget; engine exposes three-minute upper pose/side windows (or the original longer baseline if a legacy allocation exceeds that), with the basic wrist slot fixed. Exact caps, especially the numeric static shin-box window, are app adaptations. New draft snapshots support per-pose timers, capped thirty-second first-side extensions mirrored to the second side, explicit continuation and offline recovery. Older drafts keep their timer. No extension removes main work or grants progression."
   ],
   "tests": [
     "tests/preparation-engine.js",
@@ -124,7 +125,8 @@
     "tests/preparation-routing.js",
     "tests/retained-club-preparation.js",
     "tests/browser-focused-preparation.cjs",
-    "tests/browser-train-overview.cjs"
+    "tests/browser-train-overview.cjs",
+    "tests/timer-regression.js"
   ],
   "regression": "Missing familiar lighter kettlebell pattern priming; notebook independently displaced engine spinal/hip preparation; wrist alternative replaced necessary flexion. Tests now verify source-order foundations, targeted additional grip work, exact budgets, owned/familiar light loads and stable actual-history-based hip variation.",
   "limits": [

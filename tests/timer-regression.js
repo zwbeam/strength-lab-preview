@@ -88,3 +88,17 @@ test('timer completion and skip never mark exercise sets done',()=>{
   'logging first set must not automatically credit second');
 });
 console.log(passed+'/7 timer checks passed');
+
+// Flexible cooldown: min windows stay inside the original budget; optional
+// extensions affect only pacing, mirror both sides, survive reload and are capped.
+{
+ const N=require('../notebook'),E=require('../engine'),{fresh}=require('./fixtures/core-window.cjs');
+ const plan={items:[{id:'press',weight:12}],budget:E.timeBudget(45)},rows=N.cooldownMovements(fresh(45),plan,{now:'2026-01-05'}).rows;
+ const d={plan,items:[{sets:[{done:false}]}],timerVersion:3,timerMode:'automatic',cooldownRows:rows};const before=JSON.stringify(d.items),written=JSON.stringify(plan);
+ T.cooldown(d,1000);assert.equal(T.timeLeft(d,1000),600);assert.equal(d.clock.label,'Sphinx');T.tick(d,121000);assert.equal(d.clock.completed,true);assert.equal(d.cooldownIndex,0,'Expiry waits for user to extend or continue');T.add(d,30,121000);assert.equal(d.clock.remaining,30);assert.equal(T.timeLeft(d,121000),510);T.skip(d,121000);assert.equal(d.clock.label,'Forward fold');T.skip(d,121000);assert.match(d.clock.label,/first side/);
+ T.add(d,30,121000);assert.equal(d.clock.remaining,90);const reload=JSON.parse(JSON.stringify(d));T.skip(reload,121000);assert.match(reload.clock.label,/other side/);assert.equal(reload.clock.remaining,90);assert.equal(T.canExtendCooldown(reload),false);T.add(reload,30,121000);assert.equal(reload.clock.remaining,90);
+ T.skip(reload,121000);for(let i=0;i<10;i++)T.add(reload,30,121000);assert.equal(reload.clock.remaining,180);assert.equal(T.canExtendCooldown(reload),false);T.skip(reload,121000);assert.equal(reload.clock.remaining,180);T.skip(reload,121000);assert.equal(reload.clock.label,'Wrist and forearm stretch');assert.equal(T.canExtendCooldown(reload),false);T.skip(reload,121000);assert.equal(reload.clock.label,'Cooldown complete');assert.equal(T.timeLeft(reload,121000),0);T.primary(reload,121000);assert.equal(reload.clock.label,'Cooldown complete');assert.equal(JSON.stringify(reload.items),before);assert.equal(JSON.stringify(reload.plan),written);
+ const long={plan,items:[],timerMode:'manual',cooldownRows:rows};T.cooldown(long,0);let total=0;while(long.clock.cooldownRow!==undefined){while(T.canExtendCooldown(long))T.add(long,30,0);total+=long.clock.remaining;T.skip(long,0);}assert.equal(total,1200);assert.equal(rows.reduce((n,r)=>n+r.seconds,0),600);
+ const old={plan,items:[],timerMode:'manual'};T.cooldown(old,0);assert.equal(old.clock.remaining,600);assert.equal(old.clock.cooldownRow,undefined);
+ console.log('PASS flexible 10–20 minute cooldown, equal sides, caps, optional expiry, restored draft, no actual-work mutation and legacy timer compatibility');
+}

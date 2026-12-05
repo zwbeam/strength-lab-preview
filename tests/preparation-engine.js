@@ -1,7 +1,7 @@
 'use strict';
 const assert=require('node:assert/strict'),fs=require('node:fs'),vm=require('node:vm'),E=require('../engine'),N=require('../notebook'),{fresh,actual}=require('./fixtures/core-window.cjs');
 const src=fs.readFileSync(require.resolve('../app'),'utf8'),code=src.slice(src.indexOf('function warmup(plan){'),src.indexOf('function emptyPlanMessage('));
-const state=fresh(30),context={E,N,state,esc:x=>String(x),today:()=> '2026-01-05'};vm.createContext(context);vm.runInContext(code+';this.warm=warmup;this.cool=cooldown;',context);
+const state=fresh(30),context={E,N,state,draft:null,trainOverview:true,esc:x=>String(x),today:()=> '2026-01-05'};vm.createContext(context);vm.runInContext(code+';this.warm=warmup;this.cool=cooldown;',context);
 const plan=id=>({items:[{id,name:E.MOVES[id].name,weight:5}],budget:E.timeBudget(30)});
 assert.match(context.warm(plan('boxStepUp')),/Supported squat practice/,'Step-up preparation must use the movement pattern, independent of its display name');
 assert.equal(typeof E.preparationFor,'function');

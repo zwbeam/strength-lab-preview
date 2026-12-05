@@ -20,6 +20,30 @@ function notebookQueue(d){const q=[];d.plan.items.forEach((rx,i)=>{const n=rx.co
  const final=j===n-1,more=!final||i<d.plan.items.length-1,rest=rx.roundSeconds?0:rx.continuous?(final?rx.betweenExercises||0:0):rx.rest||0;
  if(more&&rest>0)q.push({kind:'rest',item:i,set:rx.continuous?null:j,seconds:rest,label:(final?'Transition':'Rest')+' · '+rx.name});
  }});return q;}
+// New workouts snapshot their cooldown rows. Older drafts keep their timer.
+function cooldown(d,now=Date.now()){
+ d.stage='cooldown';
+ if(!Array.isArray(d.cooldownRows)||!d.cooldownRows.length){custom(d,d.plan.budget.cooldown*60,'Cooldown',now,mode(d)!=='manual');return;}
+ d.cooldownIndex=0;cooldownStep(d,now);
+}
+function cooldownStep(d,now=Date.now()){
+ let cursor=d.cooldownIndex||0;
+ for(let i=0;i<d.cooldownRows.length;i++){
+  const row=d.cooldownRows[i],sides=row.sides||1;
+  if(cursor>=sides){cursor-=sides;continue;}
+  const seconds=row.secondsPerSide+(d.cooldownExtra?.[i]||0);
+  d.clock={kind:'cooldown',cooldownRow:i,cooldownSide:cursor,label:row.name+(sides===2?(cursor===0?' · first side':' · other side'):''),remaining:seconds,running:false};
+  if(mode(d)!=='manual')resume(d,now);return;
+ }
+ d.clock={kind:'cooldown',label:'Cooldown complete',remaining:0,running:false,completed:true};
+}
+function canExtendCooldown(d){const c=d.clock,row=d.cooldownRows?.[c?.cooldownRow];return !!row&&c.cooldownSide===0&&row.secondsPerSide+(d.cooldownExtra?.[c.cooldownRow]||0)<row.maxSecondsPerSide;}
+function extendCooldown(d,now=Date.now()){
+ if(!canExtendCooldown(d))return;
+ const c=d.clock,row=d.cooldownRows[c.cooldownRow],old=d.cooldownExtra?.[c.cooldownRow]||0,extra=Math.min(30,row.maxSecondsPerSide-row.secondsPerSide-old);
+ d.cooldownExtra??={};d.cooldownExtra[c.cooldownRow]=old+extra;
+ c.remaining=remaining(c,now)+extra;c.completed=false;if(c.running)c.endAt=now+c.remaining*1000;
+}
 function prepare(d,index,now=Date.now(),start=false,confirm=false,seconds=null){const q=queue(d),entry=q[index];d.timerIndex=index;
  if(!entry){d.clock={label:'Timing complete · review your set log',remaining:0,running:false,kind:'complete',completed:true};return;}
  d.clock={...entry,cursor:index,sequence:true,remaining:seconds??entry.seconds,running:false,awaitConfirmation:confirm};
@@ -30,6 +54,7 @@ function pause(d,now=Date.now()){if(!d.clock)return;d.clock.remaining=remaining(
 function enterWork(d,now=Date.now(),confirmed=true){d.stage='work';d.workStarted??=new Date(now).toISOString();prepare(d,0,now,mode(d)==='automatic'||mode(d)==='hybrid'&&confirmed,mode(d)==='hybrid'&&!confirmed);}
 function custom(d,seconds,label,now=Date.now(),start=true){d.clock={label,kind:d.stage==='work'?'work':d.stage,remaining:Math.max(0,Math.round(seconds)),running:false};if(start)resume(d,now);}
 function advance(d,at=Date.now(),user=false){const c=d.clock;if(!c)return;
+ if(c.cooldownRow!==undefined){if(user){d.cooldownIndex=(d.cooldownIndex||0)+1;cooldownStep(d,at);}else{c.remaining=0;c.running=false;c.completed=true;delete c.endAt;}return;}
  if(!c.sequence){
   c.remaining=0;c.running=false;c.completed=true;delete c.endAt;
   if(c.kind==='warmup'&&mode(d)!=='manual')enterWork(d,at,false);
@@ -44,27 +69,29 @@ function advance(d,at=Date.now(),user=false){const c=d.clock;if(!c)return;
 function tick(d,now=Date.now()){let changed=false;for(let n=0;n<queue(d).length+2&&d.clock?.running&&remaining(d.clock,now)===0;n++){const at=d.clock.endAt;advance(d,at);changed=true;}return changed;}
 function firstUnlogged(d){const q=queue(d);return q.findIndex(x=>x.kind==='work'&&(x.set===null?d.items[x.item].sets.some(s=>!s.done):d.items[x.item].sets[x.set]&&!d.items[x.item].sets[x.set].done));}
 function primary(d,now=Date.now()){const c=d.clock;
+ if(c?.cooldownRow!==undefined&&c.completed){advance(d,now,true);return;}
+ if(d.stage==='cooldown'&&c?.label==='Cooldown complete')return;
  if(d.timerVersion===3&&c?.untimed){advance(d,now,true);return;}
- if(d.timerVersion===3&&c?.kind==='complete'&&d.stage==='work'){d.stage='cooldown';custom(d,d.plan.budget.cooldown*60,'Cooldown',now,mode(d)!=='manual');return;}
+ if(d.timerVersion===3&&c?.kind==='complete'&&d.stage==='work'){cooldown(d,now);return;}
  if(c?.running){pause(d,now);return;}
  if(c?.remaining){resume(d,now);return;}
  if(d.stage==='warmup'&&c?.completed){enterWork(d,now,true);if(mode(d)==='manual')resume(d,now);return;}
  if(d.stage==='work'){const index=firstUnlogged(d);if(index>=0){prepare(d,index,now,true);return;}custom(d,30,'Additional pacing',now,true);return;}
  custom(d,(d.stage==='cooldown'?d.plan.budget.cooldown:d.plan.budget.warmup)*60,d.stage==='cooldown'?'Cooldown':'Warmup',now,true);
 }
-function add(d,seconds=30,now=Date.now()){if(d.timerVersion===3&&d.clock?.untimed){advance(d,now,true);if(d.clock?.kind!=='rest'){custom(d,seconds,'Additional rest',now,false);d.clock.kind='rest';return;}}if(!d.clock||d.clock.completed){custom(d,seconds,'Additional pacing',now,false);return;}const c=d.clock;c.remaining=remaining(c,now)+seconds;if(c.running)c.endAt=now+c.remaining*1000;}
+function add(d,seconds=30,now=Date.now()){if(d.clock?.cooldownRow!==undefined){extendCooldown(d,now);return;}if(d.timerVersion===3&&d.clock?.untimed){advance(d,now,true);if(d.clock?.kind!=='rest'){custom(d,seconds,'Additional rest',now,false);d.clock.kind='rest';return;}}if(!d.clock||d.clock.completed){custom(d,seconds,'Additional pacing',now,false);return;}const c=d.clock;c.remaining=remaining(c,now)+seconds;if(c.running)c.endAt=now+c.remaining*1000;}
 function skip(d,now=Date.now()){if(d.clock)advance(d,now,true);}
 function previous(d,now=Date.now()){
- const c=d.clock;if(!c?.sequence)return;
+ const c=d.clock;if(c?.cooldownRow!==undefined){d.cooldownIndex=Math.max(0,(d.cooldownIndex||0)-1);cooldownStep(d,now);return;}if(!c?.sequence)return;
  const q=queue(d),index=Math.max(0,(Number.isInteger(c.cursor)?c.cursor:0)-1);
  prepare(d,index,now,false);
 }
 function restart(d,now=Date.now()){
- const c=d.clock;if(!c?.sequence)return;
+ const c=d.clock;if(c?.cooldownRow!==undefined){cooldownStep(d,now);return;}if(!c?.sequence)return;
  prepare(d,Math.max(0,c.cursor||0),now,false);
 }
 function timeLeft(d,now=Date.now()){
- const c=d.clock;if(!c?.sequence)return remaining(c,now);
+ const c=d.clock;if(c?.cooldownRow!==undefined){let seconds=remaining(c,now);for(let i=c.cooldownRow;i<d.cooldownRows.length;i++){const row=d.cooldownRows[i],sides=i===c.cooldownRow?(row.sides||1)-c.cooldownSide-1:row.sides||1;seconds+=sides*(row.secondsPerSide+(d.cooldownExtra?.[i]||0));}return seconds;}if(!c?.sequence)return remaining(c,now);
  const q=queue(d),index=Math.max(0,c.cursor||0);
  return remaining(c,now)+q.slice(index+1).reduce((sum,entry)=>sum+Math.max(0,entry.seconds||0),0);
 }
@@ -74,5 +101,5 @@ function logged(d,i,j,value,now=Date.now()){
  if(!d.clock){const index=queue(d).findIndex(x=>x.kind==='work'&&x.item===i&&(x.set===j||x.set===null));if(index>=0)prepare(d,index,now,false);}
  const c=d.clock;if(c?.kind==='work'&&c.item===i&&(c.set===j||c.set===null&&d.items[i].sets.every(set=>set.done)))advance(d,now,true);
 }
-return{MODES,mode,remaining,queue,prepare,resume,pause,enterWork,custom,advance,tick,primary,previous,restart,timeLeft,add,skip,logged};
+return{cooldown,canExtendCooldown,MODES,mode,remaining,queue,prepare,resume,pause,enterWork,custom,advance,tick,primary,previous,restart,timeLeft,add,skip,logged};
 });

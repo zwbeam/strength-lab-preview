@@ -1,5 +1,11 @@
 # Continue the fundamental product reset
 
+Flexible cooldown follow-up: ten-minute baseline plus optional longer hold ranges.
+New drafts snapshot per-pose pacing; first-side extensions mirror to the other
+side and remain optional/capped, with no training credit. Old drafts retain their
+original timer. See timer-regression.js and browser-focused-preparation.cjs.
+
+
 Warmup/cooldown prescribing review: research/warmup-cooldown-review-2026-12-05.md.
 Engine-owned station instructions, familiar owned half-load KB priming, preserved
 spinal/hip categories, supplemental grip cooldown without removing flexion, and

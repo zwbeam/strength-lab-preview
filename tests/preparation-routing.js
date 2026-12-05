@@ -39,7 +39,7 @@ const vm=require('node:vm');
 const source=between('function warmup(plan){','function emptyPlanMessage(');
 const E=require('../engine'),N=require('../notebook'),{fresh,actual}=require('./fixtures/core-window.cjs'),state=fresh(60);state.weights.circles=10;state.equipment.club=[5,10];
 for(let i=0;i<2;i++){const rx=E.prescription(state,'circles',{now:'2026-01-05'}),p={items:[rx]};state.sessions.push({id:'prep-'+i,title:'Familiar practice',date:'2026-01-05',items:N.records(p,actual(p))});}
-const context={E,N,state,today:()=> '2026-01-05',esc:x=>String(x)};
+const context={E,N,state,draft:null,trainOverview:true,today:()=> '2026-01-05',esc:x=>String(x)};
 vm.createContext(context);
 vm.runInContext(source+';this.renderWarmup=warmup;this.renderCooldown=cooldown;',context);
 const plan=(id,cooldown=10)=>({items:[{id,name:context.E.MOVES[id].name,weight:state.weights[id]||0}],budget:{warmup:8,cooldown}});
@@ -58,7 +58,7 @@ for(const id of ['singleArmSwing','circles','press','bodyweightSquat'])for(const
 const pressCool=context.renderCooldown(plan('press'));
 const swingCool=context.renderCooldown(plan('singleArmSwing'));
 assert.equal(pressCool,swingCool,'Foundational default stays consistent; task-specific alternatives live in details');
-assert.match(pressCool,/Sphinx/);assert.match(pressCool,/Seated twist/);assert.match(pressCool,/1 min \/ side/);
+assert.match(pressCool,/Sphinx/);assert.match(pressCool,/Seated twist/);assert.match(pressCool,/1 min–3 min \/ side/);
 assert.equal((pressCool.match(/data-cooldown-movement=/g)||[]).length,5);
 for(const id of ['singleArmSwing','circles','press','bodyweightSquat'])for(const duration of [30,45,60]){const p=plan(id,10),model=N.cooldownMovements(state,p,{now:'2026-01-05'});assert.equal(model.rows.reduce((n,r)=>n+r.seconds,0),600);for(const row of model.rows){assert.equal(row.secondsPerSide*row.sides,row.seconds);for(const alternative of row.alternatives){assert.equal(alternative.seconds,row.seconds);assert.equal(alternative.secondsPerSide*alternative.sides,row.seconds);}}}
 assert.doesNotMatch(pressCool,/data-open-source|Wildman|allocation|progression credit/);

@@ -773,7 +773,7 @@ function preparationFor(s,plan,opts={}){
  const slots=Math.min(directions.length,Math.ceil(coolMinutes)),whole=Math.floor(coolMinutes),stages=directions.slice(0,slots).map((d,i)=>{
   const minutes=Math.floor(whole/slots)+(i<whole%slots?1:0)+(i===slots-1?coolMinutes-whole:0);
   const phases=d.sides===2?[{label:'First side',seconds:minutes*30},{label:'Other side',seconds:minutes*30}]:[{label:'Comfortable position',seconds:minutes*60}];
-  return{...d,minutes,phases,alternatives:d.alternatives.map(x=>({...x,minutes,phases:x.sides===2?[{label:'First side',seconds:minutes*30},{label:'Other side',seconds:minutes*30}]:[{label:'Chosen alternative',seconds:minutes*60}]}))};
+  return{...d,minutes,maxSecondsPerSide:d.sourceId===132?minutes*60/(d.sides||1):Math.max(minutes*60/(d.sides||1),180),phases,alternatives:d.alternatives.map(x=>({...x,minutes,maxSecondsPerSide:x.sourceId===132?minutes*60/(x.sides||1):Math.max(minutes*60/(x.sides||1),180),phases:x.sides===2?[{label:'First side',seconds:minutes*30},{label:'Other side',seconds:minutes*30}]:[{label:'Chosen alternative',seconds:minutes*60}]}))};
  });
  const focus=patterns.overhead?'upper back and shoulders':patterns.squat?'hips and ankles':patterns.hinge?'posterior chain and hips':patterns.grip?'forearms and shoulders':patterns.ground?'hips and floor transitions':'comfortable spinal and hip movement';
  return{patterns,warmup:{minutes:warmMinutes,rounds:2,stations,light,primer,sourceTransitionMinutes:2,transitionNote:'The #550 example adds a separate two-minute transition. Strength Lab includes an equipment-setup allowance in its work estimates; that app estimate is not the source’s full transition prescription.'},cooldown:{minutes:coolMinutes,stages,focus},adaptation:s.trainingPreferences?.clubRole!==undefined?'Exclusive club roles, explicit familiar owned warmup load, owned familiar kettlebell priming, actual-session hip selection and cooldown allocation are Strength Lab decisions. Preparation grants no strength, skill or progression credit.':'Movement selection, optional owned load at no more than half the written club working load (and retained foundation’s own working load), registered prerequisite selection, comparable familiarity, task-specific alternatives and cooldown slot allocation are Strength Lab decisions. Cooldown times include position changes and rest; equal side windows do not certify actual hold time or justify forcing range. Preparation grants no strength, skill or progression credit.'};
@@ -1653,6 +1653,14 @@ function validateDraft(d,s){
    for(const key of ['leftReps','rightReps'])if(set[key]!==undefined&&(!Number.isInteger(set[key])||set[key]<0))throw Error('Invalid draft side counts');
   }
  }
+ if(d.cooldownRows!==undefined){
+  if(!Array.isArray(d.cooldownRows)||!d.cooldownRows.length||d.cooldownRows.length>8)throw Error('Invalid cooldown pacing');
+  for(const row of d.cooldownRows)if(!object(row)||typeof row.name!=='string'||![1,2].includes(row.sides)||!number(row.secondsPerSide)||!number(row.maxSecondsPerSide)||row.maxSecondsPerSide<row.secondsPerSide||row.maxSecondsPerSide>Math.max(row.secondsPerSide,180))throw Error('Invalid cooldown hold range');
+  if(Math.abs(d.cooldownRows.reduce((n,r)=>n+r.secondsPerSide*r.sides,0)-d.plan.budget.cooldown*60)>1e-6)throw Error('Cooldown baseline does not match budget');
+  if(d.cooldownIndex!==undefined&&(!Number.isSafeInteger(d.cooldownIndex)||d.cooldownIndex<0||d.cooldownIndex>d.cooldownRows.reduce((n,r)=>n+r.sides,0)))throw Error('Invalid cooldown position');
+  if(d.cooldownExtra!==undefined){if(!object(d.cooldownExtra))throw Error('Invalid cooldown extensions');for(const [key,value]of Object.entries(d.cooldownExtra)){const row=d.cooldownRows[key];if(!/^(0|[1-9][0-9]*)$/.test(key)||!row||!number(value)||value>row.maxSecondsPerSide-row.secondsPerSide)throw Error('Invalid cooldown extension');}}
+ }
+ if(d.clock?.cooldownRow!==undefined){const row=d.cooldownRows?.[d.clock.cooldownRow];if(!Number.isSafeInteger(d.clock.cooldownRow)||!row||!Number.isSafeInteger(d.clock.cooldownSide)||d.clock.cooldownSide<0||d.clock.cooldownSide>=row.sides)throw Error('Invalid cooldown clock position');}
  if(d.clock!==undefined&&d.clock!==null&&(!object(d.clock)||typeof d.clock.label!=='string'||typeof d.clock.running!=='boolean'||!number(d.clock.remaining)||d.clock.running&&!number(d.clock.endAt)))throw Error('Invalid draft clock');
  if(d.calendarVersion!==undefined&&d.calendarVersion!==1)throw Error('Invalid calendar version');
  if(d.timerVersion!==undefined&&d.timerVersion!==3)throw Error('Invalid timer version');

@@ -15,3 +15,9 @@ test('negative sets rejected',()=>assert.throws(()=>E.validateBackup({...b,sessi
 test('invalid focus rejected',()=>assert.throws(()=>E.validateBackup({...b,trainingPreferences:{...b.trainingPreferences,focus:'oops'}})));
 test('duplicate draft identity rejected',()=>assert.throws(()=>E.validateBackup({...b,sessions:[ss,{...ss,id:'s2',draftId:'d'},{...ss,id:'s3',draftId:'d'}]})));
 console.log(passed+'/8 backup integrity checks passed');
+{
+ const N=require('../notebook'),T=require('../session-timer'),s=require('./fixtures/core-window.cjs').fresh(45),plan=E.plan(s,{now:'2026-01-05'}),d={notebookVersion:1,timerVersion:3,timerMode:'manual',stage:'warmup',date:'2026-01-05',started:'2026-01-05T08:00:00Z',plan,items:N.newItems(plan),cooldownRows:N.cooldownMovements(s,plan,{now:'2026-01-05'}).rows};
+ T.cooldown(d,0);T.add(d,30,0);assert.ok(E.validateBackup({...s,workoutDraft:JSON.parse(JSON.stringify(d))}));
+ for(const mutate of [x=>x.cooldownRows[0].maxSecondsPerSide=999,x=>x.cooldownRows[0].secondsPerSide=0,x=>x.cooldownExtra={0:999},x=>x.cooldownIndex=99,x=>x.clock.cooldownSide=7]){const bad=structuredClone(d);mutate(bad);assert.throws(()=>E.validateBackup({...s,workoutDraft:bad}));}
+ console.log('PASS extended cooldown backup round-trip and rejected invalid ranges, budgets, extensions and side positions');
+}

@@ -49,3 +49,33 @@ focused preparation browser suite was rerun after refining unloaded hinge/hip
 instructions. Source reconciliation, generated curriculum/integration reports,
 product contract, coaching-rule source anchors, syntax and diff checks passed.
 CI and deployed DEV verification are separate from this local receipt.
+
+## Optional longer cooldown holds
+
+User-approved follow-up: the engine now exposes optional upper windows, normally
+three minutes per side/pose; the basic wrist slot stays at its allocated duration.
+The lower windows still sum to ten minutes. The five-slot grip routine can run
+10–20 minutes if every optional hold is extended. The exact caps and interface
+are app adaptations, not a new universal Wildman dose (especially #126/#132).
+No main work or warmup is removed to accommodate optional extra cooldown time.
+
+New drafts snapshot their cooldown rows. Start cooldown timer loads each pose
+and side separately. Expiry pauses for the user's decision; Add 30 seconds stays
+within the displayed cap. Extensions are chosen on the first side and mirrored
+to the second; independent second-side extension is unavailable. Next movement /
+side remains voluntary. Offline reload preserves rows, position and extensions.
+Old drafts without these rows retain their original timer; no data migration.
+Neither prescribed nor extended windows record completed physical work or earn
+progression. Timer-regression and browser-focused-preparation exercise these
+contracts, including exact 600/1200-second endpoints and no record mutation.
+
+Draft validation also checks baseline sums, hold caps, extension amounts and side
+positions. Backup-integrity tests round-trip a valid extended cooldown and reject
+malformed values. Browser tests caught and repaired a disclosure-state bug so
+Start cooldown timer actually opens the pacing controls.
+
+Flexible-hold batch verification: all 108 retained Node/setup commands and all
+11 browser suites passed. The preparation browser suite passed after correcting
+the timer disclosure; storage/backup browser checks were rerun after draft-field
+validation. Baseline/maximum pacing, mirrored sides, caps and no physical-work
+credit have direct timer tests. Production remains unchanged.
