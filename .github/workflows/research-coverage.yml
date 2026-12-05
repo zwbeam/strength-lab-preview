@@ -212,6 +212,7 @@ jobs:
           node tests/time-budget-feasibility.js
           node tests/preparation-routing.js
           node tests/preparation-engine.js
+          node tests/preparation-year-replay.js
           node tests/load-evidence.js
           node tests/stall-recovery.js
           node tests/alternate-volume-cycle.js

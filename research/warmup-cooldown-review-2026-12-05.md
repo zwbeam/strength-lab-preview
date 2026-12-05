@@ -79,3 +79,39 @@ Flexible-hold batch verification: all 108 retained Node/setup commands and all
 the timer disclosure; storage/backup browser checks were rerun after draft-field
 validation. Baseline/maximum pacing, mirrored sides, caps and no physical-work
 credit have direct timer tests. Production remains unchanged.
+
+## 52-week generated-workout replay
+
+`tests/preparation-year-replay.js` is now an active CI regression. Reproduce and
+export the deterministic result with:
+
+```
+STRENGTH_LAB_PREPARATION_REPORT=/tmp/preparation-year-results.json node tests/preparation-year-replay.js
+```
+
+The recorded result is `research/preparation-year-replay-results.json`. Eight
+52-week scenarios each generate 125 actual strength workouts after 18 mobility
+days and 13 missed/absence opportunities: 1,000 workouts total. Scenarios cover
+beginner mixed tools, 30/60-minute mixed training, matched double kettlebells,
+matched double clubs, explicit club-warmup-only use, a single 12kg bell, and
+conditioning preference. Actual generated movements include snatches, complexes
+and both paired modalities. A three-week absence, periodic mobility weeks,
+30-minute weeks/days and low-readiness sessions are included.
+
+All generated workouts fit their selected duration; none is empty. Every routine
+retains eight minutes of warmup and ten minutes of baseline cooldown. Checks
+preserve extension/flexion/rotation/hips, add grip work without replacing flexion,
+exercise both simple hip choices, verify genuinely owned/familiar half-load KB
+primers or unloaded fallback, respect exclusive club roles, and preserve saved
+selection across the next day. Optional timer windows are capped at 20 minutes,
+match both sides, and leave main prescriptions and training state unchanged.
+Monthly-style backup round trips remain valid. Limited 12kg-only equipment never
+receives an imaginary lighter kettlebell. Eligibility metadata is not counted as
+loaded preparation when an explicit warmup-club choice takes precedence.
+
+Simulation assumptions: users complete the recorded work cleanly and explicitly
+confirm offered new skills after learning them outside the simulation. Familiar
+fixtures begin with self-reported technical familiarity, not invented completed
+history. This verifies prescribing and pacing contracts over a year; it does not
+certify physical technique, individual stretch tolerance, or resolve the separate
+five-year recurrence and large-history persistence findings.

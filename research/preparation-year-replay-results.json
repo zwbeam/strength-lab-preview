@@ -1,0 +1,275 @@
+{
+  "baseCommit": "5c23b32",
+  "weeks": 52,
+  "sourceBoundary": "Wildman principles with explicitly app-chosen selection, budgets and extension caps; no physical technique certification.",
+  "scenarios": [
+    {
+      "name": "beginner-mixed-45",
+      "defaultMinutes": 45,
+      "workouts": 125,
+      "mobilityDays": 18,
+      "missed": 13,
+      "empty": 0,
+      "lowReadiness": 12,
+      "shortWorkouts": 19,
+      "loadedKbPrimers": 0,
+      "loadedClubWarmups": 0,
+      "hipSources": [
+        126,
+        135
+      ],
+      "movements": [
+        "carry",
+        "cast",
+        "circles",
+        "clean",
+        "complexCleanPress",
+        "front",
+        "press",
+        "row",
+        "singleArmSwing",
+        "snatch",
+        "squat",
+        "swing"
+      ],
+      "modalities": [
+        "singleClub",
+        "singleKb"
+      ],
+      "maxOptionalCooldownSeconds": 1200
+    },
+    {
+      "name": "mixed-30",
+      "defaultMinutes": 30,
+      "workouts": 125,
+      "mobilityDays": 18,
+      "missed": 13,
+      "empty": 0,
+      "lowReadiness": 12,
+      "shortWorkouts": 125,
+      "loadedKbPrimers": 0,
+      "loadedClubWarmups": 0,
+      "hipSources": [
+        126,
+        135
+      ],
+      "movements": [
+        "carry",
+        "cast",
+        "circles",
+        "clean",
+        "complexCleanPress",
+        "front",
+        "press",
+        "row",
+        "singleArmSwing",
+        "squat",
+        "swing"
+      ],
+      "modalities": [
+        "singleClub",
+        "singleKb"
+      ],
+      "maxOptionalCooldownSeconds": 1200
+    },
+    {
+      "name": "mixed-60",
+      "defaultMinutes": 60,
+      "workouts": 125,
+      "mobilityDays": 18,
+      "missed": 13,
+      "empty": 0,
+      "lowReadiness": 12,
+      "shortWorkouts": 19,
+      "loadedKbPrimers": 65,
+      "loadedClubWarmups": 0,
+      "hipSources": [
+        126,
+        135
+      ],
+      "movements": [
+        "carry",
+        "cast",
+        "circles",
+        "clean",
+        "clubInside",
+        "clubOutside",
+        "complexCleanPress",
+        "front",
+        "press",
+        "row",
+        "singleArmSwing",
+        "squat",
+        "swing"
+      ],
+      "modalities": [
+        "singleClub",
+        "singleKb"
+      ],
+      "maxOptionalCooldownSeconds": 1200
+    },
+    {
+      "name": "double-kettlebell-45",
+      "defaultMinutes": 45,
+      "workouts": 125,
+      "mobilityDays": 18,
+      "missed": 13,
+      "empty": 0,
+      "lowReadiness": 12,
+      "shortWorkouts": 19,
+      "loadedKbPrimers": 0,
+      "loadedClubWarmups": 0,
+      "hipSources": [
+        126,
+        135
+      ],
+      "movements": [
+        "clean",
+        "doubleClean",
+        "doubleDeadlift",
+        "doublePress",
+        "doubleSquat",
+        "press",
+        "singleRackSquat",
+        "squat",
+        "swing"
+      ],
+      "modalities": [
+        "doubleKb",
+        "singleKb"
+      ],
+      "maxOptionalCooldownSeconds": 1200
+    },
+    {
+      "name": "double-club-60",
+      "defaultMinutes": 60,
+      "workouts": 125,
+      "mobilityDays": 18,
+      "missed": 13,
+      "empty": 0,
+      "lowReadiness": 12,
+      "shortWorkouts": 19,
+      "loadedKbPrimers": 0,
+      "loadedClubWarmups": 0,
+      "hipSources": [
+        126,
+        135
+      ],
+      "movements": [
+        "cast",
+        "clubInside",
+        "clubOutside",
+        "clubShield",
+        "doubleClubPullover",
+        "doubleClubSwingClean",
+        "doubleClubTechnicalSwipe"
+      ],
+      "modalities": [
+        "doubleClub",
+        "singleClub"
+      ],
+      "maxOptionalCooldownSeconds": 1200
+    },
+    {
+      "name": "club-warmup-only-45",
+      "defaultMinutes": 45,
+      "workouts": 125,
+      "mobilityDays": 18,
+      "missed": 13,
+      "empty": 0,
+      "lowReadiness": 12,
+      "shortWorkouts": 19,
+      "loadedKbPrimers": 0,
+      "loadedClubWarmups": 125,
+      "hipSources": [
+        126,
+        135
+      ],
+      "movements": [
+        "carry",
+        "clean",
+        "complexCleanPress",
+        "complexCleanSquatPress",
+        "press",
+        "row",
+        "singleArmSwing",
+        "singleRackSquat",
+        "snatch",
+        "squat",
+        "swing"
+      ],
+      "modalities": [
+        "singleKb"
+      ],
+      "maxOptionalCooldownSeconds": 1200
+    },
+    {
+      "name": "single-12kg-only-45",
+      "defaultMinutes": 45,
+      "workouts": 125,
+      "mobilityDays": 18,
+      "missed": 13,
+      "empty": 0,
+      "lowReadiness": 12,
+      "shortWorkouts": 19,
+      "loadedKbPrimers": 0,
+      "loadedClubWarmups": 0,
+      "hipSources": [
+        126,
+        135
+      ],
+      "movements": [
+        "carry",
+        "clean",
+        "complexCleanPress",
+        "press",
+        "row",
+        "singleArmSwing",
+        "singleRackSquat",
+        "squat",
+        "swing"
+      ],
+      "modalities": [
+        "singleKb"
+      ],
+      "maxOptionalCooldownSeconds": 1200
+    },
+    {
+      "name": "conditioning-mixed-60",
+      "defaultMinutes": 60,
+      "workouts": 125,
+      "mobilityDays": 18,
+      "missed": 13,
+      "empty": 0,
+      "lowReadiness": 12,
+      "shortWorkouts": 19,
+      "loadedKbPrimers": 68,
+      "loadedClubWarmups": 0,
+      "hipSources": [
+        126,
+        135
+      ],
+      "movements": [
+        "carry",
+        "cast",
+        "circles",
+        "clean",
+        "clubInside",
+        "clubOutside",
+        "complexCleanPress",
+        "front",
+        "press",
+        "row",
+        "singleArmSwing",
+        "squat",
+        "swing"
+      ],
+      "modalities": [
+        "singleClub",
+        "singleKb"
+      ],
+      "maxOptionalCooldownSeconds": 1200
+    }
+  ],
+  "totalWorkouts": 1000
+}

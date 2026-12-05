@@ -1,5 +1,10 @@
 # Development status — fundamental reset
 
+Preparation now has an active eight-scenario 52-week replay: 1,000 actual generated
+workouts covering all four tool modalities, limited gear, interruptions and optional
+cooldown pacing. See research/preparation-year-replay-results.json; physical and
+separate long-term acceptance limits remain explicit in the source review.
+
 Flexible cooldown follow-up: ten-minute baseline plus optional longer hold ranges.
 New drafts snapshot per-pose pacing; first-side extensions mirror to the other
 side and remain optional/capped, with no training credit. Old drafts retain their
