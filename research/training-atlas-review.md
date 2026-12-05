@@ -7,8 +7,9 @@ This batch adds two educational movement webs with separate handling branches:
 2. Paired implements: double kettlebells; double clubs.
 
 The visible web shows families, preparation paths and documented combinations.
-Expandable video lists hold the detailed source lessons and variants, so hundreds
-of clips do not become hundreds of user-managed programs. The supplied archive
+The research catalog preserves the detailed source lessons and variants. The app
+shows only explicitly curated videos for the box being viewed, so hundreds of
+clips do not become hundreds of user-managed programs or a large dialog dump. The supplied archive
 has 720 records, 719 usable; #441 is excluded. A complete disposition/hash ledger
 is in training-atlas-inventory.json. The title inventory identifies 452 tool-lesson
 entries; these are video entries, not 452 unique or compulsory exercises. Repeated
@@ -31,7 +32,8 @@ clean/press with hip drops (#318), deadlift/row (#472), and double clean/push-up
 (#172). Related rotational and club combinations remain accessible as source
 lessons. Advanced reference material does not silently activate a coach path.
 
-Tetris and heavy/light are separate visual explanations with video dropdowns.
+Tetris and heavy/light are focused boxes in the teaching web; their small visual
+examples appear only when the corresponding box is selected.
 #404, #548 and #606 present different example program layouts; none is copied as
 the user's compulsory calendar. #403/#228 explain heavy/light demand and lower
 total work on the heavier exposure; the displayed 16kg/24kg get-up arithmetic is
@@ -62,12 +64,39 @@ progression methods, equipment restrictions and saved custom complexes remain.
 The maps do not modify prescriptions or add earned technique/progression credit.
 The proposed Training Log complex-library move is a separate interface task.
 
-The app has a readable horizontally scrolling map on small screens, an overview
-on wider screens, a view-size control, a text connection list, native disclosure
-controls, keyboard-accessible nodes and local descriptions. Source dropdowns show
-video titles linked directly to the indexed YouTube URLs. Diagrams, lists and
-explanations work offline; playing YouTube videos requires a connection. No CDN
-or graph-rendering service is required. No storage migration or production change.
+## Current focused Learn presentation
+
+Five prominent choices expose single kettlebell, club, double kettlebell, double
+club and training teachings. Club maps have no hidden single/paired parent fold.
+Only one web is open at a time. Wide screens fit the overview; readable-size
+scrolling remains available on phones. Colors follow the source box through the
+route and arrowhead; hover or keyboard focus emphasizes connected lines. Solid,
+dashed, dotted and undirected lines preserve the distinction between a learning
+route, combination, alternative and related idea.
+
+Each box shows its foundational, skill-building, intermediate/advanced or teaching
+role, a short explanation, incoming connections and a small visible list of only
+its curated videoIds. Incoming movement/teaching buttons allow backward browsing
+inside the dialog. Family keyword matches and the 452-entry research catalog do
+not expand the dialog. Stage labels describe the teaching route rather than
+personal readiness; advanced double-club preparation is labeled accordingly.
+
+Sixteen teaching boxes cover Tetris, heavy/light, fundamentals, volume, density,
+complexity, load, recovery, mobility, warmup, cooldown, equipment, time under
+tension, club methods, structure/breathing and supporting/back-burner work. Their
+13 connections carry exact source anchors; cycle-end choices are alternatives.
+#549 describes supporting work, not a universal strength-maintenance formula.
+#579 describes different breathing methods for different loads/purposes, rather
+than one breathing script for every movement. Each topic has its own short video
+list. Tetris and heavy/light visual examples live inside their boxes; the volume
+box links to the three cycle-end options.
+
+The original written movement instructions and skill-review controls remain in a
+single secondary disclosure. The long duplicate principles page and broad video
+lists are removed from the active Learn presentation. All research archives and
+source indexing remain recoverable. No training settings, completed records,
+progression methods or saved custom complexes are changed. No storage migration.
+Map content and diagrams work offline; playing YouTube requires a connection.
 
 ## Reproduce
 
@@ -94,3 +123,9 @@ source reconciliation, coaching rules, generated curriculum/integration reports,
 syntax, offline assets and suite coverage checks passed. Additional movement-
 method videos (#120/#366/#423/#658/#666) are references, not newly adopted doses.
 The same synthetic browser fixtures leave real user data untouched.
+
+Focused-presentation verification adds per-box exact video-list assertions,
+source-arrow color/arrowhead checks, stage explanations, incoming navigation,
+visible club selectors, one-open-web behavior and all sixteen teaching boxes.
+The first browser attempt had no local HTTP server; after starting it, all browser
+suites were rerun. This was test setup, not a suppressed application failure.

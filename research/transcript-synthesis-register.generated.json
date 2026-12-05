@@ -8,8 +8,8 @@
       441
     ],
     "archiveWords": 954966,
-    "identityLinkedSources": 144,
-    "boundedExcerptLinkedSources": 133,
+    "identityLinkedSources": 147,
+    "boundedExcerptLinkedSources": 137,
     "fullTextDispositions": 97,
     "remainingFullTextDispositions": 622,
     "wholeTranscriptIntegrationCertified": 0,
@@ -5043,7 +5043,8 @@
         "cooldown-fidelity-evidence.json",
         "mobility-engine-evidence.json",
         "preparation-engine-evidence.json",
-        "preparation-fulltext-synthesis-evidence.json"
+        "preparation-fulltext-synthesis-evidence.json",
+        "training-atlas-evidence.json"
       ],
       "boundedExcerptEvidence": [
         "cooldown-fidelity-evidence.json",
@@ -5130,7 +5131,8 @@
       "identityEvidence": [
         "cooldown-fidelity-evidence.json",
         "preparation-engine-evidence.json",
-        "preparation-fulltext-synthesis-evidence.json"
+        "preparation-fulltext-synthesis-evidence.json",
+        "training-atlas-evidence.json"
       ],
       "boundedExcerptEvidence": [
         "cooldown-fidelity-evidence.json",
@@ -6171,7 +6173,9 @@
       "identityEvidence": [
         "training-atlas-evidence.json"
       ],
-      "boundedExcerptEvidence": []
+      "boundedExcerptEvidence": [
+        "training-atlas-evidence.json"
+      ]
     },
     {
       "id": 228,
@@ -6873,7 +6877,8 @@
         "core-follow-up-multiple-evidence.json",
         "core-history-order-evidence.json",
         "core-retention-order-evidence.json",
-        "developing-continuity-evidence.json"
+        "developing-continuity-evidence.json",
+        "training-atlas-evidence.json"
       ]
     },
     {
@@ -7252,7 +7257,8 @@
       "usable": true,
       "wholeTranscriptDisposition": "pending-full-content-disposition",
       "identityEvidence": [
-        "mobility-engine-evidence.json"
+        "mobility-engine-evidence.json",
+        "training-atlas-evidence.json"
       ],
       "boundedExcerptEvidence": [
         "mobility-engine-evidence.json"
@@ -8202,7 +8208,8 @@
         "developing-continuity-evidence.json",
         "optional-admission-evidence.json",
         "programming-fulltext-synthesis-evidence.json",
-        "programming-synthesis-evidence.json"
+        "programming-synthesis-evidence.json",
+        "training-atlas-evidence.json"
       ]
     },
     {
@@ -8271,7 +8278,9 @@
       "identityEvidence": [
         "training-atlas-evidence.json"
       ],
-      "boundedExcerptEvidence": []
+      "boundedExcerptEvidence": [
+        "training-atlas-evidence.json"
+      ]
     },
     {
       "id": 411,
@@ -9864,8 +9873,12 @@
       "words": 485,
       "usable": true,
       "wholeTranscriptDisposition": "pending-full-content-disposition",
-      "identityEvidence": [],
-      "boundedExcerptEvidence": []
+      "identityEvidence": [
+        "training-atlas-evidence.json"
+      ],
+      "boundedExcerptEvidence": [
+        "training-atlas-evidence.json"
+      ]
     },
     {
       "id": 550,
@@ -9884,7 +9897,8 @@
         "preparation-engine-evidence.json",
         "preparation-fulltext-synthesis-evidence.json",
         "retained-club-preparation-evidence.json",
-        "session-ceiling-evidence.json"
+        "session-ceiling-evidence.json",
+        "training-atlas-evidence.json"
       ],
       "boundedExcerptEvidence": [
         "automatic-core-cycle-evidence.json",
@@ -10020,7 +10034,9 @@
       "words": 1426,
       "usable": true,
       "wholeTranscriptDisposition": "pending-full-content-disposition",
-      "identityEvidence": [],
+      "identityEvidence": [
+        "training-atlas-evidence.json"
+      ],
       "boundedExcerptEvidence": []
     },
     {
@@ -10222,8 +10238,12 @@
       "words": 1193,
       "usable": true,
       "wholeTranscriptDisposition": "pending-full-content-disposition",
-      "identityEvidence": [],
-      "boundedExcerptEvidence": []
+      "identityEvidence": [
+        "training-atlas-evidence.json"
+      ],
+      "boundedExcerptEvidence": [
+        "training-atlas-evidence.json"
+      ]
     },
     {
       "id": 580,
@@ -10457,7 +10477,8 @@
       "usable": true,
       "wholeTranscriptDisposition": "pending-full-content-disposition",
       "identityEvidence": [
-        "mobility-engine-evidence.json"
+        "mobility-engine-evidence.json",
+        "training-atlas-evidence.json"
       ],
       "boundedExcerptEvidence": [
         "mobility-engine-evidence.json"
@@ -10554,7 +10575,8 @@
         "curriculum-strategy-evidence.json",
         "optional-admission-evidence.json",
         "programming-fulltext-synthesis-evidence.json",
-        "programming-synthesis-evidence.json"
+        "programming-synthesis-evidence.json",
+        "training-atlas-evidence.json"
       ]
     },
     {
@@ -11282,11 +11304,13 @@
       "wholeTranscriptDisposition": "pending-full-content-disposition",
       "identityEvidence": [
         "mobility-engine-evidence.json",
-        "preparation-engine-evidence.json"
+        "preparation-engine-evidence.json",
+        "training-atlas-evidence.json"
       ],
       "boundedExcerptEvidence": [
         "mobility-engine-evidence.json",
-        "preparation-engine-evidence.json"
+        "preparation-engine-evidence.json",
+        "training-atlas-evidence.json"
       ]
     },
     {

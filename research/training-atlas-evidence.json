@@ -25,7 +25,8 @@
       "hashBasis": "raw source.text UTF-8",
       "quotes": [
         "seven families of movements",
-        "pull over squats or pull over squat presses or pull over press squats"
+        "pull over squats or pull over squat presses or pull over press squats",
+        "time under tension is the key here"
       ]
     },
     {
@@ -81,7 +82,9 @@
       "url": "https://www.youtube.com/watch?v=GBhcU6g7FfU",
       "sha256": "0e9a874140bcf0ba0d411589741f7532b2930bb1f3292ee1490403d7298826c2",
       "hashBasis": "raw source.text UTF-8",
-      "quotes": []
+      "quotes": [
+        "change the complexity"
+      ]
     },
     {
       "id": 228,
@@ -99,7 +102,9 @@
       "url": "https://www.youtube.com/watch?v=LH5Na78H1pk",
       "sha256": "16645fd95114060d7c337a674bd007519fd6b8d0029f8de5c1968c988ecb4713",
       "hashBasis": "raw source.text UTF-8",
-      "quotes": []
+      "quotes": [
+        "three to five reps and add volume"
+      ]
     },
     {
       "id": 318,
@@ -141,7 +146,10 @@
       "url": "https://www.youtube.com/watch?v=sAcBo4H__hE",
       "sha256": "0d099957e23306ec84dbcdef69940c869c35b26d50ad8117fa6b5e84204a11b4",
       "hashBasis": "raw source.text UTF-8",
-      "quotes": []
+      "quotes": [
+        "recovery is very important",
+        "cool down is almost always left out"
+      ]
     },
     {
       "id": 410,
@@ -150,7 +158,9 @@
       "url": "https://www.youtube.com/watch?v=HuNB0kfiUXk",
       "sha256": "87aeccb072e72aa2970f4fe927c3a0c8874df9315bcade43b92c635c56a5cd54",
       "hashBasis": "raw source.text UTF-8",
-      "quotes": []
+      "quotes": [
+        "after we finish our volume cycle we can have three options"
+      ]
     },
     {
       "id": 411,
@@ -258,7 +268,10 @@
       "url": "https://www.youtube.com/watch?v=-DoSWaLHDGc",
       "sha256": "a7d43f3fb2c4fdb95a0f7deeab2fc4c46bc17810b9dc8748dda01c1fea9a2eb9",
       "hashBasis": "raw source.text UTF-8",
-      "quotes": []
+      "quotes": [
+        "a heavy day and a light day",
+        "on our off days we would do joint mobility"
+      ]
     },
     {
       "id": 623,
@@ -369,6 +382,93 @@
       "hashBasis": "raw source.text UTF-8",
       "quotes": [],
       "role": "Additional movement-method video reference; no new automatic programming formula is adopted by the map."
+    },
+    {
+      "id": 130,
+      "title": "Cool down postures 1 - the Sphinx for spinal extension. Crucial for heavy lifters",
+      "file": "sources-04.json",
+      "url": "https://www.youtube.com/watch?v=9tC6sVlnpqY",
+      "sha256": "9fac734dd2578a00c9665c856a5d944fd6e911d4472cbda1384f1754028fae62",
+      "hashBasis": "raw source.text UTF-8",
+      "quotes": []
+    },
+    {
+      "id": 136,
+      "title": "Cooldown 4 - Pigeon pose - open your hips for better quality of Life",
+      "file": "sources-04.json",
+      "url": "https://www.youtube.com/watch?v=bTGOsMbRvPI",
+      "sha256": "f82ff46baf100c8104e211025e6f4b177de39d31c20a5c12910e6db086fc8939",
+      "hashBasis": "raw source.text UTF-8",
+      "quotes": []
+    },
+    {
+      "id": 322,
+      "title": "Kettlebell 40: spinal rock - a bridge movement to build toward the deck squat",
+      "file": "sources-10.json",
+      "url": "https://www.youtube.com/watch?v=gHXlPcStsgQ",
+      "sha256": "5f58d052cd1e0ddd2bb31312f00d891ffa4779015bf48e7686953f77c7e4c8a4",
+      "hashBasis": "raw source.text UTF-8",
+      "quotes": []
+    },
+    {
+      "id": 549,
+      "title": "Program Design 6 - Intro to Back burner training",
+      "file": "sources-18.json",
+      "url": "https://www.youtube.com/watch?v=KnWw8IQLg0c",
+      "sha256": "d601ca25333dda9cc0ff5e80309d90d02a01a0240653db448ce9332614d2272b",
+      "hashBasis": "raw source.text UTF-8",
+      "quotes": [
+        "back-burner training is an ancillary idea to the primary focus"
+      ]
+    },
+    {
+      "id": 550,
+      "title": "Program Design 8 - Basic Warmup",
+      "file": "sources-18.json",
+      "url": "https://www.youtube.com/watch?v=HbFuRSv_gD0",
+      "sha256": "392cb065c3a2d72ed057141a36ceeef635ee3bc92282c658c9401a506777335b",
+      "hashBasis": "raw source.text UTF-8",
+      "quotes": []
+    },
+    {
+      "id": 561,
+      "title": "Recovering from injury or from potential injury -  Nerd Math series",
+      "file": "sources-18.json",
+      "url": "https://www.youtube.com/watch?v=rUdFrgwgbiI",
+      "sha256": "d1432ebffe989a1101f19d6f3f81db1836005c250a83bddea02a448aa2b1ad61",
+      "hashBasis": "raw source.text UTF-8",
+      "quotes": []
+    },
+    {
+      "id": 579,
+      "title": "Single Breath / Double Breath :  Breathing Techniques for Kettlebells -",
+      "file": "sources-19.json",
+      "url": "https://www.youtube.com/watch?v=Aqa3LQTzz8k",
+      "sha256": "40542c866839cfc0da00fe805b4d909e2a32941e4f1043416f676aa293d73aad",
+      "hashBasis": "raw source.text UTF-8",
+      "quotes": [
+        "specific breathing techniques depending on what you want to accomplish"
+      ]
+    },
+    {
+      "id": 599,
+      "title": "Strong and fit mobility program announcement",
+      "file": "sources-19.json",
+      "url": "https://www.youtube.com/watch?v=kOtP_KsyHiU",
+      "sha256": "a6864b4eadd8cbd53070233e7ddb6e6068e7f7e9a9a7fa3301b6756580f338c8",
+      "hashBasis": "raw source.text UTF-8",
+      "quotes": []
+    },
+    {
+      "id": 670,
+      "title": "Warm Up design considerations overview : Nerd Math Adjacent",
+      "file": "sources-22.json",
+      "url": "https://www.youtube.com/watch?v=gREzS95HR9Y",
+      "sha256": "bab2633d5cce6b63aa5e3a284abe2dcd73fcadf090d7ec913699ec9eb0853ebf",
+      "hashBasis": "raw source.text UTF-8",
+      "quotes": [
+        "prime the patterns used in the workout"
+      ]
     }
   ],
   "summary": {
@@ -378,7 +478,8 @@
       441
     ],
     "indexedToolLessons": 452,
-    "reviewedConnections": 44
+    "reviewedConnections": 44,
+    "teachingConnections": 13
   },
   "principles": [
     "Six fundamental kettlebell families (#631/#288); drill breakdowns build toward more complex versions without requiring every possible variation.",
@@ -391,10 +492,14 @@
   ],
   "appDecisions": [
     "Keep two map groups: single implements and paired implements, with four distinct handling views. The arrangement, broad family grouping, related-variation lines and responsive presentation are editorial navigation, not new source-authored exercises or engine gates.",
-    "Show all indexed tool lesson titles and original YouTube URLs in expandable lists. Compilations and repeated videos do not count as distinct compulsory movements. A reviewed title inventory is not complete full-text instructional certification.",
     "Directed teaching/component connections use exact transcript anchors. Related-variation lines have no prerequisite arrow. Cross-source examples are kept separate instead of invented universal ladders.",
     "Implementation badges identify current coach families and source-supported combinations with app doses; advanced reference branches do not silently become prescriptions. Existing histories, settings, timers and workout algorithms are unchanged.",
-    "References open YouTube only on user action. Map data, diagrams and explanatory text remain available offline. Diagram size is an ephemeral reading control, not a training setting."
+    "References open YouTube only on user action. Map data, diagrams and explanatory text remain available offline. Diagram size is an ephemeral reading control, not a training setting.",
+    "Retain the complete source index as research data, while removing broad family/video dumps from the Learn dialogs. A box explains its teaching role and incoming learning/component connections, followed by a small visible list of directly related videos.",
+    "Expose all four tool maps through a prominent picker and single-level map cards, so club and double-club webs are not hidden under paired/single parent disclosures.",
+    "Programming topics use their own interactive sixteen-box teaching web: Tetris, heavy/light, fundamentals, volume, density, complexity, load, recovery, mobility, warmup, cooldown, equipment, time under tension, club methods, breathing and supporting/back-burner work.",
+    "Arrows and their arrowheads match the source box color; line style preserves progression/component/choice/related semantics. Pointer and keyboard focus emphasize connected routes. The color/level display never changes training state.",
+    "Keep existing written movement instruction and its skill-review controls in one secondary disclosure, preserving practical instruction and saved custom-complex support without duplicating a long principles page."
   ],
   "artifacts": [
     "research/training-atlas-spec.cjs",
@@ -411,5 +516,12 @@
     "No claim of every theoretically possible complex: #483 explicitly describes unbounded combinations. The inventory accounts for the supplied 720 source records, excluding #441.",
     "The 452 indexed lesson entries include variants, compilations and repeated teachings. Only the 44 explicitly anchored connections are represented as reviewed teaching relationships; the catalog does not certify every technique or prescribe every variation.",
     "No physical technique or real-device acceptance is inferred. Separate five-year recurrence and large-history persistence findings remain open."
-  ]
+  ],
+  "learningPresentation": {
+    "revision": 2,
+    "teachingTopics": 16,
+    "teachingConnections": 13,
+    "curation": "Each movement or teaching box displays only its explicitly curated videoIds. Family keyword matching and the full archive index never expand the dialog video list.",
+    "stages": "Editorial teaching-stage labels describe foundational families, drills, intermediate/advanced branches and combinations; they are not a new personal readiness or calendar gate."
+  }
 }

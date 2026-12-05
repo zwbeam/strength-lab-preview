@@ -1,5 +1,11 @@
 # Development status — fundamental reset
 
+Learn refinement: all four tool webs and a sixteen-topic teaching web have visible
+selectors, colored routes and one-open-web browsing. Boxes show teaching stage,
+incoming connections and only curated direct videos. Broad video dumps and the
+duplicate principles page are removed; written instructions/skill reviews remain.
+See research/training-atlas-review.md; do not restore broad per-box video matching.
+
 Learn now includes two movement webs (four handling branches), Tetris/heavy-light
 visuals and original-title YouTube dropdowns. Read research/training-atlas-review.md:
 452 indexed video lessons are not 452 required exercises; 44 connections are
