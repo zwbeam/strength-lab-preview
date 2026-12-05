@@ -1,5 +1,10 @@
 # Development status — fundamental reset
 
+Learn now includes two movement webs (four handling branches), Tetris/heavy-light
+visuals and original-title YouTube dropdowns. Read research/training-atlas-review.md:
+452 indexed video lessons are not 452 required exercises; 44 connections are
+source-anchored. Reference branches do not change coach prescriptions or data.
+
 Mobility now delegates to engine.mobilityFor: recent seven-day actual-work focus,
 unloaded twenty-minute movement/hold routine, concise clickable instructions,
 equal-side cues and frozen offline recovery. Read research/mobility-engine-review.md

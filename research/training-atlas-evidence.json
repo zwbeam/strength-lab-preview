@@ -1,0 +1,415 @@
+{
+  "date": "2026-12-05",
+  "baseCommit": "a238529",
+  "scope": "Educational family webs and a title-indexed lesson catalog from the supplied archive, not automatic qualification gates or a claim of fully reviewed instruction for every indexed variation.",
+  "sources": [
+    {
+      "id": 0,
+      "title": "10 Minutes of Kettlebell Nonstop, You Will Get Very Strong | Secret Service Snatch Test",
+      "file": "sources-00.json",
+      "url": "https://www.youtube.com/watch?v=JTOzWVM9d0Y",
+      "sha256": "4460eb139e8ed0beb039b97eb8afebc60ad0061100b313c3d68533a399d14298",
+      "hashBasis": "raw source.text UTF-8",
+      "quotes": [
+        "after the clean and press then we're going to go to the snatch down",
+        "now snatch up one smooth movement up",
+        "after that get to the snatch one smooth movement up"
+      ]
+    },
+    {
+      "id": 3,
+      "title": "2 Hand Heavy Club - Order of operation - strategy for training",
+      "file": "sources-00.json",
+      "url": "https://www.youtube.com/watch?v=CGU8U5OuNvc",
+      "sha256": "28052409a87e215efc1014c67c32792b324b372e601681ec178ea85b6b42a1a2",
+      "hashBasis": "raw source.text UTF-8",
+      "quotes": [
+        "seven families of movements",
+        "pull over squats or pull over squat presses or pull over press squats"
+      ]
+    },
+    {
+      "id": 124,
+      "title": "Complex Turkish Getup - Complex 1 - Add complexity to get more out of lighter kettlebells",
+      "file": "sources-04.json",
+      "url": "https://www.youtube.com/watch?v=dNLd-OF4ydg",
+      "sha256": "a6b2a55eee7451f0a4269ed2ebefaeca0bd03e472e9fd7fea07dd75a92152539",
+      "hashBasis": "raw source.text UTF-8",
+      "quotes": [
+        "we are going to add another cleaning press"
+      ]
+    },
+    {
+      "id": 172,
+      "title": "Full Body Kettlebell: The Man Maker",
+      "file": "sources-05.json",
+      "url": "https://www.youtube.com/watch?v=S5S8k2W6cDA",
+      "sha256": "58138fbac4e2588bd6153e17c64fa7b33b1c985f05e53a8439c6b6aea842061f",
+      "hashBasis": "raw source.text UTF-8",
+      "quotes": [
+        "This is a double clean to a push-up"
+      ]
+    },
+    {
+      "id": 205,
+      "title": "Heavy Club Double Pullover - Double club series - Lots of abs",
+      "file": "sources-06.json",
+      "url": "https://www.youtube.com/watch?v=d6x6YACiUx8",
+      "sha256": "ad2bab8e61531486154080e0cb1ec458468a7c2039d72880e879495f9c134dab",
+      "hashBasis": "raw source.text UTF-8",
+      "quotes": [
+        "you definitely should have done inside circles outside circles single hand and two hand"
+      ]
+    },
+    {
+      "id": 207,
+      "title": "Heavy Club Double Swipe - heavy club foundations - double club series",
+      "file": "sources-06.json",
+      "url": "https://www.youtube.com/watch?v=Ec7n3S5G3Ko",
+      "sha256": "e6dcf17873452ed1e37a794acb5261d558c855396141feb2691d029f90011909",
+      "hashBasis": "raw source.text UTF-8",
+      "quotes": [
+        "the bottom part which is our swing clean to order",
+        "when we put it all together",
+        "we practice the technical swipe"
+      ]
+    },
+    {
+      "id": 227,
+      "title": "Heavy / light Kettlebell training with One weight - Nerd math of kettlebell training",
+      "file": "sources-07.json",
+      "url": "https://www.youtube.com/watch?v=GBhcU6g7FfU",
+      "sha256": "0e9a874140bcf0ba0d411589741f7532b2930bb1f3292ee1490403d7298826c2",
+      "hashBasis": "raw source.text UTF-8",
+      "quotes": []
+    },
+    {
+      "id": 228,
+      "title": "Heavy / light training nerd math ideas to improve your program success with kettlebell training",
+      "file": "sources-07.json",
+      "url": "https://www.youtube.com/watch?v=Sc4ROQ-l7ZU",
+      "sha256": "cdb91b9f24133f5455d1c1955f513dbf56dccd9b8ffa456c23e1cd3f016dbb3f",
+      "hashBasis": "raw source.text UTF-8",
+      "quotes": []
+    },
+    {
+      "id": 288,
+      "title": "Kettlebell -the order of operation of learning",
+      "file": "sources-09.json",
+      "url": "https://www.youtube.com/watch?v=LH5Na78H1pk",
+      "sha256": "16645fd95114060d7c337a674bd007519fd6b8d0029f8de5c1968c988ecb4713",
+      "hashBasis": "raw source.text UTF-8",
+      "quotes": []
+    },
+    {
+      "id": 318,
+      "title": "Kettlebell 38 - intense core training complex movement - half kneeling clean and press to hip drop",
+      "file": "sources-10.json",
+      "url": "https://www.youtube.com/watch?v=f9icxCy02Ks",
+      "sha256": "085250bfaf13d5b13c552c278d1dae5b675e2841ecfcfa20a77d13e50d0a032e",
+      "hashBasis": "raw source.text UTF-8",
+      "quotes": [
+        "practice all the individual pieces of it first"
+      ]
+    },
+    {
+      "id": 335,
+      "title": "Kettlebell 78 Double Clean Squat Press",
+      "file": "sources-11.json",
+      "url": "https://www.youtube.com/watch?v=fWPDPBliCEk",
+      "sha256": "706e56a50b133c3507a65b056acc41ccd05d7a27e78c3530f21ccbe46d91c96e",
+      "hashBasis": "raw source.text UTF-8",
+      "quotes": [
+        "It is a clean. It is a squat. It is a press.",
+        "We did our clean",
+        "Clean. Squat. Press"
+      ]
+    },
+    {
+      "id": 403,
+      "title": "Kettlebell Program Design 2 - Heavy/Light",
+      "file": "sources-13.json",
+      "url": "https://www.youtube.com/watch?v=Q5oU9CLYyqY",
+      "sha256": "feb858263cfa89a607f2ff58d6271d6cd93569bb9b58326ea76b95b721726c6a",
+      "hashBasis": "raw source.text UTF-8",
+      "quotes": []
+    },
+    {
+      "id": 404,
+      "title": "Kettlebell Program Design for Beginners - Tetris of Training Part 1",
+      "file": "sources-13.json",
+      "url": "https://www.youtube.com/watch?v=sAcBo4H__hE",
+      "sha256": "0d099957e23306ec84dbcdef69940c869c35b26d50ad8117fa6b5e84204a11b4",
+      "hashBasis": "raw source.text UTF-8",
+      "quotes": []
+    },
+    {
+      "id": 410,
+      "title": "Kettlebell Snatch Nerd Math part 2 - density cycle",
+      "file": "sources-13.json",
+      "url": "https://www.youtube.com/watch?v=HuNB0kfiUXk",
+      "sha256": "87aeccb072e72aa2970f4fe927c3a0c8874df9315bcade43b92c635c56a5cd54",
+      "hashBasis": "raw source.text UTF-8",
+      "quotes": []
+    },
+    {
+      "id": 411,
+      "title": "Kettlebell Snatch Nerd math video 1 - volume cycle",
+      "file": "sources-13.json",
+      "url": "https://www.youtube.com/watch?v=wHVHxCZlsMg",
+      "sha256": "d091092dc33bc8e592c0f2918ad8d46a8ea5da9c6f53aa1742b1f48c8b731169",
+      "hashBasis": "raw source.text UTF-8",
+      "quotes": []
+    },
+    {
+      "id": 472,
+      "title": "Kettlebell workmanâ€™s deadlift row. A combination movement",
+      "file": "sources-15.json",
+      "url": "https://www.youtube.com/watch?v=MRXE9Ppiu_Q",
+      "sha256": "7032a3a19c97014036427ecb84e5e97080c6a2b5b2785e555fa51b1e5cd1ba45",
+      "hashBasis": "raw source.text UTF-8",
+      "quotes": [
+        "a kettlebell deadlift combined with a kettlebell row"
+      ]
+    },
+    {
+      "id": 483,
+      "title": "MONSTER LIFTS - An introduction",
+      "file": "sources-16.json",
+      "url": "https://www.youtube.com/watch?v=eHdjJExPMW0",
+      "sha256": "e92c4e4e560268b5ce7e5009e54f881b7cdb86dbc83ca643eaece30deaee9895",
+      "hashBasis": "raw source.text UTF-8",
+      "quotes": [
+        "a combination lift is a clean and a press",
+        "you take a clean and you put a squat in the middle and then you do a press",
+        "inside clean outside clean alternating pendulums"
+      ]
+    },
+    {
+      "id": 534,
+      "title": "One Kettlebell, Infinite Complexity | Kettlebell 97 Alternating Circle",
+      "file": "sources-17.json",
+      "url": "https://www.youtube.com/watch?v=4dGqvBamEnk",
+      "sha256": "062b5c2226fa9d9e9772af9b4de013194f52bc7fbc2c4434c417919dcae925e9",
+      "hashBasis": "raw source.text UTF-8",
+      "quotes": [
+        "practice this in pieces first"
+      ]
+    },
+    {
+      "id": 548,
+      "title": "Program Design 4 - Basic Kettlebell, 2 Hand Heavy Club, Single arm Club - Training Tetris",
+      "file": "sources-18.json",
+      "url": "https://www.youtube.com/watch?v=XYuiOsBAvXI",
+      "sha256": "0cdb4d3f1e34f4c8076a90aa4af3133e4b9b693650bff28c68f6b871c2a7dbb2",
+      "hashBasis": "raw source.text UTF-8",
+      "quotes": []
+    },
+    {
+      "id": 578,
+      "title": "Single Arm Heavy Club / Steel Club - order of operation - general training overview",
+      "file": "sources-19.json",
+      "url": "https://www.youtube.com/watch?v=ZPJd77RvVSM",
+      "sha256": "5112fdd99ae57bdaeccc7c85b3b0ab82234b9e1f91df8a57a83cfca8d92469d7",
+      "hashBasis": "raw source.text UTF-8",
+      "quotes": [
+        "those lead us through a series of progressions",
+        "then those lead us to the mill reverse mill and the swipe",
+        "or all the intermediate steps in the middle",
+        "there can be intermediate steps in here"
+      ]
+    },
+    {
+      "id": 581,
+      "title": "Single arm Heavy Club / steel club - order of operation - video 2",
+      "file": "sources-19.json",
+      "url": "https://www.youtube.com/watch?v=3l4bSG5Nd90",
+      "sha256": "235da9a2ab9304ef9558f7562ff833c603113ad58aa0274793e477bda0280f53",
+      "hashBasis": "raw source.text UTF-8",
+      "quotes": []
+    },
+    {
+      "id": 586,
+      "title": "Snatch Press Complex - beginner level - Add a step back Lunge to enhance standing Abs",
+      "file": "sources-19.json",
+      "url": "https://www.youtube.com/watch?v=9-DZXunyYbc",
+      "sha256": "a27809ae3aae1dc529013fbbab5924f02dd6351af21bfe0f2837dac41c2c2e35",
+      "hashBasis": "raw source.text UTF-8",
+      "quotes": [
+        "the opening of this movement is going to be our snatch press",
+        "this is one step beyond the snatch press"
+      ]
+    },
+    {
+      "id": 587,
+      "title": "Snatch Press Step Back Complex 2 - the Harder version",
+      "file": "sources-19.json",
+      "url": "https://www.youtube.com/watch?v=qYDZ4-LINUY",
+      "sha256": "7ef3fce5e8b8ef52eb3553746599b2232d55117d64f3174aab66837015cea461",
+      "hashBasis": "raw source.text UTF-8",
+      "quotes": [
+        "version 2 of a snatch press step back"
+      ]
+    },
+    {
+      "id": 606,
+      "title": "Tetris Training Program Design - Kettlebell and 2 Hand Club - most effective basic program design",
+      "file": "sources-20.json",
+      "url": "https://www.youtube.com/watch?v=-DoSWaLHDGc",
+      "sha256": "a7d43f3fb2c4fdb95a0f7deeab2fc4c46bc17810b9dc8748dda01c1fea9a2eb9",
+      "hashBasis": "raw source.text UTF-8",
+      "quotes": []
+    },
+    {
+      "id": 623,
+      "title": "The Hercules Maker | Kettlebell 82 Double Clean Press Squat",
+      "file": "sources-20.json",
+      "url": "https://www.youtube.com/watch?v=t5fDkX3vjiU",
+      "sha256": "098e46be89fdee1de44755bbb3a14e7efb4e644e6ce7c3d028e5a4fe8c61bc64",
+      "hashBasis": "raw source.text UTF-8",
+      "quotes": [
+        "or we go to double kettle bell training",
+        "changing the order which changes the breathing"
+      ]
+    },
+    {
+      "id": 630,
+      "title": "The Single Most Valuable Shoulder Exercise You Can Do",
+      "file": "sources-21.json",
+      "url": "https://www.youtube.com/watch?v=mvMQGOyImf0",
+      "sha256": "cfbb75915419f682a45d828e8a5f0b6caeccc7f60c690c420e24af74d4a5f651",
+      "hashBasis": "raw source.text UTF-8",
+      "quotes": [
+        "Two hands, which builds to single hand, which builds to the mill pattern",
+        "single hand, which builds to the mill pattern"
+      ]
+    },
+    {
+      "id": 631,
+      "title": "The Six Basic Movements of Kettlebelling",
+      "file": "sources-21.json",
+      "url": "https://www.youtube.com/watch?v=RE6CSomDvl8",
+      "sha256": "67cc6586904bf9aa954cad92fa7a94cb642316237074218683586458cd968b1c",
+      "hashBasis": "raw source.text UTF-8",
+      "quotes": []
+    },
+    {
+      "id": 639,
+      "title": "This Exercise Gives You Big Arms for the Rest of Your Life",
+      "file": "sources-21.json",
+      "url": "https://www.youtube.com/watch?v=2piGF24kFrI",
+      "sha256": "649937683fa30837237fc13cde74aa683fa5f957578cbf5ef439e0883e461c65",
+      "hashBasis": "raw source.text UTF-8",
+      "quotes": [
+        "The most advanced version of this exercise is one club in each hand"
+      ]
+    },
+    {
+      "id": 647,
+      "title": "Train Asymmetric Load With Kettlebell Lunges | Kettlebell Manual 7",
+      "file": "sources-21.json",
+      "url": "https://www.youtube.com/watch?v=ZjwmQepbJjY",
+      "sha256": "37f9544a47d0debe0dbe437c9ee5c2891a4da1611e94f60922d79f92811f0a55",
+      "hashBasis": "raw source.text UTF-8",
+      "quotes": [
+        "we start with deadlifts we go to swings",
+        "then we learn cleans and rack position",
+        "then we add some basic pressing",
+        "then we go to our squats",
+        "step back lunges are taught after squats",
+        "this drill is going to lead into a series of Turkish"
+      ]
+    },
+    {
+      "id": 120,
+      "title": "Clean and Press and Double Front Squat - some very nerdy trainer nerd math and program design",
+      "file": "sources-04.json",
+      "url": "https://www.youtube.com/watch?v=UoY6GcHG8eQ",
+      "sha256": "34857acf53fe4bd11fa2c9daadcd84531f18503621615b48e692457035c0e237",
+      "hashBasis": "raw source.text UTF-8",
+      "quotes": [],
+      "role": "Additional movement-method video reference; no new automatic programming formula is adopted by the map."
+    },
+    {
+      "id": 366,
+      "title": "Kettlebell Double Clean and Press / Double Front Squat Nerd Math Part 2",
+      "file": "sources-12.json",
+      "url": "https://www.youtube.com/watch?v=azwF3OoJtZ8",
+      "sha256": "c3daac16ddd4a176dcaf52f26fb2f94f5638a544188f8064f2a8c20e0b4386ae",
+      "hashBasis": "raw source.text UTF-8",
+      "quotes": [],
+      "role": "Additional movement-method video reference; no new automatic programming formula is adopted by the map."
+    },
+    {
+      "id": 423,
+      "title": "Kettlebell Turkish Getup Nerd Math Goal 1 - Time Under Tension overview",
+      "file": "sources-14.json",
+      "url": "https://www.youtube.com/watch?v=Xxzkr3O-ujg",
+      "sha256": "0f7248fc54dc75d925de68b6134c1d3c4dc9671e94d10407cead8ba6301e3445",
+      "hashBasis": "raw source.text UTF-8",
+      "quotes": [],
+      "role": "Additional movement-method video reference; no new automatic programming formula is adopted by the map."
+    },
+    {
+      "id": 658,
+      "title": "Turkish Getup Nerd Math video 2",
+      "file": "sources-21.json",
+      "url": "https://www.youtube.com/watch?v=_bz926Xliuo",
+      "sha256": "db1fcbe31930074b12674d933fa611a0955744478bea39b9fc8d45b30e634b65",
+      "hashBasis": "raw source.text UTF-8",
+      "quotes": [],
+      "role": "Additional movement-method video reference; no new automatic programming formula is adopted by the map."
+    },
+    {
+      "id": 666,
+      "title": "Volume Cycles - the secret to building monster athletic programs",
+      "file": "sources-22.json",
+      "url": "https://www.youtube.com/watch?v=USIGc3yQD7g",
+      "sha256": "0fa1956e1853c8eb4687bb7ba5c9d18de213008ad80649f58a63c1a4a7d875ee",
+      "hashBasis": "raw source.text UTF-8",
+      "quotes": [],
+      "role": "Additional movement-method video reference; no new automatic programming formula is adopted by the map."
+    }
+  ],
+  "summary": {
+    "inventoried": 720,
+    "usable": 719,
+    "excluded": [
+      441
+    ],
+    "indexedToolLessons": 452,
+    "reviewedConnections": 44
+  },
+  "principles": [
+    "Six fundamental kettlebell families (#631/#288); drill breakdowns build toward more complex versions without requiring every possible variation.",
+    "Two hands on one club and one-hand club work have different methods (#3/#578/#581). The seven-family two-hand program is not the same thing as the three single-arm basics.",
+    "Double clubs have documented swing-clean and pullover components that combine into technical and performance swipes (#205–207). The source has a later wording slip about counts; the initial explicit technical four-count/performance two-count descriptions govern these educational labels.",
+    "Tetris selects complementary priorities within finite time and recovery. #404/#548/#606 present different example layouts; their weekday counts are not universal prescriptions.",
+    "Heavy/light varies demand, with lower total work on the heavy exposure for the same movement (#403/#228). #227 describes learned complexity as an option with only one weight; this is not a blanket substitution rule.",
+    "Density, load and complexity are distinct choices at a cycle endpoint (#410/#578). Monster combinations require established component control and appropriate doses/rest (#483); randomness is not the programming purpose.",
+    "Double clean–squat–press (#335) and clean–press–squat (#623) are separately documented combinations. Source support for a sequence does not verify every current app programming parameter."
+  ],
+  "appDecisions": [
+    "Keep two map groups: single implements and paired implements, with four distinct handling views. The arrangement, broad family grouping, related-variation lines and responsive presentation are editorial navigation, not new source-authored exercises or engine gates.",
+    "Show all indexed tool lesson titles and original YouTube URLs in expandable lists. Compilations and repeated videos do not count as distinct compulsory movements. A reviewed title inventory is not complete full-text instructional certification.",
+    "Directed teaching/component connections use exact transcript anchors. Related-variation lines have no prerequisite arrow. Cross-source examples are kept separate instead of invented universal ladders.",
+    "Implementation badges identify current coach families and source-supported combinations with app doses; advanced reference branches do not silently become prescriptions. Existing histories, settings, timers and workout algorithms are unchanged.",
+    "References open YouTube only on user action. Map data, diagrams and explanatory text remain available offline. Diagram size is an ephemeral reading control, not a training setting."
+  ],
+  "artifacts": [
+    "research/training-atlas-spec.cjs",
+    "research/training-atlas-inventory.json",
+    "training-atlas-data.js",
+    "training-atlas.js"
+  ],
+  "tests": [
+    "tests/training-atlas.js",
+    "tests/browser-training-atlas.cjs",
+    "scripts/build-training-atlas.cjs --check"
+  ],
+  "limits": [
+    "No claim of every theoretically possible complex: #483 explicitly describes unbounded combinations. The inventory accounts for the supplied 720 source records, excluding #441.",
+    "The 452 indexed lesson entries include variants, compilations and repeated teachings. Only the 44 explicitly anchored connections are represented as reviewed teaching relationships; the catalog does not certify every technique or prescribe every variation.",
+    "No physical technique or real-device acceptance is inferred. Separate five-year recurrence and large-history persistence findings remain open."
+  ]
+}
