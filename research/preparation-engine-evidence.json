@@ -1,5 +1,5 @@
 {
-  "date": "2026-11-25",
+  "date": "2026-12-05",
   "baseCommit": "85571a61d99a39a12301593e03c35acdbb9249c9",
   "sources": [
     {
@@ -37,36 +37,108 @@
         "do an equal amount of time on both sides of your body"
       ],
       "timestamps": null
+    },
+    {
+      "id": 129,
+      "file": "sources-04.json",
+      "url": "https://www.youtube.com/watch?v=EYN0X0Y8oT0",
+      "sha256": "c24ef3f9ff11de03c104eeb423ee77ae0fc8c123806b4826711f5a072b4562c5",
+      "hashBasis": "raw source.text UTF-8",
+      "quotes": [],
+      "timestamps": null
+    },
+    {
+      "id": 132,
+      "file": "sources-04.json",
+      "url": "https://www.youtube.com/watch?v=rLcQCrG_SK0",
+      "sha256": "9fdb02da7ed24512eb5520cea40fd95f0cf0211530446b447c1954defb1d95a5",
+      "hashBasis": "raw source.text UTF-8",
+      "quotes": [],
+      "timestamps": null
+    },
+    {
+      "id": 135,
+      "file": "sources-04.json",
+      "url": "https://www.youtube.com/watch?v=BiKsJadT-z0",
+      "sha256": "8fc13e5fed96670a987fb426718d0d23e72311a0da545f0c50c99cf858811cfd",
+      "hashBasis": "raw source.text UTF-8",
+      "quotes": [],
+      "timestamps": null
+    },
+    {
+      "id": 137,
+      "file": "sources-04.json",
+      "url": "https://www.youtube.com/watch?v=MwQEHkX24ps",
+      "sha256": "4aafe5a08662be688c4cfefabf2164ac57af1d819cd9dec06997afffc4b85e4e",
+      "hashBasis": "raw source.text UTF-8",
+      "quotes": [],
+      "timestamps": null
+    },
+    {
+      "id": 139,
+      "file": "sources-04.json",
+      "url": "https://www.youtube.com/watch?v=1Jfra8cWR0M",
+      "sha256": "ada3f6ecf2d5c3c8a75694e497bb3dc22c25b87cb3004eeb05092e521fdd6419",
+      "hashBasis": "raw source.text UTF-8",
+      "quotes": [],
+      "timestamps": null
+    },
+    {
+      "id": 670,
+      "file": "sources-22.json",
+      "url": "https://www.youtube.com/watch?v=gREzS95HR9Y",
+      "sha256": "bab2633d5cce6b63aa5e3a284abe2dcd73fcadf090d7ec913699ec9eb0853ebf",
+      "hashBasis": "raw source.text UTF-8",
+      "quotes": [
+        "prime the patterns used in the workout"
+      ],
+      "timestamps": null
+    },
+    {
+      "id": 126,
+      "file": "sources-04.json",
+      "url": "https://www.youtube.com/watch?v=4YJEoDMlB3w",
+      "sha256": "9ddfa4378cf5885d66e0e4d1c1fc909233043d991e87f46f1b4bc6be0adfad46",
+      "hashBasis": "raw source.text UTF-8",
+      "quotes": [
+        "when we do it as a warm up we move from side to side",
+        "but we also can do this as a static cool down exercise"
+      ],
+      "timestamps": null
     }
   ],
-  "sourceClaim": "#550 supplies an adaptable four-category, two-round eight-minute warmup example. #130 supports comfortable starting durations; #136 gives extension/flexion/rotation/hips ordering and equal sides. These sources do not supply the complete selection algorithm or a universal ten-minute cooldown.",
+  "sourceClaim": "#550 supplies the adaptable four-category, two-round eight-minute warmup example. #670 supports actual-pattern priming at 50% or below the target working load when using weights, and preparation matched to owned equipment and ability. #130/#129/#136/#137 support extension before flexion, rotation, hips and equal sides. #126 distinguishes dynamic hip switches from static cooldown holds; #132 supports wrist/elbow work for kettlebell and club gripping. These sources do not specify the complete selection algorithm or a universal ten-minute cooldown.",
   "appDecisions": [
-    "A pure engine preparationFor function selects patterns by movement registry families, known IDs and complex components. Display names cannot supply programming evidence. No component progression is awarded.",
-    "Step-ups and bear squats include squat/ankle preparation; floor/ground routes include gentle floor transitions, pulling includes unloaded row-path rehearsal, full get-ups and overhead components include gentle shoulder preparation. Those substitutions are app choices, not source-authored warmup protocols for every movement.",
-    "Optional club preparation uses only a simple club movement already in the written workout, current comparable familiarity, confirmed grip, enabled gear and an owned single club at no more than half the lowest written per-club working load. Otherwise use unloaded preparation. No pair, heavier working club, unowned lighter load or comparison between kg and lb is invented.",
-    "Half the written per-club load is a conservative app filter, not a Wildman numerical rule. #550 says below 60% but also gives a contextual ten/fifteen-pound example; no universal ratio is inferred from those informal examples.",
-    "Familiarity reuses the existing dated comparison/hold checks, not a new skill setting or certification. Future, changed-method, stale or held work cannot justify the optional loaded warmup.",
-    "The existing eight-minute warmup and ten-minute app cooldown stay inside selected workout ceilings. Earlier snapshot allocations are respected. Cooldown times are whole slots including both sides/substitutions; comfortable rest or skipped painful movement is allowed, without strength credit.",
-    "Existing UI layout, prescription methods, progression history, V33 keys and backup schema remain. Preparation is computed advice, never a strength receipt."
+    "Preparation selection belongs to the engine; notebook.js formats that selection without replacing its spine or hip categories with unrelated drills.",
+    "The four-category two-round warmup remains eight minutes. Exact familiar written kettlebell movements may use an actually owned load no more than half the per-implement working load. Matched doubles must have an owned lighter matched pair. Familiarity reuses current, direct, compatible actual practice and prerequisites; complex work does not establish component familiarity. A beginner with only a 12kg bell gets unloaded preparation, not an imaginary 6kg weight or working-weight warmup.",
+    "Explicit club roles remain exclusive: training-role clubs are not used as loaded warmup tools. Warmup-role clubs use only the user-confirmed familiar easy owned load. Legacy role-absent snapshots preserve the previous half-load/current-practice rules. These are product choices, not a claim Wildman forbids combining club preparation and training.",
+    "Preserve spinal rocks (with supported seated alternative), shoulder/neck preparation and hip preparation. Pattern-specific unloaded rehearsal remains available without new equipment or qualifications.",
+    "The ten-minute cooldown retains extension, flexion, rotation and hips. Grip-demanding work adds the basic wrist/forearm position as a fifth slot rather than replacing flexion. Total time remains ten minutes, bilateral slot time includes both sides, and rests/transitions are included. One-minute side windows are a shorter-start app allocation, not the full two-to-three-minute-per-side preferred source dose.",
+    "Club or squat work alternates hip-flexor and static shin-box positions on successive completed strength-session ordinals. This simple selection rule is an app adaptation; neither a prescribed Wildman A/B cooldown nor earned stretch progression is claimed. Static shin-box includes a same-slot hip-flexor fallback.",
+    "The coach freezes preparationOrdinal in each written plan. Calendar forecasts, previewing, timers and mobility do not count as completed strength work. No preparation routine creates movement progression or skill credit.",
+    "Puppy-dog extension remains an optional detail requiring firm stable support, never an automatic assumption that a support is owned. Advanced seal/elbow stretches, elevated-box variants, specialty tools and unsupported universal halo doses are excluded from automatic prescription."
   ],
   "tests": [
     "tests/preparation-engine.js",
+    "tests/cooldown-fidelity.js",
     "tests/preparation-routing.js",
-    "tests/preparation-education.js",
-    "tests/archive/pre-reset/browser-preparation-engine.cjs",
-    "tests/archive/pre-reset/browser-smoke.js"
+    "tests/retained-club-preparation.js",
+    "tests/browser-focused-preparation.cjs",
+    "tests/browser-train-overview.cjs"
   ],
-  "regression": "The exact baseline warmup for Alternating-lead bodyweight step-up omits ankle motion because it searches the display name for squat/lunge. Engine registry-based selection corrects it. The old club template could suggest an unspecified lighter familiar club without checking owned inventory.",
+  "regression": "Missing familiar lighter kettlebell pattern priming; notebook independently displaced engine spinal/hip preparation; wrist alternative replaced necessary flexion. Tests now verify source-order foundations, targeted additional grip work, exact budgets, owned/familiar light loads and stable actual-history-based hip variation.",
   "limits": [
     "Source #550 contextual two-minute transition is not introduced as a hidden universal addition; existing main-work/setup estimates remain unchanged.",
     "Ten-minute cooldown and specific movement substitutions/slots are app allocations. No universal continuous hold, rehabilitation prescription, injury-prevention or physiological outcome guarantee is added.",
-    "Technique is not verified by a log, and browser emulation is not physical Android acceptance. All ten gate rows remain unresolved."
+    "Technique is not verified by a log, and browser emulation is not physical Android acceptance. Focused product acceptance remains open for the separately documented long-term and large-history findings."
   ],
   "strengthCompatibility": {
     "baselineCommit": "85571a61d99a39a12301593e03c35acdbb9249c9",
     "normalAndReducedPrescriptions": 108,
     "generatedStrengthPlans": 432,
     "result": "Identical to the baseline",
-    "reproduce": "git show 85571a6:engine.js > /tmp/strength-engine-before-preparation.js; STRENGTH_LAB_BASELINE_ENGINE=/tmp/strength-engine-before-preparation.js node tests/preparation-engine.js"
-  }
+    "reproduce": "git show 85571a6:engine.js > /tmp/strength-engine-before-preparation.js; STRENGTH_LAB_BASELINE_ENGINE=/tmp/strength-engine-before-preparation.js node tests/preparation-engine.js",
+    "note": "Historical baseline comparison from the original preparation batch; not a claim this updated coach plan metadata is byte-identical."
+  },
+  "reviewBaseCommit": "575ca1c81c123fe019ef0a3f1ff3853abb3c55a2"
 }

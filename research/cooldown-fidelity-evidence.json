@@ -133,5 +133,6 @@
     "sharedDemoGeneration": "passed",
     "failures": 0,
     "browserCorrections": "Static-pose source and equal-side assertions replace obsolete moving-mobility expectations; step-up test waits for actual saved equipment and prerequisite state. Existing behavior assertions retained."
-  }
+  },
+  "currentReview": "Historical batch record. The 2026-12-05 review supersedes its grip-as-substitution behavior: see preparation-engine-evidence.json and warmup-cooldown-review-2026-12-05.md. Grip work now supplements the foundations inside the same budget; static hip variation is actual-session-based."
 }

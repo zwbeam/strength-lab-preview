@@ -1,5 +1,13 @@
 # Focused engine status
 
+Warmup/cooldown prescribing review: research/warmup-cooldown-review-2026-12-05.md.
+Engine-owned station instructions, familiar owned half-load KB priming, preserved
+spinal/hip categories, supplemental grip cooldown without removing flexion, and
+actual-session-based hip variation are implemented. Keep concise UI and exclusive
+club roles. Source teaching versus app allocation/selection is explicitly recorded;
+this does not close the five-year curriculum or large-history storage findings.
+
+
 
 **New stress-test finding:** the five-year beginner scenario reproduces excessive
 re-entry, absent snatch development, sparse complexes and a large-history save

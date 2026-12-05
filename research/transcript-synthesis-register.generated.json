@@ -8,8 +8,8 @@
       441
     ],
     "archiveWords": 954966,
-    "identityLinkedSources": 115,
-    "boundedExcerptLinkedSources": 113,
+    "identityLinkedSources": 117,
+    "boundedExcerptLinkedSources": 115,
     "fullTextDispositions": 97,
     "remainingFullTextDispositions": 622,
     "wholeTranscriptIntegrationCertified": 0,
@@ -4974,8 +4974,12 @@
       "words": 905,
       "usable": true,
       "wholeTranscriptDisposition": "pending-full-content-disposition",
-      "identityEvidence": [],
-      "boundedExcerptEvidence": []
+      "identityEvidence": [
+        "preparation-engine-evidence.json"
+      ],
+      "boundedExcerptEvidence": [
+        "preparation-engine-evidence.json"
+      ]
     },
     {
       "id": 127,
@@ -5008,7 +5012,8 @@
       "usable": true,
       "wholeTranscriptDisposition": "pending-full-content-disposition",
       "identityEvidence": [
-        "cooldown-fidelity-evidence.json"
+        "cooldown-fidelity-evidence.json",
+        "preparation-engine-evidence.json"
       ],
       "boundedExcerptEvidence": [
         "cooldown-fidelity-evidence.json"
@@ -5053,7 +5058,8 @@
       "usable": true,
       "wholeTranscriptDisposition": "pending-full-content-disposition",
       "identityEvidence": [
-        "cooldown-fidelity-evidence.json"
+        "cooldown-fidelity-evidence.json",
+        "preparation-engine-evidence.json"
       ],
       "boundedExcerptEvidence": [
         "cooldown-fidelity-evidence.json"
@@ -5090,7 +5096,8 @@
       "usable": true,
       "wholeTranscriptDisposition": "pending-full-content-disposition",
       "identityEvidence": [
-        "cooldown-fidelity-evidence.json"
+        "cooldown-fidelity-evidence.json",
+        "preparation-engine-evidence.json"
       ],
       "boundedExcerptEvidence": [
         "cooldown-fidelity-evidence.json"
@@ -5124,7 +5131,8 @@
       "usable": true,
       "wholeTranscriptDisposition": "pending-full-content-disposition",
       "identityEvidence": [
-        "cooldown-fidelity-evidence.json"
+        "cooldown-fidelity-evidence.json",
+        "preparation-engine-evidence.json"
       ],
       "boundedExcerptEvidence": [
         "cooldown-fidelity-evidence.json"
@@ -5150,7 +5158,8 @@
       "usable": true,
       "wholeTranscriptDisposition": "pending-full-content-disposition",
       "identityEvidence": [
-        "cooldown-fidelity-evidence.json"
+        "cooldown-fidelity-evidence.json",
+        "preparation-engine-evidence.json"
       ],
       "boundedExcerptEvidence": [
         "cooldown-fidelity-evidence.json"
@@ -11162,8 +11171,12 @@
       "words": 1505,
       "usable": true,
       "wholeTranscriptDisposition": "pending-full-content-disposition",
-      "identityEvidence": [],
-      "boundedExcerptEvidence": []
+      "identityEvidence": [
+        "preparation-engine-evidence.json"
+      ],
+      "boundedExcerptEvidence": [
+        "preparation-engine-evidence.json"
+      ]
     },
     {
       "id": 671,

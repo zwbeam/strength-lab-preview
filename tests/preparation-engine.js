@@ -50,3 +50,29 @@ if(process.env.STRENGTH_LAB_BASELINE_ENGINE){
  for(const block of Object.keys(E.BLOCKS))for(const minutes of [30,45,60])for(const readiness of ['normal','low'])for(const mode of ['single','coordinated','protected']){const s=fresh(minutes);s.programBlock=block;s.programComposition={enabled:mode!=='single',blocks:[block],...(mode==='protected'?{coreBlock:block}:{}),continuity:true,minGapDays:1};assert.deepEqual(E.plan(s,{...opts,readiness}),prior.plan(s,{...opts,readiness}));plans++;}
  console.log('PASS exact baseline compatibility: '+prescriptions+' normal/reduced prescriptions and '+plans+' generated strength plans unchanged');
 }
+// #670 regression: prime the actual familiar movement with a genuinely owned
+// light implement, never the working weight or inferred complex competence.
+const kb=fresh(45);kb.weights.squat=24;kb.trainingPreferences.clubRole='training';
+for(let i=0;i<2;i++){const rx=E.prescription(kb,'squat',opts),p={items:[rx]};kb.sessions.push({id:'kb-prime-'+i,date:opts.now,items:N.records(p,actual(p))});}
+const kbPlan={items:[{id:'squat',weight:24}],budget:E.timeBudget(45),coach:{preparationOrdinal:2}};
+assert.equal(E.practiceEvidence(kb,'squat',opts).ready,true);
+assert.deepEqual(E.preparationFor(kb,kbPlan,opts).warmup.primer,{id:'squat',weight:12,unit:'kg'});
+assert.equal(N.warmupMovements(kb,kbPlan,opts).rows[0].weight,12);
+for(const mutate of [s=>s.equipment.kb=[24],s=>s.sessions=[],s=>s.sessions.forEach(x=>x.date='2026-02-01'),s=>s.programming={squat:{profile:'wave',lightWeight:12,heavyWeight:24}}]){const s=structuredClone(kb);mutate(s);assert.equal(E.preparationFor(s,kbPlan,opts).warmup.primer,null);}
+assert.equal(E.preparationFor(kb,kbPlan,{now:'2026-04-01'}).warmup.primer,null);
+assert.equal(E.preparationFor(kb,{...kbPlan,items:[{id:'squat',weight:12}]},opts).warmup.primer,null,'No imaginary 6kg implement');
+assert.equal(E.preparationFor(kb,{...kbPlan,items:[{id:'complexCleanSquatPress',weight:24}]},opts).warmup.primer,null,'Complexes do not establish independent component familiarity');
+const novice=fresh(30);novice.equipment.kb=[12];novice.trainingPreferences.clubRole='training';const novicePrep=E.preparationFor(novice,{items:[{id:'squat',weight:12},{id:'cast',weight:15}],budget:E.timeBudget(30)},opts);assert.equal(novicePrep.warmup.light,null);assert.equal(novicePrep.warmup.primer,null);assert.match(novicePrep.warmup.stations[0].text,/unloaded|without a weight|no weight/);assert.match(novicePrep.warmup.stations[2].text,/spinal rocks/);
+for(const minutes of [30,45,60])for(const id of ['squat','press','snatch','doublePress','clubInside','complexDoubleCleanSquatPress'])for(let ordinal=0;ordinal<52;ordinal++){
+ const p={items:[{id,weight:24}],budget:E.timeBudget(minutes),coach:{preparationOrdinal:ordinal}},before=JSON.stringify(kb),prep=E.preparationFor(kb,p,opts),ids=prep.cooldown.stages.map(x=>x.sourceId);
+ assert.deepEqual(ids.slice(0,3),[130,129,137]);assert.ok([126,135].includes(ids[3]));assert.ok(!prep.cooldown.stages[1].alternatives.some(x=>x.sourceId===132));assert.equal(prep.cooldown.stages.reduce((n,x)=>n+x.minutes,0),10);for(const x of prep.cooldown.stages)if(x.sides===2)assert.equal(x.phases[0].seconds,x.phases[1].seconds);
+ assert.deepEqual(E.preparationFor(kb,p,{now:'2026-01-06'}).cooldown,prep.cooldown,'Saved variation does not change just because time passes');assert.equal(JSON.stringify(kb),before);
+}
+const even=E.preparationFor(kb,kbPlan,opts).cooldown,odd=E.preparationFor(kb,{...kbPlan,coach:{preparationOrdinal:3}},opts).cooldown;assert.equal(even.stages[3].sourceId,135);assert.equal(odd.stages[3].sourceId,126);assert.match(odd.stages[3].text,/Hold still/);assert.equal(odd.stages[3].alternatives[0].sourceId,135);
+console.log('PASS owned half-load kettlebell priming, no inferred/future/stale/method credit, exclusive club role, 936 task/duration/variation cases and saved-workout stability');
+const paired=fresh(45);paired.trainingPreferences.useDoubleKb=true;paired.equipment.pairs=[12,24];
+for(const id of ['clean','press','doubleClean','doublePress']){paired.weights[id]=24;for(let i=0;i<2;i++){const p={items:[E.prescription(paired,id,opts)]};paired.sessions.push({id:id+'-primer-'+i,date:opts.now,items:N.records(p,actual(p))});}}
+const doublePlan={items:[{id:'doublePress',weight:24}],budget:E.timeBudget(45)};assert.deepEqual(E.preparationFor(paired,doublePlan,opts).warmup.primer,{id:'doublePress',weight:12,unit:'kg per bell'});paired.equipment.pairs=[24];assert.equal(E.preparationFor(paired,doublePlan,opts).warmup.primer,null,'Two owned singles are not automatically a lighter matched pair');
+const painful=structuredClone(kb),painfulPlan={items:[E.prescription(painful,'squat',opts)]},painfulActual=actual(painfulPlan);painfulActual[0].pain=true;painful.sessions.push({id:'kb-primer-pain',date:opts.now,items:N.records(painfulPlan,painfulActual)});assert.equal(E.preparationFor(painful,kbPlan,opts).warmup.primer,null);
+const Q=require('../coach'),ordinalState=fresh(45);ordinalState.programComposition.enabled=false;const baselineOrdinal=Q.plan(ordinalState,opts).coach.preparationOrdinal;ordinalState.activities=[{id:'mobility-only',date:opts.now,type:'mobility',status:'completed',duration:20,effort:'easy'}];ordinalState.sessions=[{id:'future-work',date:'2026-02-01',items:[{id:'squat',actualSets:2}]},{id:'empty-preview',date:opts.now,items:[]}];assert.equal(Q.plan(ordinalState,opts).coach.preparationOrdinal,baselineOrdinal);ordinalState.sessions.push({id:'actual-work',date:opts.now,items:N.records({items:[E.prescription(kb,'squat',opts)]},actual({items:[E.prescription(kb,'squat',opts)]}))});assert.equal(Q.plan(ordinalState,opts).coach.preparationOrdinal,baselineOrdinal+1);
+console.log('PASS matched-pair inventory, pain holds and actual-only preparation ordinal excluding future/empty/mobility records');

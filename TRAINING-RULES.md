@@ -19,3 +19,13 @@ they do not require keeping their retired systems active.
    their own records. A source example is not a universal numerical mandate.
 10. Deliberately exclude complexity that does not help this product. Preserve
     source context and distinguish all software adaptations from Wildman teaching.
+
+Preparation prescribing: retain #550's adaptable four-family warmup, with #670
+actual-pattern priming and owned/familiar half-load-or-lighter KB practice where
+available. Unloaded work is the fallback; explicit club roles remain exclusive.
+Cooldown preserves extension before flexion, then equal-sided rotation and hips;
+grip work supplements these foundations. Completed-strength-based hip variation
+is an app choice, frozen in saved coach plans. The ten-minute cooldown includes
+both sides, transitions and rests; it is not Wildman's full preferred hold dose
+for every pose. Preparation never awards strength or technical progression.
+See research/warmup-cooldown-review-2026-12-05.md for source boundaries.

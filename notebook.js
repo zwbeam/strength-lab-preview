@@ -6,17 +6,11 @@ const reduced=rx=>['baseline','recovery','reentry','rebuild','deload','time-fit'
 function structure(rx){return rx.roundSeconds?`${rx.roundSeconds===60?'Every minute (EMOM)':`Every ${rx.roundSeconds} seconds`} · remaining round time is rest`:rx.profile==='hipDropTimed'?`Alternating hip touches · ${rx.reps} seconds total`:rx.durationScope==='total'?`Alternating single reps · ${rx.reps} seconds total under load`:rx.continuous?`Continuous sets · no inter-set rest · ${rx.betweenExercises||0}s between movements`:`Straight ${rx.timed?'timed':'rep'} sets · ${rx.rest}s rest between sets`;}
 // Presentation of the existing four-station preparation; no new training credit.
 function warmupMovements(s,plan,opts={}){
- E.useState?.(s);const prep=E.preparationFor(s,plan,opts),p=prep.patterns,w=prep.warmup;
- const choices=[
-  w.light?[E.MOVES[w.light.id].name,w.stations[0].text]:['Shoulder circles','Stand tall and make slow, comfortable shoulder circles. Reverse direction halfway. Keep the movement easy.'],
-  p.overhead?['Unloaded press practice','Without a weight, slowly rehearse the press path. Keep shoulders relaxed and do not force overhead range.']:p.pull?['Unloaded row practice','Use no weight. Hinge gently and draw your elbows back without twisting or shrugging.']:p.club?['Wrist rotations','Make slow, comfortable wrist circles with relaxed shoulders. Reverse direction halfway.']:['Neck mobility','Stand or sit tall. Slowly turn and tilt your head within a comfortable range; keep shoulders relaxed.'],
-  p.ground?['Supported floor transitions','Practice a familiar supported transition between sitting, kneeling and standing. Use support as needed and move slowly.']:p.hinge?['Hip-hinge practice','Without a weight, soften your knees and push your hips back. Keep your back comfortable, then stand tall.']:['Spinal rocks','Use gentle controlled spinal rocks without impact. Choose a supported seated pelvic rock if rolling is uncomfortable.'],
-  p.squat?['Supported squat practice','Use stable support if needed. Move slowly through a comfortable unloaded squat and stand tall with feet planted.']:p.hinge?['Hip rotations','Stand or sit with support and move your hips gently through a comfortable range. Alternate sides without forcing the movement.']:['Shin-box switches','Sit with knees bent and feet on the floor. Gently lower your knees from side to side, using your hands for support and reducing range as needed.']
- ];
- return{minutes:w.minutes,rounds:w.rounds,rows:choices.map(([name,instructions],i)=>({name,instructions,seconds:w.stations[i].seconds,...(i===0&&w.light?{weight:w.light.weight,unit:w.light.unit}:{})}))};
+ E.useState?.(s);const w=E.preparationFor(s,plan,opts).warmup;
+ return{minutes:w.minutes,rounds:w.rounds,rows:w.stations.map(x=>({name:x.name,instructions:x.text,seconds:x.seconds,...(x.weight?{weight:x.weight,unit:x.unit}:{})}))};
 }
 function cooldownMovements(s,plan,opts={}){
- E.useState?.(s);const cool=E.preparationFor(s,plan,opts).cooldown,names={130:'Sphinx',129:'Forward fold',137:'Seated twist',135:'Hip-flexor stretch',139:'Supported upper-back stretch',132:'Wrist and forearm stretch',136:'Supported hip stretch'};
+ E.useState?.(s);const cool=E.preparationFor(s,plan,opts).cooldown,names={126:'Static shin-box hold',130:'Sphinx',129:'Forward fold',137:'Seated twist',135:'Hip-flexor stretch',139:'Supported upper-back stretch',132:'Wrist and forearm stretch',136:'Supported hip stretch'};
  const row=d=>({name:names[d.sourceId]||d.label,sourceId:d.sourceId,instructions:d.text,seconds:d.minutes*60,sides:d.sides||1,secondsPerSide:d.minutes*60/(d.sides||1),note:d.note?'Alternative for this same time slot.':'',alternatives:(d.alternatives||[]).map(row)});
  return{minutes:cool.minutes,focus:cool.focus,rows:cool.stages.map(row)};
 }

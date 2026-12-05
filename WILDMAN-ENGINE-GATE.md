@@ -28,3 +28,8 @@ plus hands-on workflow usability and installed Android/PWA behavior.
 Physical technique cannot be certified by automated tests. Production still requires
 explicit approval. Unused compatibility-code extraction is nonblocking cleanup;
 it must not replace behavior verification or become an exhaustive-research gate.
+
+Warmup/cooldown source review: research/warmup-cooldown-review-2026-12-05.md
+records the relevant full-text review, corrected pattern priming and cooldown
+foundations, source-specific limits, and actual-history-based variation. It does
+not close the remaining long-term, physical or installed-device acceptance items.

@@ -46,7 +46,7 @@ const plan=(id,cooldown=10)=>({items:[{id,name:context.E.MOVES[id].name,weight:s
 const swing=context.renderWarmup(plan('singleArmSwing'));
 const club=context.renderWarmup(plan('circles'));
 const squat=context.renderWarmup(plan('bodyweightSquat'));
-assert.match(swing,/Hip-hinge practice/);
+assert.match(swing,/Spinal rocks/);
 assert.match(club,/Two-hand club circles/);
 assert.match(squat,/Supported squat practice/);
 assert.notEqual(swing,club,'Different training families need distinct preparation');
@@ -59,10 +59,10 @@ const pressCool=context.renderCooldown(plan('press'));
 const swingCool=context.renderCooldown(plan('singleArmSwing'));
 assert.equal(pressCool,swingCool,'Foundational default stays consistent; task-specific alternatives live in details');
 assert.match(pressCool,/Sphinx/);assert.match(pressCool,/Seated twist/);assert.match(pressCool,/1 min \/ side/);
-assert.equal((pressCool.match(/data-cooldown-movement=/g)||[]).length,4);
+assert.equal((pressCool.match(/data-cooldown-movement=/g)||[]).length,5);
 for(const id of ['singleArmSwing','circles','press','bodyweightSquat'])for(const duration of [30,45,60]){const p=plan(id,10),model=N.cooldownMovements(state,p,{now:'2026-01-05'});assert.equal(model.rows.reduce((n,r)=>n+r.seconds,0),600);for(const row of model.rows){assert.equal(row.secondsPerSide*row.sides,row.seconds);for(const alternative of row.alternatives){assert.equal(alternative.seconds,row.seconds);assert.equal(alternative.secondsPerSide*alternative.sides,row.seconds);}}}
 assert.doesNotMatch(pressCool,/data-open-source|Wildman|allocation|progression credit/);
-assert.deepEqual(N.cooldownMovements(state,plan('press'),{now:'2026-01-05'}).rows.map(r=>r.sourceId),[130,129,137,135]);
+assert.deepEqual(N.cooldownMovements(state,plan('press'),{now:'2026-01-05'}).rows.map(r=>r.sourceId),[130,129,137,135,132]);
 
 
 const mobilityPanelSource=between('function mobilityPanel(timeBlocked=false){','let mobilitySignalKey=');
