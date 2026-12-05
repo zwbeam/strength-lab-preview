@@ -248,3 +248,14 @@ or Workout layout. Targeted mobile overview, coaching-settings and focused-produ
 browser suites pass, including 30/45/60-minute setup, shared preferences, immutable
 work, backups and offline recovery. Preparation routing, product contract, syntax
 and whitespace checks pass. No engine, history or storage changes.
+
+## Balanced controls and shorter return-weight review
+
+Train's inline native selectors now share equal widths rather than unequal columns;
+44px touch targets and the tight card remain. Compact normal readiness reads Ready
+(saved value remains normal). Main-work re-entry UI is one short row: After a break
+and Review weight. Other compact prescriptions retain the shorter check-weight hint;
+the detailed review choices and all return-load/progression rules are unchanged.
+The mobile overview, coaching-settings and focused-product browser suites pass at
+320/390px. Targeted preparation, re-entry load selection, draft-save, product and
+suite-inventory checks pass. No engine/history/storage changes.
