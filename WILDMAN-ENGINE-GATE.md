@@ -5,11 +5,11 @@ The old matrix/checker and all research remain in research/archive/pre-reset and
 the pre-fundamental-reset-2026-12-04 Git checkpoint. An excluded exercise is not a
 research failure. No claim that all transcripts, techniques or devices are verified.
 
-Current acceptance is **blocked** by the reproduced storage and mixed-curriculum
-failures in [the current audit](research/current-product-audit-2026-12-06.md).
-Passing baseline suites does not close those cases. Full year-3/4/5 histories must
-start/save/restore, and fresh-path/catalogue gaps must be explicitly resolved or
-scoped before an unqualified integration claim.
+The journal-duplication storage failure from the current audit is repaired and
+verified on full year-3/4/5 histories, including save/reload and unchanged earlier
+records; see research/storage-journal-repair-2026-12-06.json. Browser storage is
+still finite. **Mixed-curriculum continuity and fresh-path/catalogue/source gaps
+remain open.** Passing baseline suites does not close those cases.
 
 Required for the simplified product:
 

@@ -1,0 +1,7 @@
+'use strict';
+const assert=require('node:assert/strict'),J=require('../storage-journal');
+for(const pair of [{state:null,draft:null},{state:'',draft:'😀\ud800\u0000'},{state:JSON.stringify({notes:'Hello 🏋️ café\n\"quoted\"'}),draft:null}])assert.deepEqual(J.decode(J.encode(pair)),{version:1,...pair});
+const state=JSON.stringify({version:33,sessions:Array.from({length:1400},(_,i)=>({id:'s'+i,notes:'Actual completed work and independent progression. '.repeat(25),sets:[{done:true,weight:12,reps:5}]}))}),pair={version:1,state,draft:JSON.stringify({id:'unfinished',notes:'保存 😀'})};const encoded=J.encode(pair);assert.equal(JSON.parse(encoded).version,2);assert.ok(encoded.length<state.length/4);assert.deepEqual(J.decode(encoded),pair);assert.deepEqual(J.decode(JSON.stringify(pair)),pair);assert.equal(J.decode(null),null);
+for(const broken of [{version:99},{version:1,state:4,draft:null},{...JSON.parse(encoded),encoding:'bad'}])assert.throws(()=>J.decode(JSON.stringify(broken)));
+const bad=JSON.parse(encoded);bad.state.checksum^=1;assert.throws(()=>J.decode(JSON.stringify(bad)),/Damaged/);const cut=JSON.parse(encoded);cut.state.text=cut.state.text.slice(0,Math.floor(cut.state.text.length/2));assert.throws(()=>J.decode(JSON.stringify(cut)));assert.throws(()=>J.encode({state:undefined,draft:null}));
+console.log('PASS exact Unicode/empty/null recovery, legacy journals, large lossless compression, checksum/truncation rejection and unchanged primary JSON');

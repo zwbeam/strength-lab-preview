@@ -1,0 +1,61 @@
+{
+  "scope": "Transient recovery journal repair. Primary v33 JSON, storage keys and backup format unchanged; no history migration or deletion.",
+  "library": "lz-string 1.5.0 (MIT), vendored offline",
+  "baseline": {
+    "nodeSetupFiles": 113,
+    "nodeFailures": 0,
+    "browserSuites": 14,
+    "browserFailures": 0
+  },
+  "acceptance": {
+    "3": {
+      "asOf": "2024-12-06",
+      "imported": {
+        "sessions": 404,
+        "activities": 66,
+        "bytes": 2559573
+      },
+      "previousHistoryPreserved": true,
+      "restoredHistoryCount": 405,
+      "nextStartEnabled": true,
+      "nextWorkoutStarted": true,
+      "nextWorkoutSaved": true,
+      "savedHistoryCountAfterAttempt": 405,
+      "alerts": [],
+      "errors": []
+    },
+    "4": {
+      "asOf": "2025-12-08",
+      "imported": {
+        "sessions": 540,
+        "activities": 87,
+        "bytes": 3433767
+      },
+      "previousHistoryPreserved": true,
+      "restoredHistoryCount": 541,
+      "nextStartEnabled": true,
+      "nextWorkoutStarted": true,
+      "nextWorkoutSaved": true,
+      "savedHistoryCountAfterAttempt": 541,
+      "alerts": [],
+      "errors": []
+    },
+    "5": {
+      "asOf": "2026-12-04",
+      "imported": {
+        "sessions": 671,
+        "activities": 111,
+        "bytes": 4228844
+      },
+      "previousHistoryPreserved": true,
+      "restoredHistoryCount": 672,
+      "nextStartEnabled": true,
+      "nextWorkoutStarted": true,
+      "nextWorkoutSaved": true,
+      "savedHistoryCountAfterAttempt": 672,
+      "alerts": [],
+      "errors": []
+    }
+  },
+  "remaining": "Browser storage remains finite. These full real-shaped year-3/4/5 cases pass; this does not claim unlimited capacity or close mixed curriculum scheduling."
+}

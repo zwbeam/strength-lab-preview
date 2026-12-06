@@ -32,6 +32,8 @@ on:
       - training-language.js
       - training-atlas.js
       - training-atlas-data.js
+      - storage-journal.js
+      - 'vendor/**'
       - notebook.js
       - app.js
       - .github/workflows/research-coverage.yml
@@ -63,6 +65,8 @@ on:
       - training-language.js
       - training-atlas.js
       - training-atlas-data.js
+      - storage-journal.js
+      - 'vendor/**'
       - notebook.js
       - app.js
       - .github/workflows/research-coverage.yml
@@ -82,6 +86,7 @@ jobs:
           node --check coach.js
           node --check complexes.js
           node --check notebook.js
+          node --check storage-journal.js
           node --check training-language.js
           node --check training-atlas.js
           node --check training-atlas-data.js
@@ -193,6 +198,7 @@ jobs:
           node tests/history-corrections.js
           node tests/backup-history.js
           node tests/offline-precache-integrity.js
+          node tests/storage-journal.js
           node tests/log-pagination.js
           node tests/progress-insight.js
       - name: Verify generated curriculum and integration reports

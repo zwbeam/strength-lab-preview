@@ -1,5 +1,14 @@
 # Focused engine status
 
+Storage repair verified: losslessly compressed, integrity-checked temporary
+recovery journals remove the reproduced quota failure without changing primary
+v33 records, storage keys or backup JSON. Full year-3/4/5 histories now import,
+start, save and reload; every previous workout stays byte-identical. Old journals
+still recover; damaged compressed recovery blocks writes. All 113 Node/setup
+files and 14 browser suites pass. Browser storage remains finite; mixed-program
+continuity and remaining source/entry gaps are still open. See
+research/storage-journal-repair-2026-12-06.json.
+
 Current whole-product audit: long-term acceptance remains BLOCKED. All 112
 Node/setup files and all 14 browser suites pass, but full real-shaped year-3/4/5
 histories import and then fail to start/save the next workout because the storage

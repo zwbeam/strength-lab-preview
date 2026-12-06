@@ -19,7 +19,7 @@ function storageNotice(){
  return '';
 }
 function loadTrainingSnapshot(){
- if(!storageWritable){recoverySnapshot=null;try{const journal=JSON.parse(localStorage.getItem(JOURNAL));if(journal?.version===1&&[journal.state,journal.draft].every(v=>v===null||typeof v==='string'))recoverySnapshot=journal;}catch{}}
+ if(!storageWritable){recoverySnapshot=null;try{const journal=window.TrainingJournal.decode(localStorage.getItem(JOURNAL));if(journal)recoverySnapshot=journal;}catch{}}
  state=read(KEY,fresh());if(state.version!==33||!Array.isArray(state.sessions))state=fresh();
  state.nextWeights=state.nextWeights||{};state.defaultMinutes=Number(state.defaultMinutes)||45;state.deferredIds=Array.isArray(state.deferredIds)?state.deferredIds:[];
  todayMinutes=state.defaultMinutes;draft=read(DRAFT,null);syncTrainingControls();
@@ -38,7 +38,7 @@ async function initializeStorage(){
  try{await navigator.locks.request('sl-dev-preview-v33-writer',{mode:'exclusive',ifAvailable:true},async lock=>{
   if(!lock){
    // Never roll back another tab's in-flight transaction; read its prior snapshot.
-   try{const journal=JSON.parse(localStorage.getItem(JOURNAL));if(journal?.version===1)recoverySnapshot=journal;}catch{}
+   try{const journal=window.TrainingJournal.decode(localStorage.getItem(JOURNAL));if(journal)recoverySnapshot=journal;}catch{}
    ready();return;
   }
   storageWritable=true;recoverTrainingStorage();ready();
@@ -54,7 +54,7 @@ function restoreTrainingPair(previous){
 }
 function recoverTrainingStorage(){
  try{const raw=localStorage.getItem(JOURNAL);if(raw===null)return;
-  const previous=JSON.parse(raw);if(previous?.version!==1||![previous.state,previous.draft].every(value=>value===null||typeof value==='string'))throw Error('Invalid recovery journal');
+  const previous=window.TrainingJournal.decode(raw);
   recoverySnapshot=previous;restoreTrainingPair(previous);localStorage.removeItem(JOURNAL);recoverySnapshot=null;
  }catch{storageRecoveryIssue=true;alert('Storage recovery could not finish. Saved data has not been discarded. Writes are blocked; keep this page open and export a backup before closing.');}
 }
@@ -63,7 +63,7 @@ function persistTraining(nextState,nextDraft){
  let previous,journalWritten=false;
  try{
   previous={version:1,state:localStorage.getItem(KEY),draft:localStorage.getItem(DRAFT)};
-  localStorage.setItem(JOURNAL,JSON.stringify(previous));journalWritten=true;
+  localStorage.setItem(JOURNAL,window.TrainingJournal.encode(previous));journalWritten=true;
   localStorage.setItem(KEY,JSON.stringify(nextState));if(nextDraft)localStorage.setItem(DRAFT,JSON.stringify(nextDraft));else localStorage.removeItem(DRAFT);
   localStorage.removeItem(JOURNAL);rememberStorage();return true;
  }catch{let restored=true;

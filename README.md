@@ -29,7 +29,7 @@ Local storage is scoped to an origin; deploying the same code to a different dom
 
 ## Engine and knowledge integration
 
-**Current long-term acceptance is blocked.** The [6 December audit](research/current-product-audit-2026-12-06.md) reproduces full-history storage failures at years 3/4/5 and mixed-tool continuity gaps despite passing baseline suites. These are engineering priorities; this is not a completed lifelong-engine claim.
+**Current long-term acceptance remains incomplete.** The [6 December audit](research/current-product-audit-2026-12-06.md) identified storage and mixed-tool continuity gaps. The [journal repair](research/storage-journal-repair-2026-12-06.json) now passes full year-3/4/5 save/reload checks; mixed continuity and curriculum/source entry gaps remain engineering priorities.
 
 **Product acceptance:** [Focused product requirements](WILDMAN-ENGINE-GATE.md). Relevant source fidelity and retained behavior govern release; exhaustive transcript implementation is no longer required. Production replacement still requires approval.
 
