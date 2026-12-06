@@ -109,7 +109,7 @@ module.exports={
       {
         "heading": "In Strength Lab",
         "paragraphs": [
-          "Work by load groups recorded sessions so you can see the first and latest work at each load and method. It does not certify that a cycle was completed. A smaller starting dose at a new weight, a return after absence or a new method is not automatically a loss of ability. Modified and partial workouts remain useful history without creating unearned progress.",
+          "Work by load shows bars for the number of recorded workouts at each weight and method. Open a bar to see the first and latest work in that group. It does not certify that a cycle was completed. A smaller starting dose at a new weight, a return after absence or a new method is not automatically a loss of ability. Modified and partial workouts remain useful history without creating unearned progress.",
           "Started is your earliest recorded load; Working is the current prescribed load; Highest is the heaviest load in your recorded work. Highest is a historical number, not a recommendation. Workout history stays folded until you open it."
         ]
       }

@@ -71,3 +71,23 @@ Final Log checks pass at 320/390/1200 px, including compact equal-size history
 cards, initially closed disclosures, method/help links, read-only access, full
 record navigation, unchanged data and offline reload. Mobile screenshots were
 visually inspected.
+
+## Follow-up: dated receipt and load graph
+
+Last workout now reads `Last workout: [date]`, then actual completed work/load,
+then relevant result notes and saved movement/session notes. Duplicate notes are
+shown once; generic full-target/recorded-work status is omitted. Text is escaped
+and retains intentional note line breaks. No notes are rewritten in storage.
+
+Work by load now contains compact horizontal bars, sorted by numeric weight.
+Lengths represent distinct recorded-workout counts for each load/method/setup
+and track group. They are not volume, density, fitness or earned-cycle scores.
+This keeps repetitions, sequences and timed work off a falsely shared quantity
+axis. Each native disclosure bar opens its date range and first/latest actual
+receipts; the long text list is no longer initially displayed. The existing
+12-group bound and access to older full workout history remain intact.
+
+Focused pure/browser checks cover both note sources, note deduplication, the
+header date, actual receipts, three-weight ordering and count scaling, collapsed
+bar receipts, full-workout navigation, read-only use, immutable state and offline
+reload at 320/390/1200 px. The multi-weight mobile graph was visually inspected.

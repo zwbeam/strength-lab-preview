@@ -126,7 +126,7 @@ function cycleInsight(s,id,opts={}){
  }
  const history=E.records(s,id,opts).filter(r=>r.actualSets>0),last=history.at(-1);
  const lesson=p.profile==='wave'?'heavy-light':density?'density':timed?'tut':p.continuous?'club-methods':'volume';
- return{position,lesson:working?lesson:'reading-log',method,short,principle,built,target,endpoint,earn,action,context:p.profile==='wave'&&opts.enabled!==false?`Light work: ${p.config.lightWeight} ${m.unit} · Heavy work: ${p.config.heavyWeight} ${m.unit}`:'',working,weight:working?st.weight:last?.weight,unit:m.unit,last:last?{date:last.date,work:workReceipt(last),load:workLoad(last),result:receiptResult(last)}:null};
+ return{position,lesson:working?lesson:'reading-log',method,short,principle,built,target,endpoint,earn,action,context:p.profile==='wave'&&opts.enabled!==false?`Light work: ${p.config.lightWeight} ${m.unit} · Heavy work: ${p.config.heavyWeight} ${m.unit}`:'',working,weight:working?st.weight:last?.weight,unit:m.unit,last:last?{date:last.date,work:workReceipt(last),load:workLoad(last),result:receiptResult(last),notes:[...new Set([last.note,s.sessions?.[last._sessionOrder]?.notes].filter(x=>typeof x==='string'&&x.trim()).map(x=>x.trim()))]}:null};
 }
 function status(items,outcome='complete'){
  if(!items.some(x=>x.actualSets>0))return 'No work recorded';

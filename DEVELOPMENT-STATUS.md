@@ -1,5 +1,11 @@
 # Development status — fundamental reset
 
+Log receipt / load graph update: Last workout: date, actual work, then relevant
+status and saved movement/session notes. Work by load is a compact horizontal
+workout-count chart, with separate method/setup/track groups and expandable
+first/latest receipts. Counts are not earned progression. All historical data,
+notes and storage formats are preserved. See research/training-log-layout-review.md.
+
 Compact Training Log refinement: one small page-level help link; matching closed
 Full workout history / Other workouts logged cards. Movement dialogs now use a
 Movement → underlined method header, method-specific prescribed-target bar, closed

@@ -873,3 +873,22 @@ details.preparation .prep-exercise .rx,details.preparation .prep-exercise .rx *{
 .cycle-insight .cycle-clear-steps dt{font-size:12px}
 .cycle-insight .cycle-clear-steps dd,.cycle-insight .cycle-clear-steps p{font-size:13px;line-height:1.4}
 .movement-workouts{border-top:1px solid var(--line);margin-top:7px}
+
+/* Actual load history: compact workout-count bars, receipts on demand. */
+.load-history-chart{margin:7px 0 4px}
+.load-history-chart figcaption{font-size:11px;color:var(--muted);margin-bottom:7px}
+.load-chart-entry{margin:6px 0;padding:0;border:0}
+.cycle-insight .load-chart-entry>.load-chart-bar{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:2px 8px;padding:7px 9px;min-height:44px;list-style:none;border:1px solid #42575b;border-left:3px solid var(--load-color);border-radius:5px;background:linear-gradient(to right,color-mix(in srgb,var(--load-color) 23%,#152226) var(--load-fill),#18272b var(--load-fill));cursor:pointer}
+.load-chart-bar::-webkit-details-marker{display:none}
+.load-chart-label,.load-chart-bar b{font-size:13px;line-height:1.3;font-weight:650}
+.load-chart-bar b{color:var(--load-color);white-space:nowrap}
+.load-chart-bar small{grid-column:1/-1;color:#c2d0ce;font-size:11px;line-height:1.3}
+.load-chart-bar:focus-visible{outline:2px solid var(--load-color);outline-offset:2px}
+.load-chart-entry[open]>.load-chart-bar{border-bottom-left-radius:0;border-bottom-right-radius:0}
+.load-chart-receipt{border:1px solid #42575b;border-top:0;padding:6px 9px;border-radius:0 0 5px 5px}
+.cycle-insight .load-chart-receipt p{font-size:12px;margin:3px 0;line-height:1.4}
+.cycle-clear-steps dt time{font-weight:500;color:var(--muted)}
+.cycle-insight .last-workout-note{white-space:pre-wrap;overflow-wrap:anywhere}
+.load-chart-bar small{grid-column:1}
+.load-chart-bar::after{content:'▾';grid-column:2;grid-row:2;justify-self:end;color:var(--muted);font-size:11px}
+.load-chart-entry[open]>.load-chart-bar::after{content:'▴'}
