@@ -102,13 +102,15 @@ module.exports={
       {
         "heading": "Put it into practice",
         "paragraphs": [
-          "Last workout is actual recorded work. Next target is the engine’s current prescription. How to move on explains the completion requirement and next step. Cycle goal is the current cycle’s endpoint, not a lifetime score."
+          "Last workout is actual recorded work. Next target is the engine’s current prescription. How to move on explains the completion requirement and next step. Cycle goal is the current cycle’s endpoint, not a lifetime score.",
+          "The small bar shows the current prescribed target within the cycle. A full bar can mean you have reached the final target to attempt; it says Cycle goal earned only after the required work is recorded. It is not a percentage of overall fitness. Click the underlined cycle name for its lesson."
         ]
       },
       {
         "heading": "In Strength Lab",
         "paragraphs": [
-          "Work by load groups recorded sessions so you can see the first and latest work at each load and method. It does not certify that a cycle was completed. A smaller starting dose at a new weight, a return after absence or a new method is not automatically a loss of ability. Modified and partial workouts remain useful history without creating unearned progress."
+          "Work by load groups recorded sessions so you can see the first and latest work at each load and method. It does not certify that a cycle was completed. A smaller starting dose at a new weight, a return after absence or a new method is not automatically a loss of ability. Modified and partial workouts remain useful history without creating unearned progress.",
+          "Started is your earliest recorded load; Working is the current prescribed load; Highest is the heaviest load in your recorded work. Highest is a historical number, not a recommendation. Workout history stays folded until you open it."
         ]
       }
     ]
@@ -137,7 +139,7 @@ module.exports={
       {
         "heading": "In Strength Lab",
         "paragraphs": [
-          "Each movement keeps its own progression history. A completed complex does not automatically complete its component movements’ cycles. The coach’s repeat requirements and readiness checks are Strength Lab decisions, not universal Wildman numbers."
+          "Each movement keeps its own progression history. A completed complex does not automatically complete its component movements’ cycles. The app’s repeat requirements and readiness checks are Strength Lab decisions, not universal Wildman numbers."
         ]
       }
     ]
@@ -581,7 +583,7 @@ module.exports={
       {
         "heading": "In Strength Lab",
         "paragraphs": [
-          "The coach can prescribe reduced or maintenance work while keeping the main cycle separate. Such work is still recorded. It does not automatically earn the same progression credit as the full current target."
+          "Reduced or maintenance work can be prescribed while keeping the main cycle separate. Such work is still recorded. It does not automatically earn the same progression credit as the full current target."
         ]
       }
     ]

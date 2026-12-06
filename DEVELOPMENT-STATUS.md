@@ -1,5 +1,14 @@
 # Development status — fundamental reset
 
+Compact Training Log refinement: one small page-level help link; matching closed
+Full workout history / Other workouts logged cards. Movement dialogs now use a
+Movement → underlined method header, method-specific prescribed-target bar, closed
+cycle explanation, Started/Working/Highest strip and folded workout history.
+Repeated help/method links and duplicate targets are removed. Maintenance shows
+its actual reduced target; bars never award progression. Read-only Learn links
+bypass write checks. No data migration or progression-rule changes. See
+research/training-log-layout-review.md for comparison, scope and verification.
+
 Learn / Log coherence update: the teaching web now contains 28 substantive
 programming lessons, each with practical guidance, explicit app adaptations and
 relevant videos below it. Added recording, reading the Log, lifelong cycles, goals,
