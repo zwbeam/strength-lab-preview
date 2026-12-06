@@ -1,5 +1,15 @@
 # Continue the fundamental product reset
 
+Learn / Log coherence update: the teaching web now contains 28 substantive
+programming lessons, each with practical guidance, explicit app adaptations and
+relevant videos below it. Added recording, reading the Log, lifelong cycles, goals,
+A/B/C, ladders, mastery, work capacity, styles and movement analysis. Canonical
+method names and Log labels are shared. Movement dialogs link to method lessons
+and include folded Work by load: actual first/latest work per load/method/track,
+including partial work, without inferring completed cycles. No engine progression,
+data schema, storage key or training history changes. See
+research/learn-programming-review.md for coverage, evidence and limits.
+
 Training Log detail cleanup: removed Training Summary. Movement dialogs now lead
 with Last workout, Next target and How to move on, with progression repeats named
 as workouts. Cycle explanation/goal and weight controls sit in separate closed

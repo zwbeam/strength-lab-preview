@@ -116,7 +116,29 @@ const teaching={id:'teachings',group:'teaching',title:'How Wildman training fits
  edge('club-methods','tut','variation',3,'time under tension is the key here'),
  edge('breathing','fundamentals','variation',579,'specific breathing techniques depending on what you want to accomplish')
  ]};
+const programmingLessons=require('./learn-programming-lessons.cjs'),language=require('../training-language');
+for(const [id,lesson] of Object.entries(programmingLessons)){
+ let n=teaching.nodes.find(n=>n.id===id);
+ if(!n){const i=teaching.nodes.length;n=node(id,lesson.title,20+(i%4)*230,20+Math.floor(i/4)*200,[],lesson.sourceIds,lesson.sections[0].paragraphs[0]);teaching.nodes.push(n);}
+ n.label=lesson.title;n.sourceIds=lesson.sourceIds;n.sections=lesson.sections;
+}
+teaching.nodes.find(n=>n.id==='volume').label=language.methods.volume;
+teaching.nodes.find(n=>n.id==='density').label=language.methods.density;
+teaching.height=50+Math.ceil(teaching.nodes.length/4)*200;
+// Plain related-idea links; these are not new qualification gates or workout orders.
+teaching.edges.push(
+ edge('recording','reading-log','variation',666,'we write down the number of sets'),
+ edge('goals','cycles','variation',564,'specific measurable attainable realistic'),
+ edge('cycles','volume','variation',411,'we would train again and we would add sets'),
+ edge('abc','tetris','variation',33,'they should probably complement each other'),
+ edge('ladders','mastery','variation',518,'they get easier as they go'),
+ edge('capacity','lifelong','variation',688,'strength endurance'),
+ edge('movement-choices','complexity','variation',528,'building stronger standing structure'),
+ edge('styles','fundamentals','variation',446,'soft style focuses less on pure power output')
+);
+
 for(const n of teaching.nodes){n.kind='teaching';n.level='Programming principle';n.videoIds=n.sourceIds.slice();}
+
 // Written drill variants belong inside their movement-family box, not a second library.
 const supplementalInstructions={
  'single-kb:swing':['handToHandSwing'], 'single-kb:getup':['getupFloor','getupElbow','getupHand','getupHipPass'], 'single-kb:support':['carry'],

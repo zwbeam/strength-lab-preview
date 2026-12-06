@@ -8,8 +8,8 @@
       441
     ],
     "archiveWords": 954966,
-    "identityLinkedSources": 181,
-    "boundedExcerptLinkedSources": 171,
+    "identityLinkedSources": 189,
+    "boundedExcerptLinkedSources": 183,
     "fullTextDispositions": 97,
     "remainingFullTextDispositions": 622,
     "wholeTranscriptIntegrationCertified": 0,
@@ -3241,10 +3241,12 @@
       "wholeTranscriptDisposition": "full-text-synthesized-not-integration-certified",
       "identityEvidence": [
         "foundations-00-fulltext-synthesis-evidence.json",
+        "learn-programming-evidence.json",
         "training-atlas-evidence.json"
       ],
       "boundedExcerptEvidence": [
         "foundations-00-fulltext-synthesis-evidence.json",
+        "learn-programming-evidence.json",
         "training-atlas-evidence.json"
       ]
     },
@@ -3698,12 +3700,14 @@
       "identityEvidence": [
         "cadence-comparison-evidence.json",
         "core-day-coverage-evidence.json",
-        "foundations-01-fulltext-synthesis-evidence.json"
+        "foundations-01-fulltext-synthesis-evidence.json",
+        "learn-programming-evidence.json"
       ],
       "boundedExcerptEvidence": [
         "cadence-comparison-evidence.json",
         "core-day-coverage-evidence.json",
-        "foundations-01-fulltext-synthesis-evidence.json"
+        "foundations-01-fulltext-synthesis-evidence.json",
+        "learn-programming-evidence.json"
       ]
     },
     {
@@ -3715,10 +3719,12 @@
       "usable": true,
       "wholeTranscriptDisposition": "full-text-synthesized-not-integration-certified",
       "identityEvidence": [
-        "foundations-01-fulltext-synthesis-evidence.json"
+        "foundations-01-fulltext-synthesis-evidence.json",
+        "learn-programming-evidence.json"
       ],
       "boundedExcerptEvidence": [
-        "foundations-01-fulltext-synthesis-evidence.json"
+        "foundations-01-fulltext-synthesis-evidence.json",
+        "learn-programming-evidence.json"
       ]
     },
     {
@@ -3790,10 +3796,12 @@
       "usable": true,
       "wholeTranscriptDisposition": "full-text-synthesized-not-integration-certified",
       "identityEvidence": [
-        "foundations-01-fulltext-synthesis-evidence.json"
+        "foundations-01-fulltext-synthesis-evidence.json",
+        "learn-programming-evidence.json"
       ],
       "boundedExcerptEvidence": [
-        "foundations-01-fulltext-synthesis-evidence.json"
+        "foundations-01-fulltext-synthesis-evidence.json",
+        "learn-programming-evidence.json"
       ]
     },
     {
@@ -6215,9 +6223,11 @@
       "usable": true,
       "wholeTranscriptDisposition": "pending-full-content-disposition",
       "identityEvidence": [
+        "learn-programming-evidence.json",
         "training-atlas-evidence.json"
       ],
       "boundedExcerptEvidence": [
+        "learn-programming-evidence.json",
         "training-atlas-evidence.json"
       ]
     },
@@ -6230,10 +6240,14 @@
       "usable": true,
       "wholeTranscriptDisposition": "pending-full-content-disposition",
       "identityEvidence": [
+        "learn-programming-evidence.json",
+        "progress-interpretation-evidence.json",
         "training-atlas-evidence.json",
         "wave-replay-evidence.json"
       ],
       "boundedExcerptEvidence": [
+        "learn-programming-evidence.json",
+        "progress-interpretation-evidence.json",
         "wave-replay-evidence.json"
       ]
     },
@@ -6937,6 +6951,7 @@
         "core-history-order-evidence.json",
         "core-retention-order-evidence.json",
         "developing-continuity-evidence.json",
+        "learn-programming-evidence.json",
         "training-atlas-evidence.json"
       ],
       "boundedExcerptEvidence": [
@@ -6946,6 +6961,7 @@
         "core-history-order-evidence.json",
         "core-retention-order-evidence.json",
         "developing-continuity-evidence.json",
+        "learn-programming-evidence.json",
         "training-atlas-evidence.json"
       ]
     },
@@ -8289,6 +8305,7 @@
         "curriculum-strategy-evidence.json",
         "cycle-admission-evidence.json",
         "developing-continuity-evidence.json",
+        "learn-programming-evidence.json",
         "optional-admission-evidence.json",
         "programming-fulltext-synthesis-evidence.json",
         "programming-synthesis-evidence.json",
@@ -8306,6 +8323,7 @@
         "curriculum-strategy-evidence.json",
         "cycle-admission-evidence.json",
         "developing-continuity-evidence.json",
+        "learn-programming-evidence.json",
         "optional-admission-evidence.json",
         "programming-fulltext-synthesis-evidence.json",
         "programming-synthesis-evidence.json",
@@ -8376,9 +8394,13 @@
       "usable": true,
       "wholeTranscriptDisposition": "pending-full-content-disposition",
       "identityEvidence": [
+        "learn-programming-evidence.json",
+        "progress-interpretation-evidence.json",
         "training-atlas-evidence.json"
       ],
       "boundedExcerptEvidence": [
+        "learn-programming-evidence.json",
+        "progress-interpretation-evidence.json",
         "training-atlas-evidence.json"
       ]
     },
@@ -8391,9 +8413,14 @@
       "usable": true,
       "wholeTranscriptDisposition": "pending-full-content-disposition",
       "identityEvidence": [
+        "learn-programming-evidence.json",
+        "progress-interpretation-evidence.json",
         "training-atlas-evidence.json"
       ],
-      "boundedExcerptEvidence": []
+      "boundedExcerptEvidence": [
+        "learn-programming-evidence.json",
+        "progress-interpretation-evidence.json"
+      ]
     },
     {
       "id": 412,
@@ -8533,9 +8560,14 @@
       "usable": true,
       "wholeTranscriptDisposition": "pending-full-content-disposition",
       "identityEvidence": [
+        "learn-programming-evidence.json",
+        "progress-interpretation-evidence.json",
         "training-atlas-evidence.json"
       ],
-      "boundedExcerptEvidence": []
+      "boundedExcerptEvidence": [
+        "learn-programming-evidence.json",
+        "progress-interpretation-evidence.json"
+      ]
     },
     {
       "id": 424,
@@ -8788,9 +8820,12 @@
       "usable": true,
       "wholeTranscriptDisposition": "pending-full-content-disposition",
       "identityEvidence": [
+        "learn-programming-evidence.json",
         "single-arm-swing-evidence.json"
       ],
-      "boundedExcerptEvidence": []
+      "boundedExcerptEvidence": [
+        "learn-programming-evidence.json"
+      ]
     },
     {
       "id": 447,
@@ -9548,8 +9583,12 @@
       "words": 1075,
       "usable": true,
       "wholeTranscriptDisposition": "pending-full-content-disposition",
-      "identityEvidence": [],
-      "boundedExcerptEvidence": []
+      "identityEvidence": [
+        "learn-programming-evidence.json"
+      ],
+      "boundedExcerptEvidence": [
+        "learn-programming-evidence.json"
+      ]
     },
     {
       "id": 514,
@@ -9570,8 +9609,12 @@
       "words": 1405,
       "usable": true,
       "wholeTranscriptDisposition": "pending-full-content-disposition",
-      "identityEvidence": [],
-      "boundedExcerptEvidence": []
+      "identityEvidence": [
+        "learn-programming-evidence.json"
+      ],
+      "boundedExcerptEvidence": [
+        "learn-programming-evidence.json"
+      ]
     },
     {
       "id": 516,
@@ -9603,8 +9646,12 @@
       "words": 1190,
       "usable": true,
       "wholeTranscriptDisposition": "pending-full-content-disposition",
-      "identityEvidence": [],
-      "boundedExcerptEvidence": []
+      "identityEvidence": [
+        "learn-programming-evidence.json"
+      ],
+      "boundedExcerptEvidence": [
+        "learn-programming-evidence.json"
+      ]
     },
     {
       "id": 519,
@@ -9713,8 +9760,12 @@
       "words": 1875,
       "usable": true,
       "wholeTranscriptDisposition": "pending-full-content-disposition",
-      "identityEvidence": [],
-      "boundedExcerptEvidence": []
+      "identityEvidence": [
+        "learn-programming-evidence.json"
+      ],
+      "boundedExcerptEvidence": [
+        "learn-programming-evidence.json"
+      ]
     },
     {
       "id": 529,
@@ -9990,9 +10041,11 @@
       "usable": true,
       "wholeTranscriptDisposition": "pending-full-content-disposition",
       "identityEvidence": [
+        "learn-programming-evidence.json",
         "training-atlas-evidence.json"
       ],
       "boundedExcerptEvidence": [
+        "learn-programming-evidence.json",
         "training-atlas-evidence.json"
       ]
     },
@@ -10185,8 +10238,12 @@
       "words": 1035,
       "usable": true,
       "wholeTranscriptDisposition": "pending-full-content-disposition",
-      "identityEvidence": [],
-      "boundedExcerptEvidence": []
+      "identityEvidence": [
+        "learn-programming-evidence.json"
+      ],
+      "boundedExcerptEvidence": [
+        "learn-programming-evidence.json"
+      ]
     },
     {
       "id": 565,
@@ -10340,9 +10397,13 @@
       "usable": true,
       "wholeTranscriptDisposition": "pending-full-content-disposition",
       "identityEvidence": [
+        "learn-programming-evidence.json",
+        "progress-interpretation-evidence.json",
         "training-atlas-evidence.json"
       ],
       "boundedExcerptEvidence": [
+        "learn-programming-evidence.json",
+        "progress-interpretation-evidence.json",
         "training-atlas-evidence.json"
       ]
     },
@@ -10355,9 +10416,11 @@
       "usable": true,
       "wholeTranscriptDisposition": "pending-full-content-disposition",
       "identityEvidence": [
+        "learn-programming-evidence.json",
         "training-atlas-evidence.json"
       ],
       "boundedExcerptEvidence": [
+        "learn-programming-evidence.json",
         "training-atlas-evidence.json"
       ]
     },
@@ -10683,6 +10746,7 @@
         "core-scope-evidence.json",
         "core-window-evidence.json",
         "curriculum-strategy-evidence.json",
+        "learn-programming-evidence.json",
         "optional-admission-evidence.json",
         "programming-fulltext-synthesis-evidence.json",
         "programming-synthesis-evidence.json",
@@ -10693,6 +10757,7 @@
         "core-scope-evidence.json",
         "core-window-evidence.json",
         "curriculum-strategy-evidence.json",
+        "learn-programming-evidence.json",
         "optional-admission-evidence.json",
         "programming-fulltext-synthesis-evidence.json",
         "programming-synthesis-evidence.json",
@@ -11151,8 +11216,12 @@
       "words": 1686,
       "usable": true,
       "wholeTranscriptDisposition": "pending-full-content-disposition",
-      "identityEvidence": [],
-      "boundedExcerptEvidence": []
+      "identityEvidence": [
+        "learn-programming-evidence.json"
+      ],
+      "boundedExcerptEvidence": [
+        "learn-programming-evidence.json"
+      ]
     },
     {
       "id": 646,
@@ -11236,8 +11305,12 @@
       "words": 2018,
       "usable": true,
       "wholeTranscriptDisposition": "pending-full-content-disposition",
-      "identityEvidence": [],
-      "boundedExcerptEvidence": []
+      "identityEvidence": [
+        "learn-programming-evidence.json"
+      ],
+      "boundedExcerptEvidence": [
+        "learn-programming-evidence.json"
+      ]
     },
     {
       "id": 653,
@@ -11397,9 +11470,14 @@
       "usable": true,
       "wholeTranscriptDisposition": "pending-full-content-disposition",
       "identityEvidence": [
+        "learn-programming-evidence.json",
+        "progress-interpretation-evidence.json",
         "training-atlas-evidence.json"
       ],
-      "boundedExcerptEvidence": []
+      "boundedExcerptEvidence": [
+        "learn-programming-evidence.json",
+        "progress-interpretation-evidence.json"
+      ]
     },
     {
       "id": 667,
@@ -11443,11 +11521,13 @@
       "usable": true,
       "wholeTranscriptDisposition": "pending-full-content-disposition",
       "identityEvidence": [
+        "learn-programming-evidence.json",
         "mobility-engine-evidence.json",
         "preparation-engine-evidence.json",
         "training-atlas-evidence.json"
       ],
       "boundedExcerptEvidence": [
+        "learn-programming-evidence.json",
         "mobility-engine-evidence.json",
         "preparation-engine-evidence.json",
         "training-atlas-evidence.json"
@@ -11652,8 +11732,12 @@
       "words": 807,
       "usable": true,
       "wholeTranscriptDisposition": "pending-full-content-disposition",
-      "identityEvidence": [],
-      "boundedExcerptEvidence": []
+      "identityEvidence": [
+        "learn-programming-evidence.json"
+      ],
+      "boundedExcerptEvidence": [
+        "learn-programming-evidence.json"
+      ]
     },
     {
       "id": 689,

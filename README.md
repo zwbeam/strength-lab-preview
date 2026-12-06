@@ -39,6 +39,11 @@ See [the engine and transcript integration map](ENGINE-KNOWLEDGE-STATUS.md) for
 how reviewed knowledge becomes actual training, implemented methods, prerequisite
 pathways and the remaining limits. Archive coverage is not full engine integration.
 
+Learn and Training Log use a shared programming vocabulary. The teaching web
+contains 28 practical programming lessons with relevant videos; movement history
+links to those explanations and shows actual work by load. See
+[Learn / Log review](research/learn-programming-review.md) for scope and evidence.
+
 ## Verification
 
 Run **Research coverage audit** from GitHub Actions on the `preview` branch. Both the `audit` and `browser-smoke` jobs must finish successfully for the **current commit** before promotion. Earlier passing runs do not verify later commits.

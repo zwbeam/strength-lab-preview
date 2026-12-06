@@ -1,0 +1,357 @@
+{
+  "scope": "Practical lessons reuse research/wildman-coaching/COACHING-SPECIFICATION.md and existing programming syntheses. Source references identify relevant discussions; anchors support core principles, not every app decision. In Strength Lab sections are explicit adaptations. No exhaustive all-transcript certification or paid-course reconstruction.",
+  "topics": {
+    "lifelong": [
+      645,
+      652,
+      688
+    ],
+    "goals": [
+      564,
+      688
+    ],
+    "recording": [
+      666,
+      411,
+      578,
+      423
+    ],
+    "reading-log": [
+      666,
+      410,
+      228
+    ],
+    "cycles": [
+      666,
+      410,
+      411,
+      578
+    ],
+    "tetris": [
+      404,
+      606,
+      548
+    ],
+    "heavy-light": [
+      403,
+      228,
+      227
+    ],
+    "abc": [
+      33,
+      34,
+      552
+    ],
+    "fundamentals": [
+      631,
+      288,
+      39
+    ],
+    "volume": [
+      666,
+      411,
+      578,
+      515
+    ],
+    "density": [
+      410,
+      411
+    ],
+    "ladders": [
+      518
+    ],
+    "complexity": [
+      483,
+      227,
+      578
+    ],
+    "warmup": [
+      550,
+      670
+    ],
+    "load": [
+      228,
+      666,
+      557
+    ],
+    "cooldown": [
+      130,
+      136,
+      404
+    ],
+    "equipment": [
+      227,
+      228,
+      564
+    ],
+    "tut": [
+      423,
+      658,
+      3
+    ],
+    "club-methods": [
+      3,
+      578,
+      581
+    ],
+    "breathing": [
+      579,
+      631
+    ],
+    "backburner": [
+      549,
+      548
+    ],
+    "recovery": [
+      404,
+      561,
+      606
+    ],
+    "mobility": [
+      599,
+      322,
+      606
+    ],
+    "plateaus": [
+      259,
+      557,
+      652
+    ],
+    "capacity": [
+      688,
+      645
+    ],
+    "movement-choices": [
+      513,
+      528
+    ],
+    "styles": [
+      446,
+      187,
+      188
+    ],
+    "mastery": [
+      652,
+      653,
+      518
+    ]
+  },
+  "sources": [
+    {
+      "id": 564,
+      "title": "S.M.A.R.T. athletic program design.  a key Nerd Math training concept",
+      "url": "https://www.youtube.com/watch?v=yRRuyA-hHLM",
+      "sha256": "c38c697fc555287075f9f9e758038615c6437854579b29636afc32c5979d23b0",
+      "quote": "specific measurable attainable realistic",
+      "reviewScope": "Exact bounded anchor, interpreted alongside the existing coaching specification and programming synthesis; not a claim of new full-archive review."
+    },
+    {
+      "id": 33,
+      "title": "ABC Program Design - Nerd Math for Fitness Enthusiasts",
+      "url": "https://www.youtube.com/watch?v=yz8YvKRuQL0",
+      "sha256": "3ec62c661b6397c9da17188eadbcd73f16f0c77a5f4a96ddabdb87e7a5bbb3a0",
+      "quote": "they should probably complement each other",
+      "reviewScope": "Exact bounded anchor, interpreted alongside the existing coaching specification and programming synthesis; not a claim of new full-archive review."
+    },
+    {
+      "id": 34,
+      "title": "ABC/D Program design - my favorite training layout for training for Movies  - Nerd Math",
+      "url": "https://www.youtube.com/watch?v=ARQiOSwpH2k",
+      "sha256": "795c811f11077a2a0076acb9012297e2c7cd4058c1af920f739b2cc9b3f1e707",
+      "quote": "regulated output programs",
+      "reviewScope": "Exact bounded anchor, interpreted alongside the existing coaching specification and programming synthesis; not a claim of new full-archive review."
+    },
+    {
+      "id": 39,
+      "title": "Addressing Strength Imbalances - start sets with your weak side",
+      "url": "https://www.youtube.com/watch?v=--2jBFKXrtQ",
+      "sha256": "ae5ae659948dacec12e810706caa9523c4760d67085382e8b77e30d9d141f9f3",
+      "quote": "only do what your left side can do",
+      "reviewScope": "Exact bounded anchor, interpreted alongside the existing coaching specification and programming synthesis; not a claim of new full-archive review."
+    },
+    {
+      "id": 518,
+      "title": "Nerd Math Training.  kettlebell Reverse ladders vs ladders vs pyramids",
+      "url": "https://www.youtube.com/watch?v=8U0R_m0WFQg",
+      "sha256": "954f96230eb26bcac0373d2c9c0ed0ecd996e0769498f8f8c90923ab002abdc1",
+      "quote": "they get easier as they go",
+      "reviewScope": "Exact bounded anchor, interpreted alongside the existing coaching specification and programming synthesis; not a claim of new full-archive review."
+    },
+    {
+      "id": 645,
+      "title": "Thoughts on Value Systems in Training.  What do we value and why",
+      "url": "https://www.youtube.com/watch?v=Zni3wEVzgRk",
+      "sha256": "00aebb492646fcd739654892c972c4c981210255ccd49cd55ed6e74eb1f0bf0c",
+      "quote": "value systems",
+      "reviewScope": "Exact bounded anchor, interpreted alongside the existing coaching specification and programming synthesis; not a claim of new full-archive review."
+    },
+    {
+      "id": 652,
+      "title": "Training Nerd Math Adjacent - Path to Mastery",
+      "url": "https://www.youtube.com/watch?v=tvbPOyZU2mc",
+      "sha256": "1e720003fa7848afd5cfcce3c8629fa21da653cc5fff62fbc8320c2ae9f0176e",
+      "quote": "path to mastery",
+      "reviewScope": "Exact bounded anchor, interpreted alongside the existing coaching specification and programming synthesis; not a claim of new full-archive review."
+    },
+    {
+      "id": 688,
+      "title": "You Don\u00e2\u20ac\u2122t Need Hypertrophy: You Need Capacity (Kettlebell & Heavy Club)",
+      "url": "https://www.youtube.com/watch?v=V1ekdN32piM",
+      "sha256": "6b55f14164ba7afd18b6c490f87ea2673bda9e45f3ceefd0ea1b9b19a8d90a49",
+      "quote": "strength endurance",
+      "reviewScope": "Exact bounded anchor, interpreted alongside the existing coaching specification and programming synthesis; not a claim of new full-archive review."
+    },
+    {
+      "id": 666,
+      "title": "Volume Cycles - the secret to building monster athletic programs",
+      "url": "https://www.youtube.com/watch?v=USIGc3yQD7g",
+      "sha256": "0fa1956e1853c8eb4687bb7ba5c9d18de213008ad80649f58a63c1a4a7d875ee",
+      "quote": "we write down the number of sets",
+      "reviewScope": "Exact bounded anchor, interpreted alongside the existing coaching specification and programming synthesis; not a claim of new full-archive review."
+    },
+    {
+      "id": 411,
+      "title": "Kettlebell Snatch Nerd math video 1 - volume cycle",
+      "url": "https://www.youtube.com/watch?v=wHVHxCZlsMg",
+      "sha256": "d091092dc33bc8e592c0f2918ad8d46a8ea5da9c6f53aa1742b1f48c8b731169",
+      "quote": "we would train again and we would add sets",
+      "reviewScope": "Exact bounded anchor, interpreted alongside the existing coaching specification and programming synthesis; not a claim of new full-archive review."
+    },
+    {
+      "id": 410,
+      "title": "Kettlebell Snatch Nerd Math part 2 - density cycle",
+      "url": "https://www.youtube.com/watch?v=HuNB0kfiUXk",
+      "sha256": "87aeccb072e72aa2970f4fe927c3a0c8874df9315bcade43b92c635c56a5cd54",
+      "quote": "each movement has its own math",
+      "reviewScope": "Exact bounded anchor, interpreted alongside the existing coaching specification and programming synthesis; not a claim of new full-archive review."
+    },
+    {
+      "id": 578,
+      "title": "Single Arm Heavy Club / Steel Club - order of operation - general training overview",
+      "url": "https://www.youtube.com/watch?v=ZPJd77RvVSM",
+      "sha256": "5112fdd99ae57bdaeccc7c85b3b0ab82234b9e1f91df8a57a83cfca8d92469d7",
+      "quote": "two-handed club is time under tension",
+      "reviewScope": "Exact bounded anchor, interpreted alongside the existing coaching specification and programming synthesis; not a claim of new full-archive review."
+    },
+    {
+      "id": 423,
+      "title": "Kettlebell Turkish Getup Nerd Math Goal 1 - Time Under Tension overview",
+      "url": "https://www.youtube.com/watch?v=Xxzkr3O-ujg",
+      "sha256": "0f7248fc54dc75d925de68b6134c1d3c4dc9671e94d10407cead8ba6301e3445",
+      "quote": "add one minute each workout",
+      "reviewScope": "Exact bounded anchor, interpreted alongside the existing coaching specification and programming synthesis; not a claim of new full-archive review."
+    },
+    {
+      "id": 228,
+      "title": "Heavy / light training nerd math ideas to improve your program success with kettlebell training",
+      "url": "https://www.youtube.com/watch?v=Sc4ROQ-l7ZU",
+      "sha256": "cdb91b9f24133f5455d1c1955f513dbf56dccd9b8ffa456c23e1cd3f016dbb3f",
+      "quote": "light day you do more work heavy day you do less work",
+      "reviewScope": "Exact bounded anchor, interpreted alongside the existing coaching specification and programming synthesis; not a claim of new full-archive review."
+    },
+    {
+      "id": 3,
+      "title": "2 Hand Heavy Club - Order of operation - strategy for training",
+      "url": "https://www.youtube.com/watch?v=CGU8U5OuNvc",
+      "sha256": "28052409a87e215efc1014c67c32792b324b372e601681ec178ea85b6b42a1a2",
+      "quote": "time under tension is the key here",
+      "reviewScope": "Exact bounded anchor, interpreted alongside the existing coaching specification and programming synthesis; not a claim of new full-archive review."
+    },
+    {
+      "id": 606,
+      "title": "Tetris Training Program Design - Kettlebell and 2 Hand Club - most effective basic program design",
+      "url": "https://www.youtube.com/watch?v=-DoSWaLHDGc",
+      "sha256": "a7d43f3fb2c4fdb95a0f7deeab2fc4c46bc17810b9dc8748dda01c1fea9a2eb9",
+      "quote": "on our off days we would do joint mobility",
+      "reviewScope": "Exact bounded anchor, interpreted alongside the existing coaching specification and programming synthesis; not a claim of new full-archive review."
+    },
+    {
+      "id": 404,
+      "title": "Kettlebell Program Design for Beginners - Tetris of Training Part 1",
+      "url": "https://www.youtube.com/watch?v=sAcBo4H__hE",
+      "sha256": "0d099957e23306ec84dbcdef69940c869c35b26d50ad8117fa6b5e84204a11b4",
+      "quote": "recovery is very important",
+      "reviewScope": "Exact bounded anchor, interpreted alongside the existing coaching specification and programming synthesis; not a claim of new full-archive review."
+    },
+    {
+      "id": 288,
+      "title": "Kettlebell -the order of operation of learning",
+      "url": "https://www.youtube.com/watch?v=LH5Na78H1pk",
+      "sha256": "16645fd95114060d7c337a674bd007519fd6b8d0029f8de5c1968c988ecb4713",
+      "quote": "three to five reps and add volume",
+      "reviewScope": "Exact bounded anchor, interpreted alongside the existing coaching specification and programming synthesis; not a claim of new full-archive review."
+    },
+    {
+      "id": 227,
+      "title": "Heavy / light Kettlebell training with One weight - Nerd math of kettlebell training",
+      "url": "https://www.youtube.com/watch?v=GBhcU6g7FfU",
+      "sha256": "0e9a874140bcf0ba0d411589741f7532b2930bb1f3292ee1490403d7298826c2",
+      "quote": "change the complexity",
+      "reviewScope": "Exact bounded anchor, interpreted alongside the existing coaching specification and programming synthesis; not a claim of new full-archive review."
+    },
+    {
+      "id": 670,
+      "title": "Warm Up design considerations overview : Nerd Math Adjacent",
+      "url": "https://www.youtube.com/watch?v=gREzS95HR9Y",
+      "sha256": "bab2633d5cce6b63aa5e3a284abe2dcd73fcadf090d7ec913699ec9eb0853ebf",
+      "quote": "prime the patterns used in the workout",
+      "reviewScope": "Exact bounded anchor, interpreted alongside the existing coaching specification and programming synthesis; not a claim of new full-archive review."
+    },
+    {
+      "id": 549,
+      "title": "Program Design 6 - Intro to Back burner training",
+      "url": "https://www.youtube.com/watch?v=KnWw8IQLg0c",
+      "sha256": "d601ca25333dda9cc0ff5e80309d90d02a01a0240653db448ce9332614d2272b",
+      "quote": "back-burner training is an ancillary idea to the primary focus",
+      "reviewScope": "Exact bounded anchor, interpreted alongside the existing coaching specification and programming synthesis; not a claim of new full-archive review."
+    },
+    {
+      "id": 579,
+      "title": "Single Breath / Double Breath :  Breathing Techniques for Kettlebells -",
+      "url": "https://www.youtube.com/watch?v=Aqa3LQTzz8k",
+      "sha256": "40542c866839cfc0da00fe805b4d909e2a32941e4f1043416f676aa293d73aad",
+      "quote": "specific breathing techniques depending on what you want to accomplish",
+      "reviewScope": "Exact bounded anchor, interpreted alongside the existing coaching specification and programming synthesis; not a claim of new full-archive review."
+    },
+    {
+      "id": 513,
+      "title": "Nerd Math - 6 Degrees of Freedom in relation to Athletic Training and Coaching - XYZ RQS",
+      "url": "https://www.youtube.com/watch?v=5v-FnTpSPQ4",
+      "sha256": "ab3eb19d0b328c7b1554e69ad52ccee35594970c5c5c11f85e3fe968de87857f",
+      "quote": "six degrees of freedom",
+      "reviewScope": "Bounded passage and existing coaching synthesis; no new full-archive review claim."
+    },
+    {
+      "id": 528,
+      "title": "Nerd math program philosophy- stand, step, stance",
+      "url": "https://www.youtube.com/watch?v=pprP6hIuppU",
+      "sha256": "a51250b852469ccd4dfe56d5afd9446dd69d31d8159191d9c88c38adc7a7b731",
+      "quote": "building stronger standing structure",
+      "reviewScope": "Bounded passage and existing coaching synthesis; no new full-archive review claim."
+    },
+    {
+      "id": 446,
+      "title": "Kettlebell hard vs soft style single arm swing.",
+      "url": "https://www.youtube.com/watch?v=15m93HeM2m4",
+      "sha256": "2f1cbdae77a9673f262651f4d256f4090ed6afef5e50dcb48d7207c6ec496d10",
+      "quote": "soft style focuses less on pure power output",
+      "reviewScope": "Bounded passage and existing coaching synthesis; no new full-archive review claim."
+    },
+    {
+      "id": 652,
+      "title": "Training Nerd Math Adjacent - Path to Mastery",
+      "url": "https://www.youtube.com/watch?v=tvbPOyZU2mc",
+      "sha256": "1e720003fa7848afd5cfcce3c8629fa21da653cc5fff62fbc8320c2ae9f0176e",
+      "quote": "learn teach compete",
+      "reviewScope": "Bounded passage and existing coaching synthesis; no new full-archive review claim."
+    },
+    {
+      "id": 515,
+      "title": "Nerd Math - basic breakdown of thought process part 1",
+      "url": "https://www.youtube.com/watch?v=izCJRU2u4ck",
+      "sha256": "bf812db7a0cdd02034bcd2f5981c7b7dcf7cfc40f4c0ab1055ddec9b2c771e28",
+      "quote": "grinds are harder than ballistics",
+      "reviewScope": "Bounded passage and existing coaching synthesis; cadence examples are descriptive, not compulsory targets."
+    }
+  ]
+}
