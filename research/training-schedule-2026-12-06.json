@@ -1,0 +1,48 @@
+{
+  "date": "2026-12-06",
+  "baseCommit": "7005053b25e0d8e538c23a8f02fc187a4f621c02",
+  "scope": "Availability and calendar foundation for the consolidated request. Not full engine/Tetris/timer completion.",
+  "changes": [
+    "Chosen weekdays, including consecutive days",
+    "Two on / one off based on actual and projected on-days; missed appointments do not count as completed work",
+    "Replacement outside activities count as on-days; mobility remains recovery",
+    "Shared settings validation with preserved legacy automatic spacing",
+    "Compact linked schedule help and phone-sized weekday controls"
+  ],
+  "tests": {
+    "node": {
+      "commands": 114,
+      "failed": 0
+    },
+    "browser": {
+      "commands": 15,
+      "failed": 0
+    }
+  },
+  "regressions": [
+    "Missed days restart the rolling on-run; two actual on-days trigger rest",
+    "Partial work can require rest but never earns a progression stage",
+    "Explicit manual moves can use an off day subject to existing recovery checks",
+    "Schedule edits and projections preserve sessions, loads and skills",
+    "Browser save/reload, chosen adjacent weekdays and rolling calendar dates"
+  ],
+  "dataMigration": false,
+  "productionModified": false,
+  "sourceBoundary": "Weekday and rolling availability are user preferences / app scheduling choices, not a universal Wildman calendar.",
+  "runtimeSha256": {
+    "engine.js": "013b3fd7bfb1261f4f90b8365d908573bf2fd76bdf05dc35322147be0b687c22",
+    "coach.js": "27555e2d1f51c56077162627942e810e7465dfbc25318b442fa496fc5f2c3a26",
+    "rolling-calendar.js": "97b87d423029aa72856d307b57618e4f9ccecf7e0d13fe2fd26d22697d141d9f",
+    "training-settings.js": "6d1e992a9fdd4510b02911b0d32098cd6886a0c2848eb4c9dc2324e200c9d038",
+    "app.js": "a34b9639c6cab82175ab259df8c6bea3a62cd75a5ba0ea2b282bb1752578b3cd",
+    "interface-polish.css": "1501ab38f2d73b78e10d0d8c8450a28c8908cd25f01428e1550ce95d10674fc6",
+    "sw.js": "831ff56a44d63067b72eda03b787a1e4a2ac7642f088934874cb929a5191fd40"
+  },
+  "remaining": [
+    "Staggered main-work composition and complementary full/shorter doses",
+    "Foundation familiarity and actual paired-load readiness",
+    "Movement-specific source prescriptions and short conditioning",
+    "Conditioning share and transparent Tetris projection",
+    "Calendar relocation/check marks/colors and unified preparation/mobility timer"
+  ]
+}

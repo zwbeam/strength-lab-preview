@@ -1,5 +1,21 @@
 # Development status — fundamental reset
 
+Current consolidated work: Settings supports chosen weekdays and rolling two on /
+one off. Missed days are not on-days; real partial work can require rest without
+earning progress. Replacement rides can count as training days; mobility is recovery.
+Legacy automatic spacing remains available. All 114 Node/setup files and all 14
+browser suites passed with fresh sample data. Existing history/loads/skills stay
+unchanged. See research/training-schedule-2026-12-06.json and the December 6 section
+of PRODUCT-DIRECTION.md for the full consolidated request.
+
+Next engine work must address actual staggered composition, familiarity versus
+capacity/progression, fundamental source-specific methods and paired-load entry.
+Do not publish the rejected continuity experiment in the local Git stash: its
+baseline tests passed but its mixed five-year replay lost snatch density progress.
+Use research/fundamentals-and-tetris-review-2026-12-06.md; do not restart the full
+transcript inventory. Calendar relocation, conditioning share and timer unification
+are authorized and still pending; this schedule batch is not their completion.
+
 Browser CI follow-up: the return-warning test now uses an explicit absence at
 320/390 px instead of assuming a regenerated general sample needs a warning.
 The CI failure was reproduced locally, repaired, and all 14 browser suites reran

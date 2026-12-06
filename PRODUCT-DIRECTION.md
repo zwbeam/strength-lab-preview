@@ -1,5 +1,36 @@
 # Strength Lab — governing product direction
 
+## December 6 consolidation — current authorized work
+
+Finish the engine audit and apply these requirements as one implementation stream:
+
+- Stagger movement-specific cycles so 45-minute sessions sustain several patterns;
+  do not invent higher starting progress from a familiarity checkbox.
+- Separate technical familiarity, comfortable starting load, actual capacity and
+  earned progression. Doubles require appropriate demonstrated combined-load and
+  paired-technique preparation; modality preference alone is not readiness.
+- Make 30-minute sessions useful short conditioning with complementary work,
+  retaining all eight warmup and ten cooldown minutes. Use supported interval
+  methods; do not force get-ups or every movement into EMOM, or credit a shortened
+  dose as a completed longer volume/density target.
+- Support chosen weekdays and a rolling two-on/one-off schedule. Balance an
+  explicit strength/conditioning mix across actual appointments; previews earn
+  nothing and missed appointments do not manufacture progress or catch-up work.
+- Put Calendar, training focus and an explorable Tetris plan on Training Log.
+  Keep Train focused on the current prescription, substitutions, mobility and start.
+- Show completed strength, mobility and outside-activity checks below their day
+  labels; keep rest unticked and compact labels on one line where practical.
+- Use the same modality colors in Learn and Log, with restrained colors elsewhere.
+  Keep one consistent orange timer with prefilled warmup/cooldown/mobility and an
+  always-available +30 seconds. Optional cooldown extensions remain explicit.
+- Explain the actual fundamental prescriptions in Learn. Distinguish source
+  examples from app adaptations; generic legacy endpoints are not Wildman quotes.
+
+These requirements extend the reset below. Existing data, actual-work rules,
+protected preparation, history, backups and preview-only deployment still govern.
+Unsuccessful continuity experiments are not release candidates merely because
+baseline regression suites pass.
+
 The user's Fundamental Project Reset of December 4, 2026 supersedes conflicting
 roadmaps, exhaustive-integration gates and architectural decisions. The product
 helps the user open Train, complete an appropriate workout and trust the next one.

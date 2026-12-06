@@ -854,6 +854,38 @@ function pendingThrough(s,block,now){
  return [...new Set([...pending,...current.filter(id=>!futureDebt.has(id))])];
 }
 // One rolling seven-day capacity rule for actual planning and provisional opportunities.
+// Schedule choices select opportunities, never evidence of completed work.
+function defaultTrainingWeekdays(days){return [[1],[1,4],[1,3,5],[1,2,4,5],[1,2,4,5,6],[1,2,3,4,5,6],[0,1,2,3,4,5,6]][days-1]?.slice()||[];}
+function normalizeTrainingSchedule(input,days){
+ if(input===undefined||input?.mode==='flexible')return{mode:'flexible'};
+ if(!input||typeof input!=='object'||Array.isArray(input))throw Error('Choose a training schedule');
+ if(input.mode==='weekdays'){
+  const d=input.weekdays;if(!Array.isArray(d)||d.length!==days||new Set(d).size!==d.length||d.some(x=>!Number.isInteger(x)||x<0||x>6))throw Error('Choose exactly '+days+' different weekdays');
+  return{mode:'weekdays',weekdays:d.slice().sort((a,b)=>a-b)};
+ }
+ if(input.mode==='twoOnOneOff'){
+  const d=input.anchor;if(days!==5)throw Error('Two on / one off averages four to five training days per week');
+  if(typeof d!=='string'||!/^\d{4}-\d{2}-\d{2}$/.test(d)||!Number.isFinite(calendarDay(d))||new Date(d+'T12:00:00Z').toISOString().slice(0,10)!==d)throw Error('Choose a valid rotation start date');
+  return{mode:'twoOnOneOff',anchor:d};
+ }
+ throw Error('Choose weekdays or a two on / one off rotation');
+}
+function updatedTrainingSchedule(s,days,requested){
+ if(requested!==undefined)return normalizeTrainingSchedule(requested,days);
+ const old=s.trainingPreferences?.schedule;if(old===undefined)return undefined;
+ if(old.mode==='weekdays'&&old.weekdays.length!==days||old.mode==='twoOnOneOff'&&days!==5)return{mode:'weekdays',weekdays:defaultTrainingWeekdays(days)};
+ return normalizeTrainingSchedule(old,days);
+}
+function trainingSchedule(s){return normalizeTrainingSchedule(s.trainingPreferences?.schedule,s.trainingPreferences?.daysPerWeek??3);}
+function isTrainingDay(s,date,projectedDates=[]){
+ const schedule=trainingSchedule(s);if(schedule.mode==='flexible')return true;
+ if(schedule.mode==='weekdays')return schedule.weekdays.includes(new Date(date+'T12:00:00Z').getUTCDay());
+ if(calendarDay(date)<calendarDay(schedule.anchor))return false;
+ const on=new Set([...s.sessions.filter(x=>(x.items||[]).some(y=>y.actualSets>0)).map(x=>x.date),...(s.activities||[]).filter(a=>a.status==='completed'&&a.type!=='mobility'&&a.replacesStrength!==false).map(a=>a.date),...projectedDates]);
+ const previous=n=>new Date((calendarDay(date)-n)*86400000).toISOString().slice(0,10);
+ return !(on.has(previous(1))&&on.has(previous(2)));
+}
+
 function weeklyTrainingLimit(s){return Math.min(s.trainingDefaults?.maxTrainingDays??7,s.trainingPreferences?.daysPerWeek??7,s.trainingPreferences?.focus==='strength'?4:7);}
 // Share the reachable A/B/C curriculum between prescriptions and capacity.
 function automaticCoreBarriers(s,ids,opts){
@@ -1604,6 +1636,7 @@ function validateProgramming(s){
  if(s.deferredByBlock!==undefined){if(!object(s.deferredByBlock))throw Error('Invalid pending blocks');for(const [block,ids] of Object.entries(s.deferredByBlock))if(!Object.hasOwn(BLOCKS,block)||!Array.isArray(ids)||ids.some(id=>!Object.hasOwn(MOVES,id)))throw Error('Invalid pending movements');}
  const ranges={skillExposures:[1,6],minGapDays:[0,7],maxTrainingDays:[1,7],maxHardMovements:[1,12],reentryDays:[1,180],deloadEvery:[0,100]};
  if(s.trainingDefaults!==undefined){if(!object(s.trainingDefaults))throw Error('Invalid training defaults');for(const [key,value] of Object.entries(s.trainingDefaults)){if(Object.hasOwn(ranges,key)){const [lo,hi]=ranges[key];if(!Number.isInteger(value)||value<lo||value>hi)throw Error('Invalid '+key);}else if(['maxLoadJump','recoveryFraction','reentryFraction'].includes(key)){if(!Number.isFinite(value)||value<=0||value>1)throw Error('Invalid '+key);}else throw Error('Unknown training default');}}
+ if(s.trainingPreferences?.schedule!==undefined)trainingSchedule(s);
  if(s.equipment?.clubPairs!==undefined&&(!Array.isArray(s.equipment.clubPairs)||s.equipment.clubPairs.some(w=>!Number.isFinite(w)||w<=0||!(s.equipment.club||[]).includes(w)||(s.equipment.maxClubLb!==undefined&&w>s.equipment.maxClubLb))))throw Error('Matched club pairs must be owned per-club weights within the ceiling');
  if(s.equipment?.pairs!==undefined&&(!Array.isArray(s.equipment.pairs)||s.equipment.pairs.some(w=>!Number.isFinite(w)||w<=0||!s.equipment.kb.includes(w))))throw Error('Matched pairs must be owned kettlebell weights');
  return s;
@@ -1796,5 +1829,5 @@ function validateBackup(input){
  const workoutDraft=validateDraft(input.workoutDraft,input);
  return JSON.parse(JSON.stringify({...input,workoutDraft,nextWeights:input.nextWeights||{},defaultMinutes:input.defaultMinutes??45,deferredIds:input.deferredIds||[]}));
 }
-return{mobilityFor,waveHeavySets,rebuildLoadReview,chooseRebuildLoad,consumeLoadSelections,preparationFor,deferredBlocksAfter,primaryRecords,weeklyTrainingLimit,deloadStatus,advancementReview,readinessFor,retestRowWave,trainingEmphasis,validateTrainingEmphasis,emphasisDistribution,mobilityOnlyPlan,COMPLEX_PATHWAYS,complexityOptions,repairMissingLoadAnchor,setInitialLoad,replaceUnavailableLoad,chooseReentryLoad,availableWorkingLoads,trainingPaused,activityRecovery,validateActivity,movementCadence,MOVES,SKILLS,DAYS,BLOCKS,LOADS,PROFILE_NAMES,describeProgression,policyFor,availableProfiles,configureMovement,practiceEvidence,supportingMoves,requirementLabel,prerequisites,chooseCycle,loadOptions,selectLoad,retestPushup,validWorkingWeight,validateProgramming,validateDraft,validateBackup,records,successful,progressionCredit,stateFor,prescription,minutesFor,timeBudget,plan,completeRecord,nextRest,deferredAfter,resolvePain,movementGap,movementDemands};
+return{updatedTrainingSchedule,defaultTrainingWeekdays,normalizeTrainingSchedule,trainingSchedule,isTrainingDay,mobilityFor,waveHeavySets,rebuildLoadReview,chooseRebuildLoad,consumeLoadSelections,preparationFor,deferredBlocksAfter,primaryRecords,weeklyTrainingLimit,deloadStatus,advancementReview,readinessFor,retestRowWave,trainingEmphasis,validateTrainingEmphasis,emphasisDistribution,mobilityOnlyPlan,COMPLEX_PATHWAYS,complexityOptions,repairMissingLoadAnchor,setInitialLoad,replaceUnavailableLoad,chooseReentryLoad,availableWorkingLoads,trainingPaused,activityRecovery,validateActivity,movementCadence,MOVES,SKILLS,DAYS,BLOCKS,LOADS,PROFILE_NAMES,describeProgression,policyFor,availableProfiles,configureMovement,practiceEvidence,supportingMoves,requirementLabel,prerequisites,chooseCycle,loadOptions,selectLoad,retestPushup,validWorkingWeight,validateProgramming,validateDraft,validateBackup,records,successful,progressionCredit,stateFor,prescription,minutesFor,timeBudget,plan,completeRecord,nextRest,deferredAfter,resolvePain,movementGap,movementDemands};
 });

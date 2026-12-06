@@ -1,0 +1,34 @@
+'use strict';
+const assert=require('node:assert/strict'),E=require('../engine'),P=require('../training-settings'),C=require('../rolling-calendar'),{fresh,actual}=require('./focused-coach'),N=require('../notebook');
+const base=fresh(),before=JSON.stringify(base);
+assert.deepEqual(E.trainingSchedule(base),{mode:'flexible'});
+let s=P.schedule(base,{daysPerWeek:3,schedule:{mode:'weekdays',weekdays:[1,2,4]}});
+assert.equal(JSON.stringify(base),before);
+assert.deepEqual(E.trainingSchedule(s),{mode:'weekdays',weekdays:[1,2,4]});
+const dates=C.project(s,'2026-06-01','2026-06-14').map(x=>x.date);
+assert.deepEqual(dates,['2026-06-01','2026-06-02','2026-06-04','2026-06-08','2026-06-09','2026-06-11']);
+assert.deepEqual(C.project(s,'2026-06-03','2026-06-07').map(x=>x.date),['2026-06-04'],'A missed appointment moves to the next chosen day, never an automatic off-day catch-up');
+assert.equal(s.sessions.length,0,'Previews do not create actual training');
+const moved=C.reschedule(s,C.key(s,0,'2026-06-03'),'2026-06-03','2026-06-03');
+assert.equal(C.project(moved,'2026-06-03','2026-06-07')[0].date,'2026-06-03','An explicit move can use an off day');
+s=P.schedule(base,{daysPerWeek:5,schedule:{mode:'twoOnOneOff',anchor:'2026-06-01'}});
+assert.deepEqual(C.project(s,'2026-06-01','2026-06-14').map(x=>x.date),['2026-06-01','2026-06-02','2026-06-04','2026-06-05','2026-06-07','2026-06-08','2026-06-10','2026-06-11','2026-06-13','2026-06-14']);
+assert.equal(E.isTrainingDay(s,'2026-05-31'),false);
+assert.deepEqual(C.project(s,'2026-06-03','2026-06-05').map(x=>x.date),['2026-06-03','2026-06-04'],'Missed on-days are not completed training; restart the rolling run on return');
+const trained=structuredClone(s);
+for(const date of ['2026-06-01','2026-06-02']){const plan={items:[E.prescription(trained,'squat',{now:date})]},work=actual(plan);work[0].sets.at(-1).done=false;trained.sessions.push({id:'partial-'+date,date,title:'Some actual work',items:N.records(plan,work)});}
+assert.equal(E.stateFor(trained,'squat',{now:'2026-06-03'}).stage,0,'Partial work has not earned a stage');
+assert.deepEqual(C.project(trained,'2026-06-03','2026-06-05').map(x=>x.date),['2026-06-04','2026-06-05'],'Two actual on-days require rest even when their work was partial');
+
+const activityDay=structuredClone(trained);activityDay.sessions=activityDay.sessions.slice(0,1);
+activityDay.activities=[{id:'ride',type:'road',date:'2026-06-02',duration:30,effort:'easy',status:'completed',replacesStrength:true}];
+assert.equal(E.isTrainingDay(activityDay,'2026-06-03'),false,'A completed replacement ride is an on-day');
+activityDay.activities[0]={...activityDay.activities[0],type:'mobility',duration:20};
+assert.equal(E.isTrainingDay(activityDay,'2026-06-03'),true,'Mobility is recovery, not a lifting on-day');
+const fixed=P.schedule(base,{daysPerWeek:3,schedule:{mode:'weekdays',weekdays:[1,2,4]}}),changed=P.schedule(fixed,{daysPerWeek:4});
+assert.deepEqual(changed.trainingPreferences.schedule,{mode:'weekdays',weekdays:[1,2,4,5]});
+assert.deepEqual(changed.sessions,fixed.sessions);assert.deepEqual(changed.weights,fixed.weights);
+for(const schedule of [{mode:'weekdays',weekdays:[1,1,4]},{mode:'weekdays',weekdays:[1,2]},{mode:'weekdays',weekdays:[1,2,7]},{mode:'twoOnOneOff',anchor:'2026-02-30'},{mode:'unknown'}])assert.throws(()=>P.schedule(base,{daysPerWeek:3,schedule}));
+assert.throws(()=>E.validateBackup({...s,trainingPreferences:{...s.trainingPreferences,schedule:{mode:'weekdays',weekdays:[9]}}}));
+E.validateBackup(s);assert.equal(JSON.stringify(base),before);
+console.log('PASS chosen weekdays, adjacent training days, rolling 2-on/1-off across weeks, no catch-up or invented completions, explicit moves and validated reversible settings');

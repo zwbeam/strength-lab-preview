@@ -269,12 +269,12 @@ function configure(s,c){
  for(const key of ['kb','pairs','club','clubPairs'])if(!valid(c[key]))throw Error('Enter positive owned loads up to 100 in the stated units');
  if(c.pairs.some(x=>!c.kb.includes(x))||c.clubPairs.some(x=>!c.club.includes(x)))throw Error('Matched pair weights must also be owned single-tool loads');
  if(!['beginner','familiar','experienced'].includes(c.experience)||!Number.isInteger(c.daysPerWeek)||c.daysPerWeek<1||c.daysPerWeek>7)throw Error('Choose experience and 1–7 training days');
- E.timeBudget(c.minutes);
+ E.timeBudget(c.minutes);const schedule=E.updatedTrainingSchedule(s,c.daysPerWeek,c.schedule);
  const clubRole=c.clubRole??s.trainingPreferences?.clubRole??'training',coachGoal=c.coachGoal??s.trainingPreferences?.coachGoal??'balanced',clubWarmup=c.clubWarmup??s.trainingPreferences?.clubWarmup??{weight:0,confirmed:false};
  if(!['training','warmup'].includes(clubRole)||!['balanced','conditioning'].includes(coachGoal))throw Error('Choose a training emphasis and one club role');
  if(clubRole==='warmup'&&!c.useKb&&!c.useDoubleKb)throw Error('Choose a kettlebell training option when clubs are warmup only');
  if(clubRole==='warmup'&&clubWarmup.weight>0&&(!clubWarmup.confirmed||!c.club.includes(clubWarmup.weight)))throw Error('Confirm a familiar easy owned club load, or use unloaded preparation');
- let next={...s,equipment:{...s.equipment,kb:unique(c.kb),pairs:unique(c.pairs),club:unique(c.club),clubPairs:unique(c.clubPairs),maxKbKg:Math.max(1,...c.kb),maxClubLb:Math.max(1,...c.club)},defaultMinutes:c.minutes,trainingPreferences:{...s.trainingPreferences,experience:c.experience,daysPerWeek:c.daysPerWeek,clubRole,coachGoal,clubWarmup,useKb:c.useKb,useClub:c.useClub,useDoubleKb:c.useDoubleKb,useDoubleClub:c.useDoubleClub,focus:'balanced',skillSessions:false,useBodyweight:false}};
+ let next={...s,equipment:{...s.equipment,kb:unique(c.kb),pairs:unique(c.pairs),club:unique(c.club),clubPairs:unique(c.clubPairs),maxKbKg:Math.max(1,...c.kb),maxClubLb:Math.max(1,...c.club)},defaultMinutes:c.minutes,trainingPreferences:{...s.trainingPreferences,experience:c.experience,daysPerWeek:c.daysPerWeek,...(schedule!==undefined?{schedule}:{}),clubRole,coachGoal,clubWarmup,useKb:c.useKb,useClub:c.useClub,useDoubleKb:c.useDoubleKb,useDoubleClub:c.useDoubleClub,focus:'balanced',skillSessions:false,useBodyweight:false}};
  for(const [id,m] of Object.entries(E.MOVES))if(active(id)&&!m.bodyweight&&!m.complex&&!E.records(next,id).some(x=>x.actualSets>0)&&E.stateFor(next,id).weight<=0){
   const load=m.gear==='kb'?c.startKb:c.startClub;
   if(load>0&&E.availableWorkingLoads(next,id).includes(load))next=E.setInitialLoad(next,id,load);

@@ -10,14 +10,17 @@ function pause(s,now){return E.trainingPaused(s,now);}
 // Older open clients may briefly load this module before their engine updates.
 const weeklyLimit=s=>typeof E.weeklyTrainingLimit==='function'?E.weeklyTrainingLimit(s):Math.min(s.trainingDefaults?.maxTrainingDays??7,s.trainingPreferences?.daysPerWeek??7,s.trainingPreferences?.focus==='strength'?4:7);
 function project(s,now,end=add(now,83),opts={}){
+ const explicit=typeof E.trainingSchedule==='function'&&E.trainingSchedule(s).mode!=='flexible';
  const entries=[],days=Math.min(s.trainingPreferences?.daysPerWeek||3,weeklyLimit(s)),virtual=JSON.parse(JSON.stringify(s)),planned=[],history=s.sessions.filter(x=>x.date<=now&&(x.items||[]).some(y=>y.actualSets>0)).sort((a,b)=>a.date.localeCompare(b.date)),last=history.at(-1)?.date;
- let cursor=[now,s.resumeDate||now,s.paused&&s.pauseUntil||now,last?add(last,Math.max(1,Math.floor(7/days))):now].sort().at(-1),i=0,remaining=virtual.programComposition?.blocks?.slice();
+ let cursor=[now,s.resumeDate||now,s.paused&&s.pauseUntil||now,last?add(last,explicit?1:Math.max(1,Math.floor(7/days))):now].sort().at(-1),i=0,remaining=virtual.programComposition?.blocks?.slice();
  if(s.calendarMoves?.[key(s,0,now)])cursor=[cursor,s.calendarMoves[key(s,0,now)]].sort().at(-1);
  if(pause(s,now)&&!s.pauseUntil)return entries;
  for(let attempts=0;cursor<=end&&attempts<180;attempts++,cursor=add(cursor,1)){
   if(pause(s,cursor))continue;
   const move=s.calendarMoves?.[key(s,i,now)];if(move&&cursor<move)continue;
-  const activeActivities=(s.activities||[]).filter(a=>a.status==='completed'||a.date>=now);
+  const activeActivities=(s.activities||[]).filter(a=>a.status==='completed'||a.status==='planned'&&a.date>=now);
+  const projectedDays=[...planned.map(x=>x.date),...activeActivities.filter(a=>a.type!=='mobility'&&a.replacesStrength!==false).map(a=>a.date)];
+  if(explicit&&!E.isTrainingDay(s,cursor,projectedDays)&&move!==cursor)continue;
   const events=activeActivities.filter(a=>a.date===cursor),recent=activeActivities.some(a=>a.date<=cursor&&diff(cursor,a.date)<E.activityRecovery(a));
   if(events.some(a=>a.replacesStrength!==false)||recent)continue;
   if(s.sessions.some(x=>x.date===cursor&&(x.items||[]).some(y=>y.actualSets>0)))continue;
@@ -36,7 +39,7 @@ function project(s,now,end=add(now,83),opts={}){
   const row={date:cursor,key:key(s,i,now),index:i,plan:p,provisional:i>0||cursor!==now,reason:move?'Manually moved; recovery and order still apply.':i===0?'Next unfinished workout; missed dates never consume it.':'Flexible target; shifts with actual training and recovery.'};entries.push(row);planned.push(row);
   virtual.sessions.push({id:'calendar-projection-'+i,slot:p.slot,block:p.block,date:'9999-12-31',items:[]});
   if(virtual.programComposition?.enabled&&!s.programComposition.coreBlock){remaining=remaining.filter(b=>b!==p.block);if(!remaining.length)remaining=s.programComposition.blocks.slice();virtual.programComposition.blocks=remaining.slice();}
-  i++;cursor=add(cursor,Math.max(0,Math.floor(7/days)-1));
+  i++;if(!explicit)cursor=add(cursor,Math.max(0,Math.floor(7/days)-1));
  }
  return entries;
 }

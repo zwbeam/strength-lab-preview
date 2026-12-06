@@ -918,3 +918,17 @@ details.preparation .prep-exercise .rx,details.preparation .prep-exercise .rx *{
 #pause-training{font-size:13px;margin:10px 0}
 #pause-training>summary{cursor:pointer}
 #pause-training [hidden]{display:none}
+
+/* A compact availability control, with selection carrying the accent color. */
+.schedule-controls{min-width:0}
+#training-weekdays{border:0;margin:0;padding:0;min-width:0}
+#training-weekdays[hidden],#rotation-start-field[hidden]{display:none}
+.weekday-options{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:3px}
+.weekday-choice{position:relative;display:grid!important;place-items:center;min-height:44px;margin:0!important;cursor:pointer}
+.weekday-choice input{position:absolute;inset:0;opacity:0;cursor:pointer;width:100%;height:100%;margin:0}
+.weekday-choice span{display:grid;place-items:center;width:100%;min-height:40px;box-sizing:border-box;border:1px solid var(--line);border-radius:6px;font-size:11px}
+.weekday-choice input:checked+span{border-color:#7ee0d0;background:#244440;color:#c7fff4}
+.weekday-choice input:focus-visible+span{outline:2px solid #fff;outline-offset:2px}
+#rotation-start-field{font-size:12px;margin:4px 0}
+#rotation-start-field input{width:100%;box-sizing:border-box}
+#rotation-start-field .small{display:block;margin-top:4px}

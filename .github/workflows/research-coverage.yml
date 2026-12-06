@@ -132,6 +132,7 @@ jobs:
       - name: Validate movement mappings and source integrity
         run: |
           node tests/training-settings.js
+          node tests/training-schedule.js
           node tests/paired-swing-reps.js
           node tests/endpoint-reviews.js
           node tests/prerequisite-evidence.js
