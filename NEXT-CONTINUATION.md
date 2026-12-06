@@ -1,5 +1,15 @@
 # Continue the fundamental product reset
 
+Current whole-product audit: long-term acceptance remains BLOCKED. All 112
+Node/setup files and all 14 browser suites pass, but full real-shaped year-3/4/5
+histories import and then fail to start/save the next workout because the storage
+journal duplicates history. The mixed five-year beginner replay still has 36.4%
+re-entry/rebuild records, no snatches and only six complex records. Fresh get-up
+and heavy/light entry, default front/carry source fidelity and curated club
+complexes also need bounded integration decisions. See
+research/current-product-audit-2026-12-06.md and its JSON receipts. Repair storage
+and mixed continuity before more UI polish; do not restart exhaustive research.
+
 Settings simplification: Training setup is first, with compact linked-help headings
 and right-aligned decisions. Owned equipment and starting references remain folded.
 Readiness is on Train only; Settings timer/alerts and pacing selectors are removed.

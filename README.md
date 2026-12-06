@@ -29,6 +29,8 @@ Local storage is scoped to an origin; deploying the same code to a different dom
 
 ## Engine and knowledge integration
 
+**Current long-term acceptance is blocked.** The [6 December audit](research/current-product-audit-2026-12-06.md) reproduces full-history storage failures at years 3/4/5 and mixed-tool continuity gaps despite passing baseline suites. These are engineering priorities; this is not a completed lifelong-engine claim.
+
 **Product acceptance:** [Focused product requirements](WILDMAN-ENGINE-GATE.md). Relevant source fidelity and retained behavior govern release; exhaustive transcript implementation is no longer required. Production replacement still requires approval.
 
 The active coach is described in [focused engine evidence](research/focused-coach-evidence.md): one workout, movement-specific cycles, natural skill development and independent complex history. The older capacity/curriculum strategy is historical compatibility research, not the active product roadmap.

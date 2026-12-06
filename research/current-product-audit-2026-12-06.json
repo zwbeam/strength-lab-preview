@@ -1,0 +1,225 @@
+{
+  "date": "2026-12-06",
+  "runtimeCommit": "7ae0e687cbfd3d24b70a52f540bdf32fe810346d",
+  "deployment": "https://zwbeam.github.io/strength-lab-preview/",
+  "overallAcceptance": "blocked",
+  "scope": "Focused product audit. Synthetic histories in isolated browser contexts; no real user data or runtime storage format changed. Not a physical-technique or installed-device certification.",
+  "scenario": {
+    "synthetic": true,
+    "seed": 20261204,
+    "start": "2021-12-04",
+    "endExclusive": "2026-12-04",
+    "annualCapacityGrowth": 0.1,
+    "notes": "SYNTHETIC TEST ONLY. Three appointments/week. Familiar starting loads and subsequent technique confirmations are simulation assumptions, not physical certification. Do not merge with real training."
+  },
+  "fiveYearSummary": {
+    "appointments": 782,
+    "strengthWorkouts": 671,
+    "mobilitySessions": 111,
+    "mobilityWeeks": 37,
+    "strength45": 560,
+    "strength30": 111,
+    "extraShortDays": 60,
+    "shortWeeksScheduled": 21,
+    "shortWeeksReplacedByMobility": 4,
+    "manualReducedMovementRecords": 45,
+    "earnedLoadOffers": 65,
+    "emptyStrengthDays": 0,
+    "declinedClubTechniqueReviews": 2,
+    "reentryMovementRecords": 507,
+    "totalMovementRecords": 1394,
+    "movementCount": 13,
+    "backupBytes": 4232763,
+    "capacityAtEnd": {
+      "kbKg": 19.326120000000007,
+      "clubLb": 20
+    },
+    "previewBytes": 2050593
+  },
+  "skillReviews": [
+    {
+      "date": "2021-12-17",
+      "id": "singleArmSwing",
+      "load": 12,
+      "requirements": [
+        "swing",
+        "singleArmSwing"
+      ],
+      "assumedLearnedTechnique": true
+    },
+    {
+      "date": "2022-09-26",
+      "id": "singleRackSquat",
+      "load": 12,
+      "requirements": [
+        "rack",
+        "singleRackSquat"
+      ],
+      "assumedLearnedTechnique": true
+    }
+  ],
+  "complexRecords": {
+    "complexCleanPress": {
+      "name": "Single-arm clean \u2192 press complex",
+      "unit": "kg",
+      "sessions": 5,
+      "completed": 4,
+      "reentry": 1,
+      "reduced": 0,
+      "minWeight": 12,
+      "maxWeight": 12,
+      "firstDate": "2021-12-24",
+      "lastDate": "2022-07-15",
+      "phases": [
+        "volume"
+      ],
+      "finalWeight": 12,
+      "finalPhase": "volume",
+      "finalCyclePhase": "volume",
+      "finalStage": 3
+    },
+    "complexCleanSquatPress": {
+      "name": "Single-arm clean \u2192 squat \u2192 press complex",
+      "unit": "kg",
+      "sessions": 1,
+      "completed": 1,
+      "reentry": 0,
+      "reduced": 0,
+      "minWeight": 12,
+      "maxWeight": 12,
+      "firstDate": "2024-05-10",
+      "lastDate": "2024-05-10",
+      "phases": [
+        "volume"
+      ],
+      "finalWeight": 12,
+      "finalPhase": "volume",
+      "finalCyclePhase": "volume",
+      "finalStage": 1
+    }
+  },
+  "storageReceipts": {
+    "3": {
+      "asOf": "2024-12-06",
+      "imported": {
+        "sessions": 404,
+        "activities": 66,
+        "bytes": 2559573
+      },
+      "nextStartEnabled": true,
+      "nextWorkoutStarted": false,
+      "nextWorkoutSaved": false,
+      "savedHistoryCountAfterAttempt": 404,
+      "alerts": [
+        "Could not save both training data and draft. Previous saved data was preserved; keep this page open and export a backup."
+      ],
+      "errors": []
+    },
+    "4": {
+      "asOf": "2025-12-08",
+      "imported": {
+        "sessions": 540,
+        "activities": 87,
+        "bytes": 3433767
+      },
+      "nextStartEnabled": true,
+      "nextWorkoutStarted": false,
+      "nextWorkoutSaved": false,
+      "savedHistoryCountAfterAttempt": 540,
+      "alerts": [
+        "Could not save both training data and draft. Previous saved data was preserved; keep this page open and export a backup."
+      ],
+      "errors": []
+    },
+    "5": {
+      "imported": {
+        "sessions": 671,
+        "activities": 111,
+        "bytes": 4228844
+      },
+      "nextStartEnabled": true,
+      "nextWorkoutStarted": false,
+      "nextWorkoutSaved": false,
+      "savedHistoryCountAfterAttempt": 671,
+      "alerts": [
+        "Could not save both training data and draft. Previous saved data was preserved; keep this page open and export a backup."
+      ],
+      "errors": []
+    },
+    "5_compact_control": {
+      "imported": {
+        "sessions": 671,
+        "activities": 111,
+        "bytes": 2049203
+      },
+      "nextStartEnabled": true,
+      "nextWorkoutStarted": true,
+      "nextWorkoutSaved": true,
+      "savedHistoryCountAfterAttempt": 672,
+      "alerts": [],
+      "errors": []
+    }
+  },
+  "baselineTests": {
+    "nodeSetupFiles": 112,
+    "nodeFailures": 0,
+    "browserSuites": 14,
+    "browserFailures": 0,
+    "infrastructureNote": "Initial browser attempts could not load the stopped local server after an environment reset; all suites passed after restarting it."
+  },
+  "findings": [
+    {
+      "id": "storage-capacity",
+      "severity": "release-blocking",
+      "evidence": "All full year-3/4/5 histories import but cannot start or save next workout. Compact five-year control starts and saves. Journal duplicates the serialized prior history. Prior saved records remain intact."
+    },
+    {
+      "id": "mixed-curriculum-continuity",
+      "severity": "release-blocking",
+      "evidence": "507 of 1394 movement records are re-entry/rebuild; no snatch records; six total complex records. This mixed scenario differs from passing single-tool seeded/fresh replays."
+    },
+    {
+      "id": "fresh-curriculum-entry",
+      "severity": "integration-gap",
+      "evidence": "Q.DEVELOPMENT has no get-up or get-up-drill introduction. Existing wave methods can advance, but fresh setup uses default volume methods and contains no initial wave-creation route. Code inspection plus default-profile and fresh replay evidence; not a claim every possible imported state is unreachable."
+    },
+    {
+      "id": "complex-catalogue",
+      "severity": "integration-and-usability-gap",
+      "evidence": "Three built-in kettlebell complex records; custom clubs use generic app-adapted 2-to-4-set one-sequence cycles. Named club variants exist, but no parallel built-in curated club-complex catalogue."
+    },
+    {
+      "id": "unverified-default-routes",
+      "severity": "source-fidelity-gap",
+      "evidence": "Default BASE includes front and carry; their instruction records have empty sourceIds and source/video verification pending. They were excluded from the Learn web, but still appear in automatic workouts."
+    },
+    {
+      "id": "device-acceptance",
+      "severity": "acceptance-gap",
+      "evidence": "Installed Android/PWA background timing, audible cues, OS eviction and physical technique have not been certified by this headless audit."
+    }
+  ],
+  "syntheticInputIdentity": {
+    "3": {
+      "filename": "strength-lab-SYNTHETIC-year-3-backup.json",
+      "fileBytes": 2561804,
+      "sha256": "e1bc092fba19b4bac85717cc8d4404659076da66848df6f532ae697816b7d36d"
+    },
+    "4": {
+      "filename": "strength-lab-SYNTHETIC-year-4-backup.json",
+      "fileBytes": 3436862,
+      "sha256": "454507b4f910440e2c1634895b5972a115a40d5bcce9f69562022d1704e2a19e"
+    },
+    "5": {
+      "filename": "strength-lab-SYNTHETIC-five-year-backup.json",
+      "fileBytes": 4232764,
+      "sha256": "cb89ad6243b8709c2f879646146b3c9e394bd81a88993bde0df5d97af27ee20c"
+    },
+    "5_compact_control": {
+      "filename": "strength-lab-SYNTHETIC-five-year-preview.json",
+      "fileBytes": 2050594,
+      "sha256": "b4dbb7e9d2c695ee7edb5b675150b960cc895efff3801dc36bd2ba847d6a9aa1"
+    }
+  },
+  "checkpointExportPreservesFiveYearReplay": true
+}
