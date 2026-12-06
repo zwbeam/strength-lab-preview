@@ -1,7 +1,12 @@
 'use strict';
-const assert=require('node:assert/strict'),H=require('./fixtures/focused-browser.cjs'),{earned}=require('./contextual-load-review');
+const assert=require('node:assert/strict'),H=require('./fixtures/focused-browser.cjs'),E=require('../engine'),N=require('../notebook'),Q=require('../coach'),{actual}=require('./focused-coach'),{earned}=require('./contextual-load-review');
 (async()=>{const b=await H.browser();try{for(const width of [320,390])for(const id of ['getup','clubFrontPullover']){
- const s=earned(id),history=JSON.stringify(s.sessions),skills=JSON.stringify(s.skills),c=await H.context(b,width,s),p=await H.page(c),errors=[];let answer=null,prompts=0;
+ // Put this fixture on its actual development turn. An endpoint requiring
+ // manual review no longer forces that movement into every foundation workout.
+ const s=earned(id),row={items:[E.prescription(s,'row',{now:'2026-06-01'})]};
+ s.sessions.push({id:'review-day-row',date:'2026-06-01',title:'Controlled row practice',items:N.records(row,actual(row))});
+ assert.ok(Q.plan(s,{now:'2026-06-04',minutes:60}).items.some(rx=>rx.id===id));
+ const history=JSON.stringify(s.sessions),skills=JSON.stringify(s.skills),c=await H.context(b,width,s),p=await H.page(c),errors=[];let answer=null,prompts=0;
  p.on('pageerror',e=>errors.push(e.message));p.on('dialog',async d=>{if(d.type()!=='prompt'){errors.push(d.message());await d.dismiss();return;}assert.match(d.message(),/already practiced.*stable control/);assert.match(d.message(),/Cancel to maintain/);prompts++;if(answer===null)await d.dismiss();else await d.accept(answer);});await p.waitForFunction(()=>storageWritable);const button='[data-contextual-load="'+id+'"]';assert.equal(await p.locator(button).count(),1);await p.locator(button).tap();assert.equal(prompts,1);assert.equal(await p.evaluate(id=>E.stateFor(state,id,{now:today()}).weight,id),id==='getup'?12:5);assert.equal(await p.evaluate(()=>JSON.stringify(state.sessions)),history);
  await p.locator('#today-readiness').selectOption('low');assert.equal(await p.locator(button).count(),0);await p.locator('#today-readiness').selectOption('normal');assert.equal(await p.locator(button).count(),1);
  await p.locator('[data-tab="progress"]').tap();await p.locator('[data-progress-bar="'+id+'"]').tap();await H.open(p,button);answer=id==='getup'?'16':'7';await p.locator(button).tap();await p.waitForFunction(({id,weight})=>E.stateFor(state,id,{now:today()}).weight===weight,{id,weight:Number(answer)});assert.equal(await p.evaluate(()=>JSON.stringify(state.sessions)),history);assert.equal(await p.evaluate(()=>JSON.stringify(state.skills)),skills);assert.equal(await p.evaluate(id=>E.stateFor(state,id,{now:today()}).streak,id),0);assert.equal(await p.evaluate(id=>E.stateFor(state,id,{now:today()}).stage,id),0);assert.equal(await p.locator(button).count(),0);

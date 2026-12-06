@@ -10,6 +10,7 @@ function pause(s,now){return E.trainingPaused(s,now);}
 // Older open clients may briefly load this module before their engine updates.
 const weeklyLimit=s=>typeof E.weeklyTrainingLimit==='function'?E.weeklyTrainingLimit(s):Math.min(s.trainingDefaults?.maxTrainingDays??7,s.trainingPreferences?.daysPerWeek??7,s.trainingPreferences?.focus==='strength'?4:7);
 function project(s,now,end=add(now,83),opts={}){
+ const planner=opts.planner||E.plan;
  const explicit=typeof E.trainingSchedule==='function'&&E.trainingSchedule(s).mode!=='flexible';
  const entries=[],days=Math.min(s.trainingPreferences?.daysPerWeek||3,weeklyLimit(s)),virtual=JSON.parse(JSON.stringify(s)),planned=[],history=s.sessions.filter(x=>x.date<=now&&(x.items||[]).some(y=>y.actualSets>0)).sort((a,b)=>a.date.localeCompare(b.date)),last=history.at(-1)?.date;
  let cursor=[now,s.resumeDate||now,s.paused&&s.pauseUntil||now,last?add(last,explicit?1:Math.max(1,Math.floor(7/days))):now].sort().at(-1),i=0,remaining=virtual.programComposition?.blocks?.slice();
@@ -26,10 +27,10 @@ function project(s,now,end=add(now,83),opts={}){
   if(s.sessions.some(x=>x.date===cursor&&(x.items||[]).some(y=>y.actualSets>0)))continue;
   const allDays=[...new Set([...history.map(x=>x.date),...planned.map(x=>x.date)])];if(allDays.filter(d=>diff(cursor,d)>=0&&diff(cursor,d)<7).length>=days)continue;
   const planOptions={plannedIntroDays:planned.filter(x=>x.plan.items.some(y=>y.id==='clubInsideIntro')).map(x=>x.date),now:cursor,evidenceThrough:now,projection:i>0,projectedBlocks:s.programComposition?.coreBlock?planned.map(x=>x.plan.block):undefined,minutes:cursor===now&&i===0?opts.minutes??s.defaultMinutes??45:s.defaultMinutes||45,readiness:cursor===now&&i===0?opts.readiness:'normal'};
-  let p=E.plan(virtual,planOptions);
+  let p=planner(virtual,planOptions);
   // A temporarily blocked remainder must not freeze every ready program.
   // Restore the saved selection for ordering only; no physical work is invented.
-  if(!p.items.length&&virtual.programComposition?.enabled&&remaining.length<s.programComposition.blocks.length){remaining=s.programComposition.blocks.slice();virtual.programComposition.blocks=remaining.slice();p=E.plan(virtual,planOptions);}
+  if(!p.items.length&&virtual.programComposition?.enabled&&remaining.length<s.programComposition.blocks.length){remaining=s.programComposition.blocks.slice();virtual.programComposition.blocks=remaining.slice();p=planner(virtual,planOptions);}
   if(!p.items.length)continue;
   const spacing=Math.max(s.trainingDefaults?.minGapDays||0,s.programComposition?.enabled?s.programComposition.minGapDays??1:0);
   if(planned.some(x=>diff(cursor,x.date)<spacing&&x.plan.items.some(a=>p.items.some(b=>E.movementDemands(a.id).some(k=>E.movementDemands(b.id).includes(k))))))continue;

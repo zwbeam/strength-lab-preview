@@ -1,5 +1,16 @@
 # Focused engine status
 
+Verified calendar/priority correction: the focused calendar now explicitly uses the
+same coach in Node and the browser. A completed skill endpoint with no actual next
+action no longer monopolizes every foundation turn. All 116 Node/setup files and
+14 browser suites passed with fresh sample data. The complete mixed five-year
+history imports, starts, saves workout 672 and reloads without changing prior
+records. Its scheduling metrics remain the published baseline (408/1409 returns,
+20 complex records): this is not full composition acceptance. See
+research/calendar-cycle-repair-2026-12-06.json. Future preview ordering, staggered
+composition, source-specific fundamental entry and the consolidated UI work remain
+open; do not claim projected work as actual progression.
+
 Current consolidated work: Settings supports chosen weekdays and rolling two on /
 one off. Missed days are not on-days; real partial work can require rest without
 earning progress. Replacement rides can count as training days; mobility is recovery.

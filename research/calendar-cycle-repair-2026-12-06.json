@@ -1,0 +1,60 @@
+{
+  "date": "2026-12-06",
+  "baseCommit": "4d49b522a300889bebe403e871af6286cf5b1002",
+  "scope": "Focused calendar/planner consistency and completed-cycle priority correction, not full staggered-composition acceptance",
+  "changes": [
+    "Explicit focused planner injection for the same browser and Node calendar decisions",
+    "Only a real earned next action gives endpoint priority over a foundation turn; the normal alternating development turn remains",
+    "Explicit scheduled-turn browser fixture for manual get-up/club load review"
+  ],
+  "tests": {
+    "node": {
+      "commands": 116,
+      "failed": 0
+    },
+    "browser": {
+      "suites": 14,
+      "freshSample": true,
+      "failed": 0
+    },
+    "fiveYear": {
+      "strengthWorkouts": 671,
+      "mobilitySessions": 111,
+      "reentryMovementRecords": 408,
+      "totalMovementRecords": 1409,
+      "emptyStrengthDays": 0,
+      "backupBytes": 4447767
+    },
+    "fullHistoryBrowser": {
+      "asOf": "2026-12-04",
+      "imported": {
+        "sessions": 671,
+        "activities": 111,
+        "bytes": 4444228
+      },
+      "previousHistoryPreserved": true,
+      "restoredHistoryCount": 672,
+      "nextStartEnabled": true,
+      "nextWorkoutStarted": true,
+      "nextWorkoutSaved": true,
+      "savedHistoryCountAfterAttempt": 672,
+      "alerts": [],
+      "errors": []
+    }
+  },
+  "longitudinalInterpretation": "The mixed five-year replay is unchanged from the published baseline: snatch volume+density remains; complex recurrence and return frequency remain unresolved. The priority fix is demonstrated by the limited-equipment and manual-review fixtures, not claimed as a mixed-program solution.",
+  "sourceBoundary": "Calendar consistency is software correctness. The scheduling priority is a Strength Lab adaptation; it is not attributed as a numeric Wildman rule.",
+  "dataMigration": false,
+  "productionModified": false,
+  "runtimeSha256": {
+    "coach.js": "eea973c0e9c0743236895972c4d064a26911f94ca37ea9dfc610da3560865b17",
+    "rolling-calendar.js": "007030fc06de2205dd8495ed2135db2bee19a3fa77d58be8d4c7b879ac06be2d",
+    "sw.js": "b44ad9661603bab651cf3a3ba0b2d7a0c803c77042a840d577ee834fc9bbe1e3"
+  },
+  "next": [
+    "Future calendar ordering must rotate known tasks without using projected sessions as progression evidence",
+    "Actual staggered main/maintenance composition and complex continuity",
+    "Fundamental entry and movement-specific source methods",
+    "Requested Log/calendar/timer/interface work"
+  ]
+}

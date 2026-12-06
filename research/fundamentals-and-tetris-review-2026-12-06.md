@@ -37,3 +37,17 @@ short-session allocation and software qualification thresholds are Strength Lab
 adaptations. They must not be described as percentages or schedules prescribed
 universally by Wildman. Preparation/cooldown remain protected. Technique cannot
 be physically verified by transcript review or automated tests.
+
+## Applied scheduling corrections
+
+The focused calendar now explicitly calls the same focused coach in browser and
+Node execution. This is an implementation consistency fix, not a new training
+rule. Provisional dates and workouts still do not supply completed work.
+
+A completed developing cycle no longer overrides every foundational turn merely
+because its endpoint is eligible for review. Extra priority requires an actual
+next prescription action (an available earned load/method change), while the
+normal alternating development turn remains. This is a Strength Lab scheduling
+adaptation supporting the user's overlapping-cycle requirement. It does not
+claim that Wildman specifies this exact software priority algorithm. Existing
+method histories, technical requirements and protected preparation are unchanged.

@@ -161,7 +161,9 @@ function plan(state,opts={}){
   const trial=E.setInitialLoad(s,id,weight);
   if(E.prescription(trial,id,opts).sets>0){s=trial;initialComplex.set(id,{id,type:'initialLoad',weight});}
  }
- if(extra&&(teaching.pending===extra.id||past.length%2===1||E.advancementReview(s,extra.id,opts).eligible)){const at=ids.indexOf(extra.id);if(at>=0)ids.splice(at,1);ids.unshift(extra.id);}
+ // Completing a cycle is not a perpetual scheduling override. Prioritize an
+ // actual next action; otherwise keep the alternating foundation/skill turns.
+ if(extra&&(teaching.pending===extra.id||past.length%2===1||nextPrescription(s,extra.id,opts).action)){const at=ids.indexOf(extra.id);if(at>=0)ids.splice(at,1);ids.unshift(extra.id);}
  const custom=Object.entries(E.MOVES).filter(([id,m])=>m.custom&&enabled(s,id)&&m.practicePrereqs.every(p=>E.practiceEvidence(s,p,opts).ready)&&E.prescription(s,id,opts).sets>0&&E.stateFor(s,id,opts).weight>0).map(([id])=>({id,ready:true}));
  const options=pref.useComplexes===false?[]:[...custom,...E.complexityOptions({...s,trainingPreferences:{...pref,useKb:pref.useKb!==false||pref.useDoubleKb===true}},opts)].filter(x=>x.ready&&enabled(s,x.id));
  if(options.length&&past.length%3===2){options.sort((a,b)=>last(a.id)-last(b.id));ids.unshift(options[0].id);}
@@ -282,7 +284,7 @@ function configure(s,c){
  for(const [key,value] of Object.entries(c.confirmations||{}))if(Object.hasOwn(E.SKILLS,key)&&typeof value==='boolean')next={...next,skills:{...next.skills,[key]:value}};
  return E.validateBackup(next);
 }
-function calendar(C){return{...C,project:(s,...args)=>C.project(view(s),...args),week:(s,...args)=>C.week(view(s),...args),key:(s,...args)=>C.key(view(s),...args)};}
+function calendar(C){return{...C,project:(s,now,end,opts={})=>C.project(view(s),now,end,{...opts,planner:plan}),week:(s,now,start,opts={})=>C.week(view(s),now,start,{...opts,planner:plan}),key:(s,...args)=>C.key(view(s),...args)};}
 function notebook(N){return{...N,cycle:(s,...args)=>N.cycle(view(s),...args)};}
 return{focusBreakdown,trainingEnabled:(s,id)=>{E.useState?.(s);return enabled(s,id);},DEVELOPMENT,development,beginDevelopment,techniqueReview,confirmTechnique,active,modality,view,plan,prepare,recordedLoads,contextualLoadReview,chooseContextualLoad,loadReview,replaceLoad,configure,starters,calendar,notebook};
 });
