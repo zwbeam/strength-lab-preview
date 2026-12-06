@@ -1,5 +1,18 @@
 # Focused engine status
 
+Verified engine batch: 113 Node/setup files and all 14 browser suites pass.
+The same mixed five-year replay now has 183 snatch sessions across volume/density,
+20 complex records (previously six), and 408/1409 return/rebuild records (29.0%,
+previously 36.4%). All 671 strength and 111 mobility sessions fit their prescribed
+budgets. Complex recurrence and return frequency still block overall acceptance.
+See research/skill-familiarity-repair-2026-12-06.json.
+
+Skill-review correction: new movement reviews use recent controlled familiarity
+rather than requiring a whole volume/density endpoint in the previous movement.
+Explicit technique/load confirmation, candidate prerequisites, recovery and
+independent progression remain enforced. See the 2026-12-06 entry in
+research/focused-coach-evidence.md. This is not closure of mixed-program scheduling.
+
 Storage repair verified: losslessly compressed, integrity-checked temporary
 recovery journals remove the reproduced quota failure without changing primary
 v33 records, storage keys or backup JSON. Full year-3/4/5 histories now import,
@@ -9,15 +22,15 @@ files and 14 browser suites pass. Browser storage remains finite; mixed-program
 continuity and remaining source/entry gaps are still open. See
 research/storage-journal-repair-2026-12-06.json.
 
-Current whole-product audit: long-term acceptance remains BLOCKED. All 112
-Node/setup files and all 14 browser suites pass, but full real-shaped year-3/4/5
-histories import and then fail to start/save the next workout because the storage
-journal duplicates history. The mixed five-year beginner replay still has 36.4%
-re-entry/rebuild records, no snatches and only six complex records. Fresh get-up
-and heavy/light entry, default front/carry source fidelity and curated club
-complexes also need bounded integration decisions. See
-research/current-product-audit-2026-12-06.md and its JSON receipts. Repair storage
-and mixed continuity before more UI polish; do not restart exhaustive research.
+The original whole-product audit remains a historical baseline; its storage
+failure is now repaired as described above. Mixed-program continuity remains
+open: the original five-year replay had excessive returns, no snatches and only
+six complex records. Fresh get-up/heavy/light entry and curated club complexes also remain open.
+Unverified front/carry defaults are excluded from new automatic prescriptions;
+their existing records and historical definitions are retained. See
+research/current-product-audit-2026-12-06.md for the original receipts.
+Do not restart exhaustive research or claim whole-engine acceptance from baseline
+regression suites alone.
 
 Warmup/cooldown prescribing review: research/warmup-cooldown-review-2026-12-05.md.
 Engine-owned station instructions, familiar owned half-load KB priming, preserved

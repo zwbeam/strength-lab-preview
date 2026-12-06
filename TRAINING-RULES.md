@@ -36,3 +36,9 @@ relaxed static holds; preserve spinal/hip foundations and equal sides. The seven
 lookback, unloaded twenty-minute allocation and selection scores are app choices,
 not a source-authored Wildman program or diagnosis of felt tightness. Freeze an
 active routine through reload; never award strength or technique credit for it.
+
+A new skill review is separate from earning a volume, density or load increase.
+Use recent actual controlled familiarity and movement-specific prerequisites;
+do not require a whole completed cycle in an unrelated learning focus.
+Technique/load confirmation remains explicit. Reviewing a new task cannot create
+actual work or advance either task's progression.

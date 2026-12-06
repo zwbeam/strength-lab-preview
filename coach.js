@@ -3,7 +3,7 @@
 (function(root,factory){const api=factory(typeof module==='object'&&module.exports?require('./complexes.js').facade():root.StrengthEngine);if(typeof module==='object'&&module.exports)module.exports=api;else{root.StrengthCoach=api;root.StrengthEngine.plan=api.plan;}})(typeof globalThis!=='undefined'?globalThis:this,function(E){
 'use strict';
 const SUPPORT=new Set(['bodyweightSquat','stepBackLunge','pushup','hingePractice']);
-const BASE=['squat','press','row','swing','clean','carry','front','cast','circles'];
+const BASE=['squat','press','row','swing','clean','cast','circles'];
 const PAIRS=['doubleClean','doubleDeadlift','doubleSwing','doublePress','doubleSquat','doubleClubSwingClean','doubleClubPullover','doubleClubTechnicalSwipe'];
 // A bounded tool curriculum, not user-managed programs. Extra supporting-work
 // gates and family balancing are app adaptations; technique remains self-reported.
@@ -33,7 +33,8 @@ function modality(id){const m=E.MOVES[id];return m?.gear==='kb'?(m.pair?'doubleK
 function view(s){return{...s,programBlock:'abc',calendarMoves:{},programComposition:{...s.programComposition,enabled:false},trainingDefaults:{...s.trainingDefaults,maxTrainingDays:s.trainingPreferences?.daysPerWeek??3,minGapDays:0},trainingPreferences:{...s.trainingPreferences,focus:'balanced',useBodyweight:false,skillSessions:false,crawlSpace:false,useComplexes:true}};}
 function evidenceDate(opts){return opts.evidenceThrough?[iso(opts.now),iso(opts.evidenceThrough)].sort()[0]:iso(opts.now);}
 function history(s,opts){const through=evidenceDate(opts);return(s.sessions||[]).filter(x=>x.date<=through&&(x.items||[]).some(y=>y.actualSets>0)).sort((a,b)=>a.date.localeCompare(b.date));}
-function enabled(s,id){const m=E.MOVES[id];if(m?.custom&&!s.customComplexes?.some(x=>x.id===id&&x.enabled))return false;const p=s.trainingPreferences||{};if(m?.gear==='club'&&p.clubRole==='warmup')return false;return active(id)&&!m.bodyweight&&(m.gear==='kb'?(m.pair?p.useDoubleKb===true:p.useKb!==false):(m.clubPair?p.useDoubleClub===true:p.useClub!==false))&&E.availableWorkingLoads(s,id).length>0;}
+// Historical definitions remain readable; unverified defaults are not new prescriptions.
+function enabled(s,id){if(['front','carry'].includes(id))return false;const m=E.MOVES[id];if(m?.custom&&!s.customComplexes?.some(x=>x.id===id&&x.enabled))return false;const p=s.trainingPreferences||{};if(m?.gear==='club'&&p.clubRole==='warmup')return false;return active(id)&&!m.bodyweight&&(m.gear==='kb'?(m.pair?p.useDoubleKb===true:p.useKb!==false):(m.clubPair?p.useDoubleClub===true:p.useClub!==false))&&E.availableWorkingLoads(s,id).length>0;}
 // Preferred paired tools may need single-implement foundations; these are
 // explicit supporting practice, never an additional user-managed program.
 function requested(s,id){if(enabled(s,id))return true;const p=s.trainingPreferences||{},m=E.MOVES[id];return !!m&&!(m.gear==='club'&&p.clubRole==='warmup')&&!m.bodyweight&&E.availableWorkingLoads(s,id).length>0&&(p.useDoubleKb===true&&['squat','press','clean','singleRackSquat'].includes(id)||p.useDoubleClub===true&&['cast','circles','clubInside','clubOutside','clubShield'].includes(id));}
@@ -64,7 +65,10 @@ function confirmTechnique(s,id,weight,opts={}){
 function development(s,opts={}){
  E.useState?.(s);opts={...opts,now:iso(opts.now)};opts.readiness??=E.readinessFor(s,opts.now);if(opts.readiness==='low'||E.trainingPaused(s,opts.now))return null;
  const d=developmentState(s,opts);if(d.pending)return null;
- if(d.primary){const st=E.stateFor(s,d.primary,opts);if(!E.advancementReview(s,d.primary,opts).eligible||st.policy.density&&st.stagePhase!=='density')return null;}
+ // Familiarity permits reviewing another skill; completing an entire volume
+ // and density cycle is a separate progression decision, not a technical gate.
+ // The exposure threshold remains an app adaptation, not a Wildman quotation.
+ if(d.primary&&!E.practiceEvidence(s,d.primary,opts).ready)return null;
  const counts=mode=>DEVELOPMENT.filter(x=>modality(x.id)===mode&&d.attempts.has(x.id)).length;
  const options=DEVELOPMENT.filter(x=>requested(s,x.id)&&!d.attempts.has(x.id)&&d.ready(x)).sort((a,b)=>Number(!enabled(s,a.id))-Number(!enabled(s,b.id))||counts(modality(a.id))-counts(modality(b.id)));
  const next=options[0];if(!next)return null;

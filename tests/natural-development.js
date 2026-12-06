@@ -3,6 +3,40 @@ const assert=require('node:assert/strict'),E=require('../engine'),Q=require('../
 function foundations(){const s=fresh(60);for(const id of ['squat','swing','clean','press','front','cast','circles'])for(let i=0;i<2;i++){const p={items:[E.prescription(s,id,{now:'2026-06-01'})]};s.sessions.push({id:'basis-'+s.sessions.length,date:'2026-06-01',title:'Completed fundamentals',items:N.records(p,actual(p))});}return s;}
 if(require.main===module){const empty=fresh(),before=JSON.stringify(empty);assert.equal(Q.development(empty,{now:'2026-06-04'}),null);assert.equal(JSON.stringify(empty),before);const s=foundations(),r=Q.development(s,{now:'2026-06-04'});assert.equal(r.id,'singleArmSwing');assert.ok(r.requirements.some(x=>x.key==='singleArmSwing'));assert.throws(()=>Q.beginDevelopment(s,r.id,12,{now:'2026-06-04'}),/technique/);assert.throws(()=>Q.beginDevelopment(s,r.id,99,{now:'2026-06-04',confirmedTechnique:true}),/owned/);const snapshot=JSON.stringify(s),n=Q.beginDevelopment(s,r.id,12,{now:'2026-06-04',confirmedTechnique:true});assert.equal(JSON.stringify(s),snapshot);assert.deepEqual(n.sessions,s.sessions);assert.equal(n.learnedMovements.singleArmSwing,true);assert.equal(n.skills.singleArmSwing,true);assert.equal(n.skills.overhead,undefined);assert.equal(E.practiceEvidence(n,'singleArmSwing',{now:'2026-06-04'}).count,0);assert.equal(Q.development(n,{now:'2026-06-04'}),null);const p=Q.plan(n,{now:'2026-06-04',minutes:60});assert.ok(p.items.some(x=>x.id==='singleArmSwing'));assert.ok(!p.items.some(x=>x.id==='swing'),'The new hinge uses its foundation slot rather than adding a second primary hinge');assert.ok(p.total<=60);assert.equal(JSON.stringify(n.sessions),JSON.stringify(s.sessions));E.validateBackup(JSON.parse(JSON.stringify(n)));assert.throws(()=>Q.beginDevelopment({...s,workoutDraft:{}},r.id,12,{now:'2026-06-04',confirmedTechnique:true}),/active workout/);assert.equal(Q.development(s,{now:'2026-06-04',readiness:'low'}),null);assert.equal(Q.development({...s,paused:true},{now:'2026-06-04'}),null);assert.equal(Q.development(s,{now:'2026-07-04'}),null);
 const future=structuredClone(s),futureRx=E.prescription(n,'singleArmSwing',{now:'2026-07-01'});future.sessions.push({id:'future-only',date:'2026-07-01',title:'Future record',items:N.records({items:[futureRx]},actual({items:[futureRx]}))});assert.equal(Q.development(future,{now:'2026-06-04',evidenceThrough:'2026-07-04'}).id,'singleArmSwing');assert.deepEqual(Q.plan(future,{now:'2026-06-04',evidenceThrough:'2026-07-04'}),Q.plan(s,{now:'2026-06-04'}),'Future actuals cannot change current selection or its sequence');
+ // Two actual controlled exposures can permit another skill review before a
+ // volume endpoint. Prescription, incomplete work and future work cannot.
+ const historical=foundations(),historicalSnapshot=JSON.stringify(historical.sessions);
+ for(const id of ['front','carry']){
+  assert.equal(Q.trainingEnabled(historical,id),false,'Unsupported defaults must not be newly scheduled');
+  assert.ok(!Q.starters({...historical,weights:{},nextWeights:{}}).includes(id));
+  assert.ok(E.MOVES[id],'Keep historical movement definitions');
+ }
+ assert.ok(!Q.plan(historical,{now:'2026-06-04'}).items.some(x=>['front','carry'].includes(x.id)));
+ assert.equal(JSON.stringify(historical.sessions),historicalSnapshot);E.validateBackup(historical);
+ const familiar=structuredClone(n);
+ for(let i=0;i<2;i++){
+  const plan={items:[E.prescription(familiar,'singleArmSwing',{now:'2026-06-04'})]};
+  familiar.sessions.push({id:'familiar-'+i,date:'2026-06-04',title:'Actual controlled practice',items:N.records(plan,actual(plan))});
+  if(i===0)assert.equal(Q.development(familiar,{now:'2026-06-04'}),null);
+ }
+ assert.equal(E.advancementReview(familiar,'singleArmSwing',{now:'2026-06-04'}).eligible,false);
+ const familiarSnapshot=JSON.stringify(familiar),nextSkill=Q.development(familiar,{now:'2026-06-04'});
+ assert.ok(nextSkill,'Familiarity must not require finishing an unrelated volume/density endpoint');
+ assert.equal(nextSkill.id,'clubInside');assert.equal(JSON.stringify(familiar),familiarSnapshot);
+ const unfinished=structuredClone(n),unfinishedPlan={items:[E.prescription(unfinished,'singleArmSwing',{now:'2026-06-04'})]},unfinishedActual=actual(unfinishedPlan);
+ unfinishedActual[0].sets.at(-1).done=false;
+ for(let i=0;i<2;i++)unfinished.sessions.push({id:'unfinished-'+i,date:'2026-06-04',title:'Incomplete practice',items:N.records(unfinishedPlan,unfinishedActual)});
+ assert.equal(Q.development(unfinished,{now:'2026-06-04'}),null,'Partial prescribed work cannot supply qualifying exposures');
+ const futurePractice=structuredClone(familiar);futurePractice.sessions.filter(x=>x.id.startsWith('familiar-')).forEach(x=>x.date='2026-07-04');
+ assert.equal(Q.development(futurePractice,{now:'2026-06-04'}),null);
+ assert.equal(Q.development(familiar,{now:'2026-07-04'}),null,'An absence still requires return practice');
+ assert.equal(Q.development(familiar,{now:'2026-06-04',readiness:'low'}),null);
+ const noControl=structuredClone(familiar);noControl.skills.singleArmSwing=false;
+ assert.equal(Q.development(noControl,{now:'2026-06-04'}),null);
+ const entered=Q.beginDevelopment(familiar,nextSkill.id,nextSkill.loads[0],{now:'2026-06-04',confirmedTechnique:true});
+ assert.deepEqual(entered.sessions,familiar.sessions);assert.equal(E.records(entered,nextSkill.id).length,0);
+ assert.deepEqual(E.stateFor(entered,'singleArmSwing',{now:'2026-06-04'}),E.stateFor(familiar,'singleArmSwing',{now:'2026-06-04'}));
+ console.log('PASS skill familiarity is independent of cycle completion; no future, absent, unconfirmed or low-readiness bypass and no progression transfer');
  const club=foundations();club.trainingPreferences={...club.trainingPreferences,useKb:false,useDoubleKb:false,useDoubleClub:true};const c=Q.development(club,{now:'2026-06-04'});assert.equal(c.id,'clubInside');assert.ok(c.requirements.some(x=>/three weights/.test(x.name)));const begun=Q.beginDevelopment(club,c.id,5,{now:'2026-06-04',confirmedTechnique:true});assert.equal(E.practiceEvidence(begun,'clubInside',{now:'2026-06-04'}).count,0);assert.ok(Q.plan(begun,{now:'2026-06-04'}).items.every(rx=>!E.MOVES[rx.id].clubPair),'One club cannot become a matched pair');
  function finishCycle(state,id){for(let i=0;i<80&&!E.advancementReview(state,id,{now:'2026-06-04'}).eligible;i++){const plan={items:[E.prescription(state,id,{now:'2026-06-04'})]};assert.ok(plan.items[0].sets>0,id);state.sessions.push({id:'practice-'+state.sessions.length,date:'2026-06-04',title:'Explicit controlled practice fixture',items:N.records(plan,actual(plan))});}assert.ok(E.advancementReview(state,id,{now:'2026-06-04'}).eligible,id);}
  const paired=foundations();paired.trainingPreferences.useClub=false;let k=Q.beginDevelopment(paired,'singleArmSwing',12,{now:'2026-06-04',confirmedTechnique:true});finishCycle(k,'singleArmSwing');assert.equal(Q.development(k,{now:'2026-06-04'}).id,'doubleClean');k=Q.beginDevelopment(k,'doubleClean',12,{now:'2026-06-04',confirmedTechnique:true});assert.equal(E.records(k,'doubleClean').length,0);assert.equal(E.stateFor(k,'doubleClean',{now:'2026-06-04'}).streak,0);assert.ok(Q.plan(k,{now:'2026-06-07',minutes:60}).items.some(x=>x.id==='doubleClean'));

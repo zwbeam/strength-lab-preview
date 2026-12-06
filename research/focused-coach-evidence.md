@@ -93,3 +93,48 @@ priority. Existing movement-specific methods and component/complex credit separa
 remain unchanged. See tests/coaching-preferences.js and
  tests/browser-coaching-settings.cjs, including a 12-week comparative selection replay.
 The five-year continuity and storage defects remain open.
+
+## 2026-12-06: separate skill familiarity from cycle completion
+
+`coach.js development` previously required the newest learned movement to finish
+its entire volume cycle and, if available, its density cycle before offering any
+other skill review. That coupled learning to a load/progression endpoint and could
+block a mixed-tool beginner's snatch route indefinitely.
+
+The review gate now uses `practiceEvidence.ready` for the current learning focus,
+in addition to the candidate's existing supporting-practice and equipment gates.
+Actual completed controlled practice, current technique confirmation and recency
+still matter. Low readiness, pauses, unattempted pending tasks and missing parent
+practice still prevent entry. `beginDevelopment` still requires an explicit
+familiar-technique/load confirmation; it changes no workout records or earned
+progress. No load or density advancement threshold changed.
+
+Source context: “Kettlebell -the order of operation of learning”
+(https://www.youtube.com/watch?v=LH5Na78H1pk, archived source 288) describes
+manageable strength work, building volume and shoring up weaknesses before
+advanced branches. It does not prescribe finishing every movement's whole
+volume/density cycle before learning another fundamental. The bounded review
+order and exposure threshold remain Strength Lab adaptations, not claims of
+Wildman certification. This correction does not by itself close mixed-program
+scheduling acceptance, and does not add an automatic get-up route.
+
+Regression: `tests/natural-development.js` demonstrates a new review after two
+controlled exposures while the current volume endpoint remains unearned;
+one exposure, future work, an absence, missing technique and low readiness cannot
+bypass the gate. It also verifies unchanged prior history and progression.
+`tests/natural-development-replay.js` covers fresh single and paired modalities,
+protected budgets, independent cycles and long-term foundation retention.
+
+### Default exercise scope
+
+The automatic foundation list no longer includes `front` (two-hand fore/aft
+club swing) or `carry` (suitcase carry). Both instruction entries have empty
+`sourceIds`/`videoSourceIds` and explicitly pending verification; they were already
+excluded from the reviewed Learn curriculum. This is a conservative product
+exclusion, not a claim that Wildman forbids either exercise. Historical engine
+movement definitions, method replay, imported records and backup validation remain
+intact. They are not renamed into a different sourced movement. Existing curated
+club casts/circles and supported paired-tool development retain their own routes.
+The same regression verifies exclusion from starters and new workouts with prior
+records unchanged. Custom saved complexes are retained; this is not a deletion or
+migration of user-authored recipes or history.
