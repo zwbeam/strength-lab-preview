@@ -10,7 +10,8 @@ function pause(s,now){return E.trainingPaused(s,now);}
 // Older open clients may briefly load this module before their engine updates.
 const weeklyLimit=s=>typeof E.weeklyTrainingLimit==='function'?E.weeklyTrainingLimit(s):Math.min(s.trainingDefaults?.maxTrainingDays??7,s.trainingPreferences?.daysPerWeek??7,s.trainingPreferences?.focus==='strength'?4:7);
 function project(s,now,end=add(now,83),opts={}){
- const planner=opts.planner||E.plan;
+ const planner=opts.planner||E.plan,limit=opts.limit??Infinity;
+ if(limit!==Infinity&&(!Number.isInteger(limit)||limit<1))throw Error('Choose a positive forecast limit');
  const explicit=typeof E.trainingSchedule==='function'&&E.trainingSchedule(s).mode!=='flexible';
  const entries=[],days=Math.min(s.trainingPreferences?.daysPerWeek||3,weeklyLimit(s)),virtual=JSON.parse(JSON.stringify(s)),planned=[],history=s.sessions.filter(x=>x.date<=now&&(x.items||[]).some(y=>y.actualSets>0)).sort((a,b)=>a.date.localeCompare(b.date)),last=history.at(-1)?.date;
  let cursor=[now,s.resumeDate||now,s.paused&&s.pauseUntil||now,last?add(last,explicit?1:Math.max(1,Math.floor(7/days))):now].sort().at(-1),i=0,remaining=virtual.programComposition?.blocks?.slice();
@@ -26,7 +27,7 @@ function project(s,now,end=add(now,83),opts={}){
   if(events.some(a=>a.replacesStrength!==false)||recent)continue;
   if(s.sessions.some(x=>x.date===cursor&&(x.items||[]).some(y=>y.actualSets>0)))continue;
   const allDays=[...new Set([...history.map(x=>x.date),...planned.map(x=>x.date)])];if(allDays.filter(d=>diff(cursor,d)>=0&&diff(cursor,d)<7).length>=days)continue;
-  const planOptions={plannedIntroDays:planned.filter(x=>x.plan.items.some(y=>y.id==='clubInsideIntro')).map(x=>x.date),now:cursor,evidenceThrough:now,projection:i>0,projectedBlocks:s.programComposition?.coreBlock?planned.map(x=>x.plan.block):undefined,minutes:cursor===now&&i===0?opts.minutes??s.defaultMinutes??45:s.defaultMinutes||45,readiness:cursor===now&&i===0?opts.readiness:'normal'};
+  const planOptions={projectedWorkouts:planned.map(x=>({date:x.date,ids:x.plan.items.map(y=>y.id)})),plannedIntroDays:planned.filter(x=>x.plan.items.some(y=>y.id==='clubInsideIntro')).map(x=>x.date),now:cursor,evidenceThrough:now,projection:i>0,projectedBlocks:s.programComposition?.coreBlock?planned.map(x=>x.plan.block):undefined,minutes:cursor===now&&i===0?opts.minutes??s.defaultMinutes??45:s.defaultMinutes||45,readiness:cursor===now&&i===0?opts.readiness:'normal'};
   let p=planner(virtual,planOptions);
   // A temporarily blocked remainder must not freeze every ready program.
   // Restore the saved selection for ordering only; no physical work is invented.
@@ -40,7 +41,7 @@ function project(s,now,end=add(now,83),opts={}){
   const row={date:cursor,key:key(s,i,now),index:i,plan:p,provisional:i>0||cursor!==now,reason:move?'Manually moved; recovery and order still apply.':i===0?'Next unfinished workout; missed dates never consume it.':'Flexible target; shifts with actual training and recovery.'};entries.push(row);planned.push(row);
   virtual.sessions.push({id:'calendar-projection-'+i,slot:p.slot,block:p.block,date:'9999-12-31',items:[]});
   if(virtual.programComposition?.enabled&&!s.programComposition.coreBlock){remaining=remaining.filter(b=>b!==p.block);if(!remaining.length)remaining=s.programComposition.blocks.slice();virtual.programComposition.blocks=remaining.slice();}
-  i++;if(!explicit)cursor=add(cursor,Math.max(0,Math.floor(7/days)-1));
+  i++;if(i>=limit)break;if(!explicit)cursor=add(cursor,Math.max(0,Math.floor(7/days)-1));
  }
  return entries;
 }

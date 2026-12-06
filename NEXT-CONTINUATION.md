@@ -1,5 +1,18 @@
 # Continue the fundamental product reset
 
+Verified future-calendar repair: two-week forecasts now rotate currently ready
+movements instead of repeating today's workout. Provisional IDs/dates affect
+selection only; they do not qualify skills, increase loads or advance cycles.
+Saved manual calendar moves survive the focused view and reload. Train asks for
+only the next opportunity instead of computing an unused 84-day forecast. The
+full five-year browser history imports, saves/reloads workout 672 and preserves
+all prior actual records. All 117
+Node/setup files and 14 browser suites passed with fresh data, including 320/390
+px/offline checks. Sixty nonempty year-1-through-5 actual prescriptions remain
+identical to the previous verified coach. See
+research/projected-rotation-repair-2026-12-06.json. This is not full classic A/B
+heavy/light Tetris, mixed-tool continuity or consolidated interface completion.
+
 Verified calendar/priority correction: the focused calendar now explicitly uses the
 same coach in Node and the browser. A completed skill endpoint with no actual next
 action no longer monopolizes every foundation turn. All 116 Node/setup files and

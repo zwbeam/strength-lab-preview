@@ -51,3 +51,9 @@ normal alternating development turn remains. This is a Strength Lab scheduling
 adaptation supporting the user's overlapping-cycle requirement. It does not
 claim that Wildman specifies this exact software priority algorithm. Existing
 method histories, technical requirements and protected preparation are unchanged.
+
+Forecast ordering uses a separate list of provisional movement IDs and dates.
+It never appends actual sets or uses a preview to qualify a movement, complex,
+load or cycle. The first opportunity still uses today's real prescription. This
+repairs a misleading repeating preview; it does not establish that generic
+least-recent ordering is the final source-specific A/B heavy/light Tetris.

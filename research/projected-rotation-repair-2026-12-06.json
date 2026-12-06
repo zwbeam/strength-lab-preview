@@ -1,0 +1,87 @@
+{
+  "date": "2026-12-06",
+  "baseCommit": "db298af9c2820edfffdfc38a23ad488c13ed2d88",
+  "scope": "Two-week focused forecast ordering and saved calendar move fidelity. Not classic A/B heavy/light or full staggered-composition completion.",
+  "changes": [
+    "Carry provisional movement IDs and dates separately from actual history",
+    "Use provisional turns only for forecast selection, preparation variation and existing conditioning/complex cadence",
+    "No invented future supporting practice, technical qualification, load or cycle completion",
+    "Preserve saved calendar moves in the focused state view",
+    "Stop Train lookups after the first opportunity instead of generating an unused 84-day forecast"
+  ],
+  "tests": {
+    "node": {
+      "commands": 117,
+      "failed": 0
+    },
+    "browser": {
+      "suites": 14,
+      "failed": 0,
+      "freshSample": true,
+      "phoneWidths": [
+        320,
+        390
+      ],
+      "offline": true
+    },
+    "actualYear1To5PrescriptionEquivalence": {
+      "checks": 60,
+      "nonempty": 60,
+      "passed": true,
+      "source": "Complete synthetic year 1\u20135 histories",
+      "daysAfterLastActual": [
+        7,
+        30
+      ],
+      "durations": [
+        30,
+        45,
+        60
+      ],
+      "readiness": [
+        "normal",
+        "low"
+      ]
+    },
+    "fullHistoryBrowser": {
+      "asOf": "2026-12-04",
+      "imported": {
+        "sessions": 671,
+        "activities": 111,
+        "bytes": 4444228
+      },
+      "previousHistoryPreserved": true,
+      "restoredHistoryCount": 672,
+      "nextStartEnabled": true,
+      "nextWorkoutStarted": true,
+      "nextWorkoutSaved": true,
+      "savedHistoryCountAfterAttempt": 672,
+      "alerts": [],
+      "errors": []
+    },
+    "observedForecastPerformance": {
+      "actualHistorySessions": 671,
+      "fullOpportunities": 36,
+      "boundedOpportunities": 1,
+      "fullMs": 4430,
+      "boundedMs": 304,
+      "identicalFirstOpportunity": true,
+      "timing": "One observed comparison under concurrent regression load; not a fixed performance guarantee"
+    }
+  },
+  "dataMigration": false,
+  "productionModified": false,
+  "sourceBoundary": "Forecast selection and software counters are Strength Lab adaptations. These changes do not claim the current generic rotation is the completed Wildman Tetris or replace source-specific movement methods.",
+  "runtimeSha256": {
+    "coach.js": "9fd8f6c5e0c29d72b205f309d29c083bbfdc63718b279fde9161a7365bbd330a",
+    "rolling-calendar.js": "179bd28cc2ab1855b657424994333cbc94a15e9cc45ffaf0ba4fccb4a6c9a568",
+    "app.js": "785783afd9a812cacbd9f4416143017182ed28c1c229e2411185d478e982e131",
+    "sw.js": "2e92fd8d77cfce3b6c238332f83cd41a2a0c784c3d3747f65a53f307207c4044"
+  },
+  "remaining": [
+    "Mixed-tool complex recurrence and excessive re-entry",
+    "Classic source-specific foundation pairings, get-up entry and clean-and-press reverse ladders",
+    "Consecutive-day recovery must distinguish complementary tasks from blanket shared grip demands",
+    "Conditioning share, familiarity/paired-capacity controls, Log calendar/Tetris and unified timer"
+  ]
+}

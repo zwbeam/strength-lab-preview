@@ -162,6 +162,7 @@ jobs:
           node tests/coaching-preferences.js
           node tests/focused-coach.js
           node tests/focused-calendar.js
+          node tests/focused-calendar-order.js
           node tests/focused-cycle-priority.js
           node tests/focused-load-review.js
           node tests/contextual-load-review.js

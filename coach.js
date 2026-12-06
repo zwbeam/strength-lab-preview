@@ -30,7 +30,7 @@ const iso=x=>typeof x==='string'?x:new Date(x??Date.now()).toLocaleDateString('s
 const day=x=>Date.parse(iso(x)+'T12:00:00Z')/86400000;
 function active(id){const m=E.MOVES[id];return !!m&&(!m.bodyweight||SUPPORT.has(id));}
 function modality(id){const m=E.MOVES[id];return m?.gear==='kb'?(m.pair?'doubleKb':'singleKb'):m?.gear==='club'?(m.clubPair?'doubleClub':'singleClub'):'support';}
-function view(s){return{...s,programBlock:'abc',calendarMoves:{},programComposition:{...s.programComposition,enabled:false},trainingDefaults:{...s.trainingDefaults,maxTrainingDays:s.trainingPreferences?.daysPerWeek??3,minGapDays:0},trainingPreferences:{...s.trainingPreferences,focus:'balanced',useBodyweight:false,skillSessions:false,crawlSpace:false,useComplexes:true}};}
+function view(s){return{...s,programBlock:'abc',programComposition:{...s.programComposition,enabled:false},trainingDefaults:{...s.trainingDefaults,maxTrainingDays:s.trainingPreferences?.daysPerWeek??3,minGapDays:0},trainingPreferences:{...s.trainingPreferences,focus:'balanced',useBodyweight:false,skillSessions:false,crawlSpace:false,useComplexes:true}};}
 function evidenceDate(opts){return opts.evidenceThrough?[iso(opts.now),iso(opts.evidenceThrough)].sort()[0]:iso(opts.now);}
 function history(s,opts){const through=evidenceDate(opts);return(s.sessions||[]).filter(x=>x.date<=through&&(x.items||[]).some(y=>y.actualSets>0)).sort((a,b)=>a.date.localeCompare(b.date));}
 // Historical definitions remain readable; unverified defaults are not new prescriptions.
@@ -121,7 +121,10 @@ function nextPrescription(s,id,opts){
 function plan(state,opts={}){
  E.useState?.(state);opts={...opts,now:iso(opts.now)};opts.readiness??=E.readinessFor(state,opts.now);
  let s=view(state);const budget=E.timeBudget(opts.minutes??s.defaultMinutes??45),past=history(s,opts),today=day(opts.now),pref=s.trainingPreferences||{},items=[],actions=[],blocked=[],timeBlocked=[];
- const result=()=>({block:'abc',slot:past.length%3,coachVersion:1,day:{name:'Kettlebell & club training',focus:'Repeatable practice, earned progression and recovery',ids:items.map(x=>x.id)},items,deferred:[],timeBlocked,held:blocked.filter(x=>E.stateFor(s,x.id,opts).hold).map(x=>x.id),unavailable:blocked.filter(x=>/not currently available/.test(x.reason)).map(x=>x.id),prerequisite:blocked.map(x=>x.id),requirements:blocked,scheduled:[],restDay:false,spacingRecommended:false,spacingReason:'',paused:E.trainingPaused(s,opts.now),estimated:Math.ceil(used-1e-8),total:budget.warmup+budget.cooldown+Math.ceil(used-1e-8),cap:budget.main,budget,reentry:items.some(x=>x.mode==='reentry'),extended:false,coach:{preparationOrdinal:past.length,actions,modalities:[...new Set(items.filter(x=>!E.MOVES[x.id].bodyweight).map(x=>modality(x.id)))],reason:'One automatic workout. Methods keep independent actual-work histories; warmup and cooldown are protected.'}});
+ // Projections affect selection order only. Practice, load and cycle evidence
+ // continue to read actual history through evidenceThrough.
+ const projected=opts.projection?(opts.projectedWorkouts||[]):[],turn=past.length+projected.length;
+ const result=()=>({block:'abc',slot:turn%3,coachVersion:1,day:{name:'Kettlebell & club training',focus:'Repeatable practice, earned progression and recovery',ids:items.map(x=>x.id)},items,deferred:[],timeBlocked,held:blocked.filter(x=>E.stateFor(s,x.id,opts).hold).map(x=>x.id),unavailable:blocked.filter(x=>/not currently available/.test(x.reason)).map(x=>x.id),prerequisite:blocked.map(x=>x.id),requirements:blocked,scheduled:[],restDay:false,spacingRecommended:false,spacingReason:'',paused:E.trainingPaused(s,opts.now),estimated:Math.ceil(used-1e-8),total:budget.warmup+budget.cooldown+Math.ceil(used-1e-8),cap:budget.main,budget,reentry:items.some(x=>x.mode==='reentry'),extended:false,coach:{preparationOrdinal:turn,actions,modalities:[...new Set(items.filter(x=>!E.MOVES[x.id].bodyweight).map(x=>modality(x.id)))],reason:'One automatic workout. Methods keep independent actual-work histories; warmup and cooldown are protected.'}});
  let used=0;const evidence=new Map(),practice=id=>{if(!evidence.has(id))evidence.set(id,E.practiceEvidence(s,id,opts));return evidence.get(id);};
  if(E.trainingPaused(s,opts.now))return result();
  const dates=[...new Set(past.map(x=>x.date))];
@@ -142,14 +145,15 @@ function plan(state,opts={}){
  // One developing task and one least-recent maintenance candidate. Variants
  // share the foundational slot; actual histories never share progression credit.
  const extra=teaching.primary?{id:teaching.primary}:null;if(extra&&!ids.includes(extra.id))ids.push(extra.id);
- const last=id=>{const x=past.findLast(x=>(x.items||[]).some(y=>y.id===id&&y.actualSets>0));return x?day(x.date):-Infinity;};
+ const projectedLast=id=>projected.findLast(x=>x.ids.includes(id));
+ const last=id=>{const x=projectedLast(id)||past.findLast(x=>(x.items||[]).some(y=>y.id===id&&y.actualSets>0));return x?day(x.date):-Infinity;};
  const older=[...teaching.attempts.keys()].filter(id=>requested(s,id)&&!E.MOVES[id].complex&&!ids.includes(id)&&id!==extra?.id).sort((a,b)=>last(a)-last(b));
  const requiredSupport=E.supportingMoves(s,ids,opts),upkeep=[...new Set([...requiredSupport,...E.supportingMoves(s,older.slice(0,1),opts),...older])];
  const maintenance=upkeep.find(id=>(requested(s,id)||requiredSupport.includes(id)&&active(id)&&!E.MOVES[id].bodyweight&&E.availableWorkingLoads(s,id).length>0)&&!ids.includes(id)&&E.prescription(s,id,opts).sets>0&&E.stateFor(s,id,opts).weight>0);if(maintenance)ids.push(maintenance);
  ids.sort((a,b)=>last(a)-last(b)||BASE.indexOf(a)-BASE.indexOf(b));
  // Finish one short return/qualification follow-up rather than endlessly
  // rotating a clean reduced return behind unrelated work. No credit is inferred.
- const followup=ids.find(id=>{if(!teaching.attempts.has(id)||E.prescription(s,id,opts).sets<1)return false;const lastOwn=E.records(s,id,opts).at(-1);if(!lastOwn||lastOwn.actualSets<1||lastOwn.quality!=='clean'||lastOwn.pain)return false;const e=practice(id);return e.recent&&e.count<e.required;});
+ const followup=ids.find(id=>{if(projectedLast(id)||!teaching.attempts.has(id)||E.prescription(s,id,opts).sets<1)return false;const lastOwn=E.records(s,id,opts).at(-1);if(!lastOwn||lastOwn.actualSets<1||lastOwn.quality!=='clean'||lastOwn.pain)return false;const e=practice(id);return e.recent&&e.count<e.required;});
  const repair=maintenance&&requiredSupport.includes(maintenance)?maintenance:followup;
  if(repair){const at=ids.indexOf(repair);if(at>=0)ids.splice(at,1);ids.unshift(repair);}
  const initialComplex=new Map();
@@ -163,13 +167,13 @@ function plan(state,opts={}){
  }
  // Completing a cycle is not a perpetual scheduling override. Prioritize an
  // actual next action; otherwise keep the alternating foundation/skill turns.
- if(extra&&(teaching.pending===extra.id||past.length%2===1||nextPrescription(s,extra.id,opts).action)){const at=ids.indexOf(extra.id);if(at>=0)ids.splice(at,1);ids.unshift(extra.id);}
+ if(extra&&(teaching.pending===extra.id&&!projectedLast(extra.id)||turn%2===1||nextPrescription(s,extra.id,opts).action)){const at=ids.indexOf(extra.id);if(at>=0)ids.splice(at,1);ids.unshift(extra.id);}
  const custom=Object.entries(E.MOVES).filter(([id,m])=>m.custom&&enabled(s,id)&&m.practicePrereqs.every(p=>E.practiceEvidence(s,p,opts).ready)&&E.prescription(s,id,opts).sets>0&&E.stateFor(s,id,opts).weight>0).map(([id])=>({id,ready:true}));
  const options=pref.useComplexes===false?[]:[...custom,...E.complexityOptions({...s,trainingPreferences:{...pref,useKb:pref.useKb!==false||pref.useDoubleKb===true}},opts)].filter(x=>x.ready&&enabled(s,x.id));
- if(options.length&&past.length%3===2){options.sort((a,b)=>last(a.id)-last(b.id));ids.unshift(options[0].id);}
+ if(options.length&&turn%3===2){options.sort((a,b)=>last(a.id)-last(b.id));ids.unshift(options[0].id);}
  // Conditioning is an emphasis within the same coach, not a competing program.
  // One eligible conditioning task every other workout; other slots retain basics.
- const conditioning=pref.coachGoal==='conditioning'&&past.length%2===1&&opts.readiness!=='low';
+ const conditioning=pref.coachGoal==='conditioning'&&turn%2===1&&opts.readiness!=='low';
  const conditioningIds=new Set(['snatch',...options.map(x=>x.id)]);
  if(conditioning){const candidates=[...(seen('snatch')&&E.prescription(s,'snatch',opts).sets>0?['snatch']:[]),...options.map(x=>x.id)].sort((a,b)=>last(a)-last(b));if(candidates.length)ids.unshift(candidates[0]);}
  const breadth=BASE.filter(id=>practice(id).ready).length;

@@ -1,5 +1,5 @@
 'use strict';
-const assert=require('node:assert/strict'),fs=require('node:fs'),H=require('./fixtures/focused-browser.cjs'),E=require('../engine'),N=require('../notebook'),{fresh,actual}=require('./focused-coach');
+const assert=require('node:assert/strict'),fs=require('node:fs'),H=require('./fixtures/focused-browser.cjs'),E=require('../engine'),N=require('../notebook'),Q=require('../coach'),C=Q.calendar(require('../rolling-calendar')),{fresh,actual}=require('./focused-coach');
 const sample=JSON.parse(fs.readFileSync(process.env.STRENGTH_LAB_SAMPLE_FILE||'/workspace/shared/strength-lab-SYNTHETIC-interface-sample.json'));
 (async()=>{const b=await H.browser();try{for(const width of [320,390]){
  const c=await H.context(b,width),p=await c.newPage(),errors=[];p.on('pageerror',e=>errors.push(e.message));p.on('dialog',async d=>{if(d.type()==='confirm')await d.accept();else{errors.push(d.message());await d.dismiss();}});await p.clock.setFixedTime(new Date('2026-12-04T12:00:00Z'));await p.goto(H.URL);await p.waitForFunction(()=>storageReady&&storageWritable);await p.locator('[data-tab="settings"]').tap();await H.open(p,'#import');await p.locator('#import').setInputFiles({name:'SYNTHETIC-sample.json',mimeType:'application/json',buffer:Buffer.from(JSON.stringify(sample))});await p.waitForFunction(()=>!!draft);
@@ -20,6 +20,22 @@ const sample=JSON.parse(fs.readFileSync(process.env.STRENGTH_LAB_SAMPLE_FILE||'/
   assert.ok(await p.locator('.return-weight-review').count()>0);
   assert.equal(await p.locator('.return-weight-review').first().innerText(),'It’s been a while, review weight');assert.equal(await p.locator('.return-weight-review button').count(),0);assert.ok(!(await p.locator('#app').innerText()).includes('fewer sets do not guarantee'));
   await c.close();console.log('PASS '+width+'px explicit absence retains the concise return-weight review control');
+ }
+ // A restored manual move must affect the actual focused calendar, while
+ // two-week forecast ordering must not become completed training.
+ for(const width of [320,390]){
+  const initial=fresh(),moved=C.reschedule(initial,C.key(initial,0,'2026-06-04'),'2026-06-05','2026-06-04');
+  const c=await H.context(b,width,moved),p=await H.page(c),errors=[];p.on('pageerror',e=>errors.push(e.message));
+  const snapshot=await p.evaluate(()=>JSON.stringify({sessions:state.sessions,skills:state.skills,weights:state.weights,nextWeights:state.nextWeights}));
+  const rows=await p.evaluate(()=>C.project(state,today(),'2026-06-17').map(x=>({date:x.date,slot:x.plan.slot,ids:x.plan.items.map(y=>y.id),total:x.plan.total})));
+  assert.equal(rows[0].date,'2026-06-05');assert.ok(new Set(rows.map(x=>x.ids.join(','))).size>1);assert.ok(rows.every(x=>x.total<=45));assert.equal(await p.locator('#start').isEnabled(),false);
+  await p.locator('#train-calendar-panel > summary').tap();await p.locator('[data-calendar-day="2026-06-05"]').tap();
+  for(const id of rows[0].ids)assert.ok((await p.locator('.home-calendar-preview').innerText()).includes(E.MOVES[id].name));
+  assert.equal(await p.evaluate(()=>JSON.stringify({sessions:state.sessions,skills:state.skills,weights:state.weights,nextWeights:state.nextWeights})),snapshot);
+  await p.evaluate(()=>navigator.serviceWorker.ready);await p.reload();await p.waitForFunction(()=>storageReady&&navigator.serviceWorker.controller);await c.setOffline(true);await p.reload();await p.waitForFunction(()=>storageReady);
+  assert.deepEqual(await p.evaluate(()=>C.project(state,today(),'2026-06-17').map(x=>({date:x.date,slot:x.plan.slot,ids:x.plan.items.map(y=>y.id),total:x.plan.total}))),rows);
+  assert.equal(await p.evaluate(()=>JSON.stringify({sessions:state.sessions,skills:state.skills,weights:state.weights,nextWeights:state.nextWeights})),snapshot);assert.deepEqual(errors,[]);await c.close();
+  console.log('PASS '+width+'px varied two-week forecast, restored manual move, selected-date prescription and offline unchanged training evidence');
  }
  const c=await H.context(b,390,fresh()),p=await H.page(c);await p.locator('#start').tap();await p.waitForFunction(()=>!!draft);assert.ok(await p.locator('#save-workout').isVisible());await p.locator('#back-to-train').tap();assert.ok(await p.locator('#resume-workout').isVisible());assert.equal(await p.locator('#start').count(),0);await c.close();console.log('PASS starting a fresh workout still enters execution; returning to Train cannot create a second workout');
  }finally{await b.close();}})().catch(e=>{console.error(e);process.exitCode=1;});
