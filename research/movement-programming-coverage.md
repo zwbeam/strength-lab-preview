@@ -32,7 +32,7 @@ The supplied audit reports 505 master + 214 independent completions. All 214 jou
 | doublePress | grind | partial: sourced clean and press prerequisites; technique still needs visual verification | #152, #365, #368 |
 | doubleSquat | grind | reviewed outline | #186 |
 | complexCleanPress | legacy | partial: combined technique outline; dose/rest are app defaults and visual review remains necessary | #295 |
-| complexCleanSquatPress | legacy | partial: source-reviewed components; single-bell combination remains an app arrangement and transitions need visual verification | #295, #305, #335 |
+| complexCleanSquatPress | legacy | partial: source-taught sequence; individual technique and transitions require visual review | #295, #305, #335, #483, #227 |
 | complexDoubleCleanSquatPress | legacy | partial: full sequence described in transcript; clearance and transitions need visual confirmation | #335 |
 | clubInsideIntro | insideIntro | reviewed outline | #596 |
 | getup | getup | partial: source-backed primer; full transitions still require video review | #423, #604 |

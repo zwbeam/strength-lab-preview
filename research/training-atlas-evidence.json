@@ -37,7 +37,8 @@
       "sha256": "a6b2a55eee7451f0a4269ed2ebefaeca0bd03e472e9fd7fea07dd75a92152539",
       "hashBasis": "raw source.text UTF-8",
       "quotes": [
-        "we are going to add another cleaning press"
+        "we are going to add another cleaning press",
+        "add a clean and press"
       ]
     },
     {
@@ -48,7 +49,8 @@
       "sha256": "58138fbac4e2588bd6153e17c64fa7b33b1c985f05e53a8439c6b6aea842061f",
       "hashBasis": "raw source.text UTF-8",
       "quotes": [
-        "This is a double clean to a push-up"
+        "This is a double clean to a push-up",
+        "double clean to a push-up"
       ]
     },
     {
@@ -72,7 +74,8 @@
       "quotes": [
         "the bottom part which is our swing clean to order",
         "when we put it all together",
-        "we practice the technical swipe"
+        "we practice the technical swipe",
+        "two count"
       ]
     },
     {
@@ -114,7 +117,8 @@
       "sha256": "085250bfaf13d5b13c552c278d1dae5b675e2841ecfcfa20a77d13e50d0a032e",
       "hashBasis": "raw source.text UTF-8",
       "quotes": [
-        "practice all the individual pieces of it first"
+        "practice all the individual pieces of it first",
+        "the Palm flat on the ground"
       ]
     },
     {
@@ -179,7 +183,8 @@
       "sha256": "7032a3a19c97014036427ecb84e5e97080c6a2b5b2785e555fa51b1e5cd1ba45",
       "hashBasis": "raw source.text UTF-8",
       "quotes": [
-        "a kettlebell deadlift combined with a kettlebell row"
+        "a kettlebell deadlift combined with a kettlebell row",
+        "deadlift touchdown row"
       ]
     },
     {
@@ -203,7 +208,8 @@
       "sha256": "062b5c2226fa9d9e9772af9b4de013194f52bc7fbc2c4434c417919dcae925e9",
       "hashBasis": "raw source.text UTF-8",
       "quotes": [
-        "practice this in pieces first"
+        "practice this in pieces first",
+        "push swing pull catch"
       ]
     },
     {
@@ -247,7 +253,8 @@
       "hashBasis": "raw source.text UTF-8",
       "quotes": [
         "the opening of this movement is going to be our snatch press",
-        "this is one step beyond the snatch press"
+        "this is one step beyond the snatch press",
+        "step back with the weight at rack"
       ]
     },
     {
@@ -258,7 +265,8 @@
       "sha256": "7ef3fce5e8b8ef52eb3553746599b2232d55117d64f3174aab66837015cea461",
       "hashBasis": "raw source.text UTF-8",
       "quotes": [
-        "version 2 of a snatch press step back"
+        "version 2 of a snatch press step back",
+        "step back with our free leg"
       ]
     },
     {
@@ -282,7 +290,8 @@
       "hashBasis": "raw source.text UTF-8",
       "quotes": [
         "or we go to double kettle bell training",
-        "changing the order which changes the breathing"
+        "changing the order which changes the breathing",
+        "clean press squat stand"
       ]
     },
     {
@@ -551,6 +560,358 @@
         "shoulder down arms straight elbow lock",
         "come back to Center stand all the way up squeeze the glutes"
       ]
+    },
+    {
+      "id": 306,
+      "title": "Kettlebell 24 - rack step back lunge - opposite leg stepback. develop core strength for TGU",
+      "file": "sources-10.json",
+      "url": "https://www.youtube.com/watch?v=hCPFcyzi1mY",
+      "sha256": "f2070c3e7ea47174a78ed51af5b5d9343554c2026745c76a59006de4e8809587",
+      "hashBasis": "raw source.text UTF-8",
+      "quotes": [
+        "drive up through the lead leg heel"
+      ]
+    },
+    {
+      "id": 108,
+      "title": "Build Punching Power | Kettlebell 94 Inside Circle",
+      "file": "sources-03.json",
+      "url": "https://www.youtube.com/watch?v=gBGJQu4qP5A",
+      "sha256": "15db7e14a6c7a0e9b59083c1c939eebe436ca2d579a9d69b472ef516d85a1ca3",
+      "hashBasis": "raw source.text UTF-8",
+      "quotes": [
+        "push swing pull catch"
+      ]
+    },
+    {
+      "id": 636,
+      "title": "There's More to Kettlebell Than Front Swings | Kettlebell 95 Outside Circle",
+      "file": "sources-21.json",
+      "url": "https://www.youtube.com/watch?v=8_fmuKE5xPA",
+      "sha256": "9e00b7bf84bc0b15a7e408bb0661c651ce8cf43f86b3da7c73a8216caa6a5746",
+      "hashBasis": "raw source.text UTF-8",
+      "quotes": [
+        "push swing pull catch"
+      ]
+    },
+    {
+      "id": 262,
+      "title": "How to get good at kettlebell snatches - build your way up -  Kettlebell 59 Half Snatch Down",
+      "file": "sources-08.json",
+      "url": "https://www.youtube.com/watch?v=u2NbMtX_Rb0",
+      "sha256": "abb3aa7be648cc0e706f4138f89846f5dddb7ea7a597b3744f3144a350db5a09",
+      "hashBasis": "raw source.text UTF-8",
+      "quotes": [
+        "clean press snatch down skip the middle"
+      ]
+    },
+    {
+      "id": 478,
+      "title": "Learn The Kettlebell Snatch the Right Wayâ€”Kettlebell 61â€”Half Snatch Up",
+      "file": "sources-15.json",
+      "url": "https://www.youtube.com/watch?v=3HEmUyLYjjc",
+      "sha256": "b24e640de863d10232db6d2ecf226cf6415e337e2513c275feea20698d5b04c2",
+      "hashBasis": "raw source.text UTF-8",
+      "quotes": [
+        "snatch up clean and press down"
+      ]
+    },
+    {
+      "id": 412,
+      "title": "Kettlebell Snatch Press - it is what it sounds like.",
+      "file": "sources-13.json",
+      "url": "https://www.youtube.com/watch?v=--Va9kOkkKE",
+      "sha256": "b2a0010a560ab001447e36c7f8a33d6e538eff5f263985d8b3682b2f1bdb6c7f",
+      "hashBasis": "raw source.text UTF-8",
+      "quotes": [
+        "bring your elbow all the way down close to your hip"
+      ]
+    },
+    {
+      "id": 320,
+      "title": "Kettlebell 4 - Halo - shoulder range of motion warmup.  biceps, triceps, abs",
+      "file": "sources-10.json",
+      "url": "https://www.youtube.com/watch?v=25xdtjbFPtw",
+      "sha256": "0872f33dc38c07f4afc5022228f7de0aa6195c5610499c3ff1a5295de91f01f2",
+      "hashBasis": "raw source.text UTF-8",
+      "quotes": [
+        "inhale to back exhale to front"
+      ]
+    },
+    {
+      "id": 256,
+      "title": "How to Use a Kettlebell  | Kettlebell Manual Part 2",
+      "file": "sources-08.json",
+      "url": "https://www.youtube.com/watch?v=H_ByFHcO-ZU",
+      "sha256": "9b5c1bdf317ae13e773c1ff5a64ce889d412ecf21c4a84624d0e08c54e8a2ba9",
+      "hashBasis": "raw source.text UTF-8",
+      "quotes": [
+        "Left hand goes under right leg"
+      ]
+    },
+    {
+      "id": 378,
+      "title": "Kettlebell Hand Changes (EXPLAINED)",
+      "file": "sources-12.json",
+      "url": "https://www.youtube.com/watch?v=o0YDqKCFJOw",
+      "sha256": "1c6508d7662b7baa565a12a3e32649196cff247d50d896582e2098ffefb256b6",
+      "hashBasis": "raw source.text UTF-8",
+      "quotes": [
+        "always do it in front of your chest"
+      ]
+    },
+    {
+      "id": 202,
+      "title": "Heavy Club Balance Squat / Heavy Club Order Squat",
+      "file": "sources-06.json",
+      "url": "https://www.youtube.com/watch?v=8KklJS7yYlk",
+      "sha256": "04a13ec4defa9e415477f4bad27eea61251b0314368e54c19993e0faade70b75",
+      "hashBasis": "raw source.text UTF-8",
+      "quotes": [
+        "elbows inside of our knees"
+      ]
+    },
+    {
+      "id": 659,
+      "title": "Two Hand Heavy Club 39 Pullover Squat",
+      "file": "sources-21.json",
+      "url": "https://www.youtube.com/watch?v=3yf3VO2sd-4",
+      "sha256": "877585c37b06c00bcb76ef05b80eff5effca6ace6914e821a9e96fca7f396704",
+      "hashBasis": "raw source.text UTF-8",
+      "quotes": [
+        "elbow touches hip"
+      ]
+    },
+    {
+      "id": 702,
+      "title": "heavy club fitness - gun getup 1- seated club front press",
+      "file": "sources-23.json",
+      "url": "https://www.youtube.com/watch?v=3-LpR2FCHUI",
+      "sha256": "828413a90d380f59366496ab720af65ae876185fce9a835e36109f9d4c727458",
+      "hashBasis": "raw source.text UTF-8",
+      "quotes": [
+        "two feet flat on the ground"
+      ]
+    },
+    {
+      "id": 197,
+      "title": "Heavy Club 43 Pullover Squat Press",
+      "file": "sources-06.json",
+      "url": "https://www.youtube.com/watch?v=pHjBhj7SHWo",
+      "sha256": "3b4af6526d72a77ceba57f72addb6d98b7b80fb6312b296e0ddff488fd0c6994",
+      "hashBasis": "raw source.text UTF-8",
+      "quotes": [
+        "pullover squat press"
+      ]
+    },
+    {
+      "id": 675,
+      "title": "Why Club Squats Are Best For Core Trainingâ€”Heavy Club 36 Squat Press",
+      "file": "sources-22.json",
+      "url": "https://www.youtube.com/watch?v=6p1niExqXSA",
+      "sha256": "a91827ad7b88c48f8ca64d7283b4552e956f2dd5bba0e698d1144a4983b639cb",
+      "hashBasis": "raw source.text UTF-8",
+      "quotes": [
+        "four breaths per rep"
+      ]
+    },
+    {
+      "id": 55,
+      "title": "An exercise actually carved into stone that everyone should learnâ€”Single Arm Heavy Club 19â€”Mill",
+      "file": "sources-01.json",
+      "url": "https://www.youtube.com/watch?v=0fm3VX0iKnA",
+      "sha256": "9ac201a722b7350a56aef2cfb9d7263540bf3074c4192b8638646208046acbfa",
+      "hashBasis": "raw source.text UTF-8",
+      "quotes": [
+        "inside Circle stop"
+      ]
+    },
+    {
+      "id": 32,
+      "title": "A super important exercise for martial arts and combat sports. Single Arm Heavy Club 20â€”Reverse Mill",
+      "file": "sources-01.json",
+      "url": "https://www.youtube.com/watch?v=B8YWWwRB8fo",
+      "sha256": "f723df29bc3348f98307384784776d436c9bdfff6d1fc2fa17283541ff99d9e8",
+      "hashBasis": "raw source.text UTF-8",
+      "quotes": [
+        "thumb touches shirt"
+      ]
+    },
+    {
+      "id": 221,
+      "title": "Heavy Club Single Arm Swipe",
+      "file": "sources-07.json",
+      "url": "https://www.youtube.com/watch?v=4nt-vtNLLo4",
+      "sha256": "31775ef590937bce7ca3a7e6982e0e89183938f5adbc5df5d83641327e239c64",
+      "hashBasis": "raw source.text UTF-8",
+      "quotes": [
+        "Swing. Catch. Pull over. Catch."
+      ]
+    },
+    {
+      "id": 50,
+      "title": "Align Your Skeleton | Single Arm Club 32 Alternating Mill Change Direction With Circle",
+      "file": "sources-01.json",
+      "url": "https://www.youtube.com/watch?v=ZvxZrr7pkIs",
+      "sha256": "3400a63b1ff5e343e7045536c7cbd102240ee6b12e638500b7f552e029b25451",
+      "hashBasis": "raw source.text UTF-8",
+      "quotes": [
+        "inside Circle stop"
+      ]
+    },
+    {
+      "id": 641,
+      "title": "This Made Us Good Hunters | Single Arm Club 33 Alt Mill Change Direction With Pullover",
+      "file": "sources-21.json",
+      "url": "https://www.youtube.com/watch?v=cML7hErcmDA",
+      "sha256": "6b82a2e012f22583bd702a254e9a0208d22dcb6f982a57bde0d8cdca3cd7b01e",
+      "hashBasis": "raw source.text UTF-8",
+      "quotes": [
+        "change directions in the pullover"
+      ]
+    },
+    {
+      "id": 79,
+      "title": "Beyond the Mill | Single Arm Club 34 Alternating Pendulum Mill",
+      "file": "sources-02.json",
+      "url": "https://www.youtube.com/watch?v=_59Pl6WFnJc",
+      "sha256": "a6aef776b37dd862587ff76aa2de148da1ff70825d54d295c181581e0184a22b",
+      "hashBasis": "raw source.text UTF-8",
+      "quotes": [
+        "outside pendulum"
+      ]
+    },
+    {
+      "id": 585,
+      "title": "Single arm heavy club alt circle with 180 degree pivot step",
+      "file": "sources-19.json",
+      "url": "https://www.youtube.com/watch?v=KOa9QmYRGJI",
+      "sha256": "d85378f5488006e85066946d8384151455741c9c036f46d0c260381ee74f0e56",
+      "hashBasis": "raw source.text UTF-8",
+      "quotes": [
+        "rear foot turns first"
+      ]
+    },
+    {
+      "id": 621,
+      "title": "The Heavy Club Advantage in All Athletic Performance | Single Arm Club 37 Stagger Stance Alt Circle",
+      "file": "sources-20.json",
+      "url": "https://www.youtube.com/watch?v=-_zakCA2BKs",
+      "sha256": "f2f4e399d4b8f86a63c5821c567b60d5f2447c3c03003369f4b5b4486cf51268",
+      "hashBasis": "raw source.text UTF-8",
+      "quotes": [
+        "stagger stance alternating Circle"
+      ]
+    },
+    {
+      "id": 272,
+      "title": "Improve Hip Mobility With a Heavy Club | Single Arm Club 31 Half Kneeling 180 Pullover",
+      "file": "sources-09.json",
+      "url": "https://www.youtube.com/watch?v=cjSBqygk-zE",
+      "sha256": "51ad409d9ce498763b48766ce8e2dca380c99566078cc3cb0f655d36e9ef0ce1",
+      "hashBasis": "raw source.text UTF-8",
+      "quotes": [
+        "90° in the lead leg 90° in the rear leg"
+      ]
+    },
+    {
+      "id": 6,
+      "title": "2 Hand Heavy club 1 - side to side swing - foundation of rotation strength training",
+      "file": "sources-00.json",
+      "url": "https://www.youtube.com/watch?v=LMau5vr7qx4",
+      "sha256": "b3fe2f2af5ac741c4e35319a38284799ad1320fd2883bc11a630233477608903",
+      "hashBasis": "raw source.text UTF-8",
+      "quotes": [
+        "both legs remain bent both elbows remain straight"
+      ]
+    },
+    {
+      "id": 232,
+      "title": "Heavy club 11 - swing clean - go up in weight to improve structure, breathing and movement",
+      "file": "sources-07.json",
+      "url": "https://www.youtube.com/watch?v=0oRuCQOkPRo",
+      "sha256": "fff461a58154b788fc2719f5f2abbd74ea8a5ea32c47d9ec448614786c26f5f6",
+      "hashBasis": "raw source.text UTF-8",
+      "quotes": [
+        "push swing pull catch"
+      ]
+    },
+    {
+      "id": 236,
+      "title": "Heavy club 2 hand clean and press",
+      "file": "sources-07.json",
+      "url": "https://www.youtube.com/watch?v=yhflnuxOOb0",
+      "sha256": "c38d0a2acee3fc8ea1cb14352a9be8fb64ae82400c4bfb9bb2d2001f18b8927a",
+      "hashBasis": "raw source.text UTF-8",
+      "quotes": [
+        "press straight out in front"
+      ]
+    },
+    {
+      "id": 347,
+      "title": "Kettlebell Alternating Clean - Double Kettlebell Series",
+      "file": "sources-11.json",
+      "url": "https://www.youtube.com/watch?v=y4MFTparTmE",
+      "sha256": "8c8eafab449fc10ec6b5d6f956ea58c58cf4113e78a748e3043fcb406383bc17",
+      "hashBasis": "raw source.text UTF-8",
+      "quotes": [
+        "one arm is going to be in the clean"
+      ]
+    },
+    {
+      "id": 183,
+      "title": "Gorilla Row - Alternating double kettlebell row - supported and unsupported",
+      "file": "sources-06.json",
+      "url": "https://www.youtube.com/watch?v=6nyznu2WKbc",
+      "sha256": "7b66d3f19fd4369ea03a5815296b3ad345ad42e98735b3cde4f6bb5935a02064",
+      "hashBasis": "raw source.text UTF-8",
+      "quotes": [
+        "floating variation"
+      ]
+    },
+    {
+      "id": 475,
+      "title": "Kettlebells Are Infinite | Kettlebell 86 Double Clean Double Press Alt Press From Rack",
+      "file": "sources-15.json",
+      "url": "https://www.youtube.com/watch?v=Kp3vI32re9s",
+      "sha256": "afa143b8af6afdae36aa590102832af495748205913c1d0633a6a8d47445e5f5",
+      "hashBasis": "raw source.text UTF-8",
+      "quotes": [
+        "double press"
+      ]
+    },
+    {
+      "id": 148,
+      "title": "Double Heavy Club - Alternating Shield cast - old School Bicep work",
+      "file": "sources-04.json",
+      "url": "https://www.youtube.com/watch?v=Iv2zqpFZieg",
+      "sha256": "69b296a1b61688a439adaa6eb5047eb9ee9da82d0207ed160f0eb2bf0e574795",
+      "hashBasis": "raw source.text UTF-8",
+      "quotes": [
+        "one side stays locked down while the other side moves"
+      ]
+    },
+    {
+      "id": 150,
+      "title": "Double Heavy Club Chair pose Squat - an Abs and Arms connection exercise.",
+      "file": "sources-05.json",
+      "url": "https://www.youtube.com/watch?v=WqkHfUtPmS0",
+      "sha256": "1e73280b8ae0e6cf1b46fac2aa9415641137814a13de8ae10aa1133815cd8f96",
+      "hashBasis": "raw source.text UTF-8",
+      "quotes": [
+        "chair squat variation"
+      ]
+    },
+    {
+      "id": 149,
+      "title": "Double Heavy Club Alternating symmetric circles - Crazy load on the Arms and Abs",
+      "file": "sources-04.json",
+      "url": "https://www.youtube.com/watch?v=olY-kqcOHDM",
+      "sha256": "057142b6f44f6bf23e87d5ecd3bd90f1ffc15ec62b4d70d3040055a308bde8af",
+      "hashBasis": "raw source.text UTF-8",
+      "quotes": [
+        "right leg push left leg push"
+      ]
     }
   ],
   "summary": {
@@ -600,7 +961,7 @@
     "No physical technique or real-device acceptance is inferred. Separate five-year recurrence and large-history persistence findings remain open."
   ],
   "learningPresentation": {
-    "revision": 4,
+    "revision": 5,
     "teachingTopics": 16,
     "teachingConnections": 13,
     "curation": "Each movement or teaching box displays only its explicitly curated videoIds. Family keyword matching and the full archive index never expand the dialog video list.",
@@ -608,6 +969,14 @@
     "instructions": "All active non-bodyweight instruction routes are consolidated inside family boxes; supplementary variants are collapsible. Reviewed outlines and explicit partial/app-authored boundaries are preserved. Topic-specific videos appear last.",
     "navigation": "Four distinctly colored native tool disclosures under Movement Webs, followed by Wildman Teachings Web; no duplicate picker or separate written library.",
     "gestures": "All webs start collapsed and fit the viewport on opening. Two-finger pinch zooms around its midpoint; one-finger scroll pans the scaled surface. No sizing buttons. Keyboard +/-/0 and trackpad pinch remain available.",
-    "coaching": "Display copy removes transcript-number references while retaining immutable archived source records. Reviewed basic-movement setup and rep checkpoints use same-movement exact anchors. Breathing cues are separated when supported; no universal cadence is invented."
+    "coaching": "Display copy removes transcript-number references while retaining immutable archived source records. Reviewed basic-movement setup and rep checkpoints use same-movement exact anchors. Breathing cues are separated when supported; no universal cadence is invented.",
+    "writtenLessons": {
+      "boxesWithAddedLessons": 25,
+      "walkthroughs": 42,
+      "scope": "Every movement box contains existing practical instruction or an exact-source-anchored written walkthrough. Variations fold within their box. No claim of physical certification or automatic prescription.",
+      "omissions": "Carry is omitted from the Wildman lesson map: archive discussion does not establish a suitcase-carry technique lesson. The app front-swing route is excluded from the side-swing box: these are different planes. Stored records and engine routes are preserved.",
+      "audit": "Visual-verification and source-coverage labels remain in research records; the Learn UI uses practical source-bounded instructions and movement-specific control cues instead of audit banners.",
+      "sequenceCorrection": "Single-arm clean-squat-press is explicitly taught in Monster Lifts and one-weight heavy/light lessons; corrected the earlier app-arrangement classification. Physical technique verification and app numerical dosing are separate."
+    }
   }
 }

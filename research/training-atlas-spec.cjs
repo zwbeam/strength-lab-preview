@@ -16,8 +16,8 @@ const maps=[{id:'single-kb',group:'single',title:'Single kettlebell',mode:'singl
  node('rotation','Rotational cleans & circles',250,340,['rotation'],[534,444,625],'A later branch: learn inside/outside patterns before combining or alternating them. Keep fundamentals in training.'),
  node('cleanpress','Clean → press',480,340,['combination'],[295,359,483],'Combine two familiar basics: clean to rack, then press. Treat the complete sequence as its own practice.',['complexCleanPress']),
  node('monster','Clean / squat / press combinations',710,340,['combination'],[483,227],'Clean–squat–press and clean–press–squat place different demands on you. Establish the component movements first; adding complexity does not automatically increase density.',['complexCleanSquatPress']),
- node('halfdown','Half snatch down',20,500,['snatch'],[262,0],'Clean and press upward, snatch downward. Break up the upward path to practice control.'),
- node('halfup','Half snatch up',250,500,['snatch'],[478,0],'Snatch upward, return via the rack. Break up the downward path to practice control.'),
+ node('halfdown','Half snatch down',20,500,['snatch'],[262,0],'Use the familiar clean and press to reach overhead, then practice the snatch descent.'),
+ node('halfup','Half snatch up',250,500,['snatch'],[478,0],'Practice the direct snatch ascent, then lower through the familiar press and rack positions.'),
  node('deadrow','Deadlift + row',20,820,[],[472],'A documented work-capacity combination. This specific combination is a reference lesson, not a new automatic program.'),
  node('snatchpress','Snatch press',710,500,[],[412,181,227],'A documented higher-complexity alternative once the snatch is familiar; not a beginner substitute for clean and press.'),
  node('rackcomplex','Snatch → rack lunge → stand → press',710,660,[],[586],'The step-back is performed with the bell in rack before standing and pressing. Learn the individual movements first.'),
@@ -126,4 +126,14 @@ const supplementalInstructions={
 const outlines=require('../movement-instruction').entries;
 for(const map of maps)for(const n of map.nodes){n.supplementalIds=supplementalInstructions[map.id+':'+n.id]||[];n.instructionIds=[...new Set([...n.engineIds,...n.supplementalIds])];n.videoIds=[...new Set([...n.videoIds,...n.supplementalIds.flatMap(id=>outlines[id]?.videoSourceIds||[])])];}
 maps.find(m=>m.id==='single-kb').nodes.find(n=>n.id==='support').label='Rows & carries';
+const webLessons=require('./learn-web-lessons.cjs');
+for(const map of maps)for(const n of map.nodes){
+ n.instructionIds=n.instructionIds.filter(id=>!['carry','front'].includes(id));
+ n.supplementalIds=n.supplementalIds.filter(id=>!['carry','front'].includes(id));
+ n.engineIds=n.engineIds.filter(id=>!['carry','front'].includes(id));
+ n.description={"single-kb:deadrow": "Combine a controlled deadlift with a row at the bottom hinge position.", "single-kb:snatchpress": "Build on a familiar snatch by adding a full press to slow the sequence and develop the overhead position.", "one-club:positions": "Change the base of support while keeping the club controlled in order.", "one-club:combinations": "Combine familiar club movements to change leverage, time under tension and support.", "one-club:advanced": "Develop circles, casts and pullovers first, then connect them into controlled throwing patterns.", "one-club:linked": "Connect familiar mills and pendulums by practicing deliberate direction changes.", "one-club:footwork": "Change stance and direction after establishing planted-foot control. Use a lighter familiar club and clear space.", "one-club:shieldTransfer": "Build from a controlled two-hand shield cast before removing the support hand.", "double-kb:cps": "Clean, press, then squat: changing the order changes the coordination and breathing demands.", "double-kb:manmaker": "Pair a double clean with a controlled push-up for a compact strength-endurance sequence.", "double-kb:variants": "Change the timing or order of familiar paired movements while preserving each controlled endpoint.", "double-club:performance": "Connect the technical swipe into a flowing two-count pattern while preserving the same positions.", "double-club:circles": "Develop each circle independently, then coordinate moving one club while controlling the other.", "double-club:squat": "A close-stance squat that challenges the trunk and arms to hold two clubs steady in order."}[map.id+':'+n.id]||n.description;
+ n.lessons=webLessons[map.id+':'+n.id]||[];
+ n.videoIds=[...new Set([...n.videoIds,...n.lessons.flatMap(x=>x.sourceIds)])];
+ if(map.id==='single-kb'&&n.id==='support'){n.label='Rows';n.description='Supporting pulling work. Establish the swing and clean foundations first, then add controlled rows as accessory practice.';}
+}
 module.exports={maps,teaching};

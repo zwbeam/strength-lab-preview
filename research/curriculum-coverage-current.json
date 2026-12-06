@@ -396,11 +396,13 @@
       "availableProfiles": [
         "legacy"
       ],
-      "coverage": "partial: source-reviewed components; single-bell combination remains an app arrangement and transitions need visual verification",
+      "coverage": "partial: source-taught sequence; individual technique and transitions require visual review",
       "sourceIds": [
         295,
         305,
-        335
+        335,
+        483,
+        227
       ],
       "skillPrerequisites": [],
       "practicePrerequisites": [

@@ -22,7 +22,7 @@ These have dedicated reviewed outlines and an operational engine path. Technique
 
 `complexCleanPress`: partial: combined technique outline; dose/rest are app defaults and visual review remains necessary
 
-`complexCleanSquatPress`: partial: source-reviewed components; single-bell combination remains an app arrangement and transitions need visual verification
+`complexCleanSquatPress`: partial: source-taught sequence; individual technique and transitions require visual review
 
 `complexDoubleCleanSquatPress`: partial: full sequence described in transcript; clearance and transitions need visual confirmation
 
@@ -61,7 +61,7 @@ Every row: Library → gates → inventory → schedule → prescription → act
 | doublePress | partial: sourced clean and press prerequisites; technique still needs visual verification | rack, doublePress, practice:press, practice:doubleClean | owned matched kettlebell pair, kg per bell | double | grind; source example #366 |
 | doubleSquat | reviewed outline | rack, doubleSquat, practice:singleRackSquat, practice:doubleClean | owned matched kettlebell pair, kg per bell | double | grind; source example #366 |
 | complexCleanPress | partial: combined technique outline; dose/rest are app defaults and visual review remains necessary | practice:clean, practice:press | kb | abc (conditional) | legacy; app numeric choices |
-| complexCleanSquatPress | partial: source-reviewed components; single-bell combination remains an app arrangement and transitions need visual verification | practice:clean, practice:singleRackSquat, practice:press | kb | abc (conditional) | legacy; app numeric choices |
+| complexCleanSquatPress | partial: source-taught sequence; individual technique and transitions require visual review | practice:clean, practice:singleRackSquat, practice:press | kb | abc (conditional) | legacy; app numeric choices |
 | complexDoubleCleanSquatPress | partial: full sequence described in transcript; clearance and transitions need visual confirmation | practice:doubleSquat, practice:doublePress | owned matched kettlebell pair, kg per bell | abc (conditional) | legacy; app numeric choices |
 | clubInsideIntro | reviewed outline | clubGrip, clubInsideIntro | club | insideIntro | insideIntro; source example #596 |
 | getup | partial: source-backed primer; full transitions still require video review | floorPress, rollToElbow, pressToHand, hipPass, getupOverhead, getup | kb | getup | getup; source example #423 |

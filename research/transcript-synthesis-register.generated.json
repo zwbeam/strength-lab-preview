@@ -8,8 +8,8 @@
       441
     ],
     "archiveWords": 954966,
-    "identityLinkedSources": 154,
-    "boundedExcerptLinkedSources": 144,
+    "identityLinkedSources": 181,
+    "boundedExcerptLinkedSources": 171,
     "fullTextDispositions": 97,
     "remainingFullTextDispositions": 622,
     "wholeTranscriptIntegrationCertified": 0,
@@ -2876,9 +2876,11 @@
       "sourceIds": [
         295,
         305,
-        335
+        335,
+        483,
+        227
       ],
-      "instruction": "partial: source-reviewed components; single-bell combination remains an app arrangement and transitions need visual verification"
+      "instruction": "partial: source-taught sequence; individual technique and transitions require visual review"
     },
     {
       "id": "complexDoubleCleanSquatPress",
@@ -3285,10 +3287,12 @@
       "usable": true,
       "wholeTranscriptDisposition": "full-text-synthesized-not-integration-certified",
       "identityEvidence": [
-        "foundations-00-fulltext-synthesis-evidence.json"
+        "foundations-00-fulltext-synthesis-evidence.json",
+        "training-atlas-evidence.json"
       ],
       "boundedExcerptEvidence": [
-        "foundations-00-fulltext-synthesis-evidence.json"
+        "foundations-00-fulltext-synthesis-evidence.json",
+        "training-atlas-evidence.json"
       ]
     },
     {
@@ -3675,10 +3679,12 @@
       "usable": true,
       "wholeTranscriptDisposition": "full-text-synthesized-not-integration-certified",
       "identityEvidence": [
-        "foundations-01-fulltext-synthesis-evidence.json"
+        "foundations-01-fulltext-synthesis-evidence.json",
+        "training-atlas-evidence.json"
       ],
       "boundedExcerptEvidence": [
-        "foundations-01-fulltext-synthesis-evidence.json"
+        "foundations-01-fulltext-synthesis-evidence.json",
+        "training-atlas-evidence.json"
       ]
     },
     {
@@ -3949,10 +3955,12 @@
       "usable": true,
       "wholeTranscriptDisposition": "full-text-synthesized-not-integration-certified",
       "identityEvidence": [
-        "foundations-01-fulltext-synthesis-evidence.json"
+        "foundations-01-fulltext-synthesis-evidence.json",
+        "training-atlas-evidence.json"
       ],
       "boundedExcerptEvidence": [
-        "foundations-01-fulltext-synthesis-evidence.json"
+        "foundations-01-fulltext-synthesis-evidence.json",
+        "training-atlas-evidence.json"
       ]
     },
     {
@@ -4024,10 +4032,12 @@
       "usable": true,
       "wholeTranscriptDisposition": "full-text-synthesized-not-integration-certified",
       "identityEvidence": [
-        "foundations-01-fulltext-synthesis-evidence.json"
+        "foundations-01-fulltext-synthesis-evidence.json",
+        "training-atlas-evidence.json"
       ],
       "boundedExcerptEvidence": [
-        "foundations-01-fulltext-synthesis-evidence.json"
+        "foundations-01-fulltext-synthesis-evidence.json",
+        "training-atlas-evidence.json"
       ]
     },
     {
@@ -4385,10 +4395,12 @@
       "usable": true,
       "wholeTranscriptDisposition": "full-text-synthesized-not-integration-certified",
       "identityEvidence": [
-        "foundations-02-fulltext-synthesis-evidence.json"
+        "foundations-02-fulltext-synthesis-evidence.json",
+        "training-atlas-evidence.json"
       ],
       "boundedExcerptEvidence": [
-        "foundations-02-fulltext-synthesis-evidence.json"
+        "foundations-02-fulltext-synthesis-evidence.json",
+        "training-atlas-evidence.json"
       ]
     },
     {
@@ -4766,8 +4778,12 @@
       "words": 1464,
       "usable": true,
       "wholeTranscriptDisposition": "pending-full-content-disposition",
-      "identityEvidence": [],
-      "boundedExcerptEvidence": []
+      "identityEvidence": [
+        "training-atlas-evidence.json"
+      ],
+      "boundedExcerptEvidence": [
+        "training-atlas-evidence.json"
+      ]
     },
     {
       "id": 109,
@@ -5281,8 +5297,12 @@
       "words": 1468,
       "usable": true,
       "wholeTranscriptDisposition": "pending-full-content-disposition",
-      "identityEvidence": [],
-      "boundedExcerptEvidence": []
+      "identityEvidence": [
+        "training-atlas-evidence.json"
+      ],
+      "boundedExcerptEvidence": [
+        "training-atlas-evidence.json"
+      ]
     },
     {
       "id": 149,
@@ -5292,8 +5312,12 @@
       "words": 569,
       "usable": true,
       "wholeTranscriptDisposition": "pending-full-content-disposition",
-      "identityEvidence": [],
-      "boundedExcerptEvidence": []
+      "identityEvidence": [
+        "training-atlas-evidence.json"
+      ],
+      "boundedExcerptEvidence": [
+        "training-atlas-evidence.json"
+      ]
     },
     {
       "id": 150,
@@ -5303,8 +5327,12 @@
       "words": 750,
       "usable": true,
       "wholeTranscriptDisposition": "pending-full-content-disposition",
-      "identityEvidence": [],
-      "boundedExcerptEvidence": []
+      "identityEvidence": [
+        "training-atlas-evidence.json"
+      ],
+      "boundedExcerptEvidence": [
+        "training-atlas-evidence.json"
+      ]
     },
     {
       "id": 151,
@@ -5674,8 +5702,12 @@
       "words": 1213,
       "usable": true,
       "wholeTranscriptDisposition": "pending-full-content-disposition",
-      "identityEvidence": [],
-      "boundedExcerptEvidence": []
+      "identityEvidence": [
+        "training-atlas-evidence.json"
+      ],
+      "boundedExcerptEvidence": [
+        "training-atlas-evidence.json"
+      ]
     },
     {
       "id": 184,
@@ -5832,8 +5864,12 @@
       "words": 879,
       "usable": true,
       "wholeTranscriptDisposition": "pending-full-content-disposition",
-      "identityEvidence": [],
-      "boundedExcerptEvidence": []
+      "identityEvidence": [
+        "training-atlas-evidence.json"
+      ],
+      "boundedExcerptEvidence": [
+        "training-atlas-evidence.json"
+      ]
     },
     {
       "id": 198,
@@ -5887,8 +5923,12 @@
       "words": 988,
       "usable": true,
       "wholeTranscriptDisposition": "pending-full-content-disposition",
-      "identityEvidence": [],
-      "boundedExcerptEvidence": []
+      "identityEvidence": [
+        "training-atlas-evidence.json"
+      ],
+      "boundedExcerptEvidence": [
+        "training-atlas-evidence.json"
+      ]
     },
     {
       "id": 203,
@@ -6104,8 +6144,12 @@
       "words": 1083,
       "usable": true,
       "wholeTranscriptDisposition": "pending-full-content-disposition",
-      "identityEvidence": [],
-      "boundedExcerptEvidence": []
+      "identityEvidence": [
+        "training-atlas-evidence.json"
+      ],
+      "boundedExcerptEvidence": [
+        "training-atlas-evidence.json"
+      ]
     },
     {
       "id": 222,
@@ -6234,8 +6278,12 @@
       "words": 735,
       "usable": true,
       "wholeTranscriptDisposition": "pending-full-content-disposition",
-      "identityEvidence": [],
-      "boundedExcerptEvidence": []
+      "identityEvidence": [
+        "training-atlas-evidence.json"
+      ],
+      "boundedExcerptEvidence": [
+        "training-atlas-evidence.json"
+      ]
     },
     {
       "id": 233,
@@ -6278,8 +6326,12 @@
       "words": 739,
       "usable": true,
       "wholeTranscriptDisposition": "pending-full-content-disposition",
-      "identityEvidence": [],
-      "boundedExcerptEvidence": []
+      "identityEvidence": [
+        "training-atlas-evidence.json"
+      ],
+      "boundedExcerptEvidence": [
+        "training-atlas-evidence.json"
+      ]
     },
     {
       "id": 237,
@@ -6498,8 +6550,12 @@
       "words": 3876,
       "usable": true,
       "wholeTranscriptDisposition": "pending-full-content-disposition",
-      "identityEvidence": [],
-      "boundedExcerptEvidence": []
+      "identityEvidence": [
+        "training-atlas-evidence.json"
+      ],
+      "boundedExcerptEvidence": [
+        "training-atlas-evidence.json"
+      ]
     },
     {
       "id": 257,
@@ -6572,8 +6628,12 @@
       "words": 1351,
       "usable": true,
       "wholeTranscriptDisposition": "pending-full-content-disposition",
-      "identityEvidence": [],
-      "boundedExcerptEvidence": []
+      "identityEvidence": [
+        "training-atlas-evidence.json"
+      ],
+      "boundedExcerptEvidence": [
+        "training-atlas-evidence.json"
+      ]
     },
     {
       "id": 263,
@@ -6682,8 +6742,12 @@
       "words": 1358,
       "usable": true,
       "wholeTranscriptDisposition": "pending-full-content-disposition",
-      "identityEvidence": [],
-      "boundedExcerptEvidence": []
+      "identityEvidence": [
+        "training-atlas-evidence.json"
+      ],
+      "boundedExcerptEvidence": [
+        "training-atlas-evidence.json"
+      ]
     },
     {
       "id": 273,
@@ -7096,8 +7160,12 @@
       "words": 945,
       "usable": true,
       "wholeTranscriptDisposition": "pending-full-content-disposition",
-      "identityEvidence": [],
-      "boundedExcerptEvidence": []
+      "identityEvidence": [
+        "training-atlas-evidence.json"
+      ],
+      "boundedExcerptEvidence": [
+        "training-atlas-evidence.json"
+      ]
     },
     {
       "id": 307,
@@ -7254,8 +7322,12 @@
       "words": 942,
       "usable": true,
       "wholeTranscriptDisposition": "pending-full-content-disposition",
-      "identityEvidence": [],
-      "boundedExcerptEvidence": []
+      "identityEvidence": [
+        "training-atlas-evidence.json"
+      ],
+      "boundedExcerptEvidence": [
+        "training-atlas-evidence.json"
+      ]
     },
     {
       "id": 321,
@@ -7560,8 +7632,12 @@
       "words": 1068,
       "usable": true,
       "wholeTranscriptDisposition": "pending-full-content-disposition",
-      "identityEvidence": [],
-      "boundedExcerptEvidence": []
+      "identityEvidence": [
+        "training-atlas-evidence.json"
+      ],
+      "boundedExcerptEvidence": [
+        "training-atlas-evidence.json"
+      ]
     },
     {
       "id": 348,
@@ -7906,8 +7982,12 @@
       "words": 886,
       "usable": true,
       "wholeTranscriptDisposition": "pending-full-content-disposition",
-      "identityEvidence": [],
-      "boundedExcerptEvidence": []
+      "identityEvidence": [
+        "training-atlas-evidence.json"
+      ],
+      "boundedExcerptEvidence": [
+        "training-atlas-evidence.json"
+      ]
     },
     {
       "id": 379,
@@ -8323,8 +8403,12 @@
       "words": 669,
       "usable": true,
       "wholeTranscriptDisposition": "pending-full-content-disposition",
-      "identityEvidence": [],
-      "boundedExcerptEvidence": []
+      "identityEvidence": [
+        "training-atlas-evidence.json"
+      ],
+      "boundedExcerptEvidence": [
+        "training-atlas-evidence.json"
+      ]
     },
     {
       "id": 413,
@@ -9028,8 +9112,12 @@
       "words": 987,
       "usable": true,
       "wholeTranscriptDisposition": "pending-full-content-disposition",
-      "identityEvidence": [],
-      "boundedExcerptEvidence": []
+      "identityEvidence": [
+        "training-atlas-evidence.json"
+      ],
+      "boundedExcerptEvidence": [
+        "training-atlas-evidence.json"
+      ]
     },
     {
       "id": 476,
@@ -9061,8 +9149,12 @@
       "words": 1197,
       "usable": true,
       "wholeTranscriptDisposition": "pending-full-content-disposition",
-      "identityEvidence": [],
-      "boundedExcerptEvidence": []
+      "identityEvidence": [
+        "training-atlas-evidence.json"
+      ],
+      "boundedExcerptEvidence": [
+        "training-atlas-evidence.json"
+      ]
     },
     {
       "id": 479,
@@ -10334,8 +10426,12 @@
       "words": 963,
       "usable": true,
       "wholeTranscriptDisposition": "pending-full-content-disposition",
-      "identityEvidence": [],
-      "boundedExcerptEvidence": []
+      "identityEvidence": [
+        "training-atlas-evidence.json"
+      ],
+      "boundedExcerptEvidence": [
+        "training-atlas-evidence.json"
+      ]
     },
     {
       "id": 586,
@@ -10765,8 +10861,12 @@
       "words": 1513,
       "usable": true,
       "wholeTranscriptDisposition": "pending-full-content-disposition",
-      "identityEvidence": [],
-      "boundedExcerptEvidence": []
+      "identityEvidence": [
+        "training-atlas-evidence.json"
+      ],
+      "boundedExcerptEvidence": [
+        "training-atlas-evidence.json"
+      ]
     },
     {
       "id": 622,
@@ -10940,8 +11040,12 @@
       "words": 1619,
       "usable": true,
       "wholeTranscriptDisposition": "pending-full-content-disposition",
-      "identityEvidence": [],
-      "boundedExcerptEvidence": []
+      "identityEvidence": [
+        "training-atlas-evidence.json"
+      ],
+      "boundedExcerptEvidence": [
+        "training-atlas-evidence.json"
+      ]
     },
     {
       "id": 637,
@@ -10999,8 +11103,12 @@
       "words": 535,
       "usable": true,
       "wholeTranscriptDisposition": "pending-full-content-disposition",
-      "identityEvidence": [],
-      "boundedExcerptEvidence": []
+      "identityEvidence": [
+        "training-atlas-evidence.json"
+      ],
+      "boundedExcerptEvidence": [
+        "training-atlas-evidence.json"
+      ]
     },
     {
       "id": 642,
@@ -11207,8 +11315,12 @@
       "words": 1028,
       "usable": true,
       "wholeTranscriptDisposition": "pending-full-content-disposition",
-      "identityEvidence": [],
-      "boundedExcerptEvidence": []
+      "identityEvidence": [
+        "training-atlas-evidence.json"
+      ],
+      "boundedExcerptEvidence": [
+        "training-atlas-evidence.json"
+      ]
     },
     {
       "id": 660,
@@ -11393,8 +11505,12 @@
       "words": 1112,
       "usable": true,
       "wholeTranscriptDisposition": "pending-full-content-disposition",
-      "identityEvidence": [],
-      "boundedExcerptEvidence": []
+      "identityEvidence": [
+        "training-atlas-evidence.json"
+      ],
+      "boundedExcerptEvidence": [
+        "training-atlas-evidence.json"
+      ]
     },
     {
       "id": 676,
@@ -11690,8 +11806,12 @@
       "words": 1165,
       "usable": true,
       "wholeTranscriptDisposition": "pending-full-content-disposition",
-      "identityEvidence": [],
-      "boundedExcerptEvidence": []
+      "identityEvidence": [
+        "training-atlas-evidence.json"
+      ],
+      "boundedExcerptEvidence": [
+        "training-atlas-evidence.json"
+      ]
     },
     {
       "id": 703,

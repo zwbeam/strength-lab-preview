@@ -8,9 +8,9 @@ assert.equal(partial.length,16,'review coverage count changed; review notice and
 // Exercise the active dialog, not text in a retired encyclopedia renderer.
 const vm=require('node:vm'),engineForDialog=require('../engine'),learningForDialog=require('../learning').create(engineForDialog,data),nodes={'#movement-dialog-title':{},'#movement-dialog-body':{},'#movement-dialog':{showModal(){}}};
 const context={Q:{development:()=>null,techniqueReview:()=>null},state:{},today:()=>'2026-06-04',readiness:'normal',draft:null,E:engineForDialog,Learning:learningForDialog,esc:x=>String(x??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c])),$:id=>nodes[id]};vm.createContext(context);
-const start=app.indexOf('function lessonNotice('),end=app.indexOf('\nfunction ',app.indexOf('function openMovement(id){')+1);assert.ok(start>=0&&end>start);vm.runInContext(app.slice(start,end),context);
+const start=app.indexOf('function lessonNotice('),end=app.indexOf('\nfunction ',app.indexOf('function openMovement(')+1);assert.ok(start>=0&&end>start);vm.runInContext(app.slice(start,end),context);
 const atlasStart=app.indexOf('function atlasInstruction('),atlasEnd=app.indexOf('\n',atlasStart);vm.runInContext(app.slice(atlasStart,atlasEnd),context);
-for(const [id] of partial){const html=context.atlasInstruction(id);assert.match(html,/Instruction incomplete/);assert.match(html,/not a complete technique lesson/);}
+for(const [id] of partial){const html=context.atlasInstruction(id);assert.doesNotMatch(html,/Instruction incomplete|not a complete technique lesson/);assert.match(html,/Setup|How to do it/);}
 
 for(const [id] of partial){context.openMovement(id);const html=nodes['#movement-dialog-body'].innerHTML;assert.match(html,/Instruction incomplete/);assert.match(html,/not a complete technique lesson/);assert.ok(html.indexOf('Instruction incomplete')<html.indexOf('buttonrow'),'Notice precedes video links');assert.match(context.lessonNotice(id,true),/Instruction incomplete/);}
 for(const [id,entry] of Object.entries(data.entries))if(entry.coverage==='reviewed outline')assert.equal(context.lessonNotice(id,true),'');

@@ -293,7 +293,7 @@
     {
       "id": "complexCleanSquatPress",
       "name": "Single-arm clean → squat → press complex",
-      "instruction": "partial: source-reviewed components; single-bell combination remains an app arrangement and transitions need visual verification",
+      "instruction": "partial: source-taught sequence; individual technique and transitions require visual review",
       "prerequisites": [
         "practice:clean",
         "practice:singleRackSquat",
@@ -310,7 +310,9 @@
       "sourceIds": [
         295,
         305,
-        335
+        335,
+        483,
+        227
       ],
       "exactParameters": null,
       "operational": true,

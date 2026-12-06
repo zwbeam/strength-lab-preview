@@ -1,13 +1,15 @@
 # Continue the fundamental product reset
 
-Learn interaction update: all four tool webs and the teaching web start collapsed.
-Opening fits the whole web to the available width. Pinch to zoom locally; pan the
-scaled surface. Sizing buttons are removed; keyboard +/-/0 and trackpad pinch
-remain supported. Movement dialogs use coach-style copy without transcript IDs,
-separate supported breathing cues, and source-anchored basic-movement setup and
-successful-rep checkpoints. Videos remain below instruction. The 16 partial lesson
-warnings and all source evidence remain; no new personal readiness or training rule.
-See research/training-atlas-review.md.
+Learn completion batch: all 49 movement boxes now contain written instruction
+and topic-specific videos, plus the 16-topic teaching web. Added 42 source-anchored
+walkthroughs across 25 boxes, including every previously video-only/mismatched box. Variants fold
+inside each box. Removed the navigation paragraph and user-facing audit banners;
+source/visual verification states remain in research, not fabricated as certified.
+Corrected side-swing vs front-swing mapping. Carry and the legacy front-swing route
+are outside the Wildman lesson map because direct matching technique is unverified;
+engine routes, data and their audit classifications remain unchanged. Do not restore
+those mismatched links or mark physical verification complete from text-only work.
+See research/training-atlas-review.md and research/learn-web-lessons.cjs.
 
 Learn now includes two movement webs (four handling branches), Tetris/heavy-light
 visuals and original-title YouTube dropdowns. Read research/training-atlas-review.md:

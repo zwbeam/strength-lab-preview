@@ -184,3 +184,55 @@ transcript references in displayed instruction fields and preserve underlying
 review records/partial notices. Source-anchor, source-hash, generation, coaching,
 product, reconciliation and suite-coverage checks passed. Physical installed-device
 acceptance remains separate from headless multi-touch verification.
+
+## Finished educational page: complete written routes
+
+Removed the requested navigation paragraph. Every one of the 49 movement boxes
+now renders written coaching plus exact-topic videos. Added 42 walkthroughs across
+25 boxes, including every previously video-only or incorrectly mapped box: snatch halves and complexes,
+rotational kettlebell work, preparation/transitions, club families and positional
+work, mills and linked/pivot patterns, double-bell combinations and double-club
+performance/shield/squat work. Lessons use setup, execution, successful endpoints
+and breathing where supported. Secondary variants fold to keep dialogs concise.
+
+research/learn-web-lessons.cjs records each walkthrough's actual source and exact
+anchor. Generation checks every anchor; evidence retains original titles, URLs
+and hashes. These are bounded educational outlines. We did not inspect physical
+technique or certify a learner, and the 16 legacy partial-coverage audit records
+remain unchanged. Generic audit banners are removed from Learn; movement-specific
+control, preparation and video-demonstration cues remain. Training dialogs outside
+Learn retain the existing coverage safeguard. No progression or user-data changes.
+
+The audit caught a genuine mismatch: the lateral side-swing box displayed the
+engine's fore/aft front-swing outline. It now teaches actual side swing, swing
+clean and front press from their matching lessons. The unsupported front-swing
+route is not relabeled as one of those movements. Likewise, walking/carrying is
+discussed in the archive but does not establish a suitcase-carry technique lesson;
+that entry is excluded from the Wildman map rather than given invented evidence.
+Both legacy routes and their user histories are preserved in the engine. Active
+engine/educational scope parity for these two app adaptations is a separate engine
+review; this page does not claim that issue or physical verification is closed.
+
+Inventory scope remains the retained tool families and reviewed teaching routes,
+with variant groups. The 452-video catalog is not a list of required exercises.
+Archive dispositions, omitted specializations and excluded source 441 are unchanged.
+
+The symmetric double-club circle now has a distinct walkthrough: both clubs move,
+with the side-catch positions described in its own lesson. Those catches must not
+be confused with the earlier held-club patterns. The source review also corrected
+a research classification error: clean–squat–press is explicitly taught as a
+monster lift and one-weight heavy/light option. Its instruction now links those
+actual teachings instead of calling the sequence an invented app arrangement.
+Exact app sets/rest and a person's physical control remain separate questions.
+
+Completion receipt: all 111 Node/setup commands and 13 browser suites passed.
+The browser audit renders every one of the 49 movement boxes on mobile, desktop
+and offline, requiring written setup, source-linked videos and no audit placeholders.
+Pinch-in/out, collapsed defaults, readiness review, saved custom complexes and
+unchanged training state remain verified. Two provenance failures exposed missing
+canonical source-index entries for the newly corrected monster-lift references;
+added the actual URLs and normalized hashes, then both suites passed. No assertions
+were removed to accept missing provenance. Generated curriculum/integration reports,
+source anchors/hashes, reconciliation, product contract and suite coverage passed.
+Mobile screenshots were inspected; duplicate lesson headings and ambiguous half-
+snatch descriptions were tightened. Physical certification is not claimed.
