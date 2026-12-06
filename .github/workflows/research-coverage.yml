@@ -185,6 +185,7 @@ jobs:
           node tests/backup-history.js
           node tests/offline-precache-integrity.js
           node tests/log-pagination.js
+          node tests/progress-insight.js
       - name: Verify generated curriculum and integration reports
         run: |
           node scripts/audit-curriculum.cjs

@@ -1,0 +1,59 @@
+{
+  "scope": "Bounded anchors for read-only progress interpretation; no new progression system.",
+  "sources": [
+    {
+      "reading": "Record load, sets and both sides",
+      "id": 666,
+      "title": "Volume Cycles - the secret to building monster athletic programs",
+      "url": "https://www.youtube.com/watch?v=USIGc3yQD7g",
+      "sha256": "0fa1956e1853c8eb4687bb7ba5c9d18de213008ad80649f58a63c1a4a7d875ee",
+      "quote": "we write down the number of sets and then we write down reps left and reps right"
+    },
+    {
+      "reading": "Volume at a known load",
+      "id": 411,
+      "title": "Kettlebell Snatch Nerd math video 1 - volume cycle",
+      "url": "https://www.youtube.com/watch?v=wHVHxCZlsMg",
+      "sha256": "d091092dc33bc8e592c0f2918ad8d46a8ea5da9c6f53aa1742b1f48c8b731169",
+      "quote": "we would train again and we would add sets"
+    },
+    {
+      "reading": "Movement-specific density",
+      "id": 410,
+      "title": "Kettlebell Snatch Nerd Math part 2 - density cycle",
+      "url": "https://www.youtube.com/watch?v=HuNB0kfiUXk",
+      "sha256": "87aeccb072e72aa2970f4fe927c3a0c8874df9315bcade43b92c635c56a5cd54",
+      "quote": "each movement has its own math"
+    },
+    {
+      "reading": "Different club methods",
+      "id": 578,
+      "title": "Single Arm Heavy Club / Steel Club - order of operation - general training overview",
+      "url": "https://www.youtube.com/watch?v=ZPJd77RvVSM",
+      "sha256": "5112fdd99ae57bdaeccc7c85b3b0ab82234b9e1f91df8a57a83cfca8d92469d7",
+      "quote": "two-handed club is time under tension"
+    },
+    {
+      "reading": "Get-up time under load",
+      "id": 423,
+      "title": "Kettlebell Turkish Getup Nerd Math Goal 1 - Time Under Tension overview",
+      "url": "https://www.youtube.com/watch?v=Xxzkr3O-ujg",
+      "sha256": "0f7248fc54dc75d925de68b6134c1d3c4dc9671e94d10407cead8ba6301e3445",
+      "quote": "add one minute each workout"
+    },
+    {
+      "reading": "Separate light/heavy comparisons",
+      "id": 228,
+      "title": "Heavy / light training nerd math ideas to improve your program success with kettlebell training",
+      "url": "https://www.youtube.com/watch?v=Sc4ROQ-l7ZU",
+      "sha256": "cdb91b9f24133f5455d1c1955f513dbf56dccd9b8ffa456c23e1cd3f016dbb3f",
+      "quote": "light day you do more work heavy day you do less work"
+    }
+  ],
+  "adaptations": [
+    "Compact rows and plain coaching are presentation choices.",
+    "Targets, phase, repeat counts and next steps come from existing engine state. Numeric repeat gates are app rules, not universal Wildman prescriptions.",
+    "Actual totals use completed sets and independent sides. Planned rest/round durations are labeled as targets when recorded timing is absent.",
+    "No strength percentage, lifetime-session progress score or new earned credit is inferred."
+  ]
+}

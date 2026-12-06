@@ -1,5 +1,10 @@
 # Training Log: recorded-work charts
 
+Superseded presentation: see training-cycle-insight-review.md. Main-screen bars
+are now compact movement navigation, not lifetime-session-length graphs; cycle
+interpretation and actual work are in the clicked detail view. The four tool
+categories and full-workout drilldown remain.
+
 The main Log view groups recorded movements into single kettlebell, double
 kettlebell, single club and double club. Historical bodyweight/other work remains
 in a separate recorded-work group when present. Group colors match the Learn tools.
