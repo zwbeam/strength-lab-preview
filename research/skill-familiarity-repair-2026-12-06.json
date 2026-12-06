@@ -238,5 +238,32 @@
     "Fresh get-up and first heavy/light-wave entry",
     "Curated single-club combination catalogue with correct source context",
     "Finite browser storage and installed-device/physical-technique acceptance"
-  ]
+  ],
+  "freshBrowserFollowup": {
+    "failedCiRun": 47669038814,
+    "failure": "General regenerated sample no longer had a return warning. The local stale sample had masked this unsupported UI-test assumption.",
+    "reproducedLocally": true,
+    "fix": "Dedicated actual-work absence fixture at 320/390 px; general sample is not required to be returning.",
+    "freshFixtureGenerator": "node scripts/generate-interface-sample.cjs",
+    "sampleEnvironment": "STRENGTH_LAB_SAMPLE_FILE",
+    "commands": 15,
+    "failed": 0,
+    "runtimeChanged": false
+  },
+  "liveFiveYearVerification": {
+    "asOf": "2026-12-04",
+    "imported": {
+      "sessions": 671,
+      "activities": 111,
+      "bytes": 4444228
+    },
+    "previousHistoryPreserved": true,
+    "restoredHistoryCount": 672,
+    "nextStartEnabled": true,
+    "nextWorkoutStarted": true,
+    "nextWorkoutSaved": true,
+    "savedHistoryCountAfterAttempt": 672,
+    "alerts": [],
+    "errors": []
+  }
 }

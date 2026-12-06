@@ -1,5 +1,12 @@
 # Continue the fundamental product reset
 
+Browser CI follow-up: the return-warning test now uses an explicit absence at
+320/390 px instead of assuming a regenerated general sample needs a warning.
+The CI failure was reproduced locally, repaired, and all 14 browser suites reran
+successfully with a newly generated sample. Runtime remains the verified f8e3d0a
+engine. DEV imported the full new five-year history, saved/reloaded workout 672,
+and preserved every prior record. Current continuity experiments are not released.
+
 Verified engine batch: 113 Node/setup files and all 14 browser suites pass.
 The same mixed five-year replay now has 183 snatch sessions across volume/density,
 20 complex records (previously six), and 408/1409 return/rebuild records (29.0%,
