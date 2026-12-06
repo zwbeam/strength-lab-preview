@@ -1,5 +1,11 @@
 # Continue the fundamental product reset
 
+Training Log detail cleanup: removed Training Summary. Movement dialogs now lead
+with Last workout, Next target and How to move on, with progression repeats named
+as workouts. Cycle explanation/goal and weight controls sit in separate closed
+sections. Weight history labels first/recent/heaviest clearly and preserves mixed
+actual-load ranges. Targets are written “sets of reps.” No training/data changes.
+
 Training Log compact update: movement names and loads sit inside close-set rows;
 no lifetime-count fill or per-row expanders on the main screen. Four tool colors
 remain, with a two-column desktop layout. A row opens the movement's current

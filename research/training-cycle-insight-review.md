@@ -5,7 +5,7 @@ bars, the current working/last recorded load and a short task such as “Build s
 3 → 5.” On mobile these are tightly stacked rows; desktop uses two columns.
 There is no numeric bar-fill score: lifetime session counts are not strength or
 cycle completion. Cycle controls are moved from every main-screen row into its
-clicked movement dialog. The training summary is folded below the movement list.
+clicked movement dialog. The Training Summary panel was subsequently removed.
 Full workout history, filters, corrections and record drilldown remain below.
 
 The dialog explains the specific method, previously earned dose where the engine
@@ -49,3 +49,18 @@ row heights at 320/390/1200px, meaningful cycle content, full-workout navigation
 unchanged state, offline reload and blocked-write history access. Mobile main and
 cycle-dialog screenshots were inspected. Product, coaching-rule, pagination, source
 and suite-coverage checks passed. No strength score or new progression rule added.
+
+## Detail clarity follow-up
+
+Removed Training Summary from the Log and its now-unused aggregate calculations.
+The opened movement view leads with Last workout, Next target and How to move on.
+Repeat counts are explicitly workouts, not ambiguous “times.” The cycle principle,
+longer-term goal and earned-dose background are folded under How this cycle works.
+Weight controls use individual first/recent/heaviest labels, retain actual mixed
+load ranges, and explain that a historical peak is not a load recommendation.
+Main compact rows and full workout history remain intact. No model changes.
+
+Verification: progression presenter and history pagination unit checks, product and
+suite-coverage checks, and all 14 browser suites passed. The settings consistency
+regression now explicitly checks the requested absence of the old summary while
+retaining its preference/history assertions. Phone dialog appearance was inspected.
