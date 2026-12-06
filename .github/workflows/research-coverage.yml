@@ -350,6 +350,7 @@ jobs:
           node tests/browser-focused-preparation.cjs
           node tests/browser-mobility-engine.cjs
           node tests/browser-training-atlas.cjs
+          node tests/browser-training-log.cjs
           node tests/generate-demo-backup.cjs strength-lab-engine-demo-backup.json
       - name: Publish UI review handoff summary
         if: always()

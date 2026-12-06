@@ -1,5 +1,14 @@
 # Development status — fundamental reset
 
+Training Log now uses clickable recorded-work bars, grouped single/double KB and
+single/double club. A common session scale spans groups; loads are labeled working
+or last recorded, with paired units explicit. Cycle controls remain folded below
+bars. A bar opens actual movement history; its workout link reveals the full record.
+The complete workout table and corrections remain below. Future/zero-work entries
+are excluded from chart counts, partial work counts once, and browsing is read-only.
+No progression, storage schema or training history migration. Regression is in
+tests/browser-training-log.cjs and is included in the browser CI job.
+
 Learn completion batch: all 49 movement boxes now contain written instruction
 and topic-specific videos, plus the 16-topic teaching web. Added 42 source-anchored
 walkthroughs across 25 boxes, including every previously video-only/mismatched box. Variants fold
