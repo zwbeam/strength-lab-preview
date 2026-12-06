@@ -1,5 +1,14 @@
 # Development status — fundamental reset
 
+Settings simplification: Training setup is first, with compact linked-help headings
+and right-aligned decisions. Owned equipment and starting references remain folded.
+Readiness is on Train only; Settings timer/alerts and pacing selectors are removed.
+New workouts use manual pacing; existing recovered drafts retain their timer mode.
+Training direction is a closed read-only summary at the top of the Log. Planned
+pause/resume is retained on Train, preserving history and the unfinished queue.
+Backup/restore, app update and guarded clear-data controls remain. No data migration.
+See SETTINGS-CONTROLS-AUDIT.md for current control placement and verification.
+
 Log receipt / load graph update: Last workout: date, actual work, then relevant
 status and saved movement/session notes. Work by load is a compact horizontal
 workout-count chart, with separate method/setup/track groups and expandable

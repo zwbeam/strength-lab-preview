@@ -1,5 +1,39 @@
 # Settings and Train control audit
 
+## Current focused Settings layout
+
+This update supersedes older placement/pacing descriptions below.
+
+- Training setup is the first Settings section. Seventeen retained choices use
+  compact rows with an underlined help heading and the control on the right;
+  conditional club choices and folded equipment/reference sections keep ordinary
+  setup short. Opening help does not rerender or discard unsaved choices.
+- Readiness appears on Train only. Duration remains shared between Train and the
+  saved default in Settings. Saving setup preserves today's readiness.
+- Timer & alerts is removed from Settings. New workouts explicitly use manual
+  pacing. Workout timer controls remain in the workout; stored interval
+  preferences and older draft modes are preserved for restoration compatibility.
+- Training direction moves to a closed, read-only Log summary: saved emphasis,
+  days, duration and tool/club role, with a route back to setup.
+- Pause remains a small optional Train disclosure for planned breaks. Paused
+  training has an immediately available resume control; mobility remains usable.
+  Pausing/resuming does not add completed work, alter loads or discard the next
+  unfinished workout. An ordinary missed day does not require using pause.
+- Backup/restore, updates and guarded data clearing remain in Settings.
+
+Help covers the actual decision: emphasis versus familiarity, frequency and time,
+independent implement histories, owned versus matched equipment, exclusive club
+roles, genuinely easy warmup loads and optional starting references that preserve
+existing work. No engine progression rules, source teaching, data schema or
+storage keys were changed.
+
+Verification includes setup save and actual engine effects, help for all ordinary
+choices, retained unsaved selections, Train-only readiness, shared duration,
+manual new drafts even with a saved automatic preference, immutable active drafts,
+planned pause/resume, preserved history/weights, mobility access, read-only help,
+backup and offline recovery. Mobile layout/help screenshots were inspected.
+
+
 The user requested that adjustments on Settings and Train work together and affect
 the actual application. Shared controls now read one saved snapshot. Forms with
 Save buttons commit together; the Train target, both readiness selectors and
