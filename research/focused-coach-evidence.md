@@ -140,6 +140,7 @@ records unchanged. Custom saved complexes are retained; this is not a deletion o
 migration of user-authored recipes or history.
 
 Beta source-to-code review: [audit](beta-source-audit-2026-12-07.md) and exact
-[anchors](beta-source-audit-2026-12-07.json). Automatic snatch progression now
-prefers an earned suitable owned increment before density. This ordering is an app
+[anchors](beta-source-audit-2026-12-07.json). Automatic snatch progression uses the existing emphasis preference at an earned
+volume endpoint: conditioning-majority favors density; strength/skill or midpoint
+favors a suitable owned increment, with density when equipment limits loading. This ordering is an app
 adaptation of the supported choices in 411/410, not a mandatory Wildman sequence.

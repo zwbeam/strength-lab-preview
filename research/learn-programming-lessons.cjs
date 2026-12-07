@@ -308,7 +308,7 @@ module.exports={
       {
         "heading": "In Strength Lab",
         "paragraphs": [
-          "After an earned snatch volume endpoint, an appropriate owned weight increase starts another volume cycle. When no suitable increase is available, the supported density cycle is an option; an existing density cycle continues. Record actual round and rest changes. A complex is not automatically a density cycle."
+          "Your Strength & skill / Conditioning preference guides the next completed snatch volume cycle. Above 50% Conditioning, favor density at the current weight. Otherwise, favor an earned, suitable owned load increase; density remains available when equipment limits that increase. Current cycles continue until completed. This preference is an app choice. A complex is not automatically a density cycle."
         ]
       }
     ]

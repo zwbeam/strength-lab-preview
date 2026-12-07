@@ -1,3 +1,13 @@
+## Unified emphasis and next-cycle preference — 2026-12-07
+
+The existing slider now guides both workout mix and the next eligible snatch
+volume endpoint. Above 50% conditioning favors density; 50/50 or strength/skill
+favors the smallest earned suitable owned increase, retaining density when no
+suitable increase exists. Current volume/density cycles and written workouts
+remain intact. Other movements retain independent methods.
+Settings help, Log direction and Learn use the same explanation. No new setting
+or storage migration. See research/emphasis-cycle-preference-2026-12-07.md.
+
 ## Beta source-to-engine review — 2026-12-07
 
 See research/beta-source-audit-2026-12-07.md and its exact-quote/hash receipt.
@@ -361,3 +371,9 @@ density preference, verifies earned smallest-load selection, constrained-equipme
 density, old written density-plan compatibility, protected budgets and modified/
 recovery evidence exclusions. The two-year replay requires earned higher-load
 volume OR density; the focused audit separately enforces real density availability.
+
+Unified-emphasis verification: 126 Node/setup checks and 17 browser suites plus
+demo generation passed. The real Settings-page test saves 75/50/25%, checks the
+actual endpoint action, help and Log explanation, reloads and proves history and
+working weights unchanged. Node checks also cover 0/25/50/55/75/100%, both active
+cycle phases, completed density, independent club progression and recovery gates.

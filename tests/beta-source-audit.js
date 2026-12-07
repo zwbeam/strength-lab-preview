@@ -4,31 +4,7 @@ const assert = require("node:assert/strict"),
   Q = require("../coach"),
   N = require("../notebook"),
   { actual } = require("./focused-coach");
-function endpoint() {
-  const s = {
-    version: 33,
-    sessions: [],
-    weights: { snatch: 16 },
-    nextWeights: {},
-    equipment: { kb: [12, 16, 18, 20], pairs: [], club: [] },
-    skills: Object.fromEntries(Object.keys(E.SKILLS).map((k) => [k, true])),
-    defaultMinutes: 60,
-    trainingPreferences: { useKb: true, useClub: false, daysPerWeek: 3, experience: "experienced" },
-  };
-  let now = "2026-01-01";
-  for (let n = 0; !E.advancementReview(s, "snatch", { now }).eligible; n++) {
-    assert.ok(n < 60);
-    const p = { items: [E.prescription(s, "snatch", { now })] };
-    s.sessions.push({
-      id: "volume-" + n,
-      title: "Actual snatch volume",
-      date: now,
-      items: N.records(p, actual(p)),
-    });
-    now = new Date(Date.parse(now + "T12:00:00Z") + 3 * 86400000).toISOString().slice(0, 10);
-  }
-  return { s, now };
-}
+const { endpoint } = require("./fixtures/snatch-endpoint.cjs");
 const { s, now } = endpoint(),
   before = JSON.stringify(s),
   p = Q.plan(s, { now });
@@ -43,6 +19,35 @@ assert.equal(E.stateFor(next, "snatch", { now }).weight, 18);
 assert.equal(E.stateFor(next, "snatch", { now }).stage, 0);
 assert.equal(E.stateFor(next, "snatch", { now }).stagePhase, "volume");
 assert.deepEqual(next.sessions, s.sessions);
+// One emphasis preference controls the workout mix and the next supported
+// snatch cycle choice; changing it must not manufacture completed work.
+for (const share of [0, 25, 50, 55, 75, 100]) {
+  const selected = {
+    ...s,
+    trainingPreferences: { ...s.trainingPreferences, conditioningShare: share },
+  };
+  const snapshot = JSON.stringify(selected),
+    plan = Q.plan(selected, { now });
+  const expected = share > 50 ? "density" : "load";
+  assert.ok(
+    plan.coach.actions.some((a) => a.id === "snatch" && a.type === expected),
+    `Slider ${share}% should favor ${expected}`,
+  );
+  assert.equal(JSON.stringify(selected), snapshot);
+  for (const restricted of [
+    { now, readiness: "low" },
+    { now, minutes: 30 },
+    { now: "2027-01-01" },
+  ]) {
+    assert.ok(
+      !Q.plan(selected, restricted).coach.actions.some((a) => a.id === "snatch"),
+      "Emphasis cannot bypass recovery, absence or short-work safeguards",
+    );
+  }
+  const prepared = Q.prepare(selected, plan, { now });
+  assert.deepEqual(prepared.sessions, s.sessions);
+  assert.equal(E.stateFor(prepared, "snatch", { now }).weight, share > 50 ? 16 : 18);
+}
 for (const kb of [[16], [16, 24]]) {
   const limited = { ...s, equipment: { ...s.equipment, kb } },
     plan = Q.plan(limited, { now });
@@ -66,6 +71,85 @@ const resumed = Q.prepare(s, writtenDensity, { now });
 assert.equal(E.stateFor(resumed, "snatch", { now }).stagePhase, "density");
 assert.equal(E.stateFor(resumed, "snatch", { now }).weight, 16);
 assert.deepEqual(resumed.sessions, s.sessions);
+// Neither direction can interrupt an unfinished volume or density cycle.
+for (const current of [next, chosen])
+  for (const share of [0, 50, 100]) {
+    const switched = {
+      ...current,
+      trainingPreferences: { ...current.trainingPreferences, conditioningShare: share },
+    };
+    const snapshot = JSON.stringify(switched),
+      rx = Q.plan(switched, { now }).items.find((x) => x.id === "snatch");
+    const original = E.prescription(current, "snatch", { now });
+    for (const key of ["weight", "sets", "reps", "policyKey"]) assert.equal(rx[key], original[key]);
+    assert.ok(!Q.plan(switched, { now }).coach.actions.some((a) => a.id === "snatch"));
+    assert.equal(JSON.stringify(switched), snapshot);
+  }
+// Conditioning does not invent denser stages beyond the supported endpoint.
+let densityComplete = structuredClone(chosen),
+  densityDate = now;
+for (
+  let n = 0;
+  !E.advancementReview(densityComplete, "snatch", { now: densityDate }).eligible;
+  n++
+) {
+  assert.ok(n < 20);
+  const plan = { items: [E.prescription(densityComplete, "snatch", { now: densityDate })] };
+  densityComplete.sessions.push({
+    id: "density-" + n,
+    title: "Actual density work",
+    date: densityDate,
+    items: N.records(plan, actual(plan)),
+  });
+  densityDate = new Date(Date.parse(densityDate + "T12:00:00Z") + 3 * 86400000)
+    .toISOString()
+    .slice(0, 10);
+}
+densityComplete.trainingPreferences = {
+  ...densityComplete.trainingPreferences,
+  conditioningShare: 100,
+};
+assert.ok(
+  Q.plan(densityComplete, { now: densityDate }).coach.actions.some(
+    (a) => a.id === "snatch" && a.type === "load" && a.weight === 18,
+  ),
+);
+// Conditioning does not replace club programming with snatch mathematics.
+const club = {
+  version: 33,
+  sessions: [],
+  weights: { circles: 5 },
+  nextWeights: {},
+  equipment: { kb: [], pairs: [], club: [5, 7], clubPairs: [] },
+  defaultMinutes: 60,
+  trainingPreferences: {
+    useKb: false,
+    useClub: true,
+    clubRole: "training",
+    conditioningShare: 100,
+    daysPerWeek: 3,
+    experience: "experienced",
+  },
+};
+let clubDate = "2026-01-01";
+for (let n = 0; !E.advancementReview(club, "circles", { now: clubDate }).eligible; n++) {
+  assert.ok(n < 30);
+  const plan = { items: [E.prescription(club, "circles", { now: clubDate })] };
+  club.sessions.push({
+    id: "club-" + n,
+    date: clubDate,
+    title: "Actual club work",
+    items: N.records(plan, actual(plan)),
+  });
+  clubDate = new Date(Date.parse(clubDate + "T12:00:00Z") + 3 * 86400000)
+    .toISOString()
+    .slice(0, 10);
+}
+const clubPlan = Q.plan(club, { now: clubDate });
+assert.ok(
+  clubPlan.coach.actions.some((a) => a.id === "circles" && a.type === "load" && a.weight === 7),
+);
+assert.ok(!clubPlan.coach.actions.some((a) => a.type === "density"));
 for (const options of [{ now, readiness: "low" }, { now, minutes: 30 }, { now: "2027-01-01" }])
   assert.ok(
     !Q.plan(s, options).coach.actions.some((a) => a.id === "snatch"),

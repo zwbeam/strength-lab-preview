@@ -2405,14 +2405,16 @@ function trainingDirection() {
       p.clubRole !== "warmup" && p.useClub !== false ? "Single club" : "",
       p.clubRole !== "warmup" && p.useDoubleClub ? "Double clubs" : "",
     ].filter(Boolean);
-  return `<details class="log-training-direction" data-training-direction><summary><strong>${goal}</strong><span>${p.daysPerWeek || 3} days/week · ${state.defaultMinutes || 45} min</span></summary><p>${esc(tools.join(" · ") || "Select your training tools in Settings.")}</p><p>${p.clubRole === "warmup" ? "Clubs are used for warmup only." : "Enabled clubs have their own training progression."}</p><button class="text-button" data-learn-settings>Change training setup</button></details>`;
+  return `<details class="log-training-direction" data-training-direction><summary><strong>${goal}</strong><span>${p.daysPerWeek || 3} days/week · ${state.defaultMinutes || 45} min</span></summary><p>${esc(tools.join(" · ") || "Select your training tools in Settings.")}</p><p>${p.clubRole === "warmup" ? "Clubs are used for warmup only." : "Enabled clubs have their own training progression."}</p>${Q.trainingEnabled(state, "snatch") ? `<p data-snatch-cycle-preference>Next completed snatch volume cycle: ${Q.snatchCyclePreference(state) === "density" ? "favor density at the current weight." : "favor an earned load increase; use density when no suitable increase is available."} Current cycles continue until completed.</p>` : ""}<button class="text-button" data-learn-settings>Change training setup</button></details>`;
 }
 
 const SETTING_HELP = {
   "conditioning-share": [
-    "Conditioning share",
+    "Strength & skill versus conditioning",
     [
       "Choose how often to emphasize familiar snatches or compatible complexes alongside foundational strength work. For example, 25% means about two of eight training opportunities when suitable movements are ready.",
+      "This also guides the next completed snatch volume cycle. Above 50% Conditioning, favor supported density at the current weight. At 50/50 or toward Strength & skill, favor the smallest earned, suitable owned load increase; density remains available when no suitable increase is available.",
+      "Current volume and density cycles continue until completed. Changing this slider never awards progress or changes an unfinished workout. Other movements keep their own programming methods.",
       "A shorter conditioning session counts toward the mix. Missed days and unfamiliar movements never create catch-up debt or award training credit. This percentage is your preference, not a prescribed universal schedule.",
     ],
   ],

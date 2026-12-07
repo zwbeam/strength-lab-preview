@@ -598,10 +598,15 @@
     ) {
       const loads = E.loadOptions(offerState(s, id), id, opts);
       // Sources 411/410 offer load, density or complexity after snatch volume.
-      // Prefer another earned volume cycle when a suitable owned bell exists;
-      // do not force denser grip work merely because volume is complete.
-      // This automatic preference is an app choice, not a mandatory source rule.
-      if (loads.length) {
+      // The existing emphasis slider chooses between these supported endpoints.
+      // It never changes an unfinished cycle or assigns density to other methods.
+      // The midpoint/load fallback and percentage mapping are app choices.
+      const preferDensity =
+        st.policy.profile === "snatch" &&
+        st.stagePhase === "volume" &&
+        st.policy.density &&
+        snatchCyclePreference(s) === "density";
+      if (loads.length && !preferDensity) {
         next = selectOfferedLoad(s, id, loads[0], opts);
         action = { id, type: "load", weight: loads[0] };
       } else if (st.stagePhase === "volume" && st.policy.density) {
@@ -643,6 +648,11 @@
       s.trainingPreferences?.conditioningShare ??
       (s.trainingPreferences?.coachGoal === "conditioning" ? 75 : 25)
     );
+  }
+  // A deterministic preference for the next eligible snatch endpoint, not a
+  // probability of changing methods and never an override of earned evidence.
+  function snatchCyclePreference(s) {
+    return conditioningShare(s) > 50 ? "density" : "load";
   }
   function mixPosition(s, past, projected = []) {
     const share = conditioningShare(s),
@@ -1792,6 +1802,7 @@
     familiarFoundations,
     pairedCapacity,
     conditioningShare,
+    snatchCyclePreference,
     mixPosition,
     focusBreakdown,
     trainingEnabled: (s, id) => {

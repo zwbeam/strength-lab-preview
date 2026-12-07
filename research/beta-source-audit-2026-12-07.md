@@ -1,5 +1,8 @@
 # Beta source-to-engine audit — 7 December 2026
 
+**Subsequent user-approved refinement:** the existing emphasis slider now chooses
+the next eligible snatch endpoint preference. See [the current rule](emphasis-cycle-preference-2026-12-07.md). The original audit below records the baseline load-first correction; the explicit preference supersedes that default toward conditioning.
+
 This is a bounded review of the retained product's core methods, not a new inventory
 of 719 transcripts or certification of every variation. Exact quotations, canonical
 video references and complete-text hashes are in the accompanying JSON receipt.
