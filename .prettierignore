@@ -1,0 +1,14 @@
+# Reviewed/generated evidence and third-party code keep their original format.
+research/
+tests/archive/
+vendor/
+sources-*.json
+source-index.json
+training-atlas-data.js
+# The existing integrity check reads this static precache manifest.
+sw.js
+# Local test output is never source.
+node_modules/
+review-build/
+demo-*.png
+strength-lab-engine-demo-backup*.json

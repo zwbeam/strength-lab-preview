@@ -1,0 +1,32 @@
+name: App problem
+description: Report a workout, progression, saving or interface problem
+title: ""
+body:
+  - type: textarea
+    id: expected
+    attributes:
+      label: What did you expect?
+      description: Include the screen and the action you were taking.
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: What happened instead?
+      description: Steps to reproduce and a screenshot are useful. Include prescribed versus actual work for training issues.
+    validations:
+      required: true
+  - type: input
+    id: device
+    attributes:
+      label: Device and browser
+      placeholder: Android Chrome, installed PWA; or iPhone Safari
+  - type: input
+    id: version
+    attributes:
+      label: App URL or commit, if known
+  - type: textarea
+    id: context
+    attributes:
+      label: Relevant training context
+      description: Equipment, duration, movement, weight and recent interruptions if relevant. A full personal backup is not needed for an initial report.

@@ -1,3 +1,13 @@
+## 2026-12-07 — repository clarity and code cleanup
+
+The official source home remains this repository and its existing URL. README now
+explains the product, active branch, local setup, tests, storage and file relationships.
+See docs/ARCHITECTURE.md, docs/CODE-READING-GUIDE.md and docs/REPOSITORY-CLEANUP.md.
+The approved Learn layout is active; its standalone proposal and unused renderer
+were removed. Older November planning moved to a clearly historical archive.
+Application modules are formatted and commented without intentionally changing
+programming behavior. Real-device/workout acceptance remains necessary.
+
 ## 2026-12-07 — dated prescriptions and readable Tetris
 
 Train shows the next scheduled date in its prescription heading, including on
@@ -518,3 +528,8 @@ Practical cooldown dialogs, relevant alternatives and equal-side timing pass at
 320/390px for 45/60-minute overhead and grip workouts, including offline reload.
 Syntax and staged whitespace checks pass. Source identities remain verified in the
 engine/tests; no source/provenance text is required in the workout UI.
+
+Cleanup verification: 125 Node/setup files and 17 browser suites plus demo generation
+passed; storage, multi-year/decade simulations, preparation, timer rollback, history,
+backup/restore and offline Learn are included. Formatting-dependent test extractors
+were corrected and confirmed. Recovery tag: pre-code-cleanup-2026-12-07.

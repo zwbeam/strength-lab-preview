@@ -1,74 +1,93 @@
-# Strength Lab — focused training companion
+# Strength Lab
 
-## Governing direction
+Strength Lab is a kettlebell and heavy-club training companion built around the relevant principles in Mark Wildman's teaching: practice good technique, accumulate volume, improve density when appropriate, earn heavier loads, and keep training sustainably.
 
-[PRODUCT-DIRECTION.md](PRODUCT-DIRECTION.md) implements the user’s Fundamental
-Project Reset. It supersedes the previous exhaustive-integration roadmap and
-conflicting block/curriculum architecture. Focus: single/double kettlebells and
-heavy clubs, simple stationary bodyweight support, automatic programming and
-protected preparation/cooldown. Preserve training data and research.
+This is the **official source repository for Strength Lab**. The existing repository name and URL are retained so links and installed copies continue to work. There is one active application; older plans and interfaces are historical material, not competing versions.
 
-## Current preview UI review
+**[Open Strength Lab](https://zwbeam.github.io/strength-lab-preview/)** · [How the code works](docs/ARCHITECTURE.md) · [Code reading guide](docs/CODE-READING-GUIDE.md)
 
-The unified coaching/UI batch is described in [DEVELOPMENT-STATUS.md](DEVELOPMENT-STATUS.md).
-Train contains the current workout; Log contains calendar/Tetris and progress;
-Settings contains equipment, familiarity, schedule and conditioning share.
-[Open the DEV preview](https://zwbeam.github.io/strength-lab-preview/). Production is unchanged.
+## What the app does
 
-## Recovery checkpoint
+1. Set your equipment, familiar movements, starting weights, training days and workout duration.
+2. Open **Train** to see the next workout, including warmup and cooldown.
+3. Record what you actually did, including lighter weights or incomplete work.
+4. Use **Training Log** to see your calendar, rotation, movement cycles and history.
+5. Use **Learn** for movement paths, programming explanations and selected source videos.
 
-The fundamental-reset recovery tag is `pre-fundamental-reset-2026-12-04` (`4b95660`). Later verified preview commits remain recoverable through Git. These code checkpoints do not contain personal browser training data.
+Single and double kettlebells and clubs are the primary tools. Simple stationary bodyweight work supports preparation, mobility and supplemental training. The timer helps pace work; it never counts completed repetitions for you.
 
-The GitHub branch `archive/rebuilt-preview-qa-2026-11` preserves the earlier source tree, including the retired legacy interface. Do not delete that branch during the primary-version migration.
+## Current status
 
-## Data safety
+The core engine and interface are implemented and under regression testing. Real-phone use and physical workout acceptance are still important: automated tests cannot assess technique, diagnose pain, or prove every future prescription is correct.
 
-Strength Lab stores training data in the browser's local storage. GitHub branches and repository backups **do not** contain a user's workout history.
+The `preview` branch is the active development branch and the source of the linked GitHub Pages installation. Its development/PWA identity remains explicit. Calling this the official source repository does **not** claim a finished production release or replace another deployment. No merge into `main` or production promotion is part of routine cleanup.
 
-Before changing deployment origin, domain, browser profile, or device:
+## How the files work together
 
-1. Open the currently used Strength Lab installation and export its JSON backup.
-2. Save that backup somewhere outside the browser.
-3. Open the new installation and import the backup.
-4. Confirm workout history, equipment settings, progression, and unfinished-workout behavior before retiring the old URL.
+The app is a static website: the browser loads ordinary HTML, CSS and JavaScript. There is no training-data server and no required application build step.
 
-Local storage is scoped to an origin; deploying the same code to a different domain does not automatically transfer stored history. Keep the storage keys `sl-dev-preview-data-v33`, `sl-dev-preview-draft-v33`, and `sl-dev-preview-transaction-v33` stable unless a tested migration is provided.
+| File or group | Its job |
+| --- | --- |
+| `index.html` | Opens the app and loads the modules in dependency order. |
+| `app.js` | Connects the four tabs, user actions, workout execution and saving. Start here for screen behavior. |
+| `coach.js` | Chooses the next useful workout from preferences, equipment, recovery and completed history. |
+| `engine.js` | Defines movements and their programming methods; computes earned cycle state, prescriptions and validation. |
+| `complexes.js` | Validates saved combinations and keeps their progression separate from component movements. |
+| `notebook.js` | Converts prescriptions into editable workout rows and explicit actual-work reports. |
+| `training-settings.js` | Applies shared preferences consistently across Train and Settings. |
+| `rolling-calendar.js` | Places training opportunities and actual history on dates; future workouts remain provisional. |
+| `session-timer.js` | Runs pacing and named preparation/mobility steps without awarding training credit. |
+| `storage-journal.js`, `vendor/` | Protect saved state and unfinished workouts with rollback journals and lossless compression. |
+| `learning.js`, `movement-instruction.js`, `programming-education.js` | Provide practical instruction, preparation explanations and source-linked teaching. |
+| `training-atlas.js`, `training-atlas-layout.js`, `training-atlas-layout.css` | Present Learn's approved movement maps, teaching path, lessons and touch zoom. |
+| `training-atlas-data.js`, `training-language.js` | Supply reviewed map data and consistent Learn/Log terminology. |
+| `styles.css`, `interface-polish.css`, artwork | Style the shared interface. The dedicated Learn stylesheet is scoped to its maps. |
+| `sw.js`, `manifest.webmanifest` | Cache the app for offline use and describe its home-screen installation. |
+| `sources-*.json`, `source-index.json`, `research/` | Preserve source transcripts, evidence and research decisions. They are not a checklist of features to implement. |
+| `tests/`, `scripts/`, `.github/workflows/` | Verify behavior, generate research assets and run GitHub's automated checks. |
 
-## Engine and knowledge integration
+The main loop is **settings + completed history → coach → engine prescriptions → workout → actual work → validated save → next workout**. The detailed [architecture guide](docs/ARCHITECTURE.md) follows that loop and explains the boundaries.
 
-**Current long-term acceptance remains incomplete.** The [6 December audit](research/current-product-audit-2026-12-06.md) identified storage and mixed-tool continuity gaps. The [journal repair](research/storage-journal-repair-2026-12-06.json) now passes full year-3/4/5 save/reload checks; mixed continuity and curriculum/source entry gaps remain engineering priorities.
+## Your training data
 
-**Product acceptance:** [Focused product requirements](WILDMAN-ENGINE-GATE.md). Relevant source fidelity and retained behavior govern release; exhaustive transcript implementation is no longer required. Production replacement still requires approval.
+Workout history lives in your browser, not in this GitHub repository. Export a JSON backup from Settings regularly and keep a copy outside the browser.
 
-The active coach is described in [focused engine evidence](research/focused-coach-evidence.md): one workout, movement-specific cycles, natural skill development and independent complex history. The older capacity/curriculum strategy is historical compatibility research, not the active product roadmap.
+Before changing devices, browsers or app addresses, export from the old installation, import into the new one, and verify your history and equipment. Clearing site data can remove your local history. Git recovery tags restore code, not personal workouts.
 
-Run `node scripts/check-wildman-gate.cjs` to validate audit tracking, and `node scripts/check-wildman-gate.cjs --release` to require closure before promotion. The normal CI check does not certify the engine: unresolved rows are deliberately permitted during development.
+Keep the existing `sl-dev-preview-data-v33`, `sl-dev-preview-draft-v33` and `sl-dev-preview-transaction-v33` storage keys stable unless a deliberate, tested migration is provided. A setting change or restored backup must never invent completed training.
 
-See [the engine and transcript integration map](ENGINE-KNOWLEDGE-STATUS.md) for
-how reviewed knowledge becomes actual training, implemented methods, prerequisite
-pathways and the remaining limits. Archive coverage is not full engine integration.
+## Run locally
 
-Learn and Training Log use a shared programming vocabulary. The teaching web
-contains 28 practical programming lessons with relevant videos; movement history
-links to those explanations and shows actual work by load. See
-[Learn / Log review](research/learn-programming-review.md) for scope and evidence.
+Install Node.js 22 or newer and Python 3. From the repository directory:
 
-## Verification
+```sh
+python3 -m http.server 8765 --bind 127.0.0.1
+```
 
-Run **Research coverage audit** from GitHub Actions on the `preview` branch. Both the `audit` and `browser-smoke` jobs must finish successfully for the **current commit** before promotion. Earlier passing runs do not verify later commits.
+Open `http://127.0.0.1:8765/`. Use a separate local browser profile or export a backup before experimenting. Localhost has separate storage from the hosted app.
 
-The audit executes the Node regression suites, verifies the offline cache and packaged review build, and uploads a review artifact. The browser job tests the interface at multiple viewport sizes, including long-history and backup/reload scenarios.
+## Run checks
 
-See [Settings and Train control audit](SETTINGS-CONTROLS-AUDIT.md) for shared preference behavior, actual training effects and regression coverage.
+Node tests use Node's built-in tools. Browser tests use Playwright and Chromium:
 
-## Release boundary
+```sh
+npm install --no-save --package-lock=false playwright
+npx playwright install chromium
+node scripts/test.cjs node
+node scripts/test.cjs browser
+```
 
-Commits to `preview` do not constitute a verified Cloudflare production deployment. Keep production unchanged until the current commit passes QA, a user data backup is secured, and the new build is intentionally deployed and checked.
+Keep the local server running for browser checks. If using an existing Chromium installation, set `PLAYWRIGHT_CHROMIUM_EXECUTABLE_PATH` to its path. `STRENGTH_LAB_TEST_URL` can target another test installation; browser fixtures use synthetic data.
 
-## Verified QA checkpoint
+The test runner reads the test commands in the GitHub workflow so local and CI coverage do not drift. See [Contributing](CONTRIBUTING.md) for focused checks, generated files and safe changes. A successful older run does not verify a newer commit.
 
-GitHub Actions run [43156130077](https://github.com/zwbeam/strength-lab-preview/actions/runs/43156130077) completed successfully for commit `7d498ab97fb94eb36716fa0463d99d12f66f22eb` (both `audit` and `browser-smoke`). The exact passing source tree is preserved at `archive/primary-qa-pass-2026-11-11`. Changes after that commit require another full QA run.
+## Project documents
 
-## Current preview identity
+- [Product direction](PRODUCT-DIRECTION.md): what belongs in the app.
+- [Training rules](TRAINING-RULES.md): programming and data-integrity requirements.
+- [Development status](DEVELOPMENT-STATUS.md) and [continuation notes](NEXT-CONTINUATION.md): recent changes and remaining acceptance work.
+- [Engine knowledge status](ENGINE-KNOWLEDGE-STATUS.md): source integration and its limits.
+- [Cleanup record](docs/REPOSITORY-CLEANUP.md): removed material, archives and recovery points.
+- `research/archive/` and `tests/archive/`: historical material, not current instructions.
 
-The installed web manifest intentionally identifies this branch as **Strength Lab Development Preview**. The visible release-candidate banner and `sl-dev-preview` storage namespace remain in place. Do not remove or rename them during routine cleanup: they distinguish testing from production and prevent accidental mixing of training histories. A production promotion needs a deliberate installation and data-migration decision.
+The research archive contains 720 inventoried sources, 719 usable; source 441 is excluded. Faithful use of relevant principles matters more than implementing every transcript example. This project is not presented as an official Mark Wildman product or endorsement.

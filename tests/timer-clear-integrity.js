@@ -2,7 +2,7 @@
 'use strict';
 const assert=require('node:assert/strict'),fs=require('node:fs'),path=require('node:path');
 const app=fs.readFileSync(path.join(__dirname,'../app.js'),'utf8');
-const match=app.match(/function clearTimer\(\)\{[^\n]+\}/);
+const start=app.indexOf('function clearTimer('),end=app.indexOf('\nfunction ',start+1);const match=start>=0&&end>start?[app.slice(start,end)]:null;
 assert.ok(match,'clearTimer must exist');
 const alerts=[];
 let draft={clock:{deadline:123456,kind:'rest'}};

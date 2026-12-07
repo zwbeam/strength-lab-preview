@@ -1,38 +1,258 @@
+/* Reading guide: Learn presentation and lesson lookup, independent of training state.
+ * training-atlas-layout.js supplies the approved map structure; atlas-data supplies
+ * reviewed lessons and video references. App movement dialogs supply practical cues.
+ * Opening a lesson or following a map does not unlock skills or change progression.
+ */
 /* Offline educational maps. No state writes, qualification or prescription. */
-(function(root,factory){const api=factory(typeof module==='object'&&module.exports?require('./training-atlas-data'):root.TrainingAtlasData);if(typeof module==='object'&&module.exports)module.exports=api;else root.TrainingAtlas=api;})(typeof globalThis!=='undefined'?globalThis:this,function(D){
-'use strict';
-const esc=x=>String(x??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-const readable=x=>String(x).replace(/â€”/g,'—').replace(/â€™/g,'’').replace(/â€“/g,'–').replace(/â€œ/g,'“').replace(/â€/g,'”');
-const palette=['#70ccff','#93e3ad','#ffd278','#c4a5ff','#ff9fae','#78dfd4'];
-function routeColor(map,node){return palette[map.nodes.indexOf(node)%palette.length];}
-function videos(ids){const refs=[...new Set(ids)].map(id=>D.refs[id]).filter(Boolean);return `<ul class="atlas-direct-videos">${refs.map(r=>`<li><a href="${esc(r.url)}" target="_blank" rel="noopener noreferrer">${esc(readable(r.title))}</a></li>`).join('')}</ul>`;}
-function status(node,E){const active=node.engineIds.filter(id=>E?.MOVES?.[id]);return !active.length?'Reference branch':active.some(id=>E.MOVES[id].complex)?'Sequence in coach · app dose':'Coach includes this family';}
-function chart(map,E){const width=930,marker='arrow-'+map.id,edges=map.edges.map(e=>{const a=map.nodes.find(n=>n.id===e.from),b=map.nodes.find(n=>n.id===e.to);const color=routeColor(map,a);let x1,y1,x2,y2,c1,c2;if(b.x>a.x&&b.x-a.x<=240&&Math.abs(b.y-a.y)<130){x1=a.x+190;y1=a.y+56;x2=b.x;y2=b.y+56;c1=`${(x1+x2)/2},${y1}`;c2=`${(x1+x2)/2},${y2}`;}else{x1=a.x+190;y1=a.y+56;x2=b.x+95;y2=b.y>a.y?b.y:b.y+112;const lane=x1+15,turn=b.y>a.y?y2-16:y2+16;return `<path class="atlas-edge ${e.kind}" data-edge-from="${esc(map.id+':'+e.from)}" data-edge-to="${esc(map.id+':'+e.to)}" style="stroke:${color}" d="M${x1},${y1} L${lane},${y1} L${lane},${turn} L${x2},${turn} L${x2},${y2}" ${e.kind==='variation'?'':`marker-end="url(#${marker}-${e.from})"`}/>`;}return `<path class="atlas-edge ${e.kind}" data-edge-from="${esc(map.id+':'+e.from)}" data-edge-to="${esc(map.id+':'+e.to)}" style="stroke:${color}" d="M${x1},${y1} C${c1} ${c2} ${x2},${y2}" ${e.kind==='variation'?'':`marker-end="url(#${marker}-${e.from})"`}/>`;}).join('');return `<div class="atlas-scroll" data-atlas-viewport="${esc(map.id)}" tabindex="0" role="region" aria-label="${esc(map.title)} web; pinch to zoom and drag to pan; keyboard plus or minus to zoom, zero to fit"><div class="atlas-surface"><div class="atlas-canvas" data-width="${width}" data-height="${map.height}" style="width:${width}px;height:${map.height}px"><svg viewBox="0 0 ${width} ${map.height}" aria-hidden="true"><defs>${map.nodes.map(n=>`<marker id="${marker}-${n.id}" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="${routeColor(map,n)}"/></marker>`).join('')}</defs>${edges}</svg>${map.nodes.map(n=>`<button type="button" class="atlas-node ${n.kind==='combination'?'atlas-combination':''}" style="--atlas-route:${routeColor(map,n)};left:${n.x}px;top:${n.y}px" data-atlas-node="${esc(map.id+':'+n.id)}"><strong>${esc(n.label)}</strong><small>${esc(n.level)}</small></button>`).join('')}</div></div></div>`;}
-function mapPanel(map,E){return `<details class="hub-tile atlas-tool" data-atlas-tool="${map.id}"><summary><strong>${esc(map.title)}</strong></summary><div class="hub-content">${chart(map,E)}</div></details>`;}
-function render(E){return typeof module==='object'&&module.exports?require('./training-atlas-layout'):globalThis.TrainingAtlasLayout;}
+(function (root, factory) {
+  const api = factory(
+    typeof module === "object" && module.exports
+      ? require("./training-atlas-data")
+      : root.TrainingAtlasData,
+  );
+  if (typeof module === "object" && module.exports) module.exports = api;
+  else root.TrainingAtlas = api;
+})(typeof globalThis !== "undefined" ? globalThis : this, function (D) {
+  "use strict";
+  const esc = (x) =>
+    String(x ?? "").replace(
+      /[&<>"']/g,
+      (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" })[c],
+    );
+  const readable = (x) =>
+    String(x)
+      .replace(/â€”/g, "—")
+      .replace(/â€™/g, "’")
+      .replace(/â€“/g, "–")
+      .replace(/â€œ/g, "“")
+      .replace(/â€/g, "”");
+  function videos(ids) {
+    const refs = [...new Set(ids)].map((id) => D.refs[id]).filter(Boolean);
+    return `<ul class="atlas-direct-videos">${refs.map((r) => `<li><a href="${esc(r.url)}" target="_blank" rel="noopener noreferrer">${esc(readable(r.title))}</a></li>`).join("")}</ul>`;
+  }
+  function render(E) {
+    return typeof module === "object" && module.exports
+      ? require("./training-atlas-layout")
+      : globalThis.TrainingAtlasLayout;
+  }
 
-function tetrisVisual(){return `<div class="atlas-tetris" aria-label="Source example; not your assigned week"><div class="atlas-brick kb"><strong>Kettlebell · heavy</strong></div><div class="atlas-brick club"><strong>Two-hand club · light</strong></div><div class="atlas-brick kb"><strong>Kettlebell · light</strong></div><div class="atlas-brick club"><strong>Two-hand club · heavy</strong></div></div><p class="small muted">Example layout; recover between appropriate opportunities.</p>`;}
-function waveVisual(){return `<div class="atlas-wave"><div><strong>Light</strong><span>Lighter load</span><i>More total work</i></div><b>⇄</b><div><strong>Heavy</strong><span>Heavier load</span><i class="heavy-work">Less total work</i></div></div>`;}
-function cycleVisual(){return `<div class="atlas-choices"><div><button class="movement-link" data-atlas-node="teachings:load"><strong>Load</strong></button><span>Heavier owned weight</span></div><div><button class="movement-link" data-atlas-node="teachings:density"><strong>Density</strong></button><span>Similar work in less time</span></div><div><button class="movement-link" data-atlas-node="teachings:complexity"><strong>Complexity</strong></button><span>Familiar movements combined</span></div></div>`;}
-function writtenLesson(lesson,omitTitle=false){return `<section class="atlas-written-lesson">${omitTitle?'':`<h3>${esc(lesson.title)}</h3>`}${[['Setup',lesson.setup],['How to do it',lesson.steps],['Successful rep',lesson.checks],['Breathing',lesson.breathing]].map(([title,lines])=>lines?.length?`<h4>${title}</h4><ul>${lines.map(x=>`<li>${esc(x)}</li>`).join('')}</ul>`:'').join('')}</section>`;}
-function detail(key,E,instruction,extras){const [mapId,nodeId]=String(key).split(':'),map=[...D.maps,D.teaching].find(x=>x.id===mapId),n=map?.nodes.find(x=>x.id===nodeId);if(!n)return null;
- const incoming=map.edges.filter(e=>e.to===n.id&&['learn','combine','choice'].includes(e.kind)),parents=[...new Set(incoming.map(e=>e.from))].map(id=>map.nodes.find(x=>x.id===id)),heading=incoming.some(x=>x.kind==='combine')?'Build from familiar movements':incoming.some(x=>x.kind==='choice')?'An option after':'Practice first';
- const links=parents.length?`<h3>${heading}</h3><div class="atlas-parent-links">${parents.map(p=>`<button class="movement-link" data-atlas-node="${map.id}:${p.id}">${esc(p.label)}</button>`).join('')}</div>`:'';
- const visual=map.id!=='teachings'?'':n.id==='tetris'?tetrisVisual():n.id==='heavy-light'?waveVisual():n.id==='volume'?cycleVisual():'';
- return{title:n.label,html:`<p class="atlas-level">${esc(n.level)}</p>${n.sections?.length?'':`<p>${esc(n.description)}</p>`}${links}${visual}${(n.lessons||[]).map((lesson,i)=>(i||n.instructionIds.some(id=>E?.MOVES?.[id]))?`<details class="atlas-variation"><summary>${esc(lesson.title)}</summary>${writtenLesson(lesson,true)}</details>`:writtenLesson(lesson,lesson.title.toLowerCase()===n.label.toLowerCase())).join('')}${map.id!=='teachings'&&instruction?(n.instructionIds||n.engineIds).filter(id=>E?.MOVES?.[id]).map(id=>(n.supplementalIds?.includes(id)||(n.instructionIds.length>1&&id!==n.instructionIds[0]))?`<details class="atlas-variation"><summary>${esc(E.MOVES[id].name)}</summary>${instruction(id)}</details>`:instruction(id)).join(''):''}${(n.sections||[]).map(section=>`<section class="atlas-written-lesson"><h3>${esc(section.heading)}</h3>${section.paragraphs.map(text=>`<p>${esc(text)}</p>`).join('')}</section>`).join('')}${extras?extras(key):''}<h3>Videos</h3>${videos(n.videoIds)}`};}
-function openMap(root,id){const teaching=root.querySelector('.atlas-teachings');if(teaching)teaching.open=id==='teachings';for(const panel of root.querySelectorAll('[data-atlas-tool]'))panel.open=panel.dataset.atlasTool===id;layout(root);const panel=[...root.querySelectorAll('[data-atlas-tool]')].find(p=>p.dataset.atlasTool===id)||(id==='teachings'?teaching:null);panel?.scrollIntoView({block:'start'});}
-function highlight(root,key){for(const line of root.querySelectorAll('.atlas-edge')){const connected=line.dataset.edgeFrom===key||line.dataset.edgeTo===key;line.classList.toggle('atlas-muted',!!key&&!connected);line.classList.toggle('atlas-highlight',!!key&&connected);}}
-const bound=new WeakSet();
-function scaleMap(box,scale){const canvas=box.querySelector('.atlas-canvas'),surface=box.querySelector('.atlas-surface'),width=Number(canvas.dataset.width),height=Number(canvas.dataset.height);box.dataset.zoom=String(scale);canvas.style.transformOrigin='top left';canvas.style.transform=`scale(${scale})`;surface.style.width=width*scale+'px';surface.style.height=height*scale+'px';box.style.height=Math.min(height*scale+2,600)+'px';}
-function zoomAt(box,scale,x,y,anchor){const old=Number(box.dataset.zoom),min=box.clientWidth/1000;scale=Math.max(min,Math.min(2.5,scale));const point=anchor||{x:(box.scrollLeft+x)/old,y:(box.scrollTop+y)/old};scaleMap(box,scale);box.scrollLeft=point.x*scale-x;box.scrollTop=point.y*scale-y;}
-function bindZoom(box){if(bound.has(box))return;bound.add(box);let pinch=null,suppressUntil=0;const pair=e=>{const a=e.touches[0],b=e.touches[1],r=box.getBoundingClientRect();return{distance:Math.hypot(a.clientX-b.clientX,a.clientY-b.clientY),x:(a.clientX+b.clientX)/2-r.left,y:(a.clientY+b.clientY)/2-r.top};};
- box.addEventListener('touchstart',e=>{if(e.touches.length!==2)return;const p=pair(e),scale=Number(box.dataset.zoom);pinch={...p,scale,anchor:{x:(box.scrollLeft+p.x)/scale,y:(box.scrollTop+p.y)/scale}};e.preventDefault();},{passive:false});
- box.addEventListener('touchmove',e=>{if(!pinch||e.touches.length!==2)return;e.preventDefault();const p=pair(e);zoomAt(box,pinch.scale*p.distance/Math.max(1,pinch.distance),p.x,p.y,pinch.anchor);suppressUntil=Date.now()+350;},{passive:false});
- const end=e=>{if(pinch&&e.touches.length<2){pinch=null;suppressUntil=Date.now()+350;}};box.addEventListener('touchend',end);box.addEventListener('touchcancel',end);
- box.addEventListener('click',e=>{if(Date.now()<suppressUntil){e.preventDefault();e.stopPropagation();}},true);
- box.addEventListener('wheel',e=>{if(!e.ctrlKey)return;e.preventDefault();const r=box.getBoundingClientRect();zoomAt(box,Number(box.dataset.zoom)*Math.exp(-e.deltaY*.01),e.clientX-r.left,e.clientY-r.top);},{passive:false});
- box.addEventListener('keydown',e=>{if(e.target!==box||!['+','=','-','0'].includes(e.key))return;e.preventDefault();zoomAt(box,e.key==='0'?box.clientWidth/1000:Number(box.dataset.zoom)*(e.key==='-'?.8:1.25),box.clientWidth/2,box.clientHeight/2);});
-}
-function layout(root){for(const box of root.querySelectorAll('.atlas-scroll')){if(!box.clientWidth)continue;const canvas=box.querySelector('.atlas-canvas');canvas.dataset.height=String(canvas.scrollHeight);const fit=Math.min(1,box.clientWidth/1000),previous=Number(box.dataset.fit),zoom=Number(box.dataset.zoom);scaleMap(box,!zoom||Math.abs(zoom-previous)<.001?fit:Math.max(fit,Math.min(2.5,zoom)));box.dataset.fit=String(fit);bindZoom(box);}}
-return{render,detail,videos,layout,openMap,highlight,data:D};
+  function tetrisVisual() {
+    return `<div class="atlas-tetris" aria-label="Source example; not your assigned week"><div class="atlas-brick kb"><strong>Kettlebell · heavy</strong></div><div class="atlas-brick club"><strong>Two-hand club · light</strong></div><div class="atlas-brick kb"><strong>Kettlebell · light</strong></div><div class="atlas-brick club"><strong>Two-hand club · heavy</strong></div></div><p class="small muted">Example layout; recover between appropriate opportunities.</p>`;
+  }
+  function waveVisual() {
+    return `<div class="atlas-wave"><div><strong>Light</strong><span>Lighter load</span><i>More total work</i></div><b>⇄</b><div><strong>Heavy</strong><span>Heavier load</span><i class="heavy-work">Less total work</i></div></div>`;
+  }
+  function cycleVisual() {
+    return `<div class="atlas-choices"><div><button class="movement-link" data-atlas-node="teachings:load"><strong>Load</strong></button><span>Heavier owned weight</span></div><div><button class="movement-link" data-atlas-node="teachings:density"><strong>Density</strong></button><span>Similar work in less time</span></div><div><button class="movement-link" data-atlas-node="teachings:complexity"><strong>Complexity</strong></button><span>Familiar movements combined</span></div></div>`;
+  }
+  function writtenLesson(lesson, omitTitle = false) {
+    return `<section class="atlas-written-lesson">${omitTitle ? "" : `<h3>${esc(lesson.title)}</h3>`}${[
+      ["Setup", lesson.setup],
+      ["How to do it", lesson.steps],
+      ["Successful rep", lesson.checks],
+      ["Breathing", lesson.breathing],
+    ]
+      .map(([title, lines]) =>
+        lines?.length
+          ? `<h4>${title}</h4><ul>${lines.map((x) => `<li>${esc(x)}</li>`).join("")}</ul>`
+          : "",
+      )
+      .join("")}</section>`;
+  }
+  function detail(key, E, instruction, extras) {
+    const [mapId, nodeId] = String(key).split(":"),
+      map = [...D.maps, D.teaching].find((x) => x.id === mapId),
+      n = map?.nodes.find((x) => x.id === nodeId);
+    if (!n) return null;
+    const incoming = map.edges.filter(
+        (e) => e.to === n.id && ["learn", "combine", "choice"].includes(e.kind),
+      ),
+      parents = [...new Set(incoming.map((e) => e.from))].map((id) =>
+        map.nodes.find((x) => x.id === id),
+      ),
+      heading = incoming.some((x) => x.kind === "combine")
+        ? "Build from familiar movements"
+        : incoming.some((x) => x.kind === "choice")
+          ? "An option after"
+          : "Practice first";
+    const links = parents.length
+      ? `<h3>${heading}</h3><div class="atlas-parent-links">${parents.map((p) => `<button class="movement-link" data-atlas-node="${map.id}:${p.id}">${esc(p.label)}</button>`).join("")}</div>`
+      : "";
+    const visual =
+      map.id !== "teachings"
+        ? ""
+        : n.id === "tetris"
+          ? tetrisVisual()
+          : n.id === "heavy-light"
+            ? waveVisual()
+            : n.id === "volume"
+              ? cycleVisual()
+              : "";
+    return {
+      title: n.label,
+      html: `<p class="atlas-level">${esc(n.level)}</p>${n.sections?.length ? "" : `<p>${esc(n.description)}</p>`}${links}${visual}${(n.lessons || []).map((lesson, i) => (i || n.instructionIds.some((id) => E?.MOVES?.[id]) ? `<details class="atlas-variation"><summary>${esc(lesson.title)}</summary>${writtenLesson(lesson, true)}</details>` : writtenLesson(lesson, lesson.title.toLowerCase() === n.label.toLowerCase()))).join("")}${
+        map.id !== "teachings" && instruction
+          ? (n.instructionIds || n.engineIds)
+              .filter((id) => E?.MOVES?.[id])
+              .map((id) =>
+                n.supplementalIds?.includes(id) ||
+                (n.instructionIds.length > 1 && id !== n.instructionIds[0])
+                  ? `<details class="atlas-variation"><summary>${esc(E.MOVES[id].name)}</summary>${instruction(id)}</details>`
+                  : instruction(id),
+              )
+              .join("")
+          : ""
+      }${(n.sections || []).map((section) => `<section class="atlas-written-lesson"><h3>${esc(section.heading)}</h3>${section.paragraphs.map((text) => `<p>${esc(text)}</p>`).join("")}</section>`).join("")}${extras ? extras(key) : ""}<h3>Videos</h3>${videos(n.videoIds)}`,
+    };
+  }
+  function openMap(root, id) {
+    const teaching = root.querySelector(".atlas-teachings");
+    if (teaching) teaching.open = id === "teachings";
+    for (const panel of root.querySelectorAll("[data-atlas-tool]"))
+      panel.open = panel.dataset.atlasTool === id;
+    layout(root);
+    const panel =
+      [...root.querySelectorAll("[data-atlas-tool]")].find((p) => p.dataset.atlasTool === id) ||
+      (id === "teachings" ? teaching : null);
+    panel?.scrollIntoView({ block: "start" });
+  }
+  function highlight(root, key) {
+    for (const line of root.querySelectorAll(".atlas-edge")) {
+      const connected = line.dataset.edgeFrom === key || line.dataset.edgeTo === key;
+      line.classList.toggle("atlas-muted", !!key && !connected);
+      line.classList.toggle("atlas-highlight", !!key && connected);
+    }
+  }
+  const bound = new WeakSet();
+  function scaleMap(box, scale) {
+    const canvas = box.querySelector(".atlas-canvas"),
+      surface = box.querySelector(".atlas-surface"),
+      width = Number(canvas.dataset.width),
+      height = Number(canvas.dataset.height);
+    box.dataset.zoom = String(scale);
+    canvas.style.transformOrigin = "top left";
+    canvas.style.transform = `scale(${scale})`;
+    surface.style.width = width * scale + "px";
+    surface.style.height = height * scale + "px";
+    box.style.height = Math.min(height * scale + 2, 600) + "px";
+  }
+  function zoomAt(box, scale, x, y, anchor) {
+    const old = Number(box.dataset.zoom),
+      min = box.clientWidth / 1000;
+    scale = Math.max(min, Math.min(2.5, scale));
+    const point = anchor || { x: (box.scrollLeft + x) / old, y: (box.scrollTop + y) / old };
+    scaleMap(box, scale);
+    box.scrollLeft = point.x * scale - x;
+    box.scrollTop = point.y * scale - y;
+  }
+  function bindZoom(box) {
+    if (bound.has(box)) return;
+    bound.add(box);
+    let pinch = null,
+      suppressUntil = 0;
+    const pair = (e) => {
+      const a = e.touches[0],
+        b = e.touches[1],
+        r = box.getBoundingClientRect();
+      return {
+        distance: Math.hypot(a.clientX - b.clientX, a.clientY - b.clientY),
+        x: (a.clientX + b.clientX) / 2 - r.left,
+        y: (a.clientY + b.clientY) / 2 - r.top,
+      };
+    };
+    box.addEventListener(
+      "touchstart",
+      (e) => {
+        if (e.touches.length !== 2) return;
+        const p = pair(e),
+          scale = Number(box.dataset.zoom);
+        pinch = {
+          ...p,
+          scale,
+          anchor: { x: (box.scrollLeft + p.x) / scale, y: (box.scrollTop + p.y) / scale },
+        };
+        e.preventDefault();
+      },
+      { passive: false },
+    );
+    box.addEventListener(
+      "touchmove",
+      (e) => {
+        if (!pinch || e.touches.length !== 2) return;
+        e.preventDefault();
+        const p = pair(e);
+        zoomAt(
+          box,
+          (pinch.scale * p.distance) / Math.max(1, pinch.distance),
+          p.x,
+          p.y,
+          pinch.anchor,
+        );
+        suppressUntil = Date.now() + 350;
+      },
+      { passive: false },
+    );
+    const end = (e) => {
+      if (pinch && e.touches.length < 2) {
+        pinch = null;
+        suppressUntil = Date.now() + 350;
+      }
+    };
+    box.addEventListener("touchend", end);
+    box.addEventListener("touchcancel", end);
+    box.addEventListener(
+      "click",
+      (e) => {
+        if (Date.now() < suppressUntil) {
+          e.preventDefault();
+          e.stopPropagation();
+        }
+      },
+      true,
+    );
+    box.addEventListener(
+      "wheel",
+      (e) => {
+        if (!e.ctrlKey) return;
+        e.preventDefault();
+        const r = box.getBoundingClientRect();
+        zoomAt(
+          box,
+          Number(box.dataset.zoom) * Math.exp(-e.deltaY * 0.01),
+          e.clientX - r.left,
+          e.clientY - r.top,
+        );
+      },
+      { passive: false },
+    );
+    box.addEventListener("keydown", (e) => {
+      if (e.target !== box || !["+", "=", "-", "0"].includes(e.key)) return;
+      e.preventDefault();
+      zoomAt(
+        box,
+        e.key === "0"
+          ? box.clientWidth / 1000
+          : Number(box.dataset.zoom) * (e.key === "-" ? 0.8 : 1.25),
+        box.clientWidth / 2,
+        box.clientHeight / 2,
+      );
+    });
+  }
+  function layout(root) {
+    for (const box of root.querySelectorAll(".atlas-scroll")) {
+      if (!box.clientWidth) continue;
+      const canvas = box.querySelector(".atlas-canvas");
+      canvas.dataset.height = String(canvas.scrollHeight);
+      const fit = Math.min(1, box.clientWidth / 1000),
+        previous = Number(box.dataset.fit),
+        zoom = Number(box.dataset.zoom);
+      scaleMap(
+        box,
+        !zoom || Math.abs(zoom - previous) < 0.001 ? fit : Math.max(fit, Math.min(2.5, zoom)),
+      );
+      box.dataset.fit = String(fit);
+      bindZoom(box);
+    }
+  }
+  return { render, detail, videos, layout, openMap, highlight, data: D };
 });

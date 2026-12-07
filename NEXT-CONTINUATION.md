@@ -1,3 +1,12 @@
+## Current cleanup handoff
+
+Start with README.md and docs/ARCHITECTURE.md. The app uses the approved Learn
+layout; do not restore the removed standalone proposal. Seven November root plans
+are now research/archive/november-planning/. The source tree before cleanup is
+tagged pre-code-cleanup-2026-12-07. No training-data keys or progression rules
+were intentionally changed. Earlier entries below are chronological history and
+may describe superseded UI experiments.
+
 ## 2026-12-07 — dated prescriptions and readable Tetris
 
 Train shows the next scheduled date in its prescription heading, including on
@@ -327,3 +336,10 @@ cross-links from the Log. Existing touch zoom/navigation is retained, with the
 new 1000px canvases fitted on opening. New layout assets are precached for offline
 use; no training state, equipment, history or progression changes are involved.
 The standalone proposal is retained as a review artifact, not a separate app flow.
+
+Cleanup verified locally: 125 Node/setup checks and all 17 browser suites plus
+backup generation passed. Source-sensitive test extractors now tolerate formatting;
+preparation routing executes real rendering and checkpoint behavior. Product,
+coverage, source/atlas and precache checks passed. GitHub About-field editing was
+rejected with HTTP 403; repository contents, recovery tag and preview pushes remain
+available. Do not rename the repo or storage keys to compensate for that API limit.

@@ -11,5 +11,5 @@ const cases=[
 ];
 for(const c of cases)assert.deepEqual(E.deferredAfter({deferred:c.deferred||[]},c.records),c.expected,c.name);
 const app=fs.readFileSync(path.join(__dirname,'../app.js'),'utf8');
-assert.ok(app.includes("if(!actual.some(x=>x.actualSets>0)){alert('No sets were recorded."),'zero-work partial sessions must not enter history');
+assert.match(app.replace(/\s+/g,''),/if\(!actual\.some\(\(?x\)?=>x\.actualSets>0\)\)\{alert\(["']Nosetswererecorded\./,'zero-work partial sessions must not enter history');
 console.log('PASS '+(cases.length+1)+' partial-workout invariants');

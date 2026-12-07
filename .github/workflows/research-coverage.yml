@@ -31,6 +31,8 @@ on:
       - 'tests/**'
       - training-language.js
       - training-atlas.js
+      - training-atlas-layout.js
+      - training-atlas-layout.css
       - training-atlas-data.js
       - storage-journal.js
       - 'vendor/**'
@@ -64,6 +66,8 @@ on:
       - 'tests/**'
       - training-language.js
       - training-atlas.js
+      - training-atlas-layout.js
+      - training-atlas-layout.css
       - training-atlas-data.js
       - storage-journal.js
       - 'vendor/**'
@@ -89,6 +93,7 @@ jobs:
           node --check storage-journal.js
           node --check training-language.js
           node --check training-atlas.js
+          node --check training-atlas-layout.js
           node --check training-atlas-data.js
           node --check movement-instruction.js
           node --check rolling-calendar.js
@@ -391,7 +396,7 @@ jobs:
             echo ''
             echo 'Synthetic data only. No personal training history was changed.'
             echo ''
-            echo '- Test viewport sizes: 320, 390, 832 and 1280 px.'
+            echo '- Mobile and desktop viewports are defined in the registered browser suites.'
             echo '- Review screenshots in the **strength-lab-populated-history-screenshots** artifact below.'
             echo '- Review the demo JSON and progression report in the **strength-lab-engine-demo-backup** artifact from the audit job.'
             echo '- Full-page, viewport and expanded progression screenshots are captured.'

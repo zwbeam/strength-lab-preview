@@ -13,7 +13,7 @@ const hard=N.confirmPrescribedSets(rx,{...item,quality:'hard',pain:true},{confir
 const density={...rx,sets:20,roundSeconds:60,rest:0},many=N.newItems({items:[density]})[0];assert.equal(N.prescribedSets(density,many).length,20);const actual=N.confirmPrescribedSets(density,many,{confirmed:true});assert.ok(actual.sets.every(x=>x.roundSeconds===60&&x.timingValid));assert.equal(N.records({items:[density]},[actual])[0].actualSets,20);
 console.log('PASS explicit prescribed-set report: independent bilateral actuals, 20-round entry, no timer inference or mutation, edited/skipped/completed work preserved, timed/station/history exclusions and quality/pain retained');
 // Execute the actual UI handler to verify cancellation/writer/storage boundaries.
-const fs=require('node:fs'),src=fs.readFileSync('app.js','utf8'),start=src.indexOf(' if(b.dataset.recordPrescribed!==undefined){'),end=src.indexOf('\n if(b.dataset.editMovement){',start),handler=src.slice(start,end);
+const fs=require('node:fs'),src=fs.readFileSync('app.js','utf8'),start=src.search(/\bif\s*\(b\.dataset\.recordPrescribed\s*!==\s*undefined\)\s*\{/),end=start+src.slice(start).search(/\n\s*if\s*\(b\.dataset\.editMovement\)/),handler=src.slice(start,end);
 assert.ok(start>0&&end>start);
 for(const [writer,confirm,stored]of [[false,true,true],[true,false,true],[true,true,false],[true,true,true]]){
  const draft={plan:{items:[rx]},items:[structuredClone(item)]},snapshot=JSON.stringify(draft);let writes=0,reports=0;

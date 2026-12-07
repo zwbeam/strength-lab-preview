@@ -6,20 +6,21 @@
 const assert=require('node:assert/strict');
 const fs=require('node:fs');
 const app=fs.readFileSync(require('node:path').join(__dirname,'../app.js'),'utf8');
+const compact=app.replace(/\s+/g,'');
 const checks={
-  'initial page limits':/notebookVisibleRows=60,movementVisibleRows=60/.test(app),
-  'notebook rows bounded':/filtered\.slice\(0,notebookVisibleRows\)\.map/.test(app),
-  'single-pass history aggregation':/const lines=\[\];const practicedIds=new Set\(\);for\(const session of sessions\)/.test(app),
-  'movement rows bounded':/records\.slice\(0,movementVisibleRows\)\.map/.test(app),
-  'notebook load-more button':/data-more-notebook="1"/.test(app),
-  'movement load-more button':/data-more-movement-history="1"/.test(app),
-  'notebook load-more handler':/notebookVisibleRows\+=60;render\(\)/.test(app),
-  'movement load-more handler':/movementVisibleRows\+=60;openMovementHistory/.test(app),
-  'dialog movement identity':/dialog\.dataset\.movementId=id/.test(app),
-  'new movement resets page':/if\(dialog\.dataset\.movementId!==id\)movementVisibleRows=60/.test(app),
-  'already-open dialog safe refresh':/if\(!dialog\.open\)dialog\.showModal\(\)/.test(app),
-  'dialog new movement resets page':/movementVisibleRows=60;openMovementHistory/.test(app),
-  'history editing remains available':/data-history-view/.test(app)
+  'initial page limits':/notebookVisibleRows=60,movementVisibleRows=60/.test(compact),
+  'notebook rows bounded':/filtered\.slice\(0,notebookVisibleRows\)\.map/.test(compact),
+  'single-pass history aggregation':/constlines=\[\];constpracticedIds=newSet\(\);for\(constsessionofsessions\)/.test(compact),
+  'movement rows bounded':/records\.slice\(0,movementVisibleRows\)\.map/.test(compact),
+  'notebook load-more button':/data-more-notebook="1"/.test(compact),
+  'movement load-more button':/data-more-movement-history="1"/.test(compact),
+  'notebook load-more handler':/notebookVisibleRows\+=60;render\(\)/.test(compact),
+  'movement load-more handler':/movementVisibleRows\+=60;openMovementHistory/.test(compact),
+  'dialog movement identity':/dialog\.dataset\.movementId=id/.test(compact),
+  'new movement resets page':/if\(dialog\.dataset\.movementId!==id\)movementVisibleRows=60/.test(compact),
+  'already-open dialog safe refresh':/if\(!dialog\.open\)dialog\.showModal\(\)/.test(compact),
+  'dialog new movement resets page':/movementVisibleRows=60;openMovementHistory/.test(compact),
+  'history editing remains available':/data-history-view/.test(compact)
 };
 for(const [name,ok] of Object.entries(checks))assert.ok(ok,'Missing log pagination contract: '+name);
 // The former decade-scale browser contract is preserved in the reset checkpoint.
