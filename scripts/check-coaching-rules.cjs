@@ -67,6 +67,27 @@ for (const finding of gapReview.findings) {
 }
 console.log(`PASS ${gapIds.size} scoped gap findings; ${gapAnchors} exact source anchors`);
 
+// A source inventory is not an implementation audit. Require an explicit
+// disposition for every reconciled rule, including deliberately excluded ones.
+// Paths establish traceability only; their existence does not certify behavior.
+const audit = JSON.parse(fs.readFileSync(path.join(root, 'research/deliberate-engine-audit-2026-12-07.json'), 'utf8'));
+const expected = new Map([...registry.rules, ...gapReview.findings].map(r => [r.id, r]));
+const accounted = new Set();
+for (const row of audit.dispositions) {
+  requireEvidence(expected.has(row.id) && !accounted.has(row.id), `Unknown or duplicate audit rule ${row.id}`);
+  accounted.add(row.id);
+  requireEvidence(['active', 'bounded', 'reference', 'excluded'].includes(row.disposition), `${row.id}: missing disposition`);
+  requireEvidence(typeof row.decision === 'string' && row.decision.trim(), `${row.id}: missing decision/boundary`);
+  const sourceIds = [...new Set(expected.get(row.id).evidence.map(e => e.sourceId))].sort((a, b) => a - b);
+  requireEvidence(JSON.stringify(row.sourceIds) === JSON.stringify(sourceIds), `${row.id}: source traceability mismatch`);
+  for (const field of ['implementation', 'checks']) {
+    requireEvidence(Array.isArray(row[field]) && row[field].length, `${row.id}: missing ${field}`);
+    for (const file of row[field]) requireEvidence(typeof file === 'string' && !path.isAbsolute(file) && !file.split('/').includes('..') && fs.existsSync(path.join(root, file)), `${row.id}: missing/unsafe ${field} path`);
+  }
+}
+requireEvidence(accounted.size === expected.size, 'Not all reconciled rules have an implementation disposition');
+console.log(`PASS ${accounted.size} explicit active-coach audit dispositions; path checks are not behavior certification`);
+
 if (reconciliations.closure) {
   const noteEntries = reconciliations.entries.filter(e => e.artifact.startsWith('research_notes/'));
   requireEvidence(reconciliations.closure.notesAccounted === noteEntries.length, 'Handoff note accounting mismatch');

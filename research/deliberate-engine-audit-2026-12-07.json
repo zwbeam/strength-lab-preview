@@ -1,0 +1,644 @@
+{
+  "scope": "Disposition of the existing 26 conditional rules and 14 targeted findings against the simplified active coach. Not a new review of every transcript or physical technique certification. Checks are traceability links, not a claim that file existence proves behavior.",
+  "baseline": "3424a7c8489689ead354047f4c84b88a7c578f10",
+  "evidence": "Exact passages, URLs, offsets and SHA-256 fingerprints remain in conditional-rules.json and targeted-gap-review.json; scripts/check-coaching-rules.cjs validates all 110 anchors.",
+  "dispositions": [
+    {
+      "id": "C01",
+      "disposition": "bounded",
+      "decision": "Purposeful supporting doses fit after primary work; maintenance intervals are app policy, not a source-mandated dose.",
+      "sourceIds": [
+        549
+      ],
+      "implementation": [
+        "coach.js"
+      ],
+      "checks": [
+        "tests/composition-pairings.js"
+      ]
+    },
+    {
+      "id": "C02",
+      "disposition": "bounded",
+      "decision": "Only clean completed work advances. Repeat/reduction is retained; the source's optional shorter-set intermediate cycle is not automatically imposed after every difficult session.",
+      "sourceIds": [
+        259
+      ],
+      "implementation": [
+        "engine.js"
+      ],
+      "checks": [
+        "tests/stall-recovery.js"
+      ]
+    },
+    {
+      "id": "C03",
+      "disposition": "excluded",
+      "decision": "The named Strong & Fit full-session templates are not an active selectable program. Their long work/rest examples are not relabeled as a 30-minute workout.",
+      "sourceIds": [
+        598
+      ],
+      "implementation": [
+        "coach.js"
+      ],
+      "checks": [
+        "tests/active-teaching-contracts.js"
+      ]
+    },
+    {
+      "id": "C04",
+      "disposition": "active",
+      "decision": "Heavy/light tracks replay their own actual load and volume. The coach's wave admission is an adaptation; no universal percentage of maximum is inferred.",
+      "sourceIds": [
+        665
+      ],
+      "implementation": [
+        "coach.js",
+        "engine.js"
+      ],
+      "checks": [
+        "tests/wave-cycle-identity.js",
+        "tests/baseline-cycles.js",
+        "tests/automatic-wave-progression.js"
+      ]
+    },
+    {
+      "id": "C05",
+      "disposition": "bounded",
+      "decision": "Squat and get-up families remain foundations; capability retention does not require prescribing every historical variant.",
+      "sourceIds": [
+        14,
+        35
+      ],
+      "implementation": [
+        "coach.js"
+      ],
+      "checks": [
+        "tests/composition-pairings.js",
+        "tests/prerequisite-maintenance.js"
+      ]
+    },
+    {
+      "id": "C06",
+      "disposition": "bounded",
+      "decision": "Selecting clubs does not erase the kettlebell foundations. A basic club drill is not treated as a comprehensive replacement curriculum.",
+      "sourceIds": [
+        548,
+        606
+      ],
+      "implementation": [
+        "coach.js"
+      ],
+      "checks": [
+        "tests/coaching-preferences.js"
+      ]
+    },
+    {
+      "id": "C07",
+      "disposition": "excluded",
+      "decision": "The barbell-primary ancillary example does not become a new training modality. Barbell programming is outside this product.",
+      "sourceIds": [
+        123
+      ],
+      "implementation": [
+        "PRODUCT-DIRECTION.md"
+      ],
+      "checks": [
+        "tests/active-teaching-contracts.js"
+      ]
+    },
+    {
+      "id": "C08",
+      "disposition": "active",
+      "decision": "A/B selection follows actual opportunities and history; forecasts, skipped dates and imported legacy block choices do not create completed work.",
+      "sourceIds": [
+        33
+      ],
+      "implementation": [
+        "coach.js"
+      ],
+      "checks": [
+        "tests/active-teaching-contracts.js",
+        "tests/focused-calendar-order.js"
+      ]
+    },
+    {
+      "id": "C09",
+      "disposition": "bounded",
+      "decision": "Foundational practice can support developing clubs without synthetic progression credit. Weighted preparation remains subject to the user's exclusive warmup/training club role; the old scheduler's preparation test alone cannot certify the active coach.",
+      "sourceIds": [
+        496
+      ],
+      "implementation": [
+        "coach.js",
+        "engine.js"
+      ],
+      "checks": [
+        "tests/coaching-preferences.js",
+        "tests/prerequisite-maintenance.js"
+      ]
+    },
+    {
+      "id": "C10",
+      "disposition": "bounded",
+      "decision": "User-selected training days govern opportunities; conflicting contextual club-frequency examples are not flattened into a mandatory five-day schedule.",
+      "sourceIds": [
+        32,
+        45,
+        55,
+        56
+      ],
+      "implementation": [
+        "training-settings.js",
+        "coach.js"
+      ],
+      "checks": [
+        "tests/training-schedule.js"
+      ]
+    },
+    {
+      "id": "C11",
+      "disposition": "bounded",
+      "decision": "Technical correction, pain, partial work and manual reductions block unearned progression. The app cannot diagnose a specific technique error or automatically certify remediation.",
+      "sourceIds": [
+        282
+      ],
+      "implementation": [
+        "engine.js",
+        "coach.js"
+      ],
+      "checks": [
+        "tests/focused-coach.js",
+        "tests/recovery-regression.js"
+      ]
+    },
+    {
+      "id": "C12",
+      "disposition": "bounded",
+      "decision": "Short supporting or conditioning doses retain their original cycle target and do not award the full source-format endpoint.",
+      "sourceIds": [
+        496
+      ],
+      "implementation": [
+        "coach.js",
+        "engine.js"
+      ],
+      "checks": [
+        "tests/short-conditioning.js",
+        "tests/reduced-evidence.js"
+      ]
+    },
+    {
+      "id": "C13",
+      "disposition": "active",
+      "decision": "Single-arm club sets alternate continuously; both sides and continuity matter. A two-minute rest belongs between different exercises, not between continuous sets or after all work is finished.",
+      "sourceIds": [
+        578,
+        581
+      ],
+      "implementation": [
+        "engine.js"
+      ],
+      "checks": [
+        "tests/active-teaching-contracts.js"
+      ]
+    },
+    {
+      "id": "C14",
+      "disposition": "active",
+      "decision": "Snatch density retains its separate source-specific EMOM stages and endpoint; emphasis changes the next eligible choice, not an existing cycle.",
+      "sourceIds": [
+        410
+      ],
+      "implementation": [
+        "engine.js",
+        "coach.js"
+      ],
+      "checks": [
+        "tests/beta-source-audit.js"
+      ]
+    },
+    {
+      "id": "C15",
+      "disposition": "active",
+      "decision": "Clean-and-press reverse ladders count the defined rungs on both sides and retain an independent history. Heavier work is not certified by matching mass-times-reps.",
+      "sourceIds": [
+        520
+      ],
+      "implementation": [
+        "engine.js",
+        "coach.js"
+      ],
+      "checks": [
+        "tests/source-methods.js"
+      ]
+    },
+    {
+      "id": "C16",
+      "disposition": "active",
+      "decision": "Movement-specific policies remain independent: swing volume, snatch volume/density, ladders, timed get-ups and continuous clubs are not one exposure algorithm.",
+      "sourceIds": [
+        288
+      ],
+      "implementation": [
+        "engine.js",
+        "coach.js"
+      ],
+      "checks": [
+        "tests/source-methods.js",
+        "tests/beta-source-audit.js"
+      ]
+    },
+    {
+      "id": "C17",
+      "disposition": "bounded",
+      "decision": "Eight minutes of movement-related preparation and setup allowances are protected. Eight minutes is a selected example, not a universal Wildman law.",
+      "sourceIds": [
+        550
+      ],
+      "implementation": [
+        "engine.js",
+        "coach.js"
+      ],
+      "checks": [
+        "tests/active-teaching-contracts.js",
+        "tests/personal-preparation-setup.js"
+      ]
+    },
+    {
+      "id": "C18",
+      "disposition": "bounded",
+      "decision": "Cooldown supports the trained patterns with bilateral durations and optional extensions. Ten minutes is the app's allocation, not a universal source prescription.",
+      "sourceIds": [
+        130,
+        136
+      ],
+      "implementation": [
+        "engine.js",
+        "programming-education.js"
+      ],
+      "checks": [
+        "tests/cooldown-fidelity.js"
+      ]
+    },
+    {
+      "id": "C19",
+      "disposition": "active",
+      "decision": "Absence retains actual history and triggers non-advancing return work/load review. Completing a reduced return is not credit for the former full cycle.",
+      "sourceIds": [
+        496
+      ],
+      "implementation": [
+        "engine.js",
+        "coach.js"
+      ],
+      "checks": [
+        "tests/active-teaching-contracts.js",
+        "tests/contextual-load-review.js"
+      ]
+    },
+    {
+      "id": "C20",
+      "disposition": "bounded",
+      "decision": "Meaningful rack, deadlift and implement-specific entry conditions remain; a familiarity declaration does not manufacture demonstrated heavier capacity.",
+      "sourceIds": [
+        29
+      ],
+      "implementation": [
+        "engine.js",
+        "coach.js"
+      ],
+      "checks": [
+        "tests/foundation-familiarity.js",
+        "tests/prerequisite-contract.js"
+      ]
+    },
+    {
+      "id": "C21",
+      "disposition": "bounded",
+      "decision": "Rack and clean/press control inform instruction and prerequisites. The source does not justify a fabricated numerical safety certificate.",
+      "sourceIds": [
+        637
+      ],
+      "implementation": [
+        "engine.js",
+        "movement-instruction.js"
+      ],
+      "checks": [
+        "tests/prerequisite-evidence.js"
+      ]
+    },
+    {
+      "id": "C22",
+      "disposition": "bounded",
+      "decision": "Snatch development needs relevant controlled practice; pain or failure cannot be bypassed by an interest in conditioning or by a familiar checkbox.",
+      "sourceIds": [
+        570
+      ],
+      "implementation": [
+        "engine.js",
+        "coach.js"
+      ],
+      "checks": [
+        "tests/beta-source-audit.js",
+        "tests/foundation-familiarity.js"
+      ]
+    },
+    {
+      "id": "C23",
+      "disposition": "active",
+      "decision": "Paired equipment and variant-specific readiness remain separate from single-tool familiarity. Complexes do not award component progression.",
+      "sourceIds": [
+        14,
+        578
+      ],
+      "implementation": [
+        "coach.js",
+        "engine.js"
+      ],
+      "checks": [
+        "tests/active-teaching-contracts.js",
+        "tests/foundation-familiarity.js"
+      ]
+    },
+    {
+      "id": "C24",
+      "disposition": "active",
+      "decision": "Get-up component practice and maintained ancestry remain available; descendants can maintain familiarity without adding invented ancestor exposures.",
+      "sourceIds": [
+        18,
+        23,
+        24
+      ],
+      "implementation": [
+        "engine.js",
+        "coach.js"
+      ],
+      "checks": [
+        "tests/prerequisite-maintenance.js"
+      ]
+    },
+    {
+      "id": "C25",
+      "disposition": "excluded",
+      "decision": "Dedicated cat-crawl pathways are archived, not active settings, alternatives or automatic programming.",
+      "sourceIds": [
+        82
+      ],
+      "implementation": [
+        "coach.js"
+      ],
+      "checks": [
+        "tests/focused-coach.js"
+      ]
+    },
+    {
+      "id": "C26",
+      "disposition": "excluded",
+      "decision": "Dedicated bodyweight station systems are archived. Simple stationary preparation/support is retained without reviving those progressions.",
+      "sourceIds": [
+        88
+      ],
+      "implementation": [
+        "coach.js"
+      ],
+      "checks": [
+        "tests/focused-coach.js"
+      ]
+    },
+    {
+      "id": "G1",
+      "disposition": "bounded",
+      "decision": "The engine does not measure range of motion or automatically certify depth. Clean repeatable technique is self-reported; lighter manual work is retained without heavier credit. No new squat-height system is introduced.",
+      "sourceIds": [
+        566
+      ],
+      "implementation": [
+        "engine.js",
+        "coach.js"
+      ],
+      "checks": [
+        "tests/focused-coach.js"
+      ]
+    },
+    {
+      "id": "G2",
+      "disposition": "reference",
+      "decision": "Breathing is movement-specific coaching, not a universal one-breath-per-rep counter. Individual phase execution still needs human technique judgement; no automated breathing verification is claimed.",
+      "sourceIds": [
+        59,
+        579
+      ],
+      "implementation": [
+        "movement-instruction.js"
+      ],
+      "checks": [
+        "tests/instruction-coverage-regression.js"
+      ]
+    },
+    {
+      "id": "G3",
+      "disposition": "excluded",
+      "decision": "Standing-to-stepping/stance complexity examples remain research options. The simplified coach does not impose a calendar-based stepping curriculum.",
+      "sourceIds": [
+        528
+      ],
+      "implementation": [
+        "coach.js"
+      ],
+      "checks": [
+        "tests/active-teaching-contracts.js"
+      ]
+    },
+    {
+      "id": "G4",
+      "disposition": "bounded",
+      "decision": "Complementary pairing is retained; six directions are a design reference, not a requirement to pack six independently progressing tasks into every workout.",
+      "sourceIds": [
+        513
+      ],
+      "implementation": [
+        "coach.js"
+      ],
+      "checks": [
+        "tests/composition-pairings.js"
+      ]
+    },
+    {
+      "id": "G5",
+      "disposition": "excluded",
+      "decision": "Source 596's separate 4-10 introductory inside-circle route is preserved for old records/research, but is not the current automatic club curriculum. Its legacy E.plan test must not be cited as active Q.plan integration. Current single-arm club volume follows the separate 4-20 route.",
+      "sourceIds": [
+        596
+      ],
+      "implementation": [
+        "engine.js",
+        "coach.js"
+      ],
+      "checks": [
+        "tests/inside-circle-intro.js",
+        "tests/active-teaching-contracts.js"
+      ]
+    },
+    {
+      "id": "G6",
+      "disposition": "bounded",
+      "decision": "Foundational clean/press history remains independent of episodic snatches and complexes. Club selection alone does not imply all equivalent capabilities are maintained.",
+      "sourceIds": [
+        674
+      ],
+      "implementation": [
+        "coach.js",
+        "engine.js"
+      ],
+      "checks": [
+        "tests/active-teaching-contracts.js",
+        "tests/coaching-preferences.js"
+      ]
+    },
+    {
+      "id": "G7",
+      "disposition": "excluded",
+      "decision": "The dedicated seated/box-based deconditioned program is outside the simplified equipment/space curriculum. Beginner is not a clinical classification; the app cannot certify that a ballistic entry is suitable for every deconditioned person.",
+      "sourceIds": [
+        539
+      ],
+      "implementation": [
+        "PRODUCT-DIRECTION.md",
+        "coach.js"
+      ],
+      "checks": [
+        "tests/focused-coach.js"
+      ]
+    },
+    {
+      "id": "G8",
+      "disposition": "bounded",
+      "decision": "Only owned usable single/matched-pair increments are offered. Implement geometry and personal clearance remain technique/setup judgements; wheelchair safety is not certified by an equipment checkbox.",
+      "sourceIds": [
+        709,
+        711
+      ],
+      "implementation": [
+        "engine.js",
+        "coach.js"
+      ],
+      "checks": [
+        "tests/foundation-familiarity.js",
+        "tests/initial-load.js"
+      ]
+    },
+    {
+      "id": "G9",
+      "disposition": "bounded",
+      "decision": "Get-up time under tension remains separate from repetitions and automatic load promotion. Elapsed timer time is not evidence of confident structure or completion.",
+      "sourceIds": [
+        557
+      ],
+      "implementation": [
+        "engine.js",
+        "coach.js"
+      ],
+      "checks": [
+        "tests/guided-timer.js",
+        "tests/load-evidence.js"
+      ]
+    },
+    {
+      "id": "G10",
+      "disposition": "bounded",
+      "decision": "Pain/incomplete work prevents advancement; the app does not force a hand-damaging density target or treat an anecdotal retry schedule as universal. It cannot diagnose skin tolerance automatically.",
+      "sourceIds": [
+        481
+      ],
+      "implementation": [
+        "engine.js",
+        "coach.js"
+      ],
+      "checks": [
+        "tests/beta-source-audit.js",
+        "tests/recovery-regression.js"
+      ]
+    },
+    {
+      "id": "G11",
+      "disposition": "active",
+      "decision": "Supported complex sequences define their own unit and history. Completed complex work supplies no synthetic component exposures or component load credit.",
+      "sourceIds": [
+        363
+      ],
+      "implementation": [
+        "complexes.js",
+        "coach.js",
+        "engine.js"
+      ],
+      "checks": [
+        "tests/active-teaching-contracts.js"
+      ]
+    },
+    {
+      "id": "G12",
+      "disposition": "bounded",
+      "decision": "A controlled assisted rack can support press learning; press is not universally locked behind ballistic-clean achievement. Appropriate setup remains the user's technique judgement.",
+      "sourceIds": [
+        258
+      ],
+      "implementation": [
+        "engine.js",
+        "movement-instruction.js"
+      ],
+      "checks": [
+        "tests/prerequisite-contract.js",
+        "tests/active-teaching-contracts.js"
+      ]
+    },
+    {
+      "id": "G13",
+      "disposition": "reference",
+      "decision": "Hand-change instruction is about a controlled secure transfer, not proof of an airborne toss skill. Technique cannot be certified by the app's timer or completion record.",
+      "sourceIds": [
+        352
+      ],
+      "implementation": [
+        "movement-instruction.js"
+      ],
+      "checks": [
+        "tests/instruction-coverage-regression.js"
+      ]
+    },
+    {
+      "id": "G14",
+      "disposition": "reference",
+      "decision": "Power/efficiency swing distinctions are technique context, not interchangeable automatic certifications or an extra user-managed curriculum.",
+      "sourceIds": [
+        446
+      ],
+      "implementation": [
+        "movement-instruction.js"
+      ],
+      "checks": [
+        "tests/instruction-coverage-regression.js"
+      ]
+    }
+  ],
+  "catalogLimitations": {
+    "partialInstructionOutlines": 16,
+    "sourceUnverified": [
+      "carry",
+      "front"
+    ],
+    "boundary": "Existing whole-catalog coverage findings remain open; source-unverified entries are not BASE/DEVELOPMENT automatic choices. Current-coach behavioral acceptance is separate from physical technique certification."
+  },
+  "verification": {
+    "node": "126 previously registered Node/setup commands passed; newly registered active-teaching-contracts.js also passed (127 total).",
+    "browser": "All 19 registered browser suites passed, plus demo generation (20 commands).",
+    "evidence": "check-coaching-rules.cjs passed: 110 exact source anchors, 40 complete dispositions; excluded source 441 rejected by policy.",
+    "other": [
+      "check-product-contract.cjs passed",
+      "check-suite-coverage.cjs passed: 127 Node/setup files, 19 browser suites",
+      "git diff --check passed"
+    ],
+    "runtimeChanges": false,
+    "dataMigration": false
+  }
+}

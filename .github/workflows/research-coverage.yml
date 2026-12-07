@@ -105,6 +105,8 @@ jobs:
           for file in tests/*.cjs; do [ -f "$file" ] && node --check "$file"; done
       - name: Validate focused product direction
         run: node scripts/check-product-contract.cjs
+      - name: Verify reconciled teaching evidence and active-coach dispositions
+        run: node scripts/check-coaching-rules.cjs
       - name: Ensure every Node and browser regression suite is executed
         run: node scripts/check-suite-coverage.cjs
       - name: Run additional history correction regression tests
@@ -170,6 +172,7 @@ jobs:
           node tests/short-conditioning.js
           node tests/foundation-familiarity.js
           node tests/beta-source-audit.js
+          node tests/active-teaching-contracts.js
           node tests/personal-preparation-setup.js
           node tests/guided-timer.js
           node tests/history-prescription-storage.js

@@ -48,7 +48,7 @@ The app is a static website: the browser loads ordinary HTML, CSS and JavaScript
 
 The main loop is **settings + completed history → coach → engine prescriptions → workout → actual work → validated save → next workout**. The detailed [architecture guide](docs/ARCHITECTURE.md) follows that loop and explains the boundaries.
 
-The [beta source-to-engine audit](research/beta-source-audit-2026-12-07.md) traces core methods into behavior and distinguishes verified teaching from app adaptations.
+The [beta source-to-engine audit](research/beta-source-audit-2026-12-07.md) traces core methods into behavior and distinguishes verified teaching from app adaptations. The broader [deliberate synthesis review](research/deliberate-engine-audit-2026-12-07.md) accounts for all 40 reconciled rules and findings, including explicit scope exclusions and human technique limits. Its source receipts and completeness checks run in CI; that is separate from claiming every transcript is fully implemented.
 
 For hands-on phone checks, see the [mobile beta verification guide](docs/MOBILE-BETA-VERIFICATION.md).
 

@@ -1,3 +1,16 @@
+## Deliberate synthesis-to-engine review — 2026-12-07
+
+The current-coach audit now explicitly disposes all 26 conditional rules and 14
+targeted findings: 10 active contracts, 20 bounded implementations, 3 technique
+references and 7 deliberate scope exclusions. The existing ledgers supply 110
+exact anchors across 48 source records; the source checker and complete audit
+accounting now run in CI alongside a new active-coach behavior regression.
+See [the review](research/deliberate-engine-audit-2026-12-07.md) for the actual
+boundaries, legacy-versus-active distinction and per-rule traceability.
+This batch changes verification, not training decisions or stored data. It does
+not certify all transcripts or physical technique. Continue beta acceptance using
+docs/MOBILE-BETA-VERIFICATION.md; do not revive excluded curricula to close a gate.
+
 ## Unified emphasis and next-cycle preference — 2026-12-07
 
 The existing slider now guides both workout mix and the next eligible snatch
