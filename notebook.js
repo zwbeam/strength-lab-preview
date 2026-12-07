@@ -8,7 +8,7 @@ function structure(rx){if(rx.ladder)return 'Reverse ladder '+rx.ladder.join('–
 // Presentation of the existing four-station preparation; no new training credit.
 function warmupMovements(s,plan,opts={}){
  E.useState?.(s);const w=E.preparationFor(s,plan,opts).warmup;
- return{minutes:w.minutes,rounds:w.rounds,rows:w.stations.map(x=>({name:x.name,instructions:x.text,seconds:x.seconds,...(x.weight?{weight:x.weight,unit:x.unit}:{})}))};
+ return{minutes:w.minutes,rounds:w.rounds,rows:w.stations.map(x=>({name:x.name,instructions:x.text,sourceId:x.sourceId||550,seconds:x.seconds,...(x.weight?{weight:x.weight,unit:x.unit}:{})}))};
 }
 function cooldownMovements(s,plan,opts={}){
  E.useState?.(s);const cool=E.preparationFor(s,plan,opts).cooldown,names={126:'Static shin-box hold',130:'Sphinx',129:'Forward fold',137:'Seated twist',135:'Hip-flexor stretch',139:'Supported upper-back stretch',132:'Wrist and forearm stretch',136:'Supported hip stretch'};

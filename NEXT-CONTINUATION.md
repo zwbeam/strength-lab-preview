@@ -290,3 +290,15 @@ manifest and checkpoint. Preserve timers, actual-work recording, backups, offlin
 old snapshots and corrected history. No production changes or main merge.
 
 Report actual changes, verified commits/checks and remaining product blockers.
+
+## Personal preparation and compact controls — 2026-12-07
+
+Settings now records independent untrained movement starting loads alongside foundational familiarity. Established working loads remain controlled on Train; changing familiarity never awards completed work. Global experience and starting-load controls are hidden, with compatibility APIs retained.
+
+Optional familiar kettlebell warmup drills and an explicitly selected owned easy bell support around-the-world, halo, standing pullover and goblet squat. Unknown drills, unavailable/heavy weights and relevant holds use unloaded preparation. Existing explicit club warmup selection retains its slot. No equipment or proficiency is assumed from the user's recollection of using 10 kg.
+
+Train controls sit beneath the dated prescription title. The manual orange timer has a top-right settings gear and differentiated control colors. Preparation movement dialogs now include practical coaching and video links.
+
+learn-layout-proposal.html is a standalone interactive proposal organizing existing lessons into fundamentals, development and complexes, plus ordered teaching chapters. Active Learn maps are unchanged pending the user's explicitly requested layout review.
+
+Verification: full 125 Node/setup checks and 17 browser suites plus sample-data generation passed. Targeted preparation test repeated after preserving the explicit club warmup slot. Real device and physical technique acceptance remain outstanding.

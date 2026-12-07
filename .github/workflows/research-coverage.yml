@@ -164,6 +164,7 @@ jobs:
           node tests/conditioning-mix.js
           node tests/short-conditioning.js
           node tests/foundation-familiarity.js
+          node tests/personal-preparation-setup.js
           node tests/guided-timer.js
           node tests/history-prescription-storage.js
           node tests/source-methods.js
@@ -366,6 +367,7 @@ jobs:
           export STRENGTH_LAB_SAMPLE_FILE=/tmp/strength-lab-interface-sample.json
           node tests/browser-train-overview.cjs
           node tests/browser-consolidated-controls.cjs
+          node tests/browser-personal-setup.cjs
           node tests/browser-coaching-settings.cjs
           node tests/browser-focused-product.cjs
           node tests/browser-focused-load-review.cjs
