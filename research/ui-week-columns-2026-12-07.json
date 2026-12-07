@@ -1,0 +1,14 @@
+{
+  "scope": "Dated Train prescription, two Sunday\u2013Saturday Tetris columns, workout rationale, slider-only emphasis and club familiarity",
+  "nodeFilesPassed": 124,
+  "browserSuitesPassed": 16,
+  "backupGenerationPassed": true,
+  "sources": [
+    237,
+    238,
+    578,
+    581
+  ],
+  "dataMigration": false,
+  "productionModified": false
+}

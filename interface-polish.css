@@ -945,3 +945,11 @@ details.preparation .prep-exercise .rx,details.preparation .prep-exercise .rx *{
 [data-focus-family="singleKb"] .focus-track>span{background:var(--single-kb)}[data-focus-family="doubleKb"] .focus-track>span{background:var(--double-kb)}[data-focus-family="singleClub"] .focus-track>span{background:var(--single-club)}[data-focus-family="doubleClub"] .focus-track>span{background:var(--double-club)}
 @media(min-width:760px){.rotation-board{grid-template-columns:repeat(4,minmax(0,1fr))}}
 .familiarity-controls{margin:10px 0;padding:4px 0}.familiarity-controls>summary{min-height:40px;cursor:pointer;font-weight:650;font-size:13px}.familiarity-controls fieldset{border:1px solid #3f555b;border-radius:6px;margin:8px 0;padding:8px}.familiarity-controls legend{font-size:12px;color:var(--muted)}.familiarity-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:5px}.familiarity-grid label{display:flex;align-items:center;gap:7px;font-size:12px;min-height:40px;margin:0}.familiarity-grid input{width:18px;height:18px;min-height:18px;flex:none}
+
+/* Two Sunday–Saturday columns remain side by side on phones. */
+.rotation-board{grid-template-columns:repeat(2,minmax(0,1fr));align-items:start;gap:10px}
+.rotation-week{min-width:0;padding:7px;border:2px solid #70ccff;border-radius:9px;background:#132a35;display:grid;gap:7px}
+.rotation-week-2{border-color:#c4a5ff;background:#281f39}
+.rotation-week h3{margin:2px 0 5px;font-size:15px;color:#70ccff}.rotation-week-2 h3{color:#c4a5ff}
+.rotation-prescription{text-align:left;font-size:12px;text-decoration:underline;min-height:36px;padding:3px 0}
+@supports(grid-template-rows:subgrid){.rotation-board{grid-template-rows:auto repeat(7,auto)}.rotation-week{grid-row:1/span 8;grid-template-rows:subgrid}.rotation-week-1{grid-column:1}.rotation-week-2{grid-column:2}}

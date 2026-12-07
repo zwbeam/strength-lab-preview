@@ -5,7 +5,7 @@
 const SUPPORT=new Set(['bodyweightSquat','stepBackLunge','pushup','hingePractice']);
 const BASE=['squat','press','swing','clean','getup','cast','circles'];
 const GETUP_ROUTE=['getupFloor','getupElbow','getupHand','getupHipPass','getup'];
-const FOUNDATIONS=[{id:'swing',label:'Two-hand swing',gear:'kb',skills:['swing']},{id:'clean',label:'Clean',gear:'kb',skills:['clean']},{id:'press',label:'Strict press',gear:'kb',skills:[]},{id:'squat',label:'Squat',gear:'kb',skills:[]},{id:'getup',label:'Turkish get-up',gear:'kb',skills:['floorPress','rollToElbow','pressToHand','hipPass','getupOverhead','getup']},{id:'snatch',label:'Snatch',gear:'kb',skills:['swing','clean','overhead']},{id:'circles',label:'Two-hand club circles',gear:'club',skills:[]},{id:'cast',label:'Two-hand shield cast',gear:'club',skills:[]}];
+const FOUNDATIONS=[{id:'swing',label:'Two-hand swing',gear:'kb',skills:['swing']},{id:'clean',label:'Clean',gear:'kb',skills:['clean']},{id:'press',label:'Strict press',gear:'kb',skills:[]},{id:'squat',label:'Squat',gear:'kb',skills:[]},{id:'getup',label:'Turkish get-up',gear:'kb',skills:['floorPress','rollToElbow','pressToHand','hipPass','getupOverhead','getup']},{id:'snatch',label:'Snatch',gear:'kb',skills:['swing','clean','overhead']},{id:'circles',label:'Two-hand inside & outside circles',gear:'club',skills:[]},{id:'cast',label:'Two-hand shield cast',gear:'club',skills:[]},{id:'clubInside',label:'Single-arm inside circle',gear:'club',skills:['clubTwoHandFoundation','clubGrip','clubInside']},{id:'clubOutside',label:'Single-arm outside circle',gear:'club',skills:['clubTwoHandFoundation','clubGrip','clubOutside']},{id:'clubShield',label:'Single-arm shield cast',gear:'club',skills:['clubTwoHandFoundation','clubGrip','clubShield']}];
 const PAIRS=['doubleClean','doubleDeadlift','doubleSwing','doublePress','doubleSquat','doubleClubSwingClean','doubleClubPullover','doubleClubTechnicalSwipe'];
 // A bounded tool curriculum, not user-managed programs. Extra supporting-work
 // gates and family balancing are app adaptations; technique remains self-reported.
@@ -188,6 +188,7 @@ function plan(state,opts={}){
  if((s.activities||[]).some(a=>a.status==='completed'&&a.date<=opts.now&&(today-day(a.date)<E.activityRecovery(a)||a.date===opts.now&&a.replacesStrength!==false)))return{...result(),restDay:true};
  const seen=id=>past.flatMap(x=>x.items||[]).some(x=>x.id===id&&x.actualSets>0)||familiarFoundations(s,opts).includes(id)&&familiarAllowed(s,id,opts);
  const teaching=developmentState(s,opts),ids=BASE.map(id=>teaching.variants.get(id)||id).filter(id=>requested(s,id));
+ for(const id of familiarFoundations(s,opts).filter(id=>['clubInside','clubOutside','clubShield'].includes(id)&&requested(s,id)&&E.stateFor(s,id,opts).weight>0&&E.prescription(s,id,opts).sets>0)){const replaced=id==='clubShield'?'cast':'circles',at=ids.indexOf(replaced);if(at>=0)ids.splice(at,1);if(!ids.includes(id))ids.push(id);}
  const wantedPairs=PAIRS.filter(id=>enabled(s,id)&&(E.MOVES[id].requires||[]).every(k=>s.skills?.[k]===true));
  const supporting=E.supportingMoves(s,wantedPairs,opts).filter(id=>active(id)&&(!E.MOVES[id].bodyweight||id==='hingePractice'));
  const learner=supporting.find(id=>!ids.includes(id)&&E.prescription(s,id,opts).sets>0);if(learner)ids.push(learner);

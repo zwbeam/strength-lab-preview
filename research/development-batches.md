@@ -3129,3 +3129,27 @@ DEVELOPMENT-STATUS.md and the commit report after verification.
 Verification: 124 Node/setup files and 16 browser suites plus synthetic-backup generation passed. All workflow generator/product/suite checks passed. Final five-year replay: 671 strength workouts and 111 mobility sessions, zero empty strength days, protected budgets, snatch density and full get-ups. Isolated Chromium imported all 671 workouts, saved and reloaded workout 672, preserved the earlier history exactly and reported no alerts/errors.
 
 Source and adaptation boundaries: research/unified-coaching-and-ui-2026-12-07.md. Release evidence: research/ui-review-release-2026-12-07.json. Source archive and historical Git checkpoints remain intact. This is focused product verification, not exhaustive transcript or physical-technique certification. Installed Android/PWA and user workflow acceptance remain hands-on checks.
+
+
+## 2026-12-07 — dated prescriptions and readable Tetris
+
+Train shows the next scheduled date in its prescription heading, including on
+non-training days; preparation details use that same displayed prescription.
+Tetris shows Sunday–Saturday vertically in two aligned, distinct week columns.
+Workout headings open plain-language explanations of the saved/planned pairing,
+conditioning, time budget, recovery and supporting doses. Movement buttons retain
+their coaching links. The slider is the only visible emphasis control, and the
+Log reports the same percentages.
+
+The club familiarity list now distinguishes grouped two-hand inside/outside
+circles and two-hand shield casts from the three single-arm foundations: inside
+circle, outside circle and shield cast. Source review: research/club-foundations-ui-2026-12-07.md
+(sources 237/238/578/581). Declarations add no completed work or earned progression;
+missing single-arm loads do not remove available two-hand work. Existing history
+and storage keys are unchanged.
+
+Verification: 124 Node/check files and 16 browser suites plus backup generation
+passed, including 320/390px, offline recovery, dated prescription/preparation
+consistency, two-column week ordering, workout explanations and slider-only saving.
+Next: review the deployed preview; production/main remain unchanged.
+

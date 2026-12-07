@@ -1,3 +1,27 @@
+## 2026-12-07 — dated prescriptions and readable Tetris
+
+Train shows the next scheduled date in its prescription heading, including on
+non-training days; preparation details use that same displayed prescription.
+Tetris shows Sunday–Saturday vertically in two aligned, distinct week columns.
+Workout headings open plain-language explanations of the saved/planned pairing,
+conditioning, time budget, recovery and supporting doses. Movement buttons retain
+their coaching links. The slider is the only visible emphasis control, and the
+Log reports the same percentages.
+
+The club familiarity list now distinguishes grouped two-hand inside/outside
+circles and two-hand shield casts from the three single-arm foundations: inside
+circle, outside circle and shield cast. Source review: research/club-foundations-ui-2026-12-07.md
+(sources 237/238/578/581). Declarations add no completed work or earned progression;
+missing single-arm loads do not remove available two-hand work. Existing history
+and storage keys are unchanged.
+
+Verification: 124 Node/check files and 16 browser suites plus backup generation
+passed, including 320/390px, offline recovery, dated prescription/preparation
+consistency, two-column week ordering, workout explanations and slider-only saving.
+Next: review the deployed preview; production/main remain unchanged.
+
+---
+
 ## 2026-12-07 — unified coaching and UI, verified locally
 
 Ready for preview UI review. Production/main are unchanged.
