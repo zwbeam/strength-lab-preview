@@ -316,3 +316,14 @@ Your Program, Train for the Long Term. Six lesson groups and all 28 lessons rema
 only the three columns connect with arrows. This replaces the previous elbow-arrow
 experiment. The heading is Wildman Teachings · Learning Path. Fit and pinch zoom
 remain unchanged; mobile browser regression verifies grouping and retained lessons.
+
+## Approved Learn layout installed
+The user accepted the proposal. The active Learn tab now uses
+training-atlas-layout.js and its scoped stylesheet: four tool maps arranged as
+fundamentals, development and combinations, plus the three-column Wildman
+Teachings · Learning Path. The existing atlas detail API still supplies all 49
+movement and 28 teaching lessons, practical instructions, curated videos and
+cross-links from the Log. Existing touch zoom/navigation is retained, with the
+new 1000px canvases fitted on opening. New layout assets are precached for offline
+use; no training state, equipment, history or progression changes are involved.
+The standalone proposal is retained as a review artifact, not a separate app flow.
