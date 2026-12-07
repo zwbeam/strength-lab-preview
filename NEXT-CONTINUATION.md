@@ -1,3 +1,14 @@
+## Beta source-to-engine review — 2026-12-07
+
+See research/beta-source-audit-2026-12-07.md and its exact-quote/hash receipt.
+The core retained methods were checked against bounded source evidence. The coach
+now prefers the smallest earned suitable owned increase after snatch volume,
+rather than forcing density first. Existing density cycles continue, unavailable
+or oversized increments permit density, and recovery/absence/short-work exclusions
+remain enforced. No storage migration or historical reinterpretation.
+Learn's density lesson explains the same selection. This is not exhaustive
+transcript certification; real workout and device acceptance remain necessary.
+
 ## Current cleanup handoff
 
 Start with README.md and docs/ARCHITECTURE.md. The app uses the approved Learn
@@ -343,3 +354,10 @@ preparation routing executes real rendering and checkpoint behavior. Product,
 coverage, source/atlas and precache checks passed. GitHub About-field editing was
 rejected with HTTP 403; repository contents, recovery tag and preview pushes remain
 available. Do not rename the repo or storage keys to compensate for that API limit.
+
+Beta audit verification: all 126 Node/setup checks and all 17 browser suites plus
+demo generation passed. tests/beta-source-audit.js reproduces the prior forced
+density preference, verifies earned smallest-load selection, constrained-equipment
+density, old written density-plan compatibility, protected budgets and modified/
+recovery evidence exclusions. The two-year replay requires earned higher-load
+volume OR density; the focused audit separately enforces real density availability.

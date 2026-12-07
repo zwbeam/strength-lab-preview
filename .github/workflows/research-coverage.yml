@@ -169,6 +169,7 @@ jobs:
           node tests/conditioning-mix.js
           node tests/short-conditioning.js
           node tests/foundation-familiarity.js
+          node tests/beta-source-audit.js
           node tests/personal-preparation-setup.js
           node tests/guided-timer.js
           node tests/history-prescription-storage.js

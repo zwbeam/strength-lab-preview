@@ -308,7 +308,7 @@ module.exports={
       {
         "heading": "In Strength Lab",
         "paragraphs": [
-          "A Density cycle label identifies an active density prescription. Record actual round/rest changes. A complex can be dense work, but performing a complex does not by itself mean you completed a density cycle."
+          "After an earned snatch volume endpoint, an appropriate owned weight increase starts another volume cycle. When no suitable increase is available, the supported density cycle is an option; an existing density cycle continues. Record actual round and rest changes. A complex is not automatically a density cycle."
         ]
       }
     ]

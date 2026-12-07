@@ -10,7 +10,7 @@ accounting. Historical exhaustive audits remain intact and superseded.
 | Relevant principle | Reviewed source basis | Active implementation and behavior proof |
 | --- | --- | --- |
 | Manageable volume, then earned change | #539/#666; existing scoped coaching specification | engine.js method replay and coach.js nextPrescription; focused-coach.js, endpoint-reviews.js |
-| Snatch volume and density are distinct cycles | #411/#410 worked examples | Existing snatch method retained; natural-development-replay.js starts from no history and reaches completed volume AND density at 45/60 minutes |
+| Snatch volume and density are distinct cycles | #411/#410 worked examples | Existing snatch method retained; beta-source-audit.js verifies exact density stages and equipment-limited entry; natural-development-replay.js starts from no history and reaches earned higher-load volume or density at 45/60 minutes |
 | Heavier work has lower total work; light/heavy stay independent | #228/#403; numerical ratios remain app choices | Existing wave method/weighted-volume rule retained; automatic-wave-progression.js verifies BOTH endpoint tracks, owned increments, stage-zero restart and immutable prior work |
 | Technique and complexity require relevant familiarity | Reviewed movement registry/instruction; #3/#363 contextual complexity principles | One offered movement at a time; real supporting records plus explicit user technique/load review; natural-development.js and browser-natural-development.cjs |
 | Foundations and useful capability persist | #496/#674 with #606's stated context | Variants share corresponding foundation slots; one older maintenance candidate and bounded actual follow-up; two-year replay checks maintained squat/press/clean and independent prior hinge work |
@@ -138,3 +138,8 @@ club casts/circles and supported paired-tool development retain their own routes
 The same regression verifies exclusion from starters and new workouts with prior
 records unchanged. Custom saved complexes are retained; this is not a deletion or
 migration of user-authored recipes or history.
+
+Beta source-to-code review: [audit](beta-source-audit-2026-12-07.md) and exact
+[anchors](beta-source-audit-2026-12-07.json). Automatic snatch progression now
+prefers an earned suitable owned increment before density. This ordering is an app
+adaptation of the supported choices in 411/410, not a mandatory Wildman sequence.

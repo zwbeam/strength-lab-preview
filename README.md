@@ -48,6 +48,8 @@ The app is a static website: the browser loads ordinary HTML, CSS and JavaScript
 
 The main loop is **settings + completed history → coach → engine prescriptions → workout → actual work → validated save → next workout**. The detailed [architecture guide](docs/ARCHITECTURE.md) follows that loop and explains the boundaries.
 
+The [beta source-to-engine audit](research/beta-source-audit-2026-12-07.md) traces core methods into behavior and distinguishes verified teaching from app adaptations.
+
 ## Your training data
 
 Workout history lives in your browser, not in this GitHub repository. Export a JSON backup from Settings regularly and keep a copy outside the browser.

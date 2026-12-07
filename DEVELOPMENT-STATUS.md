@@ -1,3 +1,14 @@
+## Beta source-to-engine review — 2026-12-07
+
+See research/beta-source-audit-2026-12-07.md and its exact-quote/hash receipt.
+The core retained methods were checked against bounded source evidence. The coach
+now prefers the smallest earned suitable owned increase after snatch volume,
+rather than forcing density first. Existing density cycles continue, unavailable
+or oversized increments permit density, and recovery/absence/short-work exclusions
+remain enforced. No storage migration or historical reinterpretation.
+Learn's density lesson explains the same selection. This is not exhaustive
+transcript certification; real workout and device acceptance remain necessary.
+
 ## 2026-12-07 — repository clarity and code cleanup
 
 The official source home remains this repository and its existing URL. README now

@@ -596,15 +596,17 @@
       opts.readiness !== "low" &&
       !["getup", "getupDrill", "clubIntermediate"].includes(st.policy.profile)
     ) {
-      if (st.stagePhase === "volume" && st.policy.density) {
+      const loads = E.loadOptions(offerState(s, id), id, opts);
+      // Sources 411/410 offer load, density or complexity after snatch volume.
+      // Prefer another earned volume cycle when a suitable owned bell exists;
+      // do not force denser grip work merely because volume is complete.
+      // This automatic preference is an app choice, not a mandatory source rule.
+      if (loads.length) {
+        next = selectOfferedLoad(s, id, loads[0], opts);
+        action = { id, type: "load", weight: loads[0] };
+      } else if (st.stagePhase === "volume" && st.policy.density) {
         next = E.chooseCycle(s, id, "density", opts);
         action = { id, type: "density" };
-      } else {
-        const loads = E.loadOptions(offerState(s, id), id, opts);
-        if (loads.length) {
-          next = selectOfferedLoad(s, id, loads[0], opts);
-          action = { id, type: "load", weight: loads[0] };
-        }
       }
     }
     return { rx: E.prescription(next, id, opts), action };
