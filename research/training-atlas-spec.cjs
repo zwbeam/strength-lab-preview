@@ -158,4 +158,5 @@ for(const map of maps)for(const n of map.nodes){
  n.videoIds=[...new Set([...n.videoIds,...n.lessons.flatMap(x=>x.sourceIds)])];
  if(map.id==='single-kb'&&n.id==='support'){n.label='Rows';n.description='Supporting pulling work. Establish the swing and clean foundations first, then add controlled rows as accessory practice.';}
 }
+for(const [mapId,nodeId,refs] of [['single-kb','swing',[404]],['single-kb','cleanpress',[515,518]],['double-kb','press',[120]],['double-kb','squat',[120]],['single-kb','snatch',[666]],['single-kb','getup',[423]]]){const n=maps.find(m=>m.id===mapId).nodes.find(n=>n.id===nodeId);for(const key of ['sourceIds','videoIds'])n[key]=[...new Set([...n[key],...refs])];}
 module.exports={maps,teaching};

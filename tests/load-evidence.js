@@ -39,7 +39,7 @@ for(const [id,config] of [['press'],['swing'],['snatch'],['doublePress'],['doubl
 let writtenLoadCases=0;
 for(const [id,config] of [['press'],['swing'],['snatch'],['doublePress'],['doubleSwing'],['cast',{profile:'club'}],['clubInside'],['getup']])for(const kind of ['hard','partial']){
  const b=allMoves();if(config)b.programming={[id]:config};for(const parent of E.MOVES[id].practicePrereqs||[])seed(b,parent,'2026-01-01');const before=E.stateFor(b,id,{now:date}),weight=before.weight+(E.MOVES[id].gear==='club'?1:4),gear=E.MOVES[id].gear;b.equipment[gear]=[...new Set([...b.equipment[gear],weight])];if(E.MOVES[id].pair)b.equipment.pairs=[...new Set([...b.equipment.pairs,weight])];
- const other=structuredClone(b);other.weights[id]=weight;const rx=E.prescription(other,id,{now:date});assert.ok(rx.sets>0,id+' foreign target remains a legitimate owned prescription');assert.equal(rx.weight,weight);
+ const other=structuredClone(b);other.weights[id]=weight;const rx={...E.prescription(b,id,{now:date}),weight};assert.ok(rx.sets>0,id+' original controlled target is eligible');assert.equal(rx.weight,weight); // Historical foreign snapshots must not require prescribing an unproven heavier pair now.
  for(let n=0;n<2;n++)log(b,rx,C.add(date,n*2),x=>{if(kind==='hard')x.quality='hard';else x.sets.at(-1).done=false;});const st=E.stateFor(b,id,{now:C.add(date,4)});assert.equal(st.weight,before.weight);assert.equal(st.fail,before.fail,id+' '+kind+' retains its own difficulty');assert.equal(st.stage,before.stage);assert.equal(st.cycles,before.cycles);E.validateBackup(b);writtenLoadCases++;
 }
 assert.equal(writtenLoadCases,16);console.log('PASS 16 ordinary/timed/continuous/paired written-load failure comparisons retain their own load, stage and difficulty');

@@ -1,3 +1,22 @@
+## 2026-12-07 — unified coaching and UI, verified locally
+
+Ready for preview UI review. Production/main are unchanged.
+
+- Train: current prescription, duration/readiness, protected preparation and mobility.
+- Log: calendar, two-week Tetris, focus and four closed modality groups with shared Learn colors; custom complexes live here.
+- Settings: actual weekday/rolling schedules, conditioning-share control, per-tool familiar foundations and starting loads. Changing setup does not create completed training.
+- Workout: one orange manual/named timer for warmup, cooldown and mobility, matching side extensions and +30 seconds. Reload pauses guided playback; timers never record lifting work.
+- Coach: source A/B foundations and independently allocated C opportunities; source-specific swing volume, continuous reverse ladders and small-increment paired five-rep cycles for fresh movements. Recorded methods are preserved. Short supporting doses do not earn full cycle steps.
+- Reliability: real refresher work prevents stale club prerequisites from pinning double-club development; known technique does not erase pain/recovery or grant component progression. Five-year new-record snapshots are stored losslessly, with full expanded backups and raw recovery export on corruption. Unmarked legacy history remains unchanged.
+
+Verification: 124 Node/setup files and 16 browser suites plus synthetic-backup generation passed. All workflow generator/product/suite checks passed. Final five-year replay: 671 strength workouts and 111 mobility sessions, zero empty strength days, protected budgets, snatch density and full get-ups. Isolated Chromium imported all 671 workouts, saved and reloaded workout 672, preserved the earlier history exactly and reported no alerts/errors.
+
+Source and adaptation boundaries: research/unified-coaching-and-ui-2026-12-07.md. Release evidence: research/ui-review-release-2026-12-07.json. Source archive and historical Git checkpoints remain intact. This is focused product verification, not exhaustive transcript or physical-technique certification. Installed Android/PWA and user workflow acceptance remain hands-on checks.
+
+Next: user UI review of the deployed preview. Correct concrete usability issues without adding new programming settings or reopening the superseded exhaustive-feature roadmap.
+
+---
+
 # Development status — fundamental reset
 
 Verified future-calendar repair: two-week forecasts now rotate currently ready

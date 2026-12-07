@@ -3,14 +3,23 @@
 (function(root,factory){const api=factory(typeof module==='object'&&module.exports?require('./complexes.js').facade():root.StrengthEngine);if(typeof module==='object'&&module.exports)module.exports=api;else{root.StrengthCoach=api;root.StrengthEngine.plan=api.plan;}})(typeof globalThis!=='undefined'?globalThis:this,function(E){
 'use strict';
 const SUPPORT=new Set(['bodyweightSquat','stepBackLunge','pushup','hingePractice']);
-const BASE=['squat','press','row','swing','clean','cast','circles'];
+const BASE=['squat','press','swing','clean','getup','cast','circles'];
+const GETUP_ROUTE=['getupFloor','getupElbow','getupHand','getupHipPass','getup'];
+const FOUNDATIONS=[{id:'swing',label:'Two-hand swing',gear:'kb',skills:['swing']},{id:'clean',label:'Clean',gear:'kb',skills:['clean']},{id:'press',label:'Strict press',gear:'kb',skills:[]},{id:'squat',label:'Squat',gear:'kb',skills:[]},{id:'getup',label:'Turkish get-up',gear:'kb',skills:['floorPress','rollToElbow','pressToHand','hipPass','getupOverhead','getup']},{id:'snatch',label:'Snatch',gear:'kb',skills:['swing','clean','overhead']},{id:'circles',label:'Two-hand club circles',gear:'club',skills:[]},{id:'cast',label:'Two-hand shield cast',gear:'club',skills:[]}];
 const PAIRS=['doubleClean','doubleDeadlift','doubleSwing','doublePress','doubleSquat','doubleClubSwingClean','doubleClubPullover','doubleClubTechnicalSwipe'];
 // A bounded tool curriculum, not user-managed programs. Extra supporting-work
 // gates and family balancing are app adaptations; technique remains self-reported.
 const DEVELOPMENT=[
  {id:'singleArmSwing',base:'swing',parents:['swing']},
  {id:'singleRackSquat',base:'squat',parents:['squat','clean']},
- {id:'snatch',base:'swing',parents:['singleArmSwing','clean','press']},
+ {id:'snatch',base:'snatch',parents:['singleArmSwing','clean','press']},
+ {id:'getupFloor',base:'getup',parents:['press']},
+ {id:'getupElbow',base:'getup',parents:['getupFloor']},
+ {id:'getupHand',base:'getup',parents:['getupElbow']},
+ {id:'getupHipPass',base:'getup',parents:['getupHand']},
+ {id:'getup',base:'getup',parents:['getupHipPass']},
+ {id:'doubleDeadlift',base:'swing',parents:['swing']},
+ {id:'doubleSwing',base:'swing',parents:['swing','doubleDeadlift']},
  {id:'clubInside',base:'circles',parents:['cast','circles']},
  {id:'clubOutside',base:'circles',parents:['clubInside']},
  {id:'clubShield',base:'cast',parents:['clubInside','clubOutside']},
@@ -37,16 +46,23 @@ function history(s,opts){const through=evidenceDate(opts);return(s.sessions||[])
 function enabled(s,id){if(['front','carry'].includes(id))return false;const m=E.MOVES[id];if(m?.custom&&!s.customComplexes?.some(x=>x.id===id&&x.enabled))return false;const p=s.trainingPreferences||{};if(m?.gear==='club'&&p.clubRole==='warmup')return false;return active(id)&&!m.bodyweight&&(m.gear==='kb'?(m.pair?p.useDoubleKb===true:p.useKb!==false):(m.clubPair?p.useDoubleClub===true:p.useClub!==false))&&E.availableWorkingLoads(s,id).length>0;}
 // Preferred paired tools may need single-implement foundations; these are
 // explicit supporting practice, never an additional user-managed program.
-function requested(s,id){if(enabled(s,id))return true;const p=s.trainingPreferences||{},m=E.MOVES[id];return !!m&&!(m.gear==='club'&&p.clubRole==='warmup')&&!m.bodyweight&&E.availableWorkingLoads(s,id).length>0&&(p.useDoubleKb===true&&['squat','press','clean','singleRackSquat'].includes(id)||p.useDoubleClub===true&&['cast','circles','clubInside','clubOutside','clubShield'].includes(id));}
-function starters(s){E.useState?.(s);return BASE.filter(id=>requested(s,id)&&E.stateFor(s,id).weight<=0);}
+function requested(s,id){if(enabled(s,id))return true;const p=s.trainingPreferences||{},m=E.MOVES[id];return !!m&&!(m.gear==='club'&&p.clubRole==='warmup')&&!m.bodyweight&&E.availableWorkingLoads(s,id).length>0&&(p.useDoubleKb===true&&['squat','press','clean','swing','singleRackSquat'].includes(id)||p.useDoubleClub===true&&['cast','circles','clubInside','clubOutside','clubShield'].includes(id));}
+function familiarFoundations(s,opts={}){return s.trainingPreferences?.familiarFoundations||FOUNDATIONS.filter(f=>f.skills.some(k=>s.skills?.[k]===false)?false:f.skills.length&&f.skills.every(k=>s.skills?.[k]===true)||E.records(s,f.id,{...opts,now:iso(opts.now)}).filter(r=>r.performed&&E.progressionCredit(r)).length>=2).map(f=>f.id);}
+function familiarAllowed(s,id,opts){const parents=id==='snatch'?['swing','clean','press']:id==='getup'?['press']:[];return [id,...parents].every(key=>{const st=E.stateFor(s,key,opts);return !st.hold&&!st.reviewRecovery;});}
+function pairedCapacity(s,id,weight,opts={}){
+ if(id!=='doubleSwing')return true;
+ const controlled=(key,minimum)=>E.records(s,key,opts).filter(r=>r.quality==='clean'&&!r.pain&&r.performed===true&&Array.isArray(r.sets)&&r.sets.some(x=>x.done&&!x.skipped)&&r.sets.filter(x=>x.done&&!x.skipped).every(x=>Number(x.weight)>=minimum)).length>=2;
+ return controlled(id,weight)||controlled('swing',weight*2);
+}
+function starters(s){E.useState?.(s);return [...new Set([...BASE,...familiarFoundations(s)])].filter(id=>requested(s,id)&&E.stateFor(s,id).weight<=0);}
 function developmentState(s,opts){
  E.useState?.(s);const attempts=new Map(),through=evidenceDate(opts);
  let order=0;for(const session of s.sessions||[])if(session.date<=through)for(const x of session.items||[])if(x.actualSets>0||x.targetSets>0){order++;const old=attempts.get(x.id),keepFirst=old&&old.first<=session.date;attempts.set(x.id,{first:keepFirst?old.first:session.date,firstOrder:keepFirst?old.firstOrder:order,last:old?old.last>session.date?old.last:session.date:session.date});}
  const parents=d=>[...new Set([...d.parents,...(E.MOVES[d.id].practicePrereqs||[])])],ready=d=>parents(d).every(id=>E.practiceEvidence(s,id,{...opts,forMovement:d.id}).ready);
  const pending=DEVELOPMENT.find(d=>requested(s,d.id)&&s.learnedMovements?.[d.id]&&!attempts.has(d.id)&&ready(d)&&!E.prerequisites(s,d.id,opts).length&&E.stateFor(s,d.id,opts).weight>0);
- const known=[...attempts.keys()].filter(id=>requested(s,id)&&!BASE.includes(id)&&(!PAIRS.includes(id)||DEVELOPMENT.some(d=>d.id===id))&&!E.MOVES[id].complex).sort((a,b)=>attempts.get(b).first.localeCompare(attempts.get(a).first)||attempts.get(b).firstOrder-attempts.get(a).firstOrder);
+ const known=[...attempts.keys()].filter(id=>requested(s,id)&&DEVELOPMENT.some(d=>d.id===id)&&!E.MOVES[id].complex).sort((a,b)=>attempts.get(b).first.localeCompare(attempts.get(a).first)||attempts.get(b).firstOrder-attempts.get(a).firstOrder);
  const primary=pending?.id||known[0]||null,variants=new Map();
- for(const d of DEVELOPMENT.filter(d=>requested(s,d.id)&&(attempts.has(d.id)||pending?.id===d.id)&&E.stateFor(s,d.id,opts).weight>0).sort((a,b)=>(attempts.get(a.id)?.first||'9999').localeCompare(attempts.get(b.id)?.first||'9999')||(attempts.get(a.id)?.firstOrder||Infinity)-(attempts.get(b.id)?.firstOrder||Infinity)))variants.set(d.base,d.id);
+ for(const d of DEVELOPMENT.filter(d=>requested(s,d.id)&&(attempts.has(d.id)||pending?.id===d.id)&&E.stateFor(s,d.id,opts).weight>0).sort((a,b)=>(attempts.get(a.id)?.first||'9999').localeCompare(attempts.get(b.id)?.first||'9999')||(attempts.get(a.id)?.firstOrder||Infinity)-(attempts.get(b.id)?.firstOrder||Infinity))){if(d.id==='singleArmSwing'&&(s.learnedMovements?.snatch||familiarFoundations(s,opts).includes('snatch')||attempts.has('snatch')))continue;variants.set(d.base,d.id);}
  return{attempts,primary,pending:pending?.id,variants,parents,ready};
 }
 function techniqueRequirements(id){return(E.MOVES[id].requires||[]).map(key=>({key,name:key==='rack'&&!E.MOVES[id].pair?'Familiar stable single-side rack for this movement':E.SKILLS[key].name}));}
@@ -70,9 +86,11 @@ function development(s,opts={}){
  // The exposure threshold remains an app adaptation, not a Wildman quotation.
  if(d.primary&&!E.practiceEvidence(s,d.primary,opts).ready)return null;
  const counts=mode=>DEVELOPMENT.filter(x=>modality(x.id)===mode&&d.attempts.has(x.id)).length;
- const options=DEVELOPMENT.filter(x=>requested(s,x.id)&&!d.attempts.has(x.id)&&d.ready(x)).sort((a,b)=>Number(!enabled(s,a.id))-Number(!enabled(s,b.id))||counts(modality(a.id))-counts(modality(b.id)));
- const next=options[0];if(!next)return null;
- return{id:next.id,base:next.base,supporting:!enabled(s,next.id),parents:d.parents(next),loads:E.availableWorkingLoads(s,next.id),requirements:techniqueRequirements(next.id),reason:'Recent actual supporting practice makes this a development option, not a technique qualification.'};
+ const options=DEVELOPMENT.filter(x=>requested(s,x.id)&&!familiarFoundations(s,opts).includes(x.id)&&!d.attempts.has(x.id)&&d.ready(x)&&E.availableWorkingLoads(s,x.id).some(w=>pairedCapacity(s,x.id,w,opts))).sort((a,b)=>Number(!enabled(s,a.id))-Number(!enabled(s,b.id))||counts(modality(a.id))-counts(modality(b.id)));
+ const foundationWeights=new Set(['cast','circles'].flatMap(id=>E.records(s,id,opts).filter(r=>r.performed&&E.progressionCredit(r)).map(r=>r.weight)));
+ const needsExternal=d=>(E.MOVES[d.id].requires||[]).includes('clubTwoHandFoundation')&&!s.skills?.clubTwoHandFoundation&&foundationWeights.size<3;
+ options.sort((a,b)=>Number(needsExternal(a))-Number(needsExternal(b)));const next=options[0];if(!next)return null;
+ return{id:next.id,base:next.base,supporting:!enabled(s,next.id),parents:d.parents(next),loads:E.availableWorkingLoads(s,next.id).filter(w=>pairedCapacity(s,next.id,w,opts)),requirements:techniqueRequirements(next.id),reason:'Recent actual supporting practice makes this a development option, not a technique qualification.'};
 }
 function beginDevelopment(s,id,weight,opts={}){
  if(s.workoutDraft)throw Error('Finish or discard the active workout before introducing a movement');
@@ -118,19 +136,57 @@ function nextPrescription(s,id,opts){
  }
  return{rx:E.prescription(next,id,opts),action};
 }
+// Short conditioning and supporting doses preserve the original cycle target.
+// They are app allocations, not a new universal Wildman progression method.
+function fitDose(rx,available,flag,emom=false){
+ if(!['volume','density','milestone','reentry','recovery','rebuild','deload'].includes(rx.mode))return rx;
+ const ordinary=['volume','density','milestone'].includes(rx.mode);let next={...rx};if(emom&&ordinary)next={...next,roundSeconds:60,rest:0};
+ while(next.sets>1&&cost(next)>available+1e-8)next.sets--;
+ if(next.sets!==rx.sets||next.roundSeconds!==rx.roundSeconds||next.rest!==rx.rest)next={...next,mode:ordinary?'time-fit':rx.mode,[flag]:true,cycleTarget:{sets:rx.sets,reps:rx.reps,rest:rx.rest,roundSeconds:rx.roundSeconds},reason:'Short supporting work. The full cycle target remains saved; this dose earns no cycle step.'};
+ return next;
+}
+// A preference allocates opportunities, never progression. Start a new comparison
+// after a changed preference or legacy entry; do not make up conditioning debt.
+function conditioningShare(s){return s.trainingPreferences?.conditioningShare??(s.trainingPreferences?.coachGoal==='conditioning'?75:25);}
+function mixPosition(s,past,projected=[]){
+ const share=conditioningShare(s),actual=[];
+ for(let i=past.length-1;i>=0;i--){const x=past[i];if(x.plan?.coach?.conditioningShare!==share)break;actual.unshift(x);}
+ const physicalKind=x=>x.plan.coach.kind==='conditioning'&&(x.items||[]).some(r=>r.actualSets>0&&r.id===x.plan.coach.conditioningMain)?'conditioning':'strength';
+ const forecast=projected.filter(x=>x.conditioningShare===share),kinds=[...actual.map(physicalKind),...forecast.map(x=>x.kind)],count=kinds.length,conditioning=kinds.filter(x=>x==='conditioning').length;
+ let balance=0;for(const kind of kinds){balance+=share;if(kind==='conditioning')balance=Math.max(-100,balance-100);else if(balance>=100)balance%=100;}
+ return{share,count,conditioning,balance,due:share>0&&balance+share>=100};
+}
+function taskFootprint(id,seen=new Set()){
+ if(seen.has(id))return[];seen.add(id);const m=E.MOVES[id];if(m?.complex)return(m.sequence||[]).flatMap(child=>taskFootprint(child,seen));
+ if(m?.gear==='club')return['club-rotation'];if(GETUP_ROUTE.includes(id))return['getup'];if(['singleArmSwing','handChangeSwing','doubleSwing','doubleDeadlift'].includes(id))return['swing'];if(id==='doublePress')return['clean','press'];if(id==='doubleClean')return['clean'];if(['singleRackSquat','doubleSquat'].includes(id))return['squat'];return[id];
+}
+function repeatedTask(a,b){const footprint=taskFootprint(a);return taskFootprint(b).some(x=>footprint.includes(x));}
+function desiredMethod(s,id,opts={}){
+ const p=E.policyFor(id,s);if(E.records(s,id,opts).some(r=>r.actualSets>0))return null;if(id==='swing'&&p.profile==='legacy')return 'swingVolume';if(id==='complexCleanPress'&&p.profile==='legacy')return 'reverseLadder';
+ if(['doublePress','doubleSquat'].includes(id)&&p.profile==='grind'&&!s.programming?.[id]&&!E.records(s,id).length){const weights=(s.equipment.pairs||[]).slice().sort((a,b)=>a-b);if(weights.some((w,i)=>i&&Math.abs(w-weights[i-1]-2)<1e-8))return 'pairedVolume';}
+ return null;
+}
+function applyMethod(s,id,profile,opts){
+ if(!['swingVolume','reverseLadder','pairedVolume'].includes(profile)||!E.availableProfiles(id).includes(profile))throw Error('Unsupported automatic source method');
+ const prior=E.records(s,id,opts),anchor=prior.at(-1)?._key||'__start__',next=E.configureMovement(s,id,{profile});
+ return{...next,programmingArchive:[...(s.programmingArchive||[]),{id,date:iso(opts.now),reason:'Source-specific programming method',config:{...s.programming?.[id]}}],loadResetAfter:{...s.loadResetAfter,[id]:anchor},loadComparisonStarts:{...s.loadComparisonStarts,[id]:{anchor,from:iso(opts.now),priorKeys:prior.map(x=>x._key)}}};
+}
 function plan(state,opts={}){
- E.useState?.(state);opts={...opts,now:iso(opts.now)};opts.readiness??=E.readinessFor(state,opts.now);
+ E.useState?.(state);opts={...opts,now:iso(opts.now),_memo:new WeakMap()};opts.readiness??=E.readinessFor(state,opts.now);
  let s=view(state);const budget=E.timeBudget(opts.minutes??s.defaultMinutes??45),past=history(s,opts),today=day(opts.now),pref=s.trainingPreferences||{},items=[],actions=[],blocked=[],timeBlocked=[];
  // Projections affect selection order only. Practice, load and cycle evidence
  // continue to read actual history through evidenceThrough.
- const projected=opts.projection?(opts.projectedWorkouts||[]):[],turn=past.length+projected.length;
- const result=()=>({block:'abc',slot:turn%3,coachVersion:1,day:{name:'Kettlebell & club training',focus:'Repeatable practice, earned progression and recovery',ids:items.map(x=>x.id)},items,deferred:[],timeBlocked,held:blocked.filter(x=>E.stateFor(s,x.id,opts).hold).map(x=>x.id),unavailable:blocked.filter(x=>/not currently available/.test(x.reason)).map(x=>x.id),prerequisite:blocked.map(x=>x.id),requirements:blocked,scheduled:[],restDay:false,spacingRecommended:false,spacingReason:'',paused:E.trainingPaused(s,opts.now),estimated:Math.ceil(used-1e-8),total:budget.warmup+budget.cooldown+Math.ceil(used-1e-8),cap:budget.main,budget,reentry:items.some(x=>x.mode==='reentry'),extended:false,coach:{preparationOrdinal:turn,actions,modalities:[...new Set(items.filter(x=>!E.MOVES[x.id].bodyweight).map(x=>modality(x.id)))],reason:'One automatic workout. Methods keep independent actual-work histories; warmup and cooldown are protected.'}});
+ const projected=opts.projection?(opts.projectedWorkouts||[]):[],turn=past.length+projected.length,mix=mixPosition(s,past,projected);
+ let sessionKind='strength',conditioningMain=null;
+ const result=()=>({block:'abc',slot:turn%3,coachVersion:1,day:{name:'Kettlebell & club training',focus:'Repeatable practice, earned progression and recovery',ids:items.map(x=>x.id)},items,deferred:[],timeBlocked,held:blocked.filter(x=>E.stateFor(s,x.id,opts).hold).map(x=>x.id),unavailable:blocked.filter(x=>/not currently available/.test(x.reason)).map(x=>x.id),prerequisite:blocked.map(x=>x.id),requirements:blocked,scheduled:[],restDay:false,spacingRecommended:false,spacingReason:'',paused:E.trainingPaused(s,opts.now),estimated:Math.ceil(used-1e-8),total:budget.warmup+budget.cooldown+Math.ceil(used-1e-8),cap:budget.main,budget,reentry:items.some(x=>x.mode==='reentry'),extended:false,coach:{kind:sessionKind,conditioningShare:mix.share,conditioningMain,foundationPair:sessionKind==='conditioning'?null:((past.filter(x=>x.plan?.coach?.kind!=='conditioning').length+projected.filter(x=>x.kind!=='conditioning').length)%2===0?'A':'B'),preparationOrdinal:turn,actions,modalities:[...new Set(items.filter(x=>!E.MOVES[x.id].bodyweight).map(x=>modality(x.id)))],reason:'One automatic workout. Methods keep independent actual-work histories; warmup and cooldown are protected.'}});
+ const methodActions=new Map();for(const id of ['swing','complexCleanPress','doublePress','doubleSquat']){const profile=desiredMethod(s,id,opts);if(profile){s=applyMethod(s,id,profile,opts);methodActions.set(id,{id,type:'method',profile});}}
  let used=0;const evidence=new Map(),practice=id=>{if(!evidence.has(id))evidence.set(id,E.practiceEvidence(s,id,opts));return evidence.get(id);};
  if(E.trainingPaused(s,opts.now))return result();
  const dates=[...new Set(past.map(x=>x.date))];
  if(dates.filter(d=>today-day(d)>=0&&today-day(d)<7).length>=E.weeklyTrainingLimit(s)||dates.includes(opts.now))return{...result(),restDay:true};
+ if(past.some(x=>today-day(x.date)===1&&(x.items||[]).some(r=>r.actualSets>0&&E.requiresGripRest(r.id))))return{...result(),restDay:true,spacingReason:'Recovery after snatch work. Keep today easy; the strength rotation stays queued.'};
  if((s.activities||[]).some(a=>a.status==='completed'&&a.date<=opts.now&&(today-day(a.date)<E.activityRecovery(a)||a.date===opts.now&&a.replacesStrength!==false)))return{...result(),restDay:true};
- const seen=id=>past.flatMap(x=>x.items||[]).some(x=>x.id===id&&x.actualSets>0);
+ const seen=id=>past.flatMap(x=>x.items||[]).some(x=>x.id===id&&x.actualSets>0)||familiarFoundations(s,opts).includes(id)&&familiarAllowed(s,id,opts);
  const teaching=developmentState(s,opts),ids=BASE.map(id=>teaching.variants.get(id)||id).filter(id=>requested(s,id));
  const wantedPairs=PAIRS.filter(id=>enabled(s,id)&&(E.MOVES[id].requires||[]).every(k=>s.skills?.[k]===true));
  const supporting=E.supportingMoves(s,wantedPairs,opts).filter(id=>active(id)&&(!E.MOVES[id].bodyweight||id==='hingePractice'));
@@ -138,7 +194,7 @@ function plan(state,opts={}){
  const replaces={doubleClean:'clean',doubleDeadlift:'swing',doubleSwing:'swing',doublePress:'press',doubleSquat:'squat',doubleClubSwingClean:'front',doubleClubPullover:'cast',doubleClubTechnicalSwipe:'cast'};
  for(const id of wantedPairs){
   const base=replaces[id],parents=E.MOVES[id].practicePrereqs||[];
-  if((seen(id)||base&&E.stateFor(s,base,opts).phase==='ready')&&parents.every(p=>E.practiceEvidence(s,p,opts).ready)&&E.prescription(s,id,opts).sets>0){
+  if((seen(id)||base&&E.stateFor(s,base,opts).phase==='ready')&&parents.every(p=>E.practiceEvidence(s,p,opts).ready)&&pairedCapacity(s,id,E.prescription(s,id,opts).weight,opts)&&E.prescription(s,id,opts).sets>0){
    const at=ids.findIndex(x=>x===base||DEVELOPMENT.some(d=>d.id===x&&d.base===base));if(at>=0)ids.splice(at,1);if(id==='doubleSwing'){const previous=ids.indexOf('doubleDeadlift');if(previous>=0)ids.splice(previous,1);}ids.push(id);
   }
  }
@@ -147,8 +203,8 @@ function plan(state,opts={}){
  const extra=teaching.primary?{id:teaching.primary}:null;if(extra&&!ids.includes(extra.id))ids.push(extra.id);
  const projectedLast=id=>projected.findLast(x=>x.ids.includes(id));
  const last=id=>{const x=projectedLast(id)||past.findLast(x=>(x.items||[]).some(y=>y.id===id&&y.actualSets>0));return x?day(x.date):-Infinity;};
- const older=[...teaching.attempts.keys()].filter(id=>requested(s,id)&&!E.MOVES[id].complex&&!ids.includes(id)&&id!==extra?.id).sort((a,b)=>last(a)-last(b));
- const requiredSupport=E.supportingMoves(s,ids,opts),upkeep=[...new Set([...requiredSupport,...E.supportingMoves(s,older.slice(0,1),opts),...older])];
+ const older=[...teaching.attempts.keys()].filter(id=>BASE.includes(id)&&requested(s,id)&&!E.MOVES[id].complex&&!ids.includes(id)&&id!==extra?.id&&!(GETUP_ROUTE.includes(id)&&GETUP_ROUTE.indexOf(id)<GETUP_ROUTE.indexOf(teaching.variants.get('getup')))).sort((a,b)=>last(a)-last(b));
+ const upcoming=DEVELOPMENT.find(d=>requested(s,d.id)&&!teaching.attempts.has(d.id)&&d.parents.every(parent=>E.records(s,parent,opts).filter(E.progressionCredit).length>=2));const developmentSupport=upcoming?E.supportingMoves(s,[upcoming.id],opts):[];const requiredSupport=[...new Set([...developmentSupport,...E.supportingMoves(s,ids,opts)])],upkeep=[...new Set([...requiredSupport,...E.supportingMoves(s,older.slice(0,1),opts),...older])];
  const maintenance=upkeep.find(id=>(requested(s,id)||requiredSupport.includes(id)&&active(id)&&!E.MOVES[id].bodyweight&&E.availableWorkingLoads(s,id).length>0)&&!ids.includes(id)&&E.prescription(s,id,opts).sets>0&&E.stateFor(s,id,opts).weight>0);if(maintenance)ids.push(maintenance);
  ids.sort((a,b)=>last(a)-last(b)||BASE.indexOf(a)-BASE.indexOf(b));
  // Finish one short return/qualification follow-up rather than endlessly
@@ -160,7 +216,7 @@ function plan(state,opts={}){
  if(pref.useComplexes!==false)for(const [id,m] of Object.entries(E.MOVES))if(m.complex&&enabled(s,id)&&!seen(id)&&E.stateFor(s,id,opts).weight<=0){
   const parents=m.practicePrereqs||m.sequence||[];
   if(!parents.length||!parents.every(p=>E.practiceEvidence(s,p,opts).ready))continue;
-  const ceiling=Math.min(...parents.map(p=>E.stateFor(s,p,opts).weight)),loads=E.availableWorkingLoads(s,id).filter(w=>w<=ceiling);
+  const ceiling=Math.min(...parents.map(p=>Math.min(E.stateFor(s,p,opts).weight,E.practiceEvidence(s,p,opts).controlledWeight||0))),loads=E.availableWorkingLoads(s,id).filter(w=>w<=ceiling);
   if(!loads.length)continue;const weight=Math.min(...loads);
   const trial=E.setInitialLoad(s,id,weight);
   if(E.prescription(trial,id,opts).sets>0){s=trial;initialComplex.set(id,{id,type:'initialLoad',weight});}
@@ -168,36 +224,62 @@ function plan(state,opts={}){
  // Completing a cycle is not a perpetual scheduling override. Prioritize an
  // actual next action; otherwise keep the alternating foundation/skill turns.
  if(extra&&(teaching.pending===extra.id&&!projectedLast(extra.id)||turn%2===1||nextPrescription(s,extra.id,opts).action)){const at=ids.indexOf(extra.id);if(at>=0)ids.splice(at,1);ids.unshift(extra.id);}
- const custom=Object.entries(E.MOVES).filter(([id,m])=>m.custom&&enabled(s,id)&&m.practicePrereqs.every(p=>E.practiceEvidence(s,p,opts).ready)&&E.prescription(s,id,opts).sets>0&&E.stateFor(s,id,opts).weight>0).map(([id])=>({id,ready:true}));
- const options=pref.useComplexes===false?[]:[...custom,...E.complexityOptions({...s,trainingPreferences:{...pref,useKb:pref.useKb!==false||pref.useDoubleKb===true}},opts)].filter(x=>x.ready&&enabled(s,x.id));
+ const pairedGrind=[teaching.variants.get('clean'),teaching.variants.get('press'),extra?.id].some(id=>['doubleClean','doublePress'].includes(id));const coreCleanPress=!pairedGrind&&enabled(s,'complexCleanPress')&&E.stateFor(s,'complexCleanPress',opts).weight>0&&E.prescription(s,'complexCleanPress',opts).sets>0;
+ if(coreCleanPress){for(const id of ['clean','press']){const at=ids.indexOf(id);if(at>=0)ids.splice(at,1);}if(!ids.includes('complexCleanPress'))ids.push('complexCleanPress');}
+ const custom=Object.entries(E.MOVES).filter(([id,m])=>m.custom&&enabled(s,id)&&m.practicePrereqs.every(p=>E.practiceEvidence(s,p,{...opts,forMovement:id}).ready)&&E.prescription(s,id,opts).sets>0&&E.stateFor(s,id,opts).weight>0).map(([id])=>({id,ready:true}));
+ const options=pref.useComplexes===false?[]:[...custom,...E.complexityOptions({...s,trainingPreferences:{...pref,useKb:pref.useKb!==false||pref.useDoubleKb===true}},opts)].filter(x=>x.ready&&enabled(s,x.id)&&!(coreCleanPress&&x.id==='complexCleanPress'));
+ if(options.length>1){const lastComplex=past.flatMap(x=>x.items||[]).findLast(r=>r.actualSets>0&&options.some(x=>x.id===r.id)),current=lastComplex&&options.find(x=>x.id===lastComplex.id);let rotate=false;if(current){const own=E.records(s,current.id,opts).filter(r=>r.actualSets>0),a=own.at(-1),b=own.at(-2);rotate=!!b&&E.progressionCredit(a)&&a.weight>b.weight||E.advancementReview(s,current.id,opts).eligible&&!nextPrescription(s,current.id,opts).action;}options.sort((a,b)=>current&&!rotate?Number(b.id===current.id)-Number(a.id===current.id):last(a.id)-last(b.id));options.splice(1);}
  if(options.length&&turn%3===2){options.sort((a,b)=>last(a.id)-last(b.id));ids.unshift(options[0].id);}
  // Conditioning is an emphasis within the same coach, not a competing program.
  // One eligible conditioning task every other workout; other slots retain basics.
- const conditioning=pref.coachGoal==='conditioning'&&turn%2===1&&opts.readiness!=='low';
- const conditioningIds=new Set(['snatch',...options.map(x=>x.id)]);
- if(conditioning){const candidates=[...(seen('snatch')&&E.prescription(s,'snatch',opts).sets>0?['snatch']:[]),...options.map(x=>x.id)].sort((a,b)=>last(a)-last(b));if(candidates.length)ids.unshift(candidates[0]);}
+ const tomorrow=new Date((today+1)*86400000).toISOString().slice(0,10),schedule=E.trainingSchedule(s),snatchWindow=schedule.mode==='flexible'?E.weeklyTrainingLimit(s)<=3:!E.isTrainingDay(s,tomorrow,[...projected.map(x=>x.date),opts.now]);
+ const conditioning=(mix.due||budget.total===30)&&opts.readiness!=='low';
+ const conditioningIds=new Set(['snatch',...options.map(x=>x.id)]);let conditioningCompanion=null;
+ const lastConditioningMain=id=>{const forecast=projected.findLast(x=>x.conditioningMain===id),actual=past.findLast(x=>x.plan?.coach?.conditioningMain===id&&(x.items||[]).some(r=>r.id===id&&r.actualSets>0));return forecast?day(forecast.date):actual?day(actual.date):-Infinity;};
+ if(conditioning){const candidates=[...(snatchWindow&&enabled(s,'snatch')&&seen('snatch')&&E.prescription(s,'snatch',opts).sets>0?['snatch']:[]),...options.map(x=>x.id)].filter(id=>(!E.requiresGripRest(id)||snatchWindow)&&['volume','density','milestone','reentry','recovery','rebuild','deload'].includes(E.prescription(s,id,opts).mode));if(!candidates.length&&budget.total===30&&(practice('swing').ready||familiarFoundations(s,opts).includes('swing')&&familiarAllowed(s,'swing',opts))&&enabled(s,'swing'))candidates.push('swing');candidates.sort((a,b)=>lastConditioningMain(a)-lastConditioningMain(b)||last(a)-last(b));if(candidates.length){conditioningMain=candidates[0];conditioningCompanion=budget.total>30?candidates.find(id=>id!==conditioningMain):null;sessionKind='conditioning';ids.unshift(conditioningMain);}}
+ if(conditioningMain){const primary=E.MOVES[conditioningMain],aux=(primary.sequence||[]).some(x=>E.MOVES[x]?.family==='press')?['row','squat','cast']:['squat','getup','cast','row'];const companion=conditioningCompanion||aux.find(id=>id!==conditioningMain&&enabled(s,id)&&!primary.sequence?.includes(id)&&E.prescription(s,id,opts).sets>0);if(companion)ids.splice(1,0,companion);}
+ const strengthTurn=past.filter(x=>x.plan?.coach?.kind!=='conditioning').length+projected.filter(x=>x.kind!=='conditioning').length,pair=strengthTurn%2===0?'A':'B';
+ if(!conditioningMain){
+  const variant=base=>extra&&DEVELOPMENT.some(d=>d.id===extra.id&&d.base===base)?extra.id:teaching.variants.get(base)||base;const primaryA=[variant('swing'),variant('getup')],primaryB=coreCleanPress?['complexCleanPress',variant('squat')]:[variant('clean'),variant('press'),variant('squat')];
+  const wantedPair=pair==='A'?primaryA:primaryB,eligiblePair=wantedPair.filter(id=>requested(s,id)&&E.prescription(s,id,opts).sets>0&&E.stateFor(s,id,opts).weight>0),repairPair=E.supportingMoves(s,wantedPair,opts).filter(id=>active(id)&&E.prescription(s,id,opts).sets>0&&E.stateFor(s,id,opts).weight>0).at(-1),clubs=ids.filter(id=>E.MOVES[id].gear==='club').sort((a,b)=>last(a)-last(b));if(repairPair&&!eligiblePair.includes(repairPair))eligiblePair.push(repairPair);
+  if(eligiblePair.length>=2){const offset=Math.floor(strengthTurn/2)%eligiblePair.length;eligiblePair.push(...eligiblePair.splice(0,offset));}eligiblePair.sort((a,b)=>Number(past.some(x=>today-day(x.date)<2&&(x.items||[]).some(r=>r.actualSets>0&&repeatedTask(r.id,a))))-Number(past.some(x=>today-day(x.date)<2&&(x.items||[]).some(r=>r.actualSets>0&&repeatedTask(r.id,b)))));
+  const order=clubs.length&&eligiblePair.length&&strengthTurn%3===2?[clubs[0],...eligiblePair]:eligiblePair,opposite=new Set(pair==='A'?primaryB:primaryA),tail=eligiblePair.length?ids.filter(id=>!opposite.has(id)):ids;
+  ids.splice(0,ids.length,...new Set([...order,...clubs,...tail]));
+ }
+ const retentionCandidates=!conditioningMain?['snatch',...options.map(x=>x.id)].filter(id=>(id!=='snatch'||snatchWindow)&&enabled(s,id)&&E.records(s,id,opts).filter(E.progressionCredit).length>=2&&today-last(id)>=Math.max(3,(s.trainingDefaults?.reentryDays??14)-4)&&E.prescription(s,id,opts).sets>0).sort((a,b)=>last(a)-last(b)):[],retentionCandidate=retentionCandidates[0]||null;
+ if(retentionCandidate)ids.splice(Math.min(1,ids.length),0,retentionCandidate);
  const breadth=BASE.filter(id=>practice(id).ready).length;
  const beginner=(pref.experience||(!past.length?'beginner':'familiar'))==='beginner'&&breadth<3;
  const limit=beginner?2:budget.total<=30?2:budget.total<=45?3:4;
  for(const id of [...new Set(ids)]){
   if(items.length>=limit)break;
-  if(conditioning&&conditioningIds.has(id)&&items.some(x=>conditioningIds.has(x.id)))continue;
+  if(E.requiresGripRest(id)&&!snatchWindow)continue;
+  if(conditioning&&conditioningIds.has(id)&&items.some(x=>conditioningIds.has(x.id))&&(budget.total<=30||items.filter(x=>conditioningIds.has(x.id)).length>=2))continue;
+  if(familiarFoundations(s,opts).includes(id)&&!familiarAllowed(s,id,opts))continue;
   const m=E.MOVES[id],pattern=key=>DEVELOPMENT.find(d=>d.id===key)?.base||key;
   if(items.some(x=>pattern(x.id)===pattern(id)))continue;
+  if(m.gear==='kb'&&items.some(x=>E.MOVES[x.id].gear==='kb'&&repeatedTask(x.id,id)))continue;
   if(items.some(x=>x.id===id||E.MOVES[x.id].sequence?.includes(id)||m.sequence?.includes(x.id)))continue;
   // Repeated demands on consecutive days become reduced, non-advancing work.
-  const overlap=past.some(x=>today-day(x.date)<2&&(x.items||[]).some(y=>y.actualSets>0&&E.movementDemands(y.id).some(k=>E.movementDemands(id).includes(k))));
-  const doseOpts={...opts,readiness:overlap?'low':opts.readiness},current=id===maintenance?{rx:E.prescription(s,id,doseOpts),action:null}:nextPrescription(s,id,doseOpts);const rx=current.rx;
+  const overlap=past.some(x=>today-day(x.date)<2&&(x.items||[]).some(y=>y.actualSets>0&&repeatedTask(y.id,id)))||projected.some(x=>today-day(x.date)<2&&x.ids.some(previous=>repeatedTask(previous,id)));
+  const doseOpts={...opts,readiness:overlap?'low':opts.readiness},shortMain=id===conditioningMain&&budget.total===30;
+  let current=id===maintenance||shortMain||id===retentionCandidate?{rx:E.prescription(s,id,doseOpts),action:null}:nextPrescription(s,id,doseOpts),rx=current.rx;
+  const available=budget.main-used-transition(items.at(-1));
+  if(id===retentionCandidate){rx=fitDose(rx,Math.min(6,available),'supportingDose');current={rx,action:null};}
+  else if(shortMain){rx=fitDose(rx,Math.min(6,available),'conditioningDose',id==='swing'&&rx.reps<=20);current={rx,action:null};}
+  else if(items.length&&cost(rx)>available&&(conditioningMain||id===maintenance||['press:squat','squat:press','complexCleanPress:squat','swing:getup','getup:swing'].includes(items[0].id+':'+id))){rx=fitDose(E.prescription(s,id,doseOpts),available,'supportingDose');current={rx,action:null};}
   if(rx.sets<1||!m.bodyweight&&rx.weight<=0){blocked.push({id,reason:rx.weight<=0?'Choose a familiar owned starting load.':rx.reason});continue;}
   const required=cost(rx)+transition(items.at(-1));if(used+required>budget.main+1e-8){timeBlocked.push({id,role:id===maintenance?'maintenance':id===extra?.id?'development':'foundation',requiredMainMinutes:cost(rx),minimumTotalMinutes:Math.ceil(cost(rx)+budget.warmup+budget.cooldown),cannotFitAlone:cost(rx)>budget.main});continue;}
-  items.push(E.MOVES[id].bodyweight||!enabled(s,id)?{...rx,role:'primer'}:id===maintenance?{...rx,role:'maintenance'}:rx);used+=required;if(initialComplex.has(id))actions.push(initialComplex.get(id));if(current.action)actions.push(current.action);
+  items.push(E.MOVES[id].bodyweight||!enabled(s,id)?{...rx,role:'primer'}:id===maintenance||id===retentionCandidate?{...rx,role:'maintenance'}:rx);used+=required;if(methodActions.has(id))actions.push(methodActions.get(id));if(initialComplex.has(id))actions.push(initialComplex.get(id));if(current.action)actions.push(current.action);
  }
+ if(conditioningMain&&!items.some(x=>x.id===conditioningMain)){sessionKind='strength';conditioningMain=null;}
  if(items.length&&!items.some(x=>!E.MOVES[x.id].bodyweight)){items.length=0;actions.length=0;used=0;}
  return result();
 }
 function prepare(s,p,opts={}){
  E.useState?.(s); opts={...opts,now:iso(opts.now)};opts.readiness??=E.readinessFor(s,opts.now);
- let next=s;for(const a of p.coach?.actions||[]){if(!p.items.some(x=>x.id===a.id))throw Error('Progression action must belong to prescribed work');if(a.type==='density')next=E.chooseCycle(next,a.id,'density',opts);else if(a.type==='load')next=selectOfferedLoad(next,a.id,a.weight,opts);else if(a.type==='wave')next=prepareWave(next,a.id,a.lightWeight,a.heavyWeight,opts);else if(a.type==='initialLoad')next=E.setInitialLoad(next,a.id,a.weight);else throw Error('Unknown coach action');const written=p.items.find(x=>x.id===a.id),expected=E.prescription(next,a.id,opts);if(['weight','sets','reps','rest','profile','policyKey'].some(k=>written[k]!==expected[k]))throw Error('Coach action disagrees with the written method');}return next;
+ let next=s;const touched=new Set(),initialLoads=new Set();for(const a of p.coach?.actions||[]){if(!p.items.some(x=>x.id===a.id))throw Error('Progression action must belong to prescribed work');touched.add(a.id);if(a.type==='method')next=applyMethod(next,a.id,a.profile,opts);else if(a.type==='density')next=E.chooseCycle(next,a.id,'density',opts);else if(a.type==='load')next=selectOfferedLoad(next,a.id,a.weight,opts);else if(a.type==='wave')next=prepareWave(next,a.id,a.lightWeight,a.heavyWeight,opts);else if(a.type==='initialLoad'){next=E.setInitialLoad(next,a.id,a.weight);initialLoads.add(a.id);}else throw Error('Unknown coach action');}
+ for(const id of touched){const written=p.items.find(x=>x.id===id),expected=E.prescription(next,id,{...opts,readiness:written.mode==='recovery'?'low':opts.readiness}),comparison=written.mode==='time-fit'&&(written.conditioningDose||written.supportingDose)?{...written,...written.cycleTarget}:written;if(['weight','sets','reps','rest','profile','policyKey'].some(k=>comparison[k]!==expected[k]))throw Error('Coach action disagrees with the written method');}return next;
 }
 // A manual lower load is not earned progression. Begin a fresh comparison and
 // retain every original prescription/actual; never re-award an old lower cycle.
@@ -275,12 +357,16 @@ function configure(s,c){
  for(const key of ['kb','pairs','club','clubPairs'])if(!valid(c[key]))throw Error('Enter positive owned loads up to 100 in the stated units');
  if(c.pairs.some(x=>!c.kb.includes(x))||c.clubPairs.some(x=>!c.club.includes(x)))throw Error('Matched pair weights must also be owned single-tool loads');
  if(!['beginner','familiar','experienced'].includes(c.experience)||!Number.isInteger(c.daysPerWeek)||c.daysPerWeek<1||c.daysPerWeek>7)throw Error('Choose experience and 1–7 training days');
+ if(c.conditioningShare!==undefined&&(!Number.isInteger(c.conditioningShare)||c.conditioningShare<0||c.conditioningShare>100))throw Error('Choose a conditioning share from 0 to 100');
  E.timeBudget(c.minutes);const schedule=E.updatedTrainingSchedule(s,c.daysPerWeek,c.schedule);
  const clubRole=c.clubRole??s.trainingPreferences?.clubRole??'training',coachGoal=c.coachGoal??s.trainingPreferences?.coachGoal??'balanced',clubWarmup=c.clubWarmup??s.trainingPreferences?.clubWarmup??{weight:0,confirmed:false};
  if(!['training','warmup'].includes(clubRole)||!['balanced','conditioning'].includes(coachGoal))throw Error('Choose a training emphasis and one club role');
  if(clubRole==='warmup'&&!c.useKb&&!c.useDoubleKb)throw Error('Choose a kettlebell training option when clubs are warmup only');
  if(clubRole==='warmup'&&clubWarmup.weight>0&&(!clubWarmup.confirmed||!c.club.includes(clubWarmup.weight)))throw Error('Confirm a familiar easy owned club load, or use unloaded preparation');
- let next={...s,equipment:{...s.equipment,kb:unique(c.kb),pairs:unique(c.pairs),club:unique(c.club),clubPairs:unique(c.clubPairs),maxKbKg:Math.max(1,...c.kb),maxClubLb:Math.max(1,...c.club)},defaultMinutes:c.minutes,trainingPreferences:{...s.trainingPreferences,experience:c.experience,daysPerWeek:c.daysPerWeek,...(schedule!==undefined?{schedule}:{}),clubRole,coachGoal,clubWarmup,useKb:c.useKb,useClub:c.useClub,useDoubleKb:c.useDoubleKb,useDoubleClub:c.useDoubleClub,focus:'balanced',skillSessions:false,useBodyweight:false}};
+ const familiar=c.familiarFoundations;
+ if(familiar!==undefined&&(!Array.isArray(familiar)||new Set(familiar).size!==familiar.length||familiar.some(id=>!FOUNDATIONS.some(f=>f.id===id))))throw Error('Choose supported single-tool foundational movements');
+ let skills={...s.skills};if(familiar!==undefined){const old=s.trainingPreferences?.familiarFoundations||[],selected=new Set(FOUNDATIONS.filter(f=>familiar.includes(f.id)).flatMap(f=>f.skills));for(const key of FOUNDATIONS.filter(f=>old.includes(f.id)).flatMap(f=>f.skills))if(!selected.has(key))skills[key]=false;for(const key of selected)skills[key]=true;}
+ let next={...s,skills,equipment:{...s.equipment,kb:unique(c.kb),pairs:unique(c.pairs),club:unique(c.club),clubPairs:unique(c.clubPairs),maxKbKg:Math.max(1,...c.kb),maxClubLb:Math.max(1,...c.club)},defaultMinutes:c.minutes,trainingPreferences:{...s.trainingPreferences,...(familiar!==undefined?{familiarFoundations:familiar.slice()}:{}),...(c.conditioningShare!==undefined?{conditioningShare:c.conditioningShare}:{}),experience:c.experience,daysPerWeek:c.daysPerWeek,...(schedule!==undefined?{schedule}:{}),clubRole,coachGoal,clubWarmup,useKb:c.useKb,useClub:c.useClub,useDoubleKb:c.useDoubleKb,useDoubleClub:c.useDoubleClub,focus:'balanced',skillSessions:false,useBodyweight:false}};
  for(const [id,m] of Object.entries(E.MOVES))if(active(id)&&!m.bodyweight&&!m.complex&&!E.records(next,id).some(x=>x.actualSets>0)&&E.stateFor(next,id).weight<=0){
   const load=m.gear==='kb'?c.startKb:c.startClub;
   if(load>0&&E.availableWorkingLoads(next,id).includes(load))next=E.setInitialLoad(next,id,load);
@@ -290,5 +376,5 @@ function configure(s,c){
 }
 function calendar(C){return{...C,project:(s,now,end,opts={})=>C.project(view(s),now,end,{...opts,planner:plan}),week:(s,now,start,opts={})=>C.week(view(s),now,start,{...opts,planner:plan}),key:(s,...args)=>C.key(view(s),...args)};}
 function notebook(N){return{...N,cycle:(s,...args)=>N.cycle(view(s),...args)};}
-return{focusBreakdown,trainingEnabled:(s,id)=>{E.useState?.(s);return enabled(s,id);},DEVELOPMENT,development,beginDevelopment,techniqueReview,confirmTechnique,active,modality,view,plan,prepare,recordedLoads,contextualLoadReview,chooseContextualLoad,loadReview,replaceLoad,configure,starters,calendar,notebook};
+return{FOUNDATIONS,familiarFoundations,pairedCapacity,conditioningShare,mixPosition,focusBreakdown,trainingEnabled:(s,id)=>{E.useState?.(s);return enabled(s,id);},DEVELOPMENT,development,beginDevelopment,techniqueReview,confirmTechnique,active,modality,view,plan,prepare,recordedLoads,contextualLoadReview,chooseContextualLoad,loadReview,replaceLoad,configure,starters,calendar,notebook};
 });

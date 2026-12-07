@@ -16,8 +16,8 @@
     "principlesReconciledThisBatch": 10,
     "operationalMovements": 55,
     "partialInstructions": 16,
-    "distinctProfiles": 22,
-    "movementProfileRoutes": 66
+    "distinctProfiles": 25,
+    "movementProfileRoutes": 70
   },
   "reviewUnits": [
     {
@@ -2572,6 +2572,10 @@
       "profile": "wave"
     },
     {
+      "movement": "swing",
+      "profile": "swingVolume"
+    },
+    {
       "movement": "squat",
       "profile": "legacy"
     },
@@ -2640,12 +2644,24 @@
       "profile": "grind"
     },
     {
+      "movement": "doublePress",
+      "profile": "pairedVolume"
+    },
+    {
       "movement": "doubleSquat",
       "profile": "grind"
     },
     {
+      "movement": "doubleSquat",
+      "profile": "pairedVolume"
+    },
+    {
       "movement": "complexCleanPress",
       "profile": "legacy"
+    },
+    {
+      "movement": "complexCleanPress",
+      "profile": "reverseLadder"
     },
     {
       "movement": "complexCleanSquatPress",

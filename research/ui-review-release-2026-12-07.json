@@ -1,0 +1,59 @@
+{
+  "scope": "Verified local UI/coaching candidate; preview deployment verified separately after push",
+  "node": {
+    "files": 124,
+    "passed": 124,
+    "failed": 0
+  },
+  "browser": {
+    "filesIncludingGenerator": 17,
+    "passed": 17,
+    "failed": 0
+  },
+  "fiveYear": {
+    "appointments": 782,
+    "strengthWorkouts": 671,
+    "mobilitySessions": 111,
+    "mobilityWeeks": 37,
+    "strength45": 560,
+    "strength30": 111,
+    "extraShortDays": 60,
+    "shortWeeksScheduled": 21,
+    "shortWeeksReplacedByMobility": 4,
+    "manualReducedMovementRecords": 56,
+    "earnedLoadOffers": 71,
+    "emptyStrengthDays": 0,
+    "declinedClubTechniqueReviews": 108,
+    "reentryMovementRecords": 294,
+    "totalMovementRecords": 1750,
+    "movementCount": 22,
+    "backupBytes": 7890769,
+    "capacityAtEnd": {
+      "kbKg": 19.326120000000007,
+      "clubLb": 20
+    },
+    "previewBytes": 5045250
+  },
+  "chromiumHistory": {
+    "asOf": "2026-12-04",
+    "imported": {
+      "sessions": 671,
+      "activities": 111,
+      "bytes": 3831210
+    },
+    "previousHistoryPreserved": true,
+    "restoredHistoryCount": 672,
+    "nextStartEnabled": true,
+    "nextWorkoutStarted": true,
+    "nextWorkoutSaved": true,
+    "savedHistoryCountAfterAttempt": 672,
+    "alerts": [],
+    "errors": []
+  },
+  "storage": "New records only; lossless codec; expanded v33 exports; unmarked legacy records unchanged",
+  "limits": [
+    "No production/main promotion",
+    "Physical technique and installed Android require hands-on acceptance",
+    "No exhaustive whole-transcript integration certification"
+  ]
+}

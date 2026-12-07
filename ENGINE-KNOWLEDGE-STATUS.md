@@ -1,5 +1,18 @@
 # Focused engine status
 
+## Current focused UI/coaching review — 2026-12-07
+
+The unified coaching/UI batch passed 124 Node/check files and 16 browser suites.
+The fresh five-year replay reaches get-ups and snatch density work; isolated
+Chromium saves/reloads workout 672 with the earlier 671 workouts unchanged.
+Source A/B/C composition, familiar foundations, independent source-specific
+methods and the shared timer are covered. See DEVELOPMENT-STATUS.md and
+research/ui-review-release-2026-12-07.json for the current receipt. Older findings
+below describe prior checkpoints; they do not override the current receipt.
+Physical technique and installed-device acceptance remain hands-on checks.
+
+## Previous checkpoints
+
 Verified future-calendar repair: two-week forecasts now rotate currently ready
 movements instead of repeating today's workout. Provisional IDs/dates affect
 selection only; they do not qualify skills, increase loads or advance cycles.

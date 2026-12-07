@@ -19,7 +19,7 @@ The supplied audit reports 505 master + 214 independent completions. All 214 jou
 
 | ID | Profile | Instruction coverage | Instruction sources |
 |---|---|---|---|
-| swing | legacy; optional wave | reviewed outline | #299 |
+| swing | legacy; optional wave, swingVolume | reviewed outline | #299 |
 | squat | legacy; optional wave | reviewed outline | #304 |
 | press | legacy; optional wave | reviewed outline | #292 |
 | row | legacy; optional wave | reviewed outline | #424 |
@@ -29,9 +29,9 @@ The supplied audit reports 505 master + 214 independent completions. All 214 jou
 | circles | legacy; optional club | reviewed outline | #237, #238 |
 | front | legacy; optional club | app-authored practical guidance; source/video verification pending | Unmapped |
 | snatch | snatch | partial: source-backed staged progression; ballistic timing requires video verification | #413 |
-| doublePress | grind | partial: sourced clean and press prerequisites; technique still needs visual verification | #152, #365, #368 |
-| doubleSquat | grind | reviewed outline | #186 |
-| complexCleanPress | legacy | partial: combined technique outline; dose/rest are app defaults and visual review remains necessary | #295 |
+| doublePress | grind; optional pairedVolume | partial: sourced clean and press prerequisites; technique still needs visual verification | #152, #365, #368 |
+| doubleSquat | grind; optional pairedVolume | reviewed outline | #186 |
+| complexCleanPress | legacy; optional reverseLadder | partial: combined technique outline; dose/rest are app defaults and visual review remains necessary | #295 |
 | complexCleanSquatPress | legacy | partial: source-taught sequence; individual technique and transitions require visual review | #295, #305, #335, #483, #227 |
 | complexDoubleCleanSquatPress | legacy | partial: full sequence described in transcript; clearance and transitions need visual confirmation | #335 |
 | clubInsideIntro | insideIntro | reviewed outline | #596 |

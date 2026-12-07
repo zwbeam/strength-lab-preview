@@ -21,7 +21,8 @@
       "profile": "legacy",
       "availableProfiles": [
         "legacy",
-        "wave"
+        "wave",
+        "swingVolume"
       ],
       "coverage": "reviewed outline",
       "sourceIds": [
@@ -292,7 +293,8 @@
       "automatic": true,
       "profile": "grind",
       "availableProfiles": [
-        "grind"
+        "grind",
+        "pairedVolume"
       ],
       "coverage": "partial: sourced clean and press prerequisites; technique still needs visual verification",
       "sourceIds": [
@@ -327,7 +329,8 @@
       "automatic": true,
       "profile": "grind",
       "availableProfiles": [
-        "grind"
+        "grind",
+        "pairedVolume"
       ],
       "coverage": "reviewed outline",
       "sourceIds": [
@@ -360,7 +363,8 @@
       "automatic": true,
       "profile": "legacy",
       "availableProfiles": [
-        "legacy"
+        "legacy",
+        "reverseLadder"
       ],
       "coverage": "partial: combined technique outline; dose/rest are app defaults and visual review remains necessary",
       "sourceIds": [

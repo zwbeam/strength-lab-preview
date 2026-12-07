@@ -8,6 +8,13 @@ conflicting block/curriculum architecture. Focus: single/double kettlebells and
 heavy clubs, simple stationary bodyweight support, automatic programming and
 protected preparation/cooldown. Preserve training data and research.
 
+## Current preview UI review
+
+The unified coaching/UI batch is described in [DEVELOPMENT-STATUS.md](DEVELOPMENT-STATUS.md).
+Train contains the current workout; Log contains calendar/Tetris and progress;
+Settings contains equipment, familiarity, schedule and conditioning share.
+[Open the DEV preview](https://zwbeam.github.io/strength-lab-preview/). Production is unchanged.
+
 ## Recovery checkpoint
 
 The fundamental-reset recovery tag is `pre-fundamental-reset-2026-12-04` (`4b95660`). Later verified preview commits remain recoverable through Git. These code checkpoints do not contain personal browser training data.

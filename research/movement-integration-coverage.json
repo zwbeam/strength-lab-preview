@@ -13,7 +13,8 @@
       "profile": "legacy",
       "availableProfiles": [
         "legacy",
-        "wave"
+        "wave",
+        "swingVolume"
       ],
       "sourceIds": [
         299
@@ -231,7 +232,8 @@
       ],
       "profile": "grind",
       "availableProfiles": [
-        "grind"
+        "grind",
+        "pairedVolume"
       ],
       "sourceIds": [
         152,
@@ -258,7 +260,8 @@
       ],
       "profile": "grind",
       "availableProfiles": [
-        "grind"
+        "grind",
+        "pairedVolume"
       ],
       "sourceIds": [
         186
@@ -281,7 +284,8 @@
       ],
       "profile": "legacy",
       "availableProfiles": [
-        "legacy"
+        "legacy",
+        "reverseLadder"
       ],
       "sourceIds": [
         295

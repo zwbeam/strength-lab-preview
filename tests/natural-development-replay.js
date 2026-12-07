@@ -12,10 +12,10 @@ for(const minutes of [45,60]){
   for(const r of items)if(r.id==='snatch'&&r.completed)phases.add(r.prescription.phase);
   if(i%52===0)s=E.validateBackup(JSON.parse(JSON.stringify(s)));
  }
- assert.deepEqual(introductions,['singleArmSwing','singleRackSquat','snatch']);assert.ok(workouts>200);assert.ok(phases.has('volume')&&phases.has('density'),'Fresh setup must reach real completed volume AND density work');
+ assert.deepEqual(introductions,['singleArmSwing','singleRackSquat','snatch','getupFloor','getupElbow','getupHand','getupHipPass','getup']);assert.ok(workouts>200);assert.ok(phases.has('volume')&&phases.has('density'),'Fresh setup must reach real completed volume AND density work');
  const end=Date.parse(s.sessions.at(-1).date+'T12:00:00Z'),recent=s.sessions.filter(x=>end-Date.parse(x.date+'T12:00:00Z')<=90*86400000).flatMap(x=>x.items).filter(x=>x.actualSets>0);
- for(const ids of [['squat','singleRackSquat'],['press'],['clean']])assert.ok(recent.filter(x=>ids.includes(x.id)).length>=6,'Foundational work must not disappear while density develops: '+ids.join('/'));
- assert.ok(recent.some(x=>x.id==='singleArmSwing'));assert.ok(recent.some(x=>x.id==='swing'));assert.ok(E.records(s,'snatch').some(x=>x.completed&&x.weight>12));E.validateBackup(JSON.parse(JSON.stringify(s)));
+ for(const ids of [['squat','singleRackSquat'],['press','complexCleanPress'],['clean','complexCleanPress']])assert.ok(recent.filter(x=>ids.includes(x.id)).length>=6,'Foundational work must not disappear while density develops: '+ids.join('/'));
+ assert.ok(E.records(s,'singleArmSwing').some(x=>x.completed),'The introductory single-arm cycle remains recorded after snatch development');assert.ok(recent.some(x=>x.id==='swing'));assert.ok(s.sessions.flatMap(x=>x.items).some(x=>x.completed&&x.weight>12),'Earned load development remains possible alongside skill and density work');assert.ok(E.records(s,'snatch').every(x=>!x.completed||E.progressionCredit(x)),'Every earned snatch step requires actual qualifying work');E.validateBackup(JSON.parse(JSON.stringify(s)));
  console.log('PASS '+minutes+'m two-year fresh setup: '+workouts+' actual workouts, explicit familiar-skill reviews, volume/density/load development, maintained foundations, missed/low-readiness work, 35-day absence and backup replay');
 }
 

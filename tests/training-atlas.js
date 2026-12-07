@@ -18,7 +18,7 @@ for(const r of require('../research/training-atlas-evidence.json').sources){cons
 
 for(const map of [...D.maps,D.teaching])for(const n of map.nodes){assert.ok(n.level);assert.ok(n.videoIds.length>0&&n.videoIds.length<=8);const detail=A.detail(map.id+':'+n.id,E),hrefs=[...detail.html.matchAll(/href="([^"]+)"/g)].map(m=>m[1]);assert.deepEqual(hrefs,n.videoIds.map(id=>D.refs[id].url));assert.doesNotMatch(detail.html,/Related drills|atlas-videos|Connected branches/);}
 for(const e of D.teaching.edges){assert.ok(sources.get(e.sourceId).text.includes(e.quote));assert.ok(D.teaching.nodes.some(n=>n.id===e.from));assert.ok(D.teaching.nodes.some(n=>n.id===e.to));}
-assert.equal(D.teaching.edges.filter(e=>e.kind==='choice'&&e.from==='volume').length,3);assert.match(A.detail('single-kb:snatch',E).html,/Half snatch up/);assert.equal((A.detail('single-kb:snatch',E).html.match(/<li>/g)||[]).length,2);assert.match(html,/data-edge-from=/);assert.match(html,/fill="#70ccff"/);assert.match(html,/stroke:#93e3ad/);
+assert.equal(D.teaching.edges.filter(e=>e.kind==='choice'&&e.from==='volume').length,3);assert.match(A.detail('single-kb:snatch',E).html,/Half snatch up/);assert.equal((A.detail('single-kb:snatch',E).html.match(/<li>/g)||[]).length,3);assert.match(html,/data-edge-from=/);assert.match(html,/fill="#70ccff"/);assert.match(html,/stroke:#93e3ad/);
 console.log('PASS curated per-box videos only, teaching-stage explanations, parent navigation, visible club selectors, colored routes/arrowheads and focused teaching boxes');
 
 const integrated=A.detail('single-kb:snatch',E,id=>'<section data-test-instruction>'+id+'</section>');assert.ok(integrated.html.indexOf('data-test-instruction')<integrated.html.indexOf('<h3>Videos</h3>'));

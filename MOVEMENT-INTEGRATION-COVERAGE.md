@@ -48,7 +48,7 @@ Every row: Library → gates → inventory → schedule → prescription → act
 
 | Movement | Instruction | Gates | Equipment | Automatic route | Dose/profile |
 |---|---|---|---|---|
-| swing | reviewed outline | No additional gate | kb | abc | legacy; optional wave; app numeric choices |
+| swing | reviewed outline | No additional gate | kb | abc | legacy; optional wave, swingVolume; app numeric choices |
 | squat | reviewed outline | No additional gate | kb | abc | legacy; optional wave; app numeric choices |
 | press | reviewed outline | No additional gate | kb | abc | legacy; optional wave; app numeric choices |
 | row | reviewed outline | No additional gate | kb | abc | legacy; optional wave; app numeric choices |
@@ -58,9 +58,9 @@ Every row: Library → gates → inventory → schedule → prescription → act
 | circles | reviewed outline | No additional gate | club | abc, club | legacy; optional club; app numeric choices |
 | front | app-authored practical guidance; source/video verification pending | No additional gate | club | abc, club | legacy; optional club; app numeric choices |
 | snatch | partial: source-backed staged progression; ballistic timing requires video verification | swing, clean, overhead | kb | snatch | snatch; source example #411 |
-| doublePress | partial: sourced clean and press prerequisites; technique still needs visual verification | rack, doublePress, practice:press, practice:doubleClean | owned matched kettlebell pair, kg per bell | double | grind; source example #366 |
-| doubleSquat | reviewed outline | rack, doubleSquat, practice:singleRackSquat, practice:doubleClean | owned matched kettlebell pair, kg per bell | double | grind; source example #366 |
-| complexCleanPress | partial: combined technique outline; dose/rest are app defaults and visual review remains necessary | practice:clean, practice:press | kb | abc (conditional) | legacy; app numeric choices |
+| doublePress | partial: sourced clean and press prerequisites; technique still needs visual verification | rack, doublePress, practice:press, practice:doubleClean | owned matched kettlebell pair, kg per bell | double | grind; optional pairedVolume; source example #366 |
+| doubleSquat | reviewed outline | rack, doubleSquat, practice:singleRackSquat, practice:doubleClean | owned matched kettlebell pair, kg per bell | double | grind; optional pairedVolume; source example #366 |
+| complexCleanPress | partial: combined technique outline; dose/rest are app defaults and visual review remains necessary | practice:clean, practice:press | kb | abc (conditional) | legacy; optional reverseLadder; app numeric choices |
 | complexCleanSquatPress | partial: source-taught sequence; individual technique and transitions require visual review | practice:clean, practice:singleRackSquat, practice:press | kb | abc (conditional) | legacy; app numeric choices |
 | complexDoubleCleanSquatPress | partial: full sequence described in transcript; clearance and transitions need visual confirmation | practice:doubleSquat, practice:doublePress | owned matched kettlebell pair, kg per bell | abc (conditional) | legacy; app numeric choices |
 | clubInsideIntro | reviewed outline | clubGrip, clubInsideIntro | club | insideIntro | insideIntro; source example #596 |

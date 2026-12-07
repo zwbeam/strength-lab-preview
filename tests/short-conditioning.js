@@ -1,0 +1,18 @@
+'use strict';
+const assert=require('node:assert/strict'),E=require('../engine'),Q=require('../coach'),N=require('../notebook'),{fresh,actual}=require('./focused-coach'),{earned}=require('./contextual-load-review');
+const now='2026-06-04';
+const s=earned('snatch'),before=JSON.stringify(s),st=E.stateFor(s,'snatch',{now}),p=Q.plan(s,{now,minutes:30});
+assert.equal(p.coach.kind,'conditioning');assert.equal(p.coach.conditioningMain,'snatch');assert.equal(p.items[0].id,'snatch');assert.ok(p.items.length===2);assert.ok(p.total<=30);assert.equal(p.budget.warmup,8);assert.equal(p.budget.cooldown,10);
+const rx=p.items[0];assert.equal(rx.mode,'time-fit');assert.equal(rx.conditioningDose,true);assert.equal(rx.roundSeconds,60);assert.equal(rx.cycleTarget.sets,20);assert.ok(rx.sets<20);assert.equal(rx.weight,st.weight);assert.equal(JSON.stringify(s),before);
+const next=Q.prepare(s,p,{now});E.validateDraft({notebookVersion:1,timerVersion:3,timerMode:'manual',stage:'warmup',date:now,started:now+'T07:00:00Z',plan:p,items:N.newItems(p)},next);next.sessions.push({id:'short-conditioning',date:now,title:'Short conditioning',plan:p,items:N.records(p,actual(p))});
+const after=E.stateFor(next,'snatch',{now});assert.equal(after.stage,st.stage);assert.equal(after.weight,st.weight);assert.equal(after.stagePhase,st.stagePhase);assert.equal(next.sessions.at(-1).items[0].completed,false);assert.equal(next.sessions.at(-1).items[0].performed,true);assert.equal(E.practiceEvidence(next,'snatch',{now}).ready,true,'A controlled shorter dose maintains existing familiarity without adding qualifying exposures');
+assert.equal(E.advancementReview(next,'snatch',{now}).eligible,false,'Shorter work cannot authorize a heavier load');E.validateBackup(next);
+const swing=E.configureMovement(fresh(),'swing',{profile:'swingVolume'});swing.trainingPreferences={...swing.trainingPreferences,useDoubleKb:false,useDoubleClub:false};
+function finish(state,rx,date,id){const plan={items:[rx]};state.sessions.push({id,date,title:'Actual controlled work',plan,items:N.records(plan,actual(plan))});}
+for(let i=0;i<9;i++)finish(swing,E.prescription(swing,'swing',{now:'2026-06-01'}),'2026-06-01','swing-'+i);
+const baseline=E.stateFor(swing,'swing',{now});assert.equal(baseline.streak,1);
+const brief=Q.plan(swing,{now,minutes:30});assert.equal(brief.coach.conditioningMain,'swing');assert.equal(brief.items[0].roundSeconds,60);assert.equal(brief.items[0].mode,'time-fit');E.validateDraft({notebookVersion:1,timerVersion:3,timerMode:'manual',stage:'warmup',date:now,started:now+'T07:00:00Z',plan:brief,items:N.newItems(brief)},swing);
+finish(swing,brief.items[0],now,'short-swing');assert.equal(E.stateFor(swing,'swing',{now}).streak,1,'Supporting conditioning neither adds nor erases an earned full-dose exposure');assert.equal(E.practiceEvidence(swing,'swing',{now}).count,9);
+const unknown=fresh();assert.equal(Q.plan(unknown,{now,minutes:30}).coach.kind,'strength','Unfamiliar movements are not forced into conditioning');
+const incomplete=structuredClone(next);incomplete.sessions.at(-1).items[0].sets[0].done=false;assert.equal(E.progressionCredit(incomplete.sessions.at(-1).items[0]),false);const noPriorProof=structuredClone(incomplete);noPriorProof.sessions=noPriorProof.sessions.slice(-1);assert.equal(E.practiceEvidence(noPriorProof,'snatch',{now}).ready,false,'A partial short dose cannot establish familiarity or progression without prior actual proof');
+console.log('PASS 30-minute familiar EMOM plus companion, protected preparation, retained full target and prior exposure, no short-dose load/volume credit or unfamiliar entry');

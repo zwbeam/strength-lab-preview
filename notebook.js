@@ -4,7 +4,7 @@
 const L=typeof module==='object'&&module.exports?require('./training-language'):globalThis.TrainingLanguage;
 const copy=x=>JSON.parse(JSON.stringify(x));
 const reduced=rx=>['baseline','recovery','reentry','rebuild','deload','time-fit','review','prerequisite'].includes(rx.mode);
-function structure(rx){return rx.roundSeconds?`${rx.roundSeconds===60?'Every minute (EMOM)':`Every ${rx.roundSeconds} seconds`} · remaining round time is rest`:rx.profile==='hipDropTimed'?`Alternating hip touches · ${rx.reps} seconds total`:rx.durationScope==='total'?`Alternating single reps · ${rx.reps} seconds total under load`:rx.continuous?`Continuous sets · no inter-set rest · ${rx.betweenExercises||0}s between movements`:`Straight ${rx.timed?'timed':'rep'} sets · ${rx.rest}s rest between sets`;}
+function structure(rx){if(rx.ladder)return 'Reverse ladder '+rx.ladder.join('–')+' · alternate sides at each rung · no parking within the ladder · '+rx.rest+'s rest between ladders';return rx.roundSeconds?`${rx.roundSeconds===60?'Every minute (EMOM)':`Every ${rx.roundSeconds} seconds`} · remaining round time is rest`:rx.profile==='hipDropTimed'?`Alternating hip touches · ${rx.reps} seconds total`:rx.durationScope==='total'?`Alternating single reps · ${rx.reps} seconds total under load`:rx.continuous?`Continuous sets · no inter-set rest · ${rx.betweenExercises||0}s between movements`:`Straight ${rx.timed?'timed':'rep'} sets · ${rx.rest}s rest between sets`;}
 // Presentation of the existing four-station preparation; no new training credit.
 function warmupMovements(s,plan,opts={}){
  E.useState?.(s);const w=E.preparationFor(s,plan,opts).warmup;
@@ -45,13 +45,13 @@ function prescribedSets(rx,item){
 function confirmPrescribedSets(rx,item,opts={}){
  if(opts.confirmed!==true)throw Error('Confirm the actual prescribed work before recording sets');
  const indices=prescribedSets(rx,item);if(!indices.length)throw Error('No untouched prescribed sets remain; record changed actuals individually');
- const next=copy(item);for(const i of indices)next.sets[i]={...next.sets[i],done:true,skipped:false,leftReps:rx.reps,rightReps:rx.reps,bothSides:true,...(rx.roundSeconds?{roundSeconds:rx.roundSeconds,timingValid:true}:{}),...(rx.continuous?{continuous:true}:{})};return next;
+ const next=copy(item);for(const i of indices)next.sets[i]={...next.sets[i],done:true,skipped:false,leftReps:rx.reps,rightReps:rx.reps,bothSides:true,...(rx.roundSeconds?{roundSeconds:rx.roundSeconds,timingValid:true}:{}),...((rx.continuous||rx.withinSetContinuous)?{continuous:true}:{})};return next;
 }
 function finishItems(d,choice){
  if(!['all','partial'].includes(choice))throw Error('Choose how this workout was completed');
  return d.items.map((item,i)=>{const rx=d.plan.items[i],actual=copy(item);actual.sets.forEach(set=>{
   if(set.skipped)set.done=false;
-  else if(choice==='all'){set.done=true;if(rx.side===2&&set.bothSides===undefined)set.bothSides=true;if(rx.continuous&&set.continuous===undefined)set.continuous=true;if(rx.roundSeconds&&set.timingValid===undefined)set.timingValid=true;}
+  else if(choice==='all'){set.done=true;if(rx.side===2&&set.bothSides===undefined)set.bothSides=true;if((rx.continuous||rx.withinSetContinuous)&&set.continuous===undefined)set.continuous=true;if(rx.roundSeconds&&set.timingValid===undefined)set.timingValid=true;}
   if(set.done&&(!E.validWorkingWeight(rx.id,set.weight)||!Number.isInteger(set.reps)||set.reps<=0))throw Error(`Enter actual load and reps/seconds for ${rx.name}, or mark the set skipped`);
   if(set.done&&rx.station?.kind==='rowBar'&&(!Number.isFinite(set.stationHeightCm)||set.stationHeightCm<1||set.stationHeightCm>250||!['bent','straight'].includes(set.legPosition)))throw Error('Record the actual row-bar setup before saving');
   if(set.done&&rx.station?.kind==='stepPlatform'&&(!Number.isFinite(set.stationHeightCm)||set.stationHeightCm<1||set.stationHeightCm>100||!['alternating','static'].includes(set.stepPattern)))throw Error('Record the actual step-platform height and stepping pattern before saving');
@@ -95,9 +95,11 @@ function loadHistory(s,id,opts={}){
 }
 function cycleInsight(s,id,opts={}){
  E.useState?.(s);const st=E.stateFor(s,id,opts),rx=E.prescription(s,id,opts),p=st.policy,m=E.MOVES[id],density=st.stagePhase==='density',steps=(density?p.density:p.stages)||[],first=steps[0]||st,goal=steps.at(-1)||st,following=steps[st.stage+1],timed=!!p.timed;
- const duration=n=>n%60===0?`${n/60} min`:`${n} sec`,dose=x=>timed?`${x.sets>1?x.sets+' × ':''}${duration(x.reps)}${p.durationScope==='total'?' total under load':m.side===2?' each side':' under load'}`:`${x.sets} ${density?'rounds':'sets'} × ${x.reps} ${m.complex?'sequence'+(x.reps===1?'':'s'):'reps'}${m.side===2?' each side':''}${density&&p.roundSeconds?' · '+p.roundSeconds+'s rounds':''}`;
+ const duration=n=>n%60===0?`${n/60} min`:`${n} sec`,dose=x=>p.profile==='reverseLadder'?`${x.sets} ${x.sets===1?'ladder':'ladders'} of ${E.reverseLadder(x.reps).join('–')} · ${x.sets*x.reps} reps each side`:timed?`${x.sets>1?x.sets+' × ':''}${duration(x.reps)}${p.durationScope==='total'?' total under load':m.side===2?' each side':' under load'}`:`${x.sets} ${density?'rounds':'sets'} × ${x.reps} ${m.complex?'sequence'+(x.reps===1?'':'s'):'reps'}${m.side===2?' each side':''}${density&&p.roundSeconds?' · '+p.roundSeconds+'s rounds':''}`;
  let method=density?L.methods.density:timed?L.methods.timed:p.continuous?L.methods.continuous:L.methods.volume,short=density?`Fewer rounds · ${st.sets} → ${goal.sets}`:timed?`Build time · ${duration(st.reps)} → ${duration(goal.reps)}`:first.reps===goal.reps?`Build sets · ${st.sets} → ${goal.sets}`:`Build work · ${st.sets} × ${st.reps} → ${goal.sets} × ${goal.reps}`;
+ if(p.profile==='reverseLadder'){method='Reverse-ladder volume';short='Build ladders · '+st.sets+' × '+E.reverseLadder(st.reps).join('–');}
  let principle=density?'Keep the load controlled while fitting similar total work into fewer rounds. Compare actual work and round time, not workout count.':timed?'Build controlled time under load. Extra timer time with the weight parked is not training progress.':p.continuous?'Build more continuous sets at the same load and reps per set. Keep both sides controlled; setting the weight down changes the task.':first.reps===goal.reps?'Keep the weight and reps per set steady while building more sets. More controlled work at the same load is the improvement.':'Build the prescribed set-and-rep ladder at the same load. Compare like-for-like work rather than lifetime workout totals.';
+ if(p.profile==='reverseLadder')principle='Alternate sides at each descending rung. Keep the whole ladder continuous, then rest. Build the prescribed ladder count before moving to the next ladder length.';
  if(timed&&first.reps===goal.reps&&first.sets!==goal.sets){short=`Build timed sets · ${st.sets} → ${goal.sets}`;principle=`Keep each bout at ${duration(st.reps)} and build more controlled bouts at the same load. Record time actually spent working; idle timer time is not progress.`;}
  if(!timed&&!density&&first.sets===goal.sets&&first.reps!==goal.reps){short=`Build reps · ${st.reps} → ${goal.reps}`;principle='Keep the load and set count steady while building controlled repetitions. Complete the prescribed range before increasing the challenge.';}
  if(st.sets===goal.sets&&st.reps===goal.reps)short='Final target · '+dose(goal);
@@ -117,6 +119,7 @@ function cycleInsight(s,id,opts={}){
  let position=null;
  if(normal){
   if(density&&first.sets!==goal.sets)position={value:Math.max(0,Math.min(1,(first.sets-st.sets)/(first.sets-goal.sets))),label:`${L.labels.next}: ${st.sets} rounds → ${goal.sets} round goal`};
+  else if(p.profile==='reverseLadder')position={value:Math.min(1,(st.stage+1)/steps.length),label:`${L.labels.next}: ${dose(st)} → ${dose(goal)}`};
   else if(timed&&first.reps!==goal.reps)position={value:Math.min(1,st.reps/goal.reps),label:`${L.labels.next}: ${duration(st.reps)} of ${duration(goal.reps)}${p.durationScope==='total'?' total under load':m.side===2?' each side':' under load'}`};
   else if(first.reps===goal.reps)position={value:Math.min(1,st.sets/goal.sets),label:`${L.labels.next}: ${st.sets} of ${goal.sets} ${timed?'timed sets':'sets'} · ${timed?duration(st.reps):st.reps+' '+(m.complex?(st.reps===1?'sequence':'sequences'):'reps')}${m.side===2?' each side':''}`};
   else if(first.sets===goal.sets)position={value:Math.min(1,st.reps/goal.reps),label:`${L.labels.next}: ${st.reps} of ${goal.reps} ${m.complex?'sequences':'reps'} · ${st.sets} sets${m.side===2?' each side':''}`};

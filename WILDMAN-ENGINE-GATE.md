@@ -28,9 +28,12 @@ independent modality choices; protected preparation; built-in/custom complexes;
 maintenance and recovery; both-track heavy/light advancement; backups/history/offline.
 See research/focused-coach-evidence.md for source boundaries and test receipts.
 
-Remaining acceptance includes the reproduced five-year beginner continuity and
-large-history persistence defects in research/beginner-five-year-stress-test.md,
-plus hands-on workflow usability and installed Android/PWA behavior.
+The previously reproduced five-year beginner continuity and storage cases have
+a new focused receipt in research/ui-review-release-2026-12-07.json: full get-ups,
+snatch density, 671 strength workouts and a real browser save/reload of workout
+672. This closes that tested scenario, not every possible curriculum or storage
+capacity. Remaining acceptance includes hands-on workflow usability, physical
+technique and installed Android/PWA behavior.
 Physical technique cannot be certified by automated tests. Production still requires
 explicit approval. Unused compatibility-code extraction is nonblocking cleanup;
 it must not replace behavior verification or become an exhaustive-research gate.

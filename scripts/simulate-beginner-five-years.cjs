@@ -1,7 +1,7 @@
 /* Reproducible synthetic scenario; never merge its output with real training. */
 'use strict';
 const fs=require('node:fs'),path=require('node:path'),assert=require('node:assert/strict');
-const E=require('../engine'),Q=require('../coach'),N=require('../notebook'),C=require('../rolling-calendar');
+const J=require('../storage-journal'),E=require('../engine'),Q=require('../coach'),N=require('../notebook'),C=require('../rolling-calendar');
 const output=path.resolve(process.argv[2]||'/workspace/shared/strength-lab-five-year');fs.mkdirSync(output,{recursive:true});
 const DAY=86400000,start='2021-12-04',end='2026-12-04',firstMonday='2021-12-06';
 const timestamp=d=>Date.parse(d+'T12:00:00Z'),date=t=>new Date(t).toISOString().slice(0,10);
@@ -24,7 +24,7 @@ function actual(plan,now){
  const years=(timestamp(now)-timestamp(start))/(365.2425*DAY);
  return N.newItems(plan).map((item,i)=>{const rx=plan.items[i],gear=E.MOVES[rx.id].gear,capacity=(gear==='kb'?12:15)*1.1**years,owned=E.availableWorkingLoads(state,rx.id),weight=rx.bodyweight?0:Math.max(...owned.filter(w=>w<=Math.min(rx.weight,capacity)+1e-9));assert.ok(rx.bodyweight||Number.isFinite(weight));
   if(!rx.bodyweight&&weight<rx.weight)report.manualReductions.push({date:now,id:rx.id,prescribed:rx.weight,actual:weight,capacity});
-  return {...item,sets:item.sets.map(set=>({...set,weight,done:true,bothSides:true,leftReps:rx.reps,rightReps:rx.reps,...(rx.continuous?{continuous:true}:{}),...(rx.roundSeconds?{roundSeconds:rx.roundSeconds,timingValid:true}:{})}))};
+  return {...item,sets:item.sets.map(set=>({...set,weight,done:true,bothSides:true,leftReps:rx.durationScope==='total'?Math.max(1,rx.weakSide==='right'?Math.floor(rx.reps/60):Math.ceil(rx.reps/60)):rx.reps,rightReps:rx.durationScope==='total'?Math.max(1,rx.weakSide==='right'?Math.ceil(rx.reps/60):Math.floor(rx.reps/60)):rx.reps,...((rx.continuous||rx.withinSetContinuous)?{continuous:true}:{}),...(rx.roundSeconds?{roundSeconds:rx.roundSeconds,timingValid:true}:{})}))};
  });
 }
 function checkpoint(year,now){
@@ -41,26 +41,26 @@ for(const appointment of schedule){const {date:now,minutes}=appointment;
  if(!plan.items.length){report.emptyStrengthDays.push({date:now,minutes,held:plan.held,timeBlocked:plan.timeBlocked,restDay:plan.restDay});continue;}
  state=Q.prepare(state,plan,{now});for(const action of plan.coach.actions)report.loadActions.push({date:now,...action});
  const actuals=actual(plan,now),items=N.records(plan,actuals);for(let i=0;i<items.length;i++){const r=items[i],rx=plan.items[i];assert.ok(E.availableWorkingLoads(state,r.id).includes(r.weight)||E.MOVES[r.id].bodyweight);if(r.weight<rx.weight)assert.equal(r.completed,false,'Lighter actuals cannot earn heavier work');const m=report.movements[r.id]??={name:E.MOVES[r.id].name,unit:rx.unit,sessions:0,completed:0,reentry:0,reduced:0,minWeight:Infinity,maxWeight:0,firstDate:now,lastDate:now,phases:[]};m.sessions++;m.completed+=Number(r.completed);m.reentry+=Number(['reentry','rebuild'].includes(rx.mode));m.reduced+=Number(['recovery','deload','time-fit','light'].includes(rx.mode));m.minWeight=Math.min(m.minWeight,r.weight);m.maxWeight=Math.max(m.maxWeight,r.weight);m.lastDate=now;if(!m.phases.includes(rx.phase))m.phases.push(rx.phase);}
- const id='synthetic-five-year-'+now;state.sessions.push({id,draftId:id+'-draft',date:now,slot:plan.slot,block:plan.block||'abc',programMode:'single',title:'SYNTHETIC · '+plan.day.name,sequenceNumber:state.sessions.length+1,calendarVersion:1,notebookVersion:1,plan:N.copy(plan),items,finishOutcome:'complete',status:N.status(items),notes:'SYNTHETIC SCENARIO — not real training. '+(appointment.shortReason||'45-minute session')+'. Capacity grows 10% annually; manual reductions are actual work, not heavier-load credit.',started:now+'T07:00:00Z',finished:new Date(timestamp(now)-5*3600000+plan.total*60000).toISOString()});
+ const id='synthetic-five-year-'+now;state.sessions.push(J.markSession({id,draftId:id+'-draft',date:now,slot:plan.slot,block:plan.block||'abc',programMode:'single',title:'SYNTHETIC · '+plan.day.name,sequenceNumber:state.sessions.length+1,calendarVersion:1,notebookVersion:1,plan:N.copy(plan),originalPlan:N.copy(minutes===state.defaultMinutes?plan:Q.plan(state,{now,minutes:state.defaultMinutes,readiness:'normal'})),items,finishOutcome:'complete',status:N.status(items),notes:'SYNTHETIC SCENARIO — not real training. '+(appointment.shortReason||'45-minute session')+'. Capacity grows 10% annually; manual reductions are actual work, not heavier-load credit.',started:now+'T07:00:00Z',finished:new Date(timestamp(now)-5*3600000+plan.total*60000).toISOString()}));
  state.deferredByBlock=E.deferredBlocksAfter(state.deferredByBlock||{},plan,items);state.deferredIds=state.deferredByBlock.abc||[];state=E.consumeLoadSelections(state,id,{now});state=Q.recordedLoads(state,id,{now});
  if((timestamp(now)-timestamp(start))/(365.2425*DAY)>=nextYear){report.years.push(checkpoint(nextYear-1,now));nextYear++;console.log('Completed simulated year '+(nextYear-1)+': '+state.sessions.length+' strength sessions');state=E.validateBackup(JSON.parse(JSON.stringify(state)));fs.writeFileSync(path.join(output,'strength-lab-SYNTHETIC-year-'+(nextYear-1)+'-backup.json'),JSON.stringify(state)+'\n');}
 }
 report.years.push(checkpoint(4,schedule.at(-1).date));
 state=E.validateBackup(JSON.parse(JSON.stringify(state)));
 for(const [id,m] of Object.entries(report.movements)){const st=E.stateFor(state,id,{now:'2026-12-04'});m.finalWeight=st.weight;m.finalPhase=st.phase;m.finalCyclePhase=st.stagePhase;m.finalStage=st.stage+1;}
-const backup=JSON.stringify(state);assert.ok(Buffer.byteLength(backup)<10000000,'Backup exceeds the real import size limit');
+const backup=JSON.stringify(state);assert.ok(Buffer.byteLength(JSON.stringify(state,null,2))<=E.MAX_BACKUP_BYTES,'Formatted backup exceeds the real import size limit');
 assert.equal(schedule.filter(x=>x.shortReason==='six random shorter days per half-year').length,60);assert.ok(intervals.every(x=>x>=4&&x<=9));
 const finalNow='2026-12-04';report.summary={appointments:schedule.length,strengthWorkouts:state.sessions.length,mobilitySessions:(state.activities||[]).length,mobilityWeeks:mobilityWeeks.length,strength45:state.sessions.filter(x=>x.plan.budget.total===45).length,strength30:state.sessions.filter(x=>x.plan.budget.total===30).length,extraShortDays:60,shortWeeksScheduled:shortWeeks.size,shortWeeksReplacedByMobility:[...shortWeeks].filter(x=>mobilitySet.has(x)).length,manualReducedMovementRecords:report.manualReductions.length,earnedLoadOffers:report.loadActions.filter(x=>['load','wave'].includes(x.type)).length,emptyStrengthDays:report.emptyStrengthDays.length,declinedClubTechniqueReviews:report.declinedSkillReviews.length,reentryMovementRecords:Object.values(report.movements).reduce((n,x)=>n+x.reentry,0),totalMovementRecords:Object.values(report.movements).reduce((n,x)=>n+x.sessions,0),movementCount:Object.keys(report.movements).length,backupBytes:Buffer.byteLength(backup),finalNextWorkout:Q.plan(state,{now:finalNow,minutes:45}),capacityAtEnd:{kbKg:12*1.1**5,clubLb:Math.min(20,15*1.1**5)}};
-// A separate inspection copy omits duplicate display-only plan snapshots/prose.
-// Preserve every actual set and all programming identities; never compact real data.
-const preview=JSON.parse(backup);
-for(const session of preview.sessions){session.notes='SYNTHETIC ONLY · '+session.plan.budget.total+' minute workout';delete session.plan;for(const record of session.items){if(record.note==='')delete record.note;for(const key of ['reason','provenanceNote','sequenceDescription'])delete record.prescription[key];}}
-preview.simulation.previewOnly=true;preview.simulation.notes+=' Display-only plan copies and repeated prose omitted; all actual sets and method identities retained. Full audit backup is separate.';
+// The inspection copy uses the real lossless physical-storage codec.
+// All engine comparisons use its fully expanded domain representation.
+const storedPreview=J.packState(JSON.parse(backup)),preview=J.unpackState(storedPreview);
+assert.deepEqual(preview,JSON.parse(backup),'Physical storage must restore every original snapshot and actual set');
+preview.simulation.previewOnly=true;preview.simulation.notes+=' Lossless shared-prescription inspection copy; the app restores the complete snapshots on import.';
 E.validateBackup(preview);assert.deepEqual(Q.plan(preview,{now:finalNow,minutes:45}),Q.plan(state,{now:finalNow,minutes:45}));
 for(let i=0;i<state.sessions.length;i++)for(let j=0;j<state.sessions[i].items.length;j++)assert.deepEqual(preview.sessions[i].items[j].sets,state.sessions[i].items[j].sets);
 for(const id of Object.keys(report.movements)){const a=E.stateFor(state,id,{now:finalNow}),b=E.stateFor(preview,id,{now:finalNow});for(const key of ['weight','phase','stagePhase','stage','streak','hold','reentryPending'])assert.deepEqual(a[key],b[key]);}
-report.summary.previewBytes=Buffer.byteLength(JSON.stringify(preview));
-report.warnings.push('Synthetic clean-performance and learned-technique assumptions are not physical predictions. The 10% capacity ceiling is a scenario input, not a Wildman rule.','High return-to-training frequency and absent later snatch/complex development require investigation; safety assertions alone do not certify coaching coherence.','Full snapshots must also be checked in a real browser: localStorage transaction journaling temporarily duplicates history. The preview is not a fix for that runtime limitation.');
-fs.writeFileSync(path.join(output,'strength-lab-SYNTHETIC-five-year-preview.json'),JSON.stringify(preview)+'\n');
+report.summary.previewBytes=Buffer.byteLength(JSON.stringify(storedPreview));
+report.warnings.push('Synthetic clean-performance and learned-technique assumptions are not physical predictions. The 10% capacity ceiling is a scenario input, not a Wildman rule.','Interpret return work alongside planned mobility weeks, absences and actual load reductions; automated safety checks are not physical coaching certification.','Full snapshots must also be checked in a real browser: localStorage transaction journaling temporarily duplicates history. The preview is not a fix for that runtime limitation.');
+fs.writeFileSync(path.join(output,'strength-lab-SYNTHETIC-five-year-preview.json'),JSON.stringify(storedPreview)+'\n');
 fs.writeFileSync(path.join(output,'strength-lab-SYNTHETIC-five-year-backup.json'),backup+'\n');fs.writeFileSync(path.join(output,'five-year-simulation-report.json'),JSON.stringify(report,null,2)+'\n');
 console.log(JSON.stringify(report.summary,null,2));

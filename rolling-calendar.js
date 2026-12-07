@@ -19,6 +19,7 @@ function project(s,now,end=add(now,83),opts={}){
  if(pause(s,now)&&!s.pauseUntil)return entries;
  for(let attempts=0;cursor<=end&&attempts<180;attempts++,cursor=add(cursor,1)){
   if(pause(s,cursor))continue;
+  if(planned.some(x=>diff(cursor,x.date)===1&&x.plan.items.some(rx=>typeof E.requiresGripRest==='function'?E.requiresGripRest(rx.id):rx.id==='snatch')))continue;
   const move=s.calendarMoves?.[key(s,i,now)];if(move&&cursor<move)continue;
   const activeActivities=(s.activities||[]).filter(a=>a.status==='completed'||a.status==='planned'&&a.date>=now);
   const projectedDays=[...planned.map(x=>x.date),...activeActivities.filter(a=>a.type!=='mobility'&&a.replacesStrength!==false).map(a=>a.date)];
@@ -27,7 +28,7 @@ function project(s,now,end=add(now,83),opts={}){
   if(events.some(a=>a.replacesStrength!==false)||recent)continue;
   if(s.sessions.some(x=>x.date===cursor&&(x.items||[]).some(y=>y.actualSets>0)))continue;
   const allDays=[...new Set([...history.map(x=>x.date),...planned.map(x=>x.date)])];if(allDays.filter(d=>diff(cursor,d)>=0&&diff(cursor,d)<7).length>=days)continue;
-  const planOptions={projectedWorkouts:planned.map(x=>({date:x.date,ids:x.plan.items.map(y=>y.id)})),plannedIntroDays:planned.filter(x=>x.plan.items.some(y=>y.id==='clubInsideIntro')).map(x=>x.date),now:cursor,evidenceThrough:now,projection:i>0,projectedBlocks:s.programComposition?.coreBlock?planned.map(x=>x.plan.block):undefined,minutes:cursor===now&&i===0?opts.minutes??s.defaultMinutes??45:s.defaultMinutes||45,readiness:cursor===now&&i===0?opts.readiness:'normal'};
+  const planOptions={projectedWorkouts:planned.map(x=>({date:x.date,ids:x.plan.items.map(y=>y.id),kind:x.plan.coach?.kind,conditioningMain:x.plan.coach?.conditioningMain,conditioningShare:x.plan.coach?.conditioningShare})),plannedIntroDays:planned.filter(x=>x.plan.items.some(y=>y.id==='clubInsideIntro')).map(x=>x.date),now:cursor,evidenceThrough:now,projection:i>0,projectedBlocks:s.programComposition?.coreBlock?planned.map(x=>x.plan.block):undefined,minutes:cursor===now&&i===0?opts.minutes??s.defaultMinutes??45:s.defaultMinutes||45,readiness:cursor===now&&i===0?opts.readiness:'normal'};
   let p=planner(virtual,planOptions);
   // A temporarily blocked remainder must not freeze every ready program.
   // Restore the saved selection for ordering only; no physical work is invented.

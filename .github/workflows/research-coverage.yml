@@ -161,6 +161,13 @@ jobs:
           node tests/train-overview.js
           node tests/coaching-preferences.js
           node tests/focused-coach.js
+          node tests/conditioning-mix.js
+          node tests/short-conditioning.js
+          node tests/foundation-familiarity.js
+          node tests/guided-timer.js
+          node tests/history-prescription-storage.js
+          node tests/source-methods.js
+          node tests/composition-pairings.js
           node tests/focused-calendar.js
           node tests/focused-calendar-order.js
           node tests/focused-cycle-priority.js
@@ -358,6 +365,7 @@ jobs:
           node scripts/generate-interface-sample.cjs /tmp/strength-lab-interface-sample.json
           export STRENGTH_LAB_SAMPLE_FILE=/tmp/strength-lab-interface-sample.json
           node tests/browser-train-overview.cjs
+          node tests/browser-consolidated-controls.cjs
           node tests/browser-coaching-settings.cjs
           node tests/browser-focused-product.cjs
           node tests/browser-focused-load-review.cjs
@@ -367,6 +375,7 @@ jobs:
           node tests/browser-automatic-wave.cjs
           node tests/browser-saved-complexes.cjs
           node tests/browser-focused-storage.cjs
+          node tests/browser-shared-history.cjs
           node tests/browser-focused-preparation.cjs
           node tests/browser-mobility-engine.cjs
           node tests/browser-training-atlas.cjs

@@ -75,9 +75,9 @@ assert.doesNotMatch(mobilityClockSource,/1200|20:00/,'Mobility clock must not ha
 
 assert.match(mobilityClockSource,/mobilityActiveRoutine\|\|mobilityRoutine\(\)/);
 assert.match(mobilityPanelSource,/mobilityActiveRoutine\?mobilityActiveRoutine:mobilityRoutine\(\)/);
-assert.match(app,/mobilityActiveRoutine=mobilityRoutine\(\);mobilityStartedAt=Date\.now\(\)/);
+assert.match(app,/mobilityActiveRoutine=mobilityRoutine\(\);[\s\S]*?mobilityStartedAt=Date\.now\(\)/);
 assert.match(app,/if\(b\.id==='cancel-mobility'\)\{if\(mobilityStartedAt&&Date\.now\(\)-mobilityStartedAt>=60000&&!confirm\('Discard this mobility workout without recording it\?'\)\)return;mobilityStartedAt=0;mobilityActiveRoutine=null;/);
-assert.match(app,/elapsedSeconds=Math\.max\(0,Math\.floor\(\(Date\.now\(\)-mobilityStartedAt\)\/1000\)\)/);
+assert.match(app,/elapsedSeconds=Math\.max\(0,Math\.floor\(mobilityPacing\?T\.guidedElapsed\(mobilityPacing\):\(Date\.now\(\)-mobilityStartedAt\)\/1000\)\)/);
 assert.match(app,/partial=elapsedSeconds<targetSeconds/);
 assert.match(app,/notes:\(partial\?'Partial guided mobility session/);
 for(const [elapsedSeconds,targetSeconds,expected] of [[1190,1200,true],[1199,1200,true],[1200,1200,false],[1201,1200,false],[1799,1800,true],[1800,1800,false]])assert.equal(elapsedSeconds<targetSeconds,expected,'Second-accurate mobility completion boundary');
@@ -116,7 +116,7 @@ assert.match(mobilityPanelSource,/role="timer"/,'Active mobility has its own vis
 
 const resetHandler=between("if(b.id==='reset-confirm'){","document.addEventListener('change',e=>{if(e.target?.id==='reset-backup-confirmed')");
 assert.match(resetHandler,/persistTraining\(next,null\)/);
-assert.match(resetHandler,/mobilityStartedAt=0;mobilityActiveRoutine=null;saveMobilityCheckpoint\(\)/);
+assert.match(resetHandler,/mobilityStartedAt=0;mobilityActiveRoutine=null;mobilityPacing=null;saveMobilityCheckpoint\(\)/);
 assert.match(resetHandler,/window\.speechSynthesis\?\.cancel\(\)/);
 assert.match(resetHandler,/clearInterval\(mobilityClock\)/);
 
@@ -134,7 +134,7 @@ assert.match(mobilityRecovery,/routine\.length>12/);
 assert.doesNotMatch(mobilityRecovery,/recoverMobilityCheckpoint\(\);/,'Recovery must run after authoritative draft loading, not at declaration');
 
 {
- const checkpointSource=between('let mobilityStartedAt=0,mobilityClock=null,mobilityActiveRoutine=null;','function mobilityRoutine(){');
+ const checkpointSource=between('let mobilityStartedAt=0,mobilityClock=null,mobilityActiveRoutine=null,mobilityPacing=null;','function mobilityRoutine(){');
  const storage=new Map(),key='sl-dev-preview-mobility-active-v1',now=1_000_000;
  const browserStorage={getItem:k=>storage.get(k)||null,setItem:(k,v)=>storage.set(k,v),removeItem:k=>storage.delete(k)};
  const run=draft=>{const intervals=[];const result=Function('sessionStorage','Date','setInterval','updateMobilityClock','draft',checkpointSource+';recoverMobilityCheckpoint();return {startedAt:mobilityStartedAt,routine:mobilityActiveRoutine};')(browserStorage,{now:()=>now},fn=>{intervals.push(fn);return intervals.length;},()=>{},draft);return {...result,intervals:intervals.length};};
@@ -157,7 +157,7 @@ assert.match(mobilityRecovery,/if\(draft\)\{sessionStorage\.removeItem\(MOBILITY
 assert.match(app,/document\.querySelectorAll\('\[data-tab\]'\)\.forEach\(x=>x\.classList\.toggle\('active',x\.dataset\.tab===tab\)\);updateTimer\(\);if\(mobilityStartedAt\)updateMobilityClock\(\);/);
 
 assert.match(app,/mobilityStartedAt=Date\.now\(\);saveMobilityCheckpoint\(\)/);
-assert.match(app,/state=next;mobilityStartedAt=0;mobilityActiveRoutine=null;saveMobilityCheckpoint\(\)/);
+assert.match(app,/state=next;mobilityStartedAt=0;mobilityActiveRoutine=null;mobilityPacing=null;saveMobilityCheckpoint\(\)/);
 
 
 assert.match(app,/document\.addEventListener\('visibilitychange',\(\)=>\{if\(!document\.hidden\)\{if\(draft\)updateTimer\(\);if\(mobilityStartedAt\)updateMobilityClock\(\);\}\}\)/);
