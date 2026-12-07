@@ -310,3 +310,9 @@ teaching chapters form one connected map with tappable lessons, replacing nested
 chapter disclosures. All four tool disclosures and the teaching map start closed.
 Browser regression verifies mobile initial fit, pinch spread, reset and lesson
 videos. The active Learn page remains unchanged pending layout acceptance.
+
+The teaching proposal now uses three columns: Understand the Principles, Build
+Your Program, Train for the Long Term. Six lesson groups and all 28 lessons remain;
+only the three columns connect with arrows. This replaces the previous elbow-arrow
+experiment. The heading is Wildman Teachings · Learning Path. Fit and pinch zoom
+remain unchanged; mobile browser regression verifies grouping and retained lessons.
