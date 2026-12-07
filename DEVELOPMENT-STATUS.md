@@ -1,3 +1,13 @@
+## Installed app/browser editing access — 2026-12-07
+
+A simultaneous browser and installed-app copy can hold the same writer lock.
+App Update is now exempt from training-write gating. Ordinary read-only copies
+show Try editing again, which requests only an available lock and reloads current
+storage after discarding any stale read-only fallback. Reset remains protected;
+conflicts, recovery failures and unavailable lock APIs cannot be bypassed.
+The two-window regression verifies newer data, no stealing, update errors, reset
+acknowledgment and a clean-user reset after the other copy closes.
+
 ## Mobile restore lifecycle reliability — 2026-12-07
 
 Successful restore clears prior mobility/interval runtime, old checkpoints and

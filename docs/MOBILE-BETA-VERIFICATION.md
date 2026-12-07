@@ -52,3 +52,16 @@ demo generation passed locally. The final targeted lifecycle rerun also verifies
 the real orange manual timer, old backup deadlines and stale editor/filter reset.
 Live deployment is checked separately after publishing. Physical Android/iPhone
 acceptance remains hands-on work.
+
+## If the browser and installed app are both open
+
+They can share the same training data and editing lock. Only one copy may write;
+the other shows a read-only notice. Close the browser copy or other app window.
+The access-recovery update adds **Try editing again** to that notice. It requests
+only a free lock, then reloads the latest saved snapshot; it never steals a lock.
+App Update remains available even in read-only mode. Clearing data stays protected
+until editing access is available and both reset confirmations are completed.
+
+The two-window regression verifies update checks, rejected lock theft, latest-data
+reload (including stale read-only fallback recovery), and a fully confirmed fresh
+reset after the original copy closes. It uses isolated synthetic browser data.

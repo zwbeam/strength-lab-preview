@@ -1,3 +1,13 @@
+## Installed app/browser editing access — 2026-12-07
+
+A simultaneous browser and installed-app copy can hold the same writer lock.
+App Update is now exempt from training-write gating. Ordinary read-only copies
+show Try editing again, which requests only an available lock and reloads current
+storage after discarding any stale read-only fallback. Reset remains protected;
+conflicts, recovery failures and unavailable lock APIs cannot be bypassed.
+The two-window regression verifies newer data, no stealing, update errors, reset
+acknowledgment and a clean-user reset after the other copy closes.
+
 ## Mobile restore lifecycle reliability — 2026-12-07
 
 Successful restore clears prior mobility/interval runtime, old checkpoints and
@@ -393,3 +403,9 @@ quota-failed imports, retry, old mobility checkpoint cleanup, paused workout and
 orange interval clocks, changed-load partial actuals, offline reload and no earned
 original-load credit. No engine or storage-schema changes. Use the phone guide for
 OS background/lock-screen checks that headless Chromium cannot certify.
+
+Access-recovery verification: all 19 browser suites plus demo generation passed.
+Focused Node checks passed for storage journals, shared prescription storage,
+backup integrity, draft save/rollback and the product contract. The new test also
+forces a stale read-only fallback before reacquisition and proves current saved
+data wins, then completes the explicit fresh-user reset in an isolated context.

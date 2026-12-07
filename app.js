@@ -110,6 +110,7 @@ const openEditors = new Set(),
   panelState = new Map();
 let focusExpanded = false;
 let trainOverview = true;
+let storageAccessRetrying = false;
 const newIdentity = () =>
   globalThis.crypto?.randomUUID?.() ||
   Date.now().toString(36) + "-" + Math.random().toString(36).slice(2);
@@ -121,7 +122,7 @@ function storageNotice() {
   if (storageLockUnavailable)
     return "This browser cannot safely coordinate saved writes. Use a current browser over HTTPS or localhost. Reading and export remain available.";
   if (!storageWritable)
-    return "Another Strength Lab tab is editing this training log. This tab is read-only. Close the other tab, then reload here to resume the latest saved workout.";
+    return "Another browser tab or installed app window has editing access. This copy is read-only. Close the other copy, then tap Try editing again to load the latest saved data.";
   return "";
 }
 // Read and validate stored records before the UI is allowed to save.
@@ -204,6 +205,9 @@ async function initializeStorage() {
           return;
         }
         storageWritable = true;
+        // A retry can arrive with an older read-only fallback snapshot. Once the
+        // lock is ours, recover/read the current stored pair, never that fallback.
+        recoverySnapshot = null;
         recoverTrainingStorage();
         ready();
         await new Promise(() => {}); // Released by the browser when the page is destroyed.
@@ -2732,6 +2736,8 @@ function render(preserveControls = true) {
           "resume-workout",
           "export",
           "export-csv",
+          "check-app-update",
+          "retry-storage-access",
           "search-full",
           "clear-source",
           "source-search",
@@ -2762,6 +2768,20 @@ function render(preserveControls = true) {
       )
         el.disabled = true;
     });
+  }
+  if (
+    storageReady &&
+    !storageWritable &&
+    !storageConflict &&
+    !storageRecoveryIssue &&
+    !storageLockUnavailable
+  ) {
+    const notice = main.querySelector("#storage-notice");
+    if (notice)
+      notice.insertAdjacentHTML(
+        "beforeend",
+        `<p><button class="button secondary smallbtn" id="retry-storage-access" ${storageAccessRetrying ? "disabled" : ""}>Try editing again</button></p>`,
+      );
   }
   main.querySelectorAll("details").forEach((el) => {
     const key = controlDisclosureKey(el);
@@ -3027,11 +3047,37 @@ document.addEventListener("click", async (e) => {
       b.dataset.learnMove !== undefined ||
       b.hasAttribute("data-learn-settings") ||
       b.id === "learn-back" ||
-      ["export", "export-csv", "search-full", "clear-source"].includes(b.id)
+      [
+        "export",
+        "export-csv",
+        "check-app-update",
+        "retry-storage-access",
+        "search-full",
+        "clear-source",
+      ].includes(b.id)
     ) &&
     !checkWriter()
   )
     return;
+  if (b.id === "retry-storage-access") {
+    // Re-request only an available lock. Never steal from another live copy or
+    // clear a conflict/recovery block. Acquisition reloads the authoritative pair.
+    if (
+      storageWritable ||
+      storageAccessRetrying ||
+      storageConflict ||
+      storageRecoveryIssue ||
+      storageLockUnavailable
+    )
+      return;
+    storageAccessRetrying = true;
+    b.disabled = true;
+    initializeStorage().finally(() => {
+      storageAccessRetrying = false;
+      if (!storageWritable) render();
+    });
+    return;
+  }
   if (b.id === "start-mobility") {
     if (!checkWriter()) return;
     if (mobilityStartedAt) return;
