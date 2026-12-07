@@ -383,6 +383,7 @@ jobs:
           node tests/browser-automatic-wave.cjs
           node tests/browser-saved-complexes.cjs
           node tests/browser-focused-storage.cjs
+          node tests/browser-restore-lifecycle.cjs
           node tests/browser-shared-history.cjs
           node tests/browser-focused-preparation.cjs
           node tests/browser-mobility-engine.cjs

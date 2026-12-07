@@ -1,3 +1,12 @@
+## Mobile restore lifecycle reliability — 2026-12-07
+
+Successful restore clears prior mobility/interval runtime, old checkpoints and
+stale history editors/filters only after atomic persistence succeeds. Portable
+backup clocks are paused snapshots; old imported running deadlines cannot autoplay
+or count time in storage. Export does not pause the live workout. Same-file retry
+is supported after cancellation/failure. Training methods and v33 data keys are
+unchanged. See docs/MOBILE-BETA-VERIFICATION.md and browser-restore-lifecycle.cjs.
+
 ## Unified emphasis and next-cycle preference — 2026-12-07
 
 The existing slider now guides both workout mix and the next eligible snatch

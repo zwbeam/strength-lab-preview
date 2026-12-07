@@ -2774,6 +2774,41 @@ function render(preserveControls = true) {
   if (mobilityStartedAt) updateMobilityClock();
   if (tab === "learn") requestAnimationFrame(() => window.TrainingAtlas?.layout(document));
 }
+// Call only after a replacement snapshot has been saved successfully. Old live
+// timers and mobility checkpoints must never spill into restored training data.
+function stopRuntimeSessionsAfterRestore() {
+  clearInterval(timerInterval);
+  if (mobilityClock) clearInterval(mobilityClock);
+  mobilityClock = null;
+  mobilityStartedAt = 0;
+  mobilityActiveRoutine = null;
+  mobilityPacing = null;
+  saveMobilityCheckpoint();
+  try {
+    window.speechSynthesis?.cancel();
+  } catch {}
+  if (simpleTimer.running) simpleTimer.remaining = simpleRemaining();
+  simpleTimer.running = false;
+  delete simpleTimer.endAt;
+  simpleTimerExpanded = false;
+  timerPanelOpen = false;
+  finishPanel = false;
+  historyView = null;
+  historyEdit = null;
+  correctionNotice = "";
+  historyDateFrom = "";
+  historyDateTo = "";
+  historyRangePreset = "all";
+  notebookVisibleRows = movementVisibleRows = 60;
+  selectedWorkout = cyclePage = 0;
+  selectedDate = today();
+  weekStart = C.monday(today());
+  activityEdit = null;
+  openEditors.clear();
+  panelState.clear();
+  syncTrainingControls();
+  saveSimpleTimer();
+}
 function download(name, content, type) {
   const blob = new Blob([content], { type }),
     url = URL.createObjectURL(blob),
@@ -4083,9 +4118,13 @@ document.addEventListener("click", async (e) => {
       );
       return;
     }
+    // A portable snapshot freezes elapsed pacing at export time without pausing
+    // the live workout. Time spent in a backup file is never workout time.
+    const backupDraft = draft ? N.copy(draft) : null;
+    if (backupDraft?.clock?.running) T.pause(backupDraft);
     download(
       "strength-lab-v33-backup.json",
-      JSON.stringify({ ...state, workoutDraft: draft }, null, 2),
+      JSON.stringify({ ...state, workoutDraft: backupDraft }, null, 2),
       "application/json",
     );
     return;
@@ -4328,16 +4367,26 @@ document.addEventListener("change", (e) => {
         const x = E.validateBackup(window.TrainingJournal.unpackState(JSON.parse(t)));
         if (confirm("Replace training data and the active workout with this backup?")) {
           const { workoutDraft, ...nextState } = x;
-          if (!persistTraining(nextState, workoutDraft)) return;
+          const restoredDraft = workoutDraft ? N.copy(workoutDraft) : null;
+          // Older backups can contain a live deadline from another session or
+          // device. Keep their captured remainder; require explicit playback.
+          if (restoredDraft?.clock) {
+            restoredDraft.clock.running = false;
+            delete restoredDraft.clock.endAt;
+          }
+          if (!persistTraining(nextState, restoredDraft)) return;
           state = nextState;
-          draft = workoutDraft;
-          clearInterval(timerInterval);
+          draft = restoredDraft;
+          stopRuntimeSessionsAfterRestore();
           tab = draft ? "today" : "progress";
           trainOverview = true;
           render();
         }
       })
-      .catch((err) => alert("Cannot restore backup: " + err.message));
+      .catch((err) => alert("Cannot restore backup: " + err.message))
+      .finally(() => {
+        el.value = "";
+      }); // Allow retrying the same file after cancel/failure.
     return;
   }
 });

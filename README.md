@@ -50,6 +50,8 @@ The main loop is **settings + completed history → coach → engine prescriptio
 
 The [beta source-to-engine audit](research/beta-source-audit-2026-12-07.md) traces core methods into behavior and distinguishes verified teaching from app adaptations.
 
+For hands-on phone checks, see the [mobile beta verification guide](docs/MOBILE-BETA-VERIFICATION.md).
+
 ## Your training data
 
 Workout history lives in your browser, not in this GitHub repository. Export a JSON backup from Settings regularly and keep a copy outside the browser.
