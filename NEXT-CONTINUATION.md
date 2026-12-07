@@ -302,3 +302,11 @@ Train controls sit beneath the dated prescription title. The manual orange timer
 learn-layout-proposal.html is a standalone interactive proposal organizing existing lessons into fundamentals, development and complexes, plus ordered teaching chapters. Active Learn maps are unchanged pending the user's explicitly requested layout review.
 
 Verification: full 125 Node/setup checks and 17 browser suites plus sample-data generation passed. Targeted preparation test repeated after preserving the explicit club warmup slot. Real device and physical technique acceptance remain outstanding.
+
+### Learn proposal fit and touch review
+The proposal now retains a fixed-width movement canvas fitted to the viewport on
+opening, with pinch/trackpad/keyboard zoom and scrolling for inspection. The six
+teaching chapters form one connected map with tappable lessons, replacing nested
+chapter disclosures. All four tool disclosures and the teaching map start closed.
+Browser regression verifies mobile initial fit, pinch spread, reset and lesson
+videos. The active Learn page remains unchanged pending layout acceptance.
