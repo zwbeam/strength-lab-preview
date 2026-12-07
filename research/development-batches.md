@@ -3152,4 +3152,3 @@ Verification: 124 Node/check files and 16 browser suites plus backup generation
 passed, including 320/390px, offline recovery, dated prescription/preparation
 consistency, two-column week ordering, workout explanations and slider-only saving.
 Next: review the deployed preview; production/main remain unchanged.
-
