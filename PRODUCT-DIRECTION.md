@@ -2,6 +2,13 @@
 
 ## December 8 — learning introduction
 
+The introduction has its own box at the top of Settings, explaining how reviewed
+results populate movement familiarity and initial loads. Beginning it queues visits
+on Train and Training Log's calendar. Train presents the next visit; Start/Continue
+opens the practice form and Back to Train preserves recorded trials. Keep mobility
+and alternative activities on the Train overview, outside the special session.
+Only an optional preparation/cooldown clock appears inside; no interval editor.
+
 New installations begin with **Learn and establish starting weights**. Six easy
 sessions, three per week over two weeks, pair one single-kettlebell task with one
 single-club task when both tool families are selected. Settings can begin,

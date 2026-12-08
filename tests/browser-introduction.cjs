@@ -33,14 +33,45 @@ const assert = require("node:assert/strict"),
         await p.reload();
         await p.waitForFunction(() => storageReady && storageWritable);
       }
+      assert.match(
+        await p.locator("#introduction-next").innerText(),
+        new RegExp("Session " + (n + 1) + " of 6"),
+      );
+      assert.equal(await p.locator("[data-intro-task]").count(), 0);
+      if (n === 0) {
+        await p.locator("#intro-calendar").tap();
+        assert.equal(await p.locator("#log-calendar-panel").evaluate((el) => el.open), true);
+        assert.match(await p.locator("#training-calendar").innerText(), /Intro/);
+        await p.locator("#training-tetris > summary").tap();
+        assert.equal(await p.locator("[data-rotation-workout]").count(), 6);
+        await p.locator('[data-tab="today"]').tap();
+        const viewer = await c.newPage();
+        await viewer.clock.setFixedTime(new Date(date + "T12:00:00Z"));
+        await viewer.goto(H.URL);
+        await viewer.waitForFunction(() => storageReady);
+        assert.equal(await viewer.evaluate(() => storageWritable), false);
+        assert.equal(await viewer.locator("#intro-calendar").isDisabled(), false);
+        await viewer.locator("#intro-calendar").tap();
+        assert.equal(await viewer.locator("#log-calendar-panel").evaluate((el) => el.open), true);
+        await viewer.close();
+      }
+      await p.locator("#intro-open").tap();
       assert.match(await p.locator("#app h1").innerText(), new RegExp("Introduction · " + (n + 1)));
       assert.equal(await p.locator("[data-intro-task]").count(), 2);
       assert.equal(await p.locator("#start").count(), 0);
+      assert.equal(await p.locator("[data-simple-timer-setting]").count(), 0);
+      assert.equal(await p.locator("#activity-type").count(), 0);
+      assert.equal(await p.locator("[data-mobility-start]").count(), 0);
       if (n === 0) {
         await p.locator('[data-intro-time="480"]').tap();
         assert.equal(await p.locator("#timer-phase").textContent(), "WARMUP");
         assert.ok(await p.locator("#timer-phase").isVisible());
         assert.equal(await p.evaluate(() => state.sessions.length), 0);
+        assert.equal(await p.locator(".timer-settings-gear").count(), 0);
+        await p.locator("#intro-back").tap();
+        assert.equal(await p.evaluate(() => simpleTimer.running), false);
+        assert.equal(await p.locator("[data-intro-task]").count(), 0);
+        await p.locator("#intro-open").tap();
       }
       const tasks = await p
         .locator("[data-intro-task]")
@@ -56,13 +87,20 @@ const assert = require("node:assert/strict"),
         await card.locator('[data-intro-field="technique"]').selectOption("controlled");
         await card.locator('[data-intro-field="effort"]').selectOption("easy");
         await card.locator("[data-intro-save]").tap();
+        if (n === 0 && id === tasks[0]) {
+          const saved = await p.evaluate(() => JSON.stringify(state.introduction.trials));
+          await p.locator("#intro-back").tap();
+          assert.match(await p.locator("#intro-open").innerText(), /Continue/);
+          await p.locator("#intro-open").tap();
+          assert.equal(await p.evaluate(() => JSON.stringify(state.introduction.trials)), saved);
+        }
       }
       await p.locator("#intro-prepared").check();
       await p.locator("#intro-cooled").check();
       await p.locator("#intro-finish").tap();
       assert.equal(await p.evaluate(() => state.introduction.visits.length), n + 1);
       assert.equal(await p.evaluate(() => state.sessions.length), 0);
-      if (n < 5) assert.equal(await p.locator("#intro-finish").isDisabled(), true);
+      if (n < 5) assert.equal(await p.locator("#intro-open").isDisabled(), true);
       if (n === 2) {
         const snapshot = await p.evaluate(() => JSON.stringify(state));
         const spare = await H.context(b, 320),
@@ -73,13 +111,11 @@ const assert = require("node:assert/strict"),
         await imported.waitForFunction(() => storageReady && storageWritable);
         await imported.locator('[data-tab="settings"]').tap();
         await H.open(imported, "#import");
-        await imported
-          .locator("#import")
-          .setInputFiles({
-            name: "introduction.json",
-            mimeType: "application/json",
-            buffer: Buffer.from(snapshot),
-          });
+        await imported.locator("#import").setInputFiles({
+          name: "introduction.json",
+          mimeType: "application/json",
+          buffer: Buffer.from(snapshot),
+        });
         await imported.waitForFunction(() => state.introduction?.visits.length === 3);
         assert.deepEqual(
           await imported.evaluate(() => state.introduction),
@@ -87,8 +123,8 @@ const assert = require("node:assert/strict"),
         );
         assert.equal(await imported.evaluate(() => state.sessions.length), 0);
         await imported.locator('[data-tab="today"]').tap();
-        assert.match(await imported.locator("#app h1").innerText(), /Introduction · 4/);
-        assert.equal(await imported.locator("#intro-finish").isDisabled(), true);
+        assert.match(await imported.locator("#introduction-next").innerText(), /Session 4 of 6/);
+        assert.equal(await imported.locator("#intro-open").isDisabled(), true);
         await spare.close();
       }
     }
@@ -129,10 +165,27 @@ const assert = require("node:assert/strict"),
       np = await H.page(nc);
     assert.match(await np.locator("#app").innerText(), /Learn and establish starting weights/);
     await np.locator('[data-tab="settings"]').last().tap();
+    assert.equal(
+      await np.locator(".settings-hub > section").nth(1).getAttribute("id"),
+      "introduction-settings",
+    );
+    assert.match(
+      await np.locator("#introduction-settings").innerText(),
+      /fill in familiar movements and starting weights/,
+    );
     await H.open(np, "#intro-skip");
     await np.locator("#intro-skip").tap();
     assert.equal(await np.evaluate(() => state.introduction.status), "skipped");
     assert.equal(await np.evaluate(() => state.sessions.length), 0);
+    await np.locator("#intro-begin").tap();
+    assert.equal(await np.locator("#introduction-next").count(), 1);
+    assert.equal(await np.locator("[data-intro-task]").count(), 0);
+    await np.locator('[data-tab="settings"]').tap();
+    await np.screenshot({ path: "/tmp/strength-introduction-settings.png" });
+    await np.locator("#intro-home").tap();
+    assert.equal(await np.locator("#introduction-next").count(), 1);
+    assert.equal(await np.evaluate(() => document.documentElement.scrollWidth > innerWidth), false);
+    await np.screenshot({ path: "/tmp/strength-introduction-train.png" });
     await nc.close();
     console.log(
       "PASS fresh-install automatic introduction and explicit Settings override without invented training",

@@ -16,7 +16,7 @@ This is the **official source repository for Strength Lab**. The existing reposi
 
 Single and double kettlebells and clubs are the primary tools. Simple stationary bodyweight work supports preparation, mobility and supplemental training. The timer helps pace work; it never counts completed repetitions for you.
 
-To start the introduction on an existing installation, open **Settings → Training setup → Learn and establish starting weights → Begin introduction**. Review each movement lesson, record short easy practice sets and feedback, and explicitly accept the starting-point review after six visits. Unfamiliar movements can remain unloaded practice. History is preserved; the introductory schedule and trial rules are app adaptations, not a strength test or a universal Wildman protocol.
+To start the introduction on an existing installation, open **Settings → Learn and establish starting weights → Begin introduction**. Review each movement lesson, record short easy practice sets and feedback, and explicitly accept the starting-point review after six visits. Unfamiliar movements can remain unloaded practice. History is preserved; the introductory schedule and trial rules are app adaptations, not a strength test or a universal Wildman protocol.
 
 ## Current status
 

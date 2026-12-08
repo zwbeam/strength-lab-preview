@@ -112,6 +112,8 @@ const openEditors = new Set(),
   panelState = new Map();
 let focusExpanded = false;
 let trainOverview = true;
+// Viewing the introduction is navigation only; recorded trials live in state.
+let introductionWorkoutOpen = false;
 let storageAccessRetrying = false;
 const newIdentity = () =>
   globalThis.crypto?.randomUUID?.() ||
@@ -738,7 +740,7 @@ function loadPreparation(kind) {
   T.startGuided(draft, kind, steps);
   simpleTimerExpanded = true;
 }
-function timerControls() {
+function timerControls(title = "Interval timer") {
   if (draft?.clock?.guided && draft.guided)
     return namedTimer(draft, "data-clock", draft.stage === "warmup" ? "Warmup" : "Cooldown");
   const t = simpleTimer,
@@ -757,6 +759,7 @@ function timerControls() {
     c.phase === "PREPARE" ? "Get ready" : "Set " + c.set + " of " + t.sets,
     t.running,
     `<button class="button secondary" data-simple-timer-action="previous" aria-label="Restart interval or previous interval">◀</button><button class="button secondary" data-simple-timer-action="pause" aria-label="${t.running ? "Pause" : "Resume"}">${t.running ? "Ⅱ" : "▶Ⅱ"}</button><button class="button secondary" data-simple-timer-action="next" aria-label="Next interval">▶</button><button class="button secondary" data-simple-timer-action="add" aria-label="Add 30 seconds">+30s</button>`,
+    title,
   );
 }
 
@@ -1765,6 +1768,22 @@ function introductionReport() {
     )
     .join("")}</details>`;
 }
+// Train shows the queued learning visit; its forms open only on Start/Continue.
+function introductionOverview() {
+  const n = state.introduction.visits.length,
+    complete = n === 6;
+  const next = C.project(state, today(), undefined, { minutes: todayMinutes, limit: 1 })[0];
+  const ready = complete || next?.date === today();
+  const tasks = I.tasks(state, Math.min(n, 5));
+  const hasEquipment = tasks.some((t) => E.availableWorkingLoads(state, t.id).length);
+  const started = state.introduction.trials.some((t) => t.session === n);
+  return `<section class="hero"><h1>Train</h1></section><section class="card" id="introduction-next"><h2>${complete ? "Review starting weights" : "Your next introduction workout"}</h2><p>${complete ? "Six sessions completed" : `Session ${n + 1} of 6 · ${esc(next?.date || "Training paused")}`}</p><p class="small muted">Learn and establish starting weights</p>${!complete ? `<p>${tasks.map((t) => movementLink(t.id)).join(" · ")}</p><p class="small">Warmup · 8 min &nbsp; Cooldown · 10 min</p>` : ""}<button class="button full" id="intro-open" ${ready && (hasEquipment || complete) ? "" : "disabled"}>${complete ? "Review starting weights" : started ? "Continue introduction workout" : "Start introduction workout"}</button>${!hasEquipment && !complete ? '<p>First add your equipment in Settings.</p><button class="text-button" id="intro-setup">Set up equipment</button>' : !ready ? '<p class="small muted">Your next practice stays queued while you recover.</p>' : ""}<button class="text-button" id="intro-calendar">View introduction calendar</button></section>${mobilityPanel()}${activityForm()}`;
+}
+function introductionSettings() {
+  const i = state.introduction,
+    active = I.active(state);
+  return `<section class="card" id="introduction-settings"><h2>Learn and establish starting weights</h2><p class="small">Six easy sessions over two weeks. Practice the fundamentals and find comfortable weights.</p><p class="small muted">After your review, the results fill in familiar movements and starting weights below. Equipment and your regular schedule stay in Training setup.</p>${i ? `<p class="small">${i.visits.length} of 6 sessions completed${i.status === "complete" ? " · starting points reviewed" : i.status === "skipped" ? " · introduction skipped" : ""}</p>` : ""}${active ? '<button class="button" id="intro-home">View introduction on Train</button><details><summary>Introduction options</summary><button class="button secondary smallbtn" id="intro-begin">Restart introduction</button><button class="button secondary smallbtn" id="intro-skip">Skip introduction</button></details>' : '<button class="button" id="intro-begin">Begin introduction</button>'}</section>`;
+}
 function introductionPage() {
   const i = state.introduction,
     n = i.visits.length,
@@ -1773,13 +1792,16 @@ function introductionPage() {
   const opportunity = C.project(state, today(), undefined, { minutes: todayMinutes, limit: 1 })[0];
   const due = opportunity?.date || I.due(state),
     ready = !complete && !E.trainingPaused(state, today()) && due === today();
-  if (!I.tasks(state, Math.min(n, 5)).some((t) => E.availableWorkingLoads(state, t.id).length))
-    return `<section class="hero"><h1>Welcome to Strength Lab</h1></section><section class="card"><h2>Learn and establish starting weights</h2><p>Six easy sessions over two weeks, with one kettlebell and one club task when those tools are selected. First tell the app what equipment you have.</p><button class="button" id="intro-setup">Set up equipment</button><p class="small muted">You can skip the introduction in Settings. No past training is erased.</p></section>${mobilityPanel()}${activityForm()}`;
+  if (
+    !complete &&
+    !I.tasks(state, Math.min(n, 5)).some((t) => E.availableWorkingLoads(state, t.id).length)
+  )
+    return `<section class="hero"><h1>Welcome to Strength Lab</h1></section><section class="card"><h2>Learn and establish starting weights</h2><p>Six easy sessions over two weeks, with one kettlebell and one club task when those tools are selected. First tell the app what equipment you have.</p><button class="button" id="intro-setup">Set up equipment</button><p class="small muted">You can skip the introduction in Settings. No past training is erased.</p></section>`;
   if (complete)
-    return `<section class="hero"><h1>Introduction complete</h1></section><section class="card"><p>Review these provisional starting points. Movements that need practice remain unqualified; paired tools and complexes still need their own demonstrated foundations.</p>${introductionReport()}${!I.recommendations(state, today()).some((r) => r.weight) ? '<p>No loaded starting points are confirmed yet. Keep using unloaded preparation or review equipment, then repeat the introduction when ready.</p><button class="button secondary" id="intro-begin">Repeat introduction</button>' : ""}<button class="button" id="intro-apply">Use these starting points</button><p class="small muted">No cycle progress is awarded. Existing training history is preserved; established loads only change through an eligible return-load reduction.</p></section>`;
+    return `<button class="text-button" id="intro-back">‹ Back to Train</button><section class="hero"><h1>Introduction complete</h1></section><section class="card"><p>Review these provisional starting points. Movements that need practice remain unqualified; paired tools and complexes still need their own demonstrated foundations.</p>${introductionReport()}${!I.recommendations(state, today()).some((r) => r.weight) ? '<p>No loaded starting points are confirmed yet. Keep using unloaded preparation or review equipment, then repeat the introduction when ready.</p><button class="button secondary" id="intro-begin">Repeat introduction</button>' : ""}<button class="button" id="intro-apply">Use these starting points</button><p class="small muted">No cycle progress is awarded. Existing training history is preserved; established loads only change through an eligible return-load reduction.</p></section>`;
   const task = I.TASKS[n],
     trials = i.trials.filter((t) => t.session === n);
-  return `<section class="hero"><h1>Introduction · ${n + 1} of 6</h1></section><section class="card"><h2>Learn and establish starting weights</h2><p>Three sessions per week · next: ${esc(due || "review in Settings")}</p><p>${esc(task.note)}</p><p class="small muted">Keep this easy. Preparation stays unloaded unless a genuinely easy familiar load is selected. Use a simpler task when the movement is new; stop if anything hurts.</p>${!ready ? "<p>Recovery day. The next practice stays queued; there is no catch-up workout.</p>" : ""}</section>${prepSection(plan, "warmup")}<button class="button secondary smallbtn" data-intro-time="480" ${ready ? "" : "disabled"}>Time warmup · 8 min</button>${I.tasks(
+  return `<button class="text-button" id="intro-back">‹ Back to Train</button><section class="hero"><h1>Introduction · ${n + 1} of 6</h1></section><section class="card"><h2>Learn and establish starting weights</h2><p>Three sessions per week · next: ${esc(due || "review in Settings")}</p><p>${esc(task.note)}</p><p class="small muted">Keep this easy. Preparation stays unloaded unless a genuinely easy familiar load is selected. Use a simpler task when the movement is new; stop if anything hurts.</p>${!ready ? "<p>Recovery day. The next practice stays queued; there is no catch-up workout.</p>" : ""}</section>${prepSection(plan, "warmup")}<button class="button secondary smallbtn" data-intro-time="480" ${ready ? "" : "disabled"}>Time warmup · 8 min</button>${simpleTimer.introKind === "warmup" && !simpleTimer.editing ? timerControls("Warmup") : ""}${I.tasks(
     state,
   )
     .map((t) => {
@@ -1790,7 +1812,7 @@ function introductionPage() {
     })
     .join(
       "",
-    )}${timerControls()}${prepSection(plan, "cooldown")}<button class="button secondary smallbtn" data-intro-time="600" ${ready ? "" : "disabled"}>Time cooldown · 10 min</button><section class="card"><label>Recovery since the last session<select id="intro-recovery"><option value="recovered">Recovered / first session</option><option value="sore">Still sore</option><option value="fatigued">Unusually fatigued</option></select></label><label class="row small"><input type="checkbox" id="intro-prepared">I completed the warmup</label><label class="row small"><input type="checkbox" id="intro-cooled">I completed the cooldown</label><button class="button full" id="intro-finish" ${ready ? "" : "disabled"}>Finish introduction session</button><p class="small muted">Soreness or fatigue adds recovery time. Six sessions can take longer than two weeks.</p><p id="intro-message" role="status"></p></section>${mobilityPanel()}${activityForm()}`;
+    )}${prepSection(plan, "cooldown")}<button class="button secondary smallbtn" data-intro-time="600" ${ready ? "" : "disabled"}>Time cooldown · 10 min</button>${simpleTimer.introKind === "cooldown" && !simpleTimer.editing ? timerControls("Cooldown") : ""}<section class="card"><label>Recovery since the last session<select id="intro-recovery"><option value="recovered">Recovered / first session</option><option value="sore">Still sore</option><option value="fatigued">Unusually fatigued</option></select></label><label class="row small"><input type="checkbox" id="intro-prepared">I completed the warmup</label><label class="row small"><input type="checkbox" id="intro-cooled">I completed the cooldown</label><button class="button full" id="intro-finish" ${ready ? "" : "disabled"}>Finish introduction session</button><p class="small muted">Soreness or fatigue adds recovery time. Six sessions can take longer than two weeks.</p><p id="intro-message" role="status"></p></section>`;
 }
 document.addEventListener("change", (e) => {
   const card = e.target.closest("[data-intro-task]");
@@ -1834,7 +1856,8 @@ document.addEventListener("change", (e) => {
   if (e.target.id === "change-day-date") updateChangeDayChoice();
 });
 function renderToday() {
-  if (I.active(state) && !draft) return introductionPage();
+  if (I.active(state) && !draft)
+    return introductionWorkoutOpen ? introductionPage() : introductionOverview();
   if (draft && !trainOverview)
     return (
       '<button class="button secondary" id="back-to-train">‹ Back to Train</button>' +
@@ -2803,8 +2826,8 @@ function renderSettings() {
  ${row("owned-club-weights", "Clubs (lb)", `<input id="owned-club-weights" value="${esc((state.equipment?.club || []).join(", "))}">`)}
  ${row("matched-club-pairs", "Matched pairs (lb)", `<input id="matched-club-pairs" value="${esc((state.equipment?.clubPairs || []).join(", "))}">`)}
  </div></details>
-<button id="save-focused-setup" class="button full">Save training setup</button><details class="introduction-setting"><summary>Learn and establish starting weights</summary><p class="small muted">Six easy sessions, three per week. Normal training resumes afterward. Skipping grants no weights or technique qualifications.</p><button class="button secondary" id="intro-begin">${I.active(state) ? "Restart introduction" : "Begin introduction"}</button>${I.active(state) ? '<button class="button secondary" id="intro-skip">Skip introduction</button>' : ""}</details>`;
-  return `<div class="hub-page settings-hub"><section class="hero"><h1>Settings</h1></section><section class="card training-setup-card"><h2>Training setup</h2>${setup}</section>${pauseControls()}${section("Backup and restore", `<button class="button" id="export">Export JSON backup</button><button class="button secondary" id="export-csv">Export CSV</button><label>Restore JSON backup<input id="import" type="file" accept=".json,application/json"></label>`)}${section("App update", `<button class="button secondary" id="check-app-update">Check for App Update</button><p id="app-update-status" role="status"></p>`)}${section("Clear local data", `<button class="button danger" id="reset">Clear All Data</button><dialog id="reset-confirm-dialog"><h2>Clear all Strength Lab data?</h2><p>Export and verify your backup first. This permanently clears local history and drafts.</p><button class="button secondary" id="reset-download-backup">Download Backup</button><label><input id="reset-backup-confirmed" type="checkbox"> My backup is saved, or I accept permanent loss.</label><button class="button secondary" id="reset-cancel">Cancel</button><button class="button danger" id="reset-confirm" disabled>Clear All Data</button></dialog>`)}</div>`;
+<button id="save-focused-setup" class="button full">Save training setup</button>`;
+  return `<div class="hub-page settings-hub"><section class="hero"><h1>Settings</h1></section>${introductionSettings()}<section class="card training-setup-card"><h2>Training setup</h2>${setup}</section>${pauseControls()}${section("Backup and restore", `<button class="button" id="export">Export JSON backup</button><button class="button secondary" id="export-csv">Export CSV</button><label>Restore JSON backup<input id="import" type="file" accept=".json,application/json"></label>`)}${section("App update", `<button class="button secondary" id="check-app-update">Check for App Update</button><p id="app-update-status" role="status"></p>`)}${section("Clear local data", `<button class="button danger" id="reset">Clear All Data</button><dialog id="reset-confirm-dialog"><h2>Clear all Strength Lab data?</h2><p>Export and verify your backup first. This permanently clears local history and drafts.</p><button class="button secondary" id="reset-download-backup">Download Backup</button><label><input id="reset-backup-confirmed" type="checkbox"> My backup is saved, or I accept permanent loss.</label><button class="button secondary" id="reset-cancel">Cancel</button><button class="button danger" id="reset-confirm" disabled>Clear All Data</button></dialog>`)}</div>`;
 }
 
 function controlDisclosureKey(el) {
@@ -2878,6 +2901,10 @@ function render(preserveControls = true) {
           "resume-workout",
           "export",
           "export-csv",
+          "intro-calendar",
+          "intro-back",
+          "intro-home",
+          "intro-setup",
           "check-app-update",
           "retry-storage-access",
           "search-full",
@@ -2956,6 +2983,7 @@ function stopRuntimeSessionsAfterRestore() {
   timerPanelOpen = false;
   finishPanel = false;
   historyView = null;
+  introductionWorkoutOpen = false;
   historyEdit = null;
   correctionNotice = "";
   historyDateFrom = "";
@@ -3203,6 +3231,10 @@ document.addEventListener("click", async (e) => {
       [
         "export",
         "export-csv",
+        "intro-calendar",
+        "intro-back",
+        "intro-home",
+        "intro-setup",
         "check-app-update",
         "retry-storage-access",
         "search-full",
@@ -3384,6 +3416,36 @@ document.addEventListener("click", async (e) => {
     render();
     return;
   }
+  if (b.id === "intro-calendar") {
+    tab = "progress";
+    selectedDate = today();
+    weekStart = C.monday(today());
+    render(false);
+    const calendar = document.querySelector("#log-calendar-panel");
+    if (calendar) {
+      calendar.open = true;
+      calendar.scrollIntoView({ block: "start" });
+    }
+    return;
+  }
+  if (["intro-open", "intro-back", "intro-home"].includes(b.id)) {
+    if (!I.active(state)) return;
+    introductionWorkoutOpen = b.id === "intro-open";
+    if (
+      storageWritable &&
+      !storageConflict &&
+      !storageRecoveryIssue &&
+      !introductionWorkoutOpen &&
+      simpleTimer.introKind &&
+      simpleTimer.running
+    ) {
+      simpleTimerAction("pause");
+    }
+    tab = "today";
+    render(false);
+    window.scrollTo(0, 0);
+    return;
+  }
   if (b.id === "intro-setup") {
     tab = "settings";
     render();
@@ -3396,6 +3458,8 @@ document.addEventListener("click", async (e) => {
       E.validateBackup(next);
       if (!persistTraining(next, draft)) return;
       state = next;
+      introductionWorkoutOpen = false;
+      if (simpleTimer.running) simpleTimerAction("pause");
       if (b.id === "intro-skip") {
         simpleTimer.running = false;
         delete simpleTimer.endAt;
@@ -3460,6 +3524,7 @@ document.addEventListener("click", async (e) => {
       E.validateBackup(next);
       if (!persistTraining(next, draft)) return;
       state = next;
+      introductionWorkoutOpen = next.introduction.visits.length === 6;
       simpleTimer.running = false;
       delete simpleTimer.endAt;
       saveSimpleTimer();
@@ -4658,6 +4723,7 @@ document.addEventListener("click", async (e) => {
     const next = fresh();
     if (!persistTraining(next, null)) return;
     state = next;
+    introductionWorkoutOpen = false;
     draft = null;
     todayMinutes = state.defaultMinutes;
     simpleTimer = {

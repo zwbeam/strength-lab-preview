@@ -1,8 +1,18 @@
+## Introduction interface follow-up
+
+The introduction now has its own top Settings card; results populate familiar
+movements and initial weights after explicit final review. Begin queues it on
+Train and the Log calendar. Start/Continue opens practice; Back preserves recorded
+sets and pauses its clock. Finishing returns to the next queued visit. The calendar
+shortcut opens the actual calendar; Tetris shows the six-visit, two-week plan.
+Special sessions contain no mobility/activity forms or interval editor. Optional
+warmup/cooldown clocks retain the shared orange appearance and +30 seconds.
+Progression, storage schema and the six-session engine rules are unchanged.
+
 ## Learning introduction — current product direction
 
 New installs enter six easy learning/load-check visits (three per week over two
-weeks). Existing installations can begin/restart/skip under Settings → Training
-setup → Learn and establish starting weights; 42-day absence offers a restart.
+weeks). Existing installations can begin/restart/skip under the top Settings box → Learn and establish starting weights; 42-day absence offers a restart.
 `introduction.js` keeps optional version-1 reports separate from normal strength
 sessions. Reports may establish explicitly reviewed provisional initial loads,
 never cycle progress or doubles/complex readiness. Pain holds persist across
