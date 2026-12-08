@@ -198,6 +198,7 @@ jobs:
           node tests/row-wave.js
           node tests/dated-evidence.js
           node tests/interval-start.js
+          node tests/interval-reload.js
           node tests/single-arm-swing.js
           node tests/hand-changes.js
           node tests/composition-setup.js
@@ -394,6 +395,7 @@ jobs:
           node tests/browser-focused-storage.cjs
           node tests/browser-storage-access.cjs
           node tests/browser-restore-lifecycle.cjs
+          node tests/browser-interruption-transfer.cjs
           node tests/browser-shared-history.cjs
           node tests/browser-focused-preparation.cjs
           node tests/browser-mobility-engine.cjs

@@ -1,3 +1,12 @@
+## Interval editor and interruption recovery
+
+The manual interval editor now commits its visible values on Start. Reload pauses
+at the actual remaining time rather than refilling the phase; the editing owner
+persists that pause, while read-only copies cannot overwrite it. New delayed-
+callback and spare-profile backup tests preserve lighter partial actual work,
+written prescriptions and zero timer-earned progress. No schema migration or
+screen redesign. See docs/TIMER-INTERRUPTION-VERIFICATION.md.
+
 ## Train activities and compact Settings
 
 Pause/resume now lives in Settings; Train links there when paused. Four bottom

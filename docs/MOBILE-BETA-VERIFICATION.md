@@ -1,6 +1,13 @@
 # Mobile beta verification
 
-## This reliability pass
+## Interval editor and interruption follow-up
+
+See [the timer acceptance record](TIMER-INTERRUPTION-VERIFICATION.md) for the
+manual-editor wiring fix, correct paused remainder across repeated reloads,
+read-only ownership, delayed warmup callbacks and actual backup transfer into a
+separate profile. This does not replace the physical-device checks below.
+
+## Restore lifecycle baseline
 
 Successful restore now stops the previous mobility routine, removes its temporary
 checkpoint, pauses the old interval timer and clears old history editors/filters.
@@ -47,7 +54,7 @@ lock-screen or installation behavior. During normal beta use:
 Do not clear your only copy of training data to test recovery. A Git checkpoint
 protects source code, not the personal workouts stored on your device.
 
-Verification: all 126 registered Node/setup checks and all 18 browser suites plus
+Earlier restore-pass verification: all 126 registered Node/setup checks and all 18 browser suites plus
 demo generation passed locally. The final targeted lifecycle rerun also verifies
 the real orange manual timer, old backup deadlines and stale editor/filter reset.
 Live deployment is checked separately after publishing. Physical Android/iPhone

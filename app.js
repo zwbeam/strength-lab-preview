@@ -183,6 +183,7 @@ async function initializeStorage() {
     loadTrainingSnapshot();
     recoverMobilityCheckpoint();
     storageReady = true;
+    if (storageWritable && !storageConflict && !storageRecoveryIssue) recoverSimpleTimer();
     render();
   };
   if (!navigator.locks?.request) {
@@ -473,6 +474,13 @@ function readSimpleTimer() {
         next.index = 0;
       if (!Number.isFinite(next.remaining) || next.remaining < 0 || next.remaining > 3600)
         next.remaining = next.prepare;
+      // Reload pauses playback, but must not refill a running interval. Freeze
+      // its remaining time without advancing into rounds nobody reported doing.
+      if (next.running === true && Number.isFinite(next.endAt))
+        next.remaining = Math.min(
+          next.remaining,
+          Math.max(0, Math.ceil((next.endAt - Date.now()) / 1000)),
+        );
       if (typeof next.editing !== "boolean") next.editing = true;
       return next;
     }
@@ -515,6 +523,18 @@ function saveSimpleTimer() {
   } catch {
     return false;
   }
+}
+function recoverSimpleTimer() {
+  // Only the editing owner may freeze the shared interval snapshot. Re-read
+  // after acquiring its lock so a previously read-only window cannot save stale
+  // timer settings. Persisting the pause prevents a second reload consuming more
+  // time while the recovered clock is visibly paused.
+  simpleTimer = readSimpleTimer();
+  const wasRunning = simpleTimer.running === true;
+  simpleTimer.running = false;
+  delete simpleTimer.endAt;
+  syncTrainingControls();
+  if (wasRunning) saveSimpleTimer();
 }
 function simpleMove(index) {
   const q = simpleSequence();
@@ -3053,6 +3073,17 @@ document.addEventListener("change", (e) => {
   const section = document.querySelector(".workout-history-disclosure");
   if (section) section.open = wasOpen;
 });
+// Keep the editor usable when all saved durations were zero; settings are
+// validated and persisted only by its explicit Start action.
+document.addEventListener("input", (e) => {
+  if (!e.target.dataset?.simpleTimerSetting) return;
+  const fields = [...document.querySelectorAll("[data-simple-timer-setting]")];
+  const button = document.querySelector('[data-simple-timer-action="start"]');
+  if (button)
+    button.disabled =
+      fields.some((x) => x.value === "" || !x.checkValidity()) ||
+      !fields.some((x) => x.dataset.simpleTimerSetting !== "sets" && Number(x.value) > 0);
+});
 document.addEventListener("change", (e) => {
   if (
     ["today-minutes", "today-readiness", "settings-readiness", "train-timer-mode"].includes(
@@ -4140,6 +4171,22 @@ document.addEventListener("click", async (e) => {
 
   if (b.dataset.simpleTimerAction) {
     const action = b.dataset.simpleTimerAction;
+    if (action === "start" && simpleTimer.editing) {
+      try {
+        const values = {};
+        document.querySelectorAll("[data-simple-timer-setting]").forEach((input) => {
+          if (input.value === "" || !input.checkValidity())
+            throw Error("Enter valid interval values");
+          values[input.dataset.simpleTimerSetting] = Number(input.value);
+        });
+        if (Object.keys(values).length !== 4) throw Error("Reopen the interval editor");
+        // Start explicitly commits the editor; merely typing cannot change work.
+        if (!commitSharedPreferences(P.timerIntervals(state, values), false)) return;
+      } catch (error) {
+        alert("Cannot start intervals: " + error.message);
+        return;
+      }
+    }
     simpleTimerAction(action);
     if (action === "start" || action === "edit") simpleTimerExpanded = true;
     render(false);
