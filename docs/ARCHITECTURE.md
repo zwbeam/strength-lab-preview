@@ -21,6 +21,23 @@ flowchart LR
   T[Timer: pacing only] -.-> W
 ```
 
+## Before ordinary programming
+
+`introduction.js` is a small pure module loaded before the engine. A new install
+has an active introduction; older saved states without it remain valid. Its six
+visits and feedback live in optional `state.introduction`, with previous runs in
+`introductionArchive`. These reports never enter `sessions` or earned progression.
+The coach gates normal work while introduction is active; the calendar projects
+its recovery-spaced visits and Log displays the reports. `app.js` presents lessons,
+collects trial feedback and explicitly applies eligible initial-load choices.
+
+`engine.js` validates this optional schema on backup import and reads pain reports
+as real holds. Pain-resolution keys preserve review across archived runs. The
+introduction itself never imports the engine, keeping the dependency one-way.
+Completing/skipping restores pre-introduction interval preferences; timer use is
+pacing only. Existing loads with actual history retain the engine's normal return
+review instead of being overwritten by a learning trial.
+
 ## The main nouns
 
 | Name in code | Meaning |

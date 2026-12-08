@@ -12,6 +12,7 @@ on:
       - training-settings.js
       - engine.js
       - coach.js
+      - introduction.js
       - complexes.js
       - movement-instruction.js
       - rolling-calendar.js
@@ -47,6 +48,7 @@ on:
       - training-settings.js
       - engine.js
       - coach.js
+      - introduction.js
       - complexes.js
       - movement-instruction.js
       - rolling-calendar.js
@@ -88,6 +90,7 @@ jobs:
           node --check training-settings.js
           node --check engine.js
           node --check coach.js
+          node --check introduction.js
           node --check complexes.js
           node --check notebook.js
           node --check storage-journal.js
@@ -170,6 +173,7 @@ jobs:
           node tests/train-overview.js
           node tests/coaching-preferences.js
           node tests/focused-coach.js
+          node tests/introduction.js
           node tests/conditioning-mix.js
           node tests/short-conditioning.js
           node tests/foundation-familiarity.js
@@ -386,6 +390,7 @@ jobs:
           node tests/browser-personal-setup.cjs
           node tests/browser-coaching-settings.cjs
           node tests/browser-focused-product.cjs
+          node tests/browser-introduction.cjs
           node tests/browser-focused-load-review.cjs
           node tests/browser-contextual-load-review.cjs
           node tests/browser-prescribed-sets.cjs

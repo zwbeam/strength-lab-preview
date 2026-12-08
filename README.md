@@ -8,13 +8,15 @@ This is the **official source repository for Strength Lab**. The existing reposi
 
 ## What the app does
 
-1. Set your equipment, familiar movements, starting weights, training days and workout duration.
+1. Set your equipment, training days and workout duration. New users begin six easy **Learn and establish starting weights** sessions; Settings can begin, restart or skip them.
 2. Open **Train** to see the next workout, including warmup and cooldown.
 3. Record what you actually did, including lighter weights or incomplete work.
 4. Use **Training Log** to see your calendar, rotation, movement cycles and history.
 5. Use **Learn** for movement paths, programming explanations and selected source videos.
 
 Single and double kettlebells and clubs are the primary tools. Simple stationary bodyweight work supports preparation, mobility and supplemental training. The timer helps pace work; it never counts completed repetitions for you.
+
+To start the introduction on an existing installation, open **Settings → Training setup → Learn and establish starting weights → Begin introduction**. Review each movement lesson, record short easy practice sets and feedback, and explicitly accept the starting-point review after six visits. Unfamiliar movements can remain unloaded practice. History is preserved; the introductory schedule and trial rules are app adaptations, not a strength test or a universal Wildman protocol.
 
 ## Current status
 
@@ -30,6 +32,7 @@ The app is a static website: the browser loads ordinary HTML, CSS and JavaScript
 | --- | --- |
 | `index.html` | Opens the app and loads the modules in dependency order. |
 | `app.js` | Connects the four tabs, user actions, workout execution and saving. Start here for screen behavior. |
+| `introduction.js` | Schedules six learning visits, validates practice feedback and suggests provisional starting loads without awarding progression. |
 | `coach.js` | Chooses the next useful workout from preferences, equipment, recovery and completed history. |
 | `engine.js` | Defines movements and their programming methods; computes earned cycle state, prescriptions and validation. |
 | `complexes.js` | Validates saved combinations and keeps their progression separate from component movements. |

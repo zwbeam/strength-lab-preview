@@ -65,6 +65,39 @@
           s.trainingPreferences?.focus === "strength" ? 4 : 7,
         );
   function project(s, now, end = add(now, 83), opts = {}) {
+    if (s.introduction?.status === "active") {
+      const I =
+        typeof module === "object" && module.exports
+          ? require("./introduction")
+          : globalThis.StrengthIntroduction;
+      if ((pause(s, now) && !s.pauseUntil) || s.introduction.visits.length >= 6) return [];
+      const entries = [];
+      let cursor = [now, I.due(s), s.pauseUntil || now, s.resumeDate || now].sort().at(-1);
+      for (let n = s.introduction.visits.length; n < 6; n++) {
+        while (
+          cursor <= end &&
+          (Object.values(s.calendarRestDays || {}).includes(cursor) ||
+            (s.activities || []).some(
+              (a) =>
+                (a.status === "completed" || (a.status === "planned" && a.date >= now)) &&
+                a.date <= cursor &&
+                (diff(cursor, a.date) < E.activityRecovery(a) ||
+                  (a.date === cursor && a.replacesStrength !== false)),
+            ))
+        )
+          cursor = add(cursor, 1);
+        if (cursor > end) break;
+        entries.push({
+          date: cursor,
+          index: n,
+          key: "introduction:" + n,
+          plan: I.plan(s, cursor, opts.minutes || s.defaultMinutes || 45, n),
+        });
+        if (entries.length >= (opts.limit || Infinity)) break;
+        cursor = add(cursor, n === 2 ? 3 : 2);
+      }
+      return entries;
+    }
     const planner = opts.planner || E.plan,
       limit = opts.limit ?? Infinity;
     if (limit !== Infinity && (!Number.isInteger(limit) || limit < 1))
@@ -249,6 +282,9 @@
         workout,
         today: date === now,
         paused: pause(s, date),
+        introDone:
+          !!s.introduction?.visits.some((v) => v.date === date) ||
+          !!s.introductionArchive?.some((i) => i.visits.some((v) => v.date === date)),
         label: workout ? workout.plan.day.name : pause(s, date) ? "Paused" : "Recovery / flexible",
         reason: pause(s, date)
           ? "Queue frozen; activity logging is optional."

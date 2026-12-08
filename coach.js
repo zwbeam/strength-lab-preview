@@ -827,6 +827,12 @@
         return evidence.get(id);
       };
     if (E.trainingPaused(s, opts.now)) return result();
+    if (state.introduction?.status === "active")
+      return {
+        ...result(),
+        introduction: true,
+        day: { name: "Learn and establish starting weights", ids: [] },
+      };
     const dates = [...new Set(past.map((x) => x.date))];
     if (
       dates.filter((d) => today - day(d) >= 0 && today - day(d) < 7).length >=

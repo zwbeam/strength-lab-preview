@@ -8,7 +8,8 @@
  */
 /* Strength Lab v33. All training data stays in the browser. */
 "use strict";
-const X = window.StrengthComplexes,
+const I = window.StrengthIntroduction,
+  X = window.StrengthComplexes,
   Q = window.StrengthCoach,
   C = Q.calendar(window.RollingCalendar),
   E = window.StrengthEngine,
@@ -34,6 +35,7 @@ const fresh = () => ({
   equipment: { kb: [], pairs: [], club: [], clubPairs: [] },
   nextWeights: {},
   trainingPreferences: { daysPerWeek: 3 },
+  introduction: { version: 1, status: "active", started: today(), visits: [], trials: [] },
   created: today(),
 });
 let storageRecoveryIssue = false,
@@ -392,6 +394,7 @@ function changeSharedControl(id, value) {
 // Ask the active coach for today's prescription; merely viewing it earns nothing.
 function currentPlan() {
   if (draft) return draft.plan;
+  if (I.active(state)) return I.plan(state, today(), todayMinutes);
   if (tab === "today") {
     const next = C.project(state, today(), undefined, {
       minutes: todayMinutes,
@@ -746,7 +749,9 @@ function timerControls() {
   if (t.editing)
     return `<details class="simple-timer-disclosure" ${simpleTimerExpanded ? "open" : ""}><summary>Interval timer · Setup</summary><section class="card simple-timer">${intervalEditorFields()}<button class="button" data-simple-timer-action="start" ${q.length ? "" : "disabled"}>Start</button>${q.length ? "" : '<p class="small muted">Choose a positive interval before starting playback.</p>'}</section></details>`;
   return orangeTimer(
-    c.phase,
+    I.active(state) && ["warmup", "cooldown"].includes(simpleTimer.introKind)
+      ? simpleTimer.introKind.toUpperCase()
+      : c.phase,
     left,
     total,
     c.phase === "PREPARE" ? "Get ready" : "Set " + c.set + " of " + t.sets,
@@ -1335,9 +1340,10 @@ function renderCycle() {
           ["mountain", "gravel", "road", "indoor"].includes(a.type),
         ),
         done =
+          d.introDone ||
           d.sessions.some((s) => s.items.some((x) => x.actualSets > 0)) ||
           d.activities.some((a) => a.status === "completed");
-      return `<button data-calendar-day="${d.date}" class="calendar-day ${d.workout ? "strength" : rides ? "cycling" : d.activities.length ? "activity" : "recovery"} ${done ? "completed" : ""} ${d.today ? "current-day" : ""} ${selectedDate === d.date ? "selected-day" : ""}" aria-pressed="${selectedDate === d.date}" aria-label="${d.date}: ${esc(d.label)}${d.activities.map((a) => ", " + C.TYPES[a.type] + " " + a.status).join("")}"><small>${new Date(d.date + "T12:00:00Z").toLocaleDateString(undefined, { weekday: "short", timeZone: "UTC" })}</small><strong>${Number(d.date.slice(-2))}</strong><span class="calendar-label">${d.sessions.some((x) => x.items.some((y) => y.actualSets > 0)) ? "Train" : d.activities.length ? (rides ? "Ride" : d.activities.some((a) => a.type === "mobility") ? "Mobility" : "Activity") : d.workout ? (d.workout.plan.coach?.kind === "conditioning" ? "Cond." : d.workout.index === 0 ? "Next" : "Plan") : d.paused ? "Paused" : "Rest"}</span><span class="calendar-completion" aria-label="${done ? "Completed" : "No completed activity"}">${done ? "✓" : ""}</span></button>`;
+      return `<button data-calendar-day="${d.date}" class="calendar-day ${d.workout ? "strength" : rides ? "cycling" : d.activities.length ? "activity" : "recovery"} ${done ? "completed" : ""} ${d.today ? "current-day" : ""} ${selectedDate === d.date ? "selected-day" : ""}" aria-pressed="${selectedDate === d.date}" aria-label="${d.date}: ${esc(d.label)}${d.activities.map((a) => ", " + C.TYPES[a.type] + " " + a.status).join("")}"><small>${new Date(d.date + "T12:00:00Z").toLocaleDateString(undefined, { weekday: "short", timeZone: "UTC" })}</small><strong>${Number(d.date.slice(-2))}</strong><span class="calendar-label">${d.introDone ? "Intro" : d.sessions.some((x) => x.items.some((y) => y.actualSets > 0)) ? "Train" : d.activities.length ? (rides ? "Ride" : d.activities.some((a) => a.type === "mobility") ? "Mobility" : "Activity") : d.workout ? (d.workout.plan.coach?.kind === "introduction" ? "Intro" : d.workout.plan.coach?.kind === "conditioning" ? "Cond." : d.workout.index === 0 ? "Next" : "Plan") : d.paused ? "Paused" : "Rest"}</span><span class="calendar-completion" aria-label="${done ? "Completed" : "No completed activity"}">${done ? "✓" : ""}</span></button>`;
     })
     .join("")}</div></section>`;
 }
@@ -1741,6 +1747,70 @@ function focusedStartingLoads(open = false) {
       "",
     )}</select></label><button id="coach-save-start" class="button secondary">Use starting load</button></details>`;
 }
+// Introductory trials are separate from workout records. Only an explicit final
+// confirmation sets provisional baselines, never earned sets or skill evidence.
+function introductionReport() {
+  if (!state.introduction?.trials.length) return "";
+  const rows = I.recommendations(state, today());
+  return `<details class="card" id="introduction-report"><summary>Introduction · ${state.introduction.visits.length} of 6 sessions</summary><p class="small muted">Practice reports establish provisional loads, not completed programming cycles.</p>${rows.map((r) => `<div class="list-item">${movementLink(r.id)} · <strong>${r.weight ? r.weight + " " + E.MOVES[r.id].unit + " provisional" : "More practice / load review"}</strong><p class="small muted">${esc(r.reason)}</p>${E.stateFor(state, r.id, { now: today() }).hold ? `<button class="button secondary smallbtn" data-resolve-pain="${esc(r.id)}">Review before resuming</button>` : ""}</div>`).join("")}${state.introduction.visits
+    .map(
+      (v) =>
+        `<details><summary>Session ${v.session + 1} · ${v.date}</summary>${state.introduction.trials
+          .filter((t) => t.session === v.session)
+          .map(
+            (t) =>
+              `<p class="small">${esc(E.MOVES[t.id].name)} · ${t.weight} ${E.MOVES[t.id].unit} · ${t.reps} reps · ${esc(t.technique)} / ${esc(t.effort)}${t.notes ? " · " + esc(t.notes) : ""}</p>`,
+          )
+          .join("")}</details>`,
+    )
+    .join("")}</details>`;
+}
+function introductionPage() {
+  const i = state.introduction,
+    n = i.visits.length,
+    complete = n === 6,
+    plan = I.plan(state, today(), todayMinutes);
+  const opportunity = C.project(state, today(), undefined, { minutes: todayMinutes, limit: 1 })[0];
+  const due = opportunity?.date || I.due(state),
+    ready = !complete && !E.trainingPaused(state, today()) && due === today();
+  if (!I.tasks(state, Math.min(n, 5)).some((t) => E.availableWorkingLoads(state, t.id).length))
+    return `<section class="hero"><h1>Welcome to Strength Lab</h1></section><section class="card"><h2>Learn and establish starting weights</h2><p>Six easy sessions over two weeks, with one kettlebell and one club task when those tools are selected. First tell the app what equipment you have.</p><button class="button" id="intro-setup">Set up equipment</button><p class="small muted">You can skip the introduction in Settings. No past training is erased.</p></section>${mobilityPanel()}${activityForm()}`;
+  if (complete)
+    return `<section class="hero"><h1>Introduction complete</h1></section><section class="card"><p>Review these provisional starting points. Movements that need practice remain unqualified; paired tools and complexes still need their own demonstrated foundations.</p>${introductionReport()}${!I.recommendations(state, today()).some((r) => r.weight) ? '<p>No loaded starting points are confirmed yet. Keep using unloaded preparation or review equipment, then repeat the introduction when ready.</p><button class="button secondary" id="intro-begin">Repeat introduction</button>' : ""}<button class="button" id="intro-apply">Use these starting points</button><p class="small muted">No cycle progress is awarded. Existing training history is preserved; established loads only change through an eligible return-load reduction.</p></section>`;
+  const task = I.TASKS[n],
+    trials = i.trials.filter((t) => t.session === n);
+  return `<section class="hero"><h1>Introduction · ${n + 1} of 6</h1></section><section class="card"><h2>Learn and establish starting weights</h2><p>Three sessions per week · next: ${esc(due || "review in Settings")}</p><p>${esc(task.note)}</p><p class="small muted">Keep this easy. Preparation stays unloaded unless a genuinely easy familiar load is selected. Use a simpler task when the movement is new; stop if anything hurts.</p>${!ready ? "<p>Recovery day. The next practice stays queued; there is no catch-up workout.</p>" : ""}</section>${prepSection(plan, "warmup")}<button class="button secondary smallbtn" data-intro-time="480" ${ready ? "" : "disabled"}>Time warmup · 8 min</button>${I.tasks(
+    state,
+  )
+    .map((t) => {
+      const owned = E.availableWorkingLoads(state, t.id),
+        rows = trials.filter((x) => x.id === t.id),
+        pain = E.stateFor(state, t.id, { now: today() }).hold;
+      return `<section class="card intro-task" data-intro-task="${t.id}"><h2>${movementLink(t.id)}</h2><p>Learn: ${movementLink(t.id)} · Easier preparation: ${movementLink(t.prep)}</p><p class="small muted">Start unloaded. For a familiar movement, try ${t.id === "getup" ? 1 : 3} easy repetitions${E.MOVES[t.id].side === 2 ? " per side" : ""}, then rest about two minutes. Use only a few short sets; do not chase a maximum. There is no need to fill the whole workout time.</p>${rows.map((r) => `<p class="small">${r.variant === "preparation" ? "Preparation" : r.weight + " " + E.MOVES[t.id].unit} · ${r.reps} reps · ${esc(r.technique)} · ${esc(r.effort)}</p>`).join("")}${rows.length ? `<p class="small">${rows.at(-1).technique === "pain" ? "Stop this movement. Review before resuming; do not try another weight today." : rows.at(-1).technique !== "controlled" || rows.at(-1).variant === "preparation" ? "Keep practicing the simpler version. Review the lesson before attempting a loaded full movement." : rows.at(-1).effort === "tooHard" ? "Rest, then choose a lighter owned weight or return to unloaded preparation. Do not test heavier today." : rows.at(-1).bothSides && rows.at(-1).reps > 0 && rows.at(-1).weight > 0 ? "This can be a provisional starting weight. You do not need to test heavier; repeat an easy set if useful." : "Confirm controlled repetitions on both sides before choosing a starting weight."}</p>` : ""}${pain ? `<p class="notice">${esc(pain)}</p><button class="button secondary smallbtn" data-resolve-pain="${esc(t.id)}">Review before resuming</button>` : ""}<fieldset ${!ready || pain || rows.length >= (todayMinutes < 45 ? 2 : 3) ? "disabled" : ""}><label>Practice<select data-intro-field="variant"><option value="preparation">Unloaded preparation / component</option><option value="target">The full movement</option></select></label><label class="row small"><input type="checkbox" data-intro-field="familiar">I know the full movement and its safe start/finish</label><div class="two"><label>Load (${E.MOVES[t.id].unit})<select data-intro-field="weight"><option value="0">Unloaded</option></select></label><label>Reps actually done${E.MOVES[t.id].side === 2 ? " per side" : ""}<input type="number" min="0" max="5" data-intro-field="reps" value="${t.id === "getup" ? 1 : 3}"></label></div><label class="row small"><input type="checkbox" data-intro-field="bothSides">Matched both sides, or this is a two-hand movement</label><label>Technique<select data-intro-field="technique"><option value="">Choose feedback</option><option value="controlled">Controlled and repeatable</option><option value="uncertain">Uncertain / needs practice</option><option value="pain">Pain — stop this movement</option></select></label><label>Effort<select data-intro-field="effort"><option value="">Choose feedback</option><option value="easy">Easy · several good reps left</option><option value="manageable">Manageable · a few good reps left</option><option value="tooHard">Too hard — reduce or stop</option></select></label><label>Optional note<input data-intro-field="notes" maxlength="1000"></label><button class="button secondary" data-intro-save="${t.id}">Record practice set</button></fieldset>${!owned.length ? "<p>No usable owned load is configured. Review equipment in Settings.</p>" : ""}</section>`;
+    })
+    .join(
+      "",
+    )}${timerControls()}${prepSection(plan, "cooldown")}<button class="button secondary smallbtn" data-intro-time="600" ${ready ? "" : "disabled"}>Time cooldown · 10 min</button><section class="card"><label>Recovery since the last session<select id="intro-recovery"><option value="recovered">Recovered / first session</option><option value="sore">Still sore</option><option value="fatigued">Unusually fatigued</option></select></label><label class="row small"><input type="checkbox" id="intro-prepared">I completed the warmup</label><label class="row small"><input type="checkbox" id="intro-cooled">I completed the cooldown</label><button class="button full" id="intro-finish" ${ready ? "" : "disabled"}>Finish introduction session</button><p class="small muted">Soreness or fatigue adds recovery time. Six sessions can take longer than two weeks.</p><p id="intro-message" role="status"></p></section>${mobilityPanel()}${activityForm()}`;
+}
+document.addEventListener("change", (e) => {
+  const card = e.target.closest("[data-intro-task]");
+  if (!card) return;
+  if (["variant", "familiar"].includes(e.target.dataset.introField)) {
+    const id = card.dataset.introTask,
+      full =
+        card.querySelector('[data-intro-field="variant"]').value === "target" &&
+        card.querySelector('[data-intro-field="familiar"]').checked;
+    const weights = card.querySelector('[data-intro-field="weight"]');
+    weights.innerHTML =
+      '<option value="0">Unloaded</option>' +
+      (full
+        ? E.availableWorkingLoads(state, id)
+            .map((w) => `<option value="${w}">${w}</option>`)
+            .join("")
+        : "");
+  }
+});
+
 // One-time calendar changes never alter weekly preferences or completed work.
 function updateChangeDayChoice() {
   const input = $("#change-day-date");
@@ -1764,6 +1834,7 @@ document.addEventListener("change", (e) => {
   if (e.target.id === "change-day-date") updateChangeDayChoice();
 });
 function renderToday() {
+  if (I.active(state) && !draft) return introductionPage();
   if (draft && !trainOverview)
     return (
       '<button class="button secondary" id="back-to-train">‹ Back to Train</button>' +
@@ -1785,11 +1856,15 @@ function renderToday() {
         : bundle.plan,
     available = !draft && next?.date === today() && p.items.length;
 
+  const returnIntro =
+    !draft && I.shouldRecommend(state, today())
+      ? '<details class="card"><summary>Returning after time away?</summary><p>Revisit fundamentals and comfortable weights with six easy introduction sessions. Your history stays saved.</p><button class="button secondary" id="intro-begin">Learn and establish starting weights</button></details>'
+      : "";
   const resume = draft
     ? `<section class="card" id="saved-workout"><h2>Workout in progress</h2><p>Your written workout and recorded sets are saved. Resume without starting another workout.</p><button class="button full" id="resume-workout">Resume Workout</button></section>`
     : "";
 
-  return `<section class="hero"><h1>Train</h1></section>${resume}<section id="selected-workout" class="selected-workout"><div class="workout-date-row"><h2>${draft ? "Saved workout" : p.paused ? "Training paused" : p.restDay ? "Recovery today" : p.items.length ? "Your next workout" + (next?.date ? '<span class="next-workout-date">' + new Intl.DateTimeFormat("en-US", { weekday: "short", month: "short", day: "numeric", timeZone: "UTC" }).format(new Date(next.date + "T12:00:00Z")) + "</span>" : "") : "Ready when you are"}</h2>${!draft && next && !p.paused ? `<button id="change-workout-day" class="text-button" ${mobilityStartedAt ? "disabled" : ""}>Change day</button>` : ""}</div><section class="train-quick-controls"><div class="train-control-row"><label><span>Time</span><select id="today-minutes" aria-label="Workout duration" ${draft ? "disabled" : ""}>${durationOptions(true)}</select></label><label><span>Readiness</span><select id="today-readiness" aria-label="Today's readiness" ${draft ? "disabled" : ""}>${readinessOptions(true)}</select></label></div></section>${p.items.length ? `<p class="small muted">Equipment and weights below · planned ${p.total} of ${p.budget.total} minutes</p>${prepSection(p, "warmup")}${p.items.map((rx) => `<div class="list-item compact-movement"><div>${movementLink(rx.id)}: <span class="rx">${compactPrescription(rx, false)}</span>${rx.role === "primer" && !rx.bodyweight ? '<p class="small muted">Supporting foundation for your selected tools.</p>' : ""}${contextualReviewButton(rx.id)}${rx.returnLoadReview ? `<button class="button secondary smallbtn return-weight-review" data-reentry-load="${esc(rx.id)}">It’s been a while, review weight</button>` : ""}</div></div>`).join("")}${prepSection(p, "cooldown")}${draft ? '<p class="small muted">This is your saved prescription. Use Resume Workout above to continue.</p>' : `<button id="start" class="button full" ${available && !mobilityStartedAt ? "" : "disabled"}>Start Workout</button>`}${!draft && !available && next ? `<p class="small">Next opportunity: ${esc(next.date)}. Mobility is available today.</p>` : ""}` : `${p.paused ? `<p>Training is paused. Your next unfinished workout is saved.</p><button class="button secondary" data-tab="settings">Resume in Settings</button>` : p.restDay ? "<p>Your recorded work is saved. Choose recovery or mobility today.</p>" : p.held.length ? '<p>A movement is on hold. Review it in the Training Log before resuming.</p><button class="button secondary" data-tab="progress">Review training</button>' : p.timeBlocked.some((x) => x.cannotFitAlone) ? "<p>The complete current prescription needs more time. Choose a longer workout; warmup and cooldown remain protected.</p>" : '<p>Set up your equipment and familiar starting loads, or choose mobility today.</p><button class="button" data-learn-settings>Training setup</button>'}${next ? `<p class="small">Next strength opportunity: ${esc(next.date)}</p>` : ""}`}</section>${p.timeBlocked
+  return `<section class="hero"><h1>Train</h1></section>${resume}${returnIntro}<section id="selected-workout" class="selected-workout"><div class="workout-date-row"><h2>${draft ? "Saved workout" : p.paused ? "Training paused" : p.restDay ? "Recovery today" : p.items.length ? "Your next workout" + (next?.date ? '<span class="next-workout-date">' + new Intl.DateTimeFormat("en-US", { weekday: "short", month: "short", day: "numeric", timeZone: "UTC" }).format(new Date(next.date + "T12:00:00Z")) + "</span>" : "") : "Ready when you are"}</h2>${!draft && next && !p.paused ? `<button id="change-workout-day" class="text-button" ${mobilityStartedAt ? "disabled" : ""}>Change day</button>` : ""}</div><section class="train-quick-controls"><div class="train-control-row"><label><span>Time</span><select id="today-minutes" aria-label="Workout duration" ${draft ? "disabled" : ""}>${durationOptions(true)}</select></label><label><span>Readiness</span><select id="today-readiness" aria-label="Today's readiness" ${draft ? "disabled" : ""}>${readinessOptions(true)}</select></label></div></section>${p.items.length ? `<p class="small muted">Equipment and weights below · planned ${p.total} of ${p.budget.total} minutes</p>${prepSection(p, "warmup")}${p.items.map((rx) => `<div class="list-item compact-movement"><div>${movementLink(rx.id)}: <span class="rx">${compactPrescription(rx, false)}</span>${rx.role === "primer" && !rx.bodyweight ? '<p class="small muted">Supporting foundation for your selected tools.</p>' : ""}${contextualReviewButton(rx.id)}${rx.returnLoadReview ? `<button class="button secondary smallbtn return-weight-review" data-reentry-load="${esc(rx.id)}">It’s been a while, review weight</button>` : ""}</div></div>`).join("")}${prepSection(p, "cooldown")}${draft ? '<p class="small muted">This is your saved prescription. Use Resume Workout above to continue.</p>' : `<button id="start" class="button full" ${available && !mobilityStartedAt ? "" : "disabled"}>Start Workout</button>`}${!draft && !available && next ? `<p class="small">Next opportunity: ${esc(next.date)}. Mobility is available today.</p>` : ""}` : `${p.paused ? `<p>Training is paused. Your next unfinished workout is saved.</p><button class="button secondary" data-tab="settings">Resume in Settings</button>` : p.restDay ? "<p>Your recorded work is saved. Choose recovery or mobility today.</p>" : p.held.length ? '<p>A movement is on hold. Review it in the Training Log before resuming.</p><button class="button secondary" data-tab="progress">Review training</button>' : p.timeBlocked.some((x) => x.cannotFitAlone) ? "<p>The complete current prescription needs more time. Choose a longer workout; warmup and cooldown remain protected.</p>" : '<p>Set up your equipment and familiar starting loads, or choose mobility today.</p><button class="button" data-learn-settings>Training setup</button>'}${next ? `<p class="small">Next strength opportunity: ${esc(next.date)}</p>` : ""}`}</section>${p.timeBlocked
     .filter((x) => x.cannotFitAlone && x.role !== "maintenance")
     .slice(0, 1)
     .map(
@@ -1944,6 +2019,8 @@ function homeCalendarPreview() {
     (d) => d.date === selectedDate,
   );
   if (!day) return "";
+  if (day.workout?.plan?.coach?.kind === "introduction")
+    return `<section class="card"><h3>${esc(day.date)} · Learn and establish starting weights</h3><p>${day.workout.plan.day.ids.map(movementLink).join(" · ")}</p><p class="small muted">Easy preparation and short practice sets. Starting loads depend on your feedback; no training progress is awarded.</p></section>`;
   const workout = day.workout?.plan,
     recorded = day.sessions || [],
     activities = day.activities || [],
@@ -2150,17 +2227,19 @@ function openRotationWorkout(date) {
   const c = d.plan?.coach,
     onlyClubs = d.items.every((r) => E.MOVES[r.id]?.gear === "club"),
     why =
-      c?.kind === "conditioning" && d.plan?.budget?.total === 30
-        ? "This shorter opportunity uses familiar conditioning work so warmup and cooldown fit. A complementary task is included when time allows. Any shortened dose preserves the full cycle target; only completed work counts."
-        : c?.kind === "conditioning"
-          ? `This is a conditioning opportunity${Number.isFinite(c.conditioningShare) ? " in your " + c.conditioningShare + "% mix" : ""}. Familiar snatches or complexes take the main slot; foundational strength continues on the A/B opportunities.`
-          : onlyClubs
-            ? "Club work uses its own timed or continuous rep cycles. Familiar movements take the available slots while recovery and current targets determine their dose."
-            : c?.foundationPair === "A"
-              ? "An A opportunity pairs hinge work with get-up practice as those skills become ready. Familiar developing versions occupy the same slots."
-              : c?.foundationPair === "B"
-                ? "A B opportunity pairs clean-and-press work with a squat as those skills become ready. Familiar paired versions can occupy these slots."
-                : "This saved workout retains its original prescription. Earlier records may not include the selection context.";
+      c?.kind === "introduction"
+        ? "A gentle learning and load-finding session. Use the guided practice report on Train; this preview does not prescribe weighted sets or earn cycle progress."
+        : c?.kind === "conditioning" && d.plan?.budget?.total === 30
+          ? "This shorter opportunity uses familiar conditioning work so warmup and cooldown fit. A complementary task is included when time allows. Any shortened dose preserves the full cycle target; only completed work counts."
+          : c?.kind === "conditioning"
+            ? `This is a conditioning opportunity${Number.isFinite(c.conditioningShare) ? " in your " + c.conditioningShare + "% mix" : ""}. Familiar snatches or complexes take the main slot; foundational strength continues on the A/B opportunities.`
+            : onlyClubs
+              ? "Club work uses its own timed or continuous rep cycles. Familiar movements take the available slots while recovery and current targets determine their dose."
+              : c?.foundationPair === "A"
+                ? "An A opportunity pairs hinge work with get-up practice as those skills become ready. Familiar developing versions occupy the same slots."
+                : c?.foundationPair === "B"
+                  ? "A B opportunity pairs clean-and-press work with a squat as those skills become ready. Familiar paired versions can occupy these slots."
+                  : "This saved workout retains its original prescription. Earlier records may not include the selection context.";
   $("#movement-dialog-title").textContent = d.label + " · " + date;
   $("#movement-dialog-body").innerHTML =
     `<p>${esc(why)}</p><p class="small muted">${d.actual.length ? "Recorded work is shown below. Only actual completed work informs progress." : "These choices use your equipment, familiarity, recent work and available time. Future workouts can change as you train."}</p>${d.plan?.budget ? `<p>${d.plan.budget.total} min: ${d.plan.budget.warmup} min warmup · up to ${d.plan.budget.main} min training · ${d.plan.budget.cooldown} min cooldown.</p>` : ""}${d.items
@@ -2196,7 +2275,7 @@ function logSchedule() {
 function renderProgress() {
   const sessions = [...state.sessions].sort((a, b) => b.date.localeCompare(a.date));
   const activities = [...(state.activities || [])].sort((a, b) => b.date.localeCompare(a.date));
-  return `<section class="hero log-page-heading"><h1>Training Log</h1><button class="text-button log-help-link" data-atlas-node="teachings:reading-log">How to read this log</button></section>${correctionNotice ? `<p class="notice" role="status">${esc(correctionNotice)}</p>` : ""}${logSchedule()}${trainingDirection(true)}${movementProgress()}${savedComplexes()}${notebookHistoryTable(sessions)}${historyView ? `<section id="selected-history-workout" tabindex="-1">${renderHistory()}</section>` : ""}${activityEdit ? activityForm() : ""}${`<section class="card log-history-card"><details data-panel="other-history" ${panelState.get("other-history") ? "open" : ""}><summary>Other workouts logged <span>${activities.length}</span></summary><div class="history-table-wrap"><table class="history-table"><thead><tr><th>Date</th><th>Activity</th><th>Duration</th></tr></thead><tbody>${activities.map((a) => `<tr><td>${esc(a.date)}</td><td><button class="text-button" data-edit-activity="${esc(a.id)}">${esc(C.TYPES[a.type])}</button></td><td>${esc(a.duration)} min</td></tr>`).join("")}</tbody></table></div>${activities.length ? "" : '<p class="small muted">No other workouts logged yet.</p>'}</details></section>`}`;
+  return `<section class="hero log-page-heading"><h1>Training Log</h1><button class="text-button log-help-link" data-atlas-node="teachings:reading-log">How to read this log</button></section>${correctionNotice ? `<p class="notice" role="status">${esc(correctionNotice)}</p>` : ""}${logSchedule()}${trainingDirection(true)}${introductionReport()}${movementProgress()}${savedComplexes()}${notebookHistoryTable(sessions)}${historyView ? `<section id="selected-history-workout" tabindex="-1">${renderHistory()}</section>` : ""}${activityEdit ? activityForm() : ""}${`<section class="card log-history-card"><details data-panel="other-history" ${panelState.get("other-history") ? "open" : ""}><summary>Other workouts logged <span>${activities.length}</span></summary><div class="history-table-wrap"><table class="history-table"><thead><tr><th>Date</th><th>Activity</th><th>Duration</th></tr></thead><tbody>${activities.map((a) => `<tr><td>${esc(a.date)}</td><td><button class="text-button" data-edit-activity="${esc(a.id)}">${esc(C.TYPES[a.type])}</button></td><td>${esc(a.duration)} min</td></tr>`).join("")}</tbody></table></div>${activities.length ? "" : '<p class="small muted">No other workouts logged yet.</p>'}</details></section>`}`;
 }
 // Keep only one overview category and one movement expanded at a time.
 document.addEventListener(
@@ -2724,7 +2803,7 @@ function renderSettings() {
  ${row("owned-club-weights", "Clubs (lb)", `<input id="owned-club-weights" value="${esc((state.equipment?.club || []).join(", "))}">`)}
  ${row("matched-club-pairs", "Matched pairs (lb)", `<input id="matched-club-pairs" value="${esc((state.equipment?.clubPairs || []).join(", "))}">`)}
  </div></details>
-<button id="save-focused-setup" class="button full">Save training setup</button>`;
+<button id="save-focused-setup" class="button full">Save training setup</button><details class="introduction-setting"><summary>Learn and establish starting weights</summary><p class="small muted">Six easy sessions, three per week. Normal training resumes afterward. Skipping grants no weights or technique qualifications.</p><button class="button secondary" id="intro-begin">${I.active(state) ? "Restart introduction" : "Begin introduction"}</button>${I.active(state) ? '<button class="button secondary" id="intro-skip">Skip introduction</button>' : ""}</details>`;
   return `<div class="hub-page settings-hub"><section class="hero"><h1>Settings</h1></section><section class="card training-setup-card"><h2>Training setup</h2>${setup}</section>${pauseControls()}${section("Backup and restore", `<button class="button" id="export">Export JSON backup</button><button class="button secondary" id="export-csv">Export CSV</button><label>Restore JSON backup<input id="import" type="file" accept=".json,application/json"></label>`)}${section("App update", `<button class="button secondary" id="check-app-update">Check for App Update</button><p id="app-update-status" role="status"></p>`)}${section("Clear local data", `<button class="button danger" id="reset">Clear All Data</button><dialog id="reset-confirm-dialog"><h2>Clear all Strength Lab data?</h2><p>Export and verify your backup first. This permanently clears local history and drafts.</p><button class="button secondary" id="reset-download-backup">Download Backup</button><label><input id="reset-backup-confirmed" type="checkbox"> My backup is saved, or I accept permanent loss.</label><button class="button secondary" id="reset-cancel">Cancel</button><button class="button danger" id="reset-confirm" disabled>Clear All Data</button></dialog>`)}</div>`;
 }
 
@@ -3303,6 +3382,159 @@ document.addEventListener("click", async (e) => {
     selectedDate = today();
     weekStart = C.monday(today());
     render();
+    return;
+  }
+  if (b.id === "intro-setup") {
+    tab = "settings";
+    render();
+    return;
+  }
+  if (b.id === "intro-begin" || b.id === "intro-skip") {
+    try {
+      if (draft || mobilityStartedAt) throw Error("Finish the active session first");
+      const next = b.id === "intro-begin" ? I.start(state, today()) : I.skip(state, today());
+      E.validateBackup(next);
+      if (!persistTraining(next, draft)) return;
+      state = next;
+      if (b.id === "intro-skip") {
+        simpleTimer.running = false;
+        delete simpleTimer.endAt;
+        syncTrainingControls();
+        saveSimpleTimer();
+      }
+      tab = b.id === "intro-begin" ? "today" : tab;
+      render();
+    } catch (error) {
+      alert(error.message);
+    }
+    return;
+  }
+  if (b.dataset.introTime) {
+    const values = { prepare: 0, work: Number(b.dataset.introTime), rest: 0, sets: 1 };
+    if (!commitSharedPreferences(P.timerIntervals(state, values), false)) return;
+    simpleTimer.introKind = Number(b.dataset.introTime) === 480 ? "warmup" : "cooldown";
+    simpleTimerAction("start");
+    simpleTimerExpanded = true;
+    render(false);
+    document.querySelector(".simple-timer-disclosure")?.scrollIntoView({ block: "center" });
+    return;
+  }
+  if (b.dataset.introSave) {
+    try {
+      const card = b.closest("[data-intro-task]"),
+        get = (k) => card.querySelector('[data-intro-field="' + k + '"]');
+      const t = {
+        session: state.introduction.visits.length,
+        date: today(),
+        id: b.dataset.introSave,
+        variant: get("variant").value,
+        familiar: get("familiar").checked,
+        weight: Number(get("weight").value),
+        reps: Number(get("reps").value),
+        bothSides: get("bothSides").checked,
+        technique: get("technique").value,
+        effort: get("effort").value,
+        notes: get("notes").value,
+      };
+      const next = I.trial(state, t, E.availableWorkingLoads(state, t.id));
+      E.validateBackup(next);
+      if (!persistTraining(next, draft)) return;
+      state = next;
+      render();
+    } catch (error) {
+      alert(error.message);
+    }
+    return;
+  }
+  if (b.id === "intro-finish") {
+    try {
+      if (C.project(state, today(), undefined, { limit: 1 })[0]?.date !== today())
+        throw Error("This practice is not scheduled today");
+      const next = I.finishVisit(
+        state,
+        today(),
+        $("#intro-recovery").value,
+        $("#intro-prepared").checked,
+        $("#intro-cooled").checked,
+      );
+      E.validateBackup(next);
+      if (!persistTraining(next, draft)) return;
+      state = next;
+      simpleTimer.running = false;
+      delete simpleTimer.endAt;
+      saveSimpleTimer();
+      render();
+    } catch (error) {
+      alert(error.message);
+    }
+    return;
+  }
+  if (b.id === "intro-apply") {
+    try {
+      let next = I.complete(state, today());
+      const confirmed = [];
+      for (const r of I.recommendations(state, today())) {
+        const actual = E.records(next, r.id).some((x) => x.actualSets > 0);
+        if (
+          r.weight &&
+          !E.stateFor(next, r.id, { now: today() }).hold &&
+          E.availableWorkingLoads(next, r.id).includes(r.weight)
+        ) {
+          confirmed.push(r.id);
+          if (!actual) {
+            next = E.setInitialLoad(next, r.id, r.weight);
+          } else {
+            const rx = E.prescription(next, r.id, { now: today() });
+            if (
+              rx.mode === "reentry" &&
+              rx.returnLoadReview &&
+              r.weight < rx.weight &&
+              rx.profile !== "wave"
+            )
+              next = E.chooseReentryLoad(next, r.id, r.weight, { now: today() });
+          }
+        } else if (!actual) {
+          next = {
+            ...next,
+            weights: { ...next.weights, [r.id]: 0 },
+            nextWeights: { ...next.nextWeights, [r.id]: 0 },
+          };
+        }
+      }
+      const assessed = new Set(I.recommendations(state, today()).map((r) => r.id));
+      const familiar = [
+        ...new Set([
+          ...(
+            state.trainingPreferences?.familiarFoundations || Q.familiarFoundations(state)
+          ).filter((id) => !assessed.has(id)),
+          ...confirmed,
+        ]),
+      ];
+      const skills = { ...next.skills };
+      for (const f of Q.FOUNDATIONS.filter((f) => confirmed.includes(f.id)))
+        for (const key of f.skills) skills[key] = true;
+      next = {
+        ...next,
+        skills,
+        trainingPreferences: {
+          ...next.trainingPreferences,
+          familiarFoundations: familiar,
+          experience: next.sessions.some((s) => s.items.some((x) => x.actualSets > 0))
+            ? next.trainingPreferences?.experience || "familiar"
+            : "beginner",
+        },
+      };
+      E.validateBackup(next);
+      if (!persistTraining(next, draft)) return;
+      state = next;
+      simpleTimer.running = false;
+      delete simpleTimer.endAt;
+      syncTrainingControls();
+      saveSimpleTimer();
+      render();
+    } catch (error) {
+      alert(error.message);
+    }
     return;
   }
   if (b.id === "change-workout-day") {

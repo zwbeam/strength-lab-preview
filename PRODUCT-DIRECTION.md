@@ -1,5 +1,29 @@
 # Strength Lab — governing product direction
 
+## December 8 — learning introduction
+
+New installations begin with **Learn and establish starting weights**. Six easy
+sessions, three per week over two weeks, pair one single-kettlebell task with one
+single-club task when both tool families are selected. Settings can begin,
+restart or skip this introduction. Existing installations are not silently enrolled.
+After 42 days without completed strength work, offer it again rather than forcing it.
+
+Teach an unfamiliar movement through its retained lesson and simpler/unloaded
+preparation. Short reported sets, owned loads, technique/effort feedback and side
+confirmation establish conservative provisional loads. Never require a maximum
+or automatically increase a weight. Unresolved movements remain practice tasks.
+
+These session counts, dates, trial doses, feedback rules and absence threshold
+are Strength Lab adaptations. They are not attributed as a universal Wildman
+assessment protocol. Preserve eight minutes of preparation and ten of cooldown;
+finish early rather than filling the available time. Soreness/fatigue adds rest.
+
+Reports are separate from earned strength history. They cannot advance cycles,
+prove paired-tool capacity or qualify complexes. Pain remains a real hold across
+skip/restart. The final explicit review initializes only unrecorded movement
+baselines; established training retains history and eligible return-load rules.
+A three-day recovery buffer follows the final visit before normal programming.
+
 ## December 6 consolidation — current authorized work
 
 Finish the engine audit and apply these requirements as one implementation stream:

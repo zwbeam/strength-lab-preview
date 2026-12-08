@@ -65,3 +65,29 @@ choice. `restNextDay: false` requests no extra activity-derived rest buffer; tru
 reserves the following date. All other recovery and technique gates still apply.
 Records without the field retain the original automatic recovery calculation.
 Neither choice earns lifting progress or alters regular weekly preferences.
+
+## Introductory learning and load checks
+
+`introduction.js` owns optional version-1 introduction reports and archived runs.
+Six visits normally use day offsets 0, 2, 4, 7, 9 and 11; missed visits roll forward.
+Soreness adds at least three days, fatigue four, between visits. These are app
+adaptations, not source-attributed progression numbers. At 30 minutes allow at
+most two reported trials per movement; otherwise three. A trial is at most five
+reps (default three, get-up one), with about two minutes' rest and protected
+8-minute warmup/10-minute cooldown. There is no obligation to fill the time.
+
+Only familiar full movements at an owned positive load, controlled technique,
+matched sides and positive actual reps can produce provisional recommendations.
+Choose the lightest such trial, and leave unresolved last feedback unqualified.
+Reports at least 42 days old are not current starting-load evidence.
+Pain stops testing and creates an engine hold; a too-hard trial permits only a
+lighter/unloaded follow-up. Neither skip nor restart clears pain. Resolve it
+through the existing explicit recovery review, never a settings reset.
+
+Practice reports are not normal sessions or prerequisite exposures. Final review
+may initialize unrecorded baselines but grants no cycle stage, doubles capacity,
+complex credit or historical load increase. Existing records retain their normal
+return-load rules. No forced enrollment for old backups; no data-version/storage
+key migration. New installations enroll, Settings can override, and absence of
+42 days offers a restart. Normal programming waits at least three days after the
+last visit (four after reported fatigue).

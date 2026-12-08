@@ -1,3 +1,26 @@
+## Learning introduction — current product direction
+
+New installs enter six easy learning/load-check visits (three per week over two
+weeks). Existing installations can begin/restart/skip under Settings → Training
+setup → Learn and establish starting weights; 42-day absence offers a restart.
+`introduction.js` keeps optional version-1 reports separate from normal strength
+sessions. Reports may establish explicitly reviewed provisional initial loads,
+never cycle progress or doubles/complex readiness. Pain holds persist across
+skip/restart. Old histories, backup version 33 and storage keys remain unchanged.
+The six-day schedule and trial doses are app adaptations, not a universal Wildman
+test. See PRODUCT-DIRECTION.md, TRAINING-RULES.md and docs/ARCHITECTURE.md.
+
+Verification: 133 registered Node/setup commands and all 23 browser suites pass,
+including an actual mid-introduction browser backup/import and offline reload.
+Syntax, scoped teaching receipts, atlas/synthesis generation and suite registration
+checks pass. Physical technique and actual starting-load suitability remain human
+acceptance checks.
+
+Phone acceptance: configure actual owned equipment, begin in Settings, follow
+lessons and easy/unloaded preparation, report short sets/feedback, check recovery
+spacing and review the final starting-point table. Unfamiliar skills can remain
+practice-only; the application cannot observe technique or certify a working load.
+
 ## Interval editor and interruption recovery
 
 The manual interval editor now commits its visible values on Start. Reload pauses

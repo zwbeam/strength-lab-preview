@@ -2710,6 +2710,14 @@
       () => uncachedStateFor(s, id, opts),
     );
   }
+  function introductionPainKeys(s, id) {
+    if (!s.introduction && !s.introductionArchive?.length) return [];
+    const intro =
+      typeof module === "object" && module.exports
+        ? require("./introduction")
+        : globalThis.StrengthIntroduction;
+    return intro?.painKeys(s, id) || [];
+  }
   function uncachedStateFor(s, id, opts = {}) {
     const policy = policyFor(id, s),
       all = records(s, id),
@@ -2727,12 +2735,16 @@
       priorReturnKeys = s.painResolutions?.[id]?.priorReturnKeys,
       priorReturns = new Set(priorReturnKeys || []);
     // Known unresolved pain remains a hold even if its record date is in the future.
-    const hold = painVariants(id).some((peer) =>
-      (peer === id ? all : records(s, peer)).some(
-        (x) =>
-          (x.pain || x.quality === "pain") &&
-          !(s.painResolutions?.[peer]?.painKeys || []).includes(x._key),
-      ),
+    const hold = painVariants(id).some(
+      (peer) =>
+        introductionPainKeys(s, peer).some(
+          (key) => !(s.painResolutions?.[peer]?.introKeys || []).includes(key),
+        ) ||
+        (peer === id ? all : records(s, peer)).some(
+          (x) =>
+            (x.pain || x.quality === "pain") &&
+            !(s.painResolutions?.[peer]?.painKeys || []).includes(x._key),
+        ),
     )
       ? "Pain reported: stop and review this movement."
       : "";
@@ -2780,12 +2792,16 @@
   function resolvePain(s, id) {
     if (!MOVES[id]) throw Error("Unknown movement");
     const ids = painVariants(id),
-      newlyReviewed = ids.some((peer) =>
-        records(s, peer).some(
-          (x) =>
-            (x.pain || x.quality === "pain") &&
-            !(s.painResolutions?.[peer]?.painKeys || []).includes(x._key),
-        ),
+      newlyReviewed = ids.some(
+        (peer) =>
+          introductionPainKeys(s, peer).some(
+            (key) => !(s.painResolutions?.[peer]?.introKeys || []).includes(key),
+          ) ||
+          records(s, peer).some(
+            (x) =>
+              (x.pain || x.quality === "pain") &&
+              !(s.painResolutions?.[peer]?.painKeys || []).includes(x._key),
+          ),
       );
     const reviews = { ...s.painResolutions };
     for (const peer of ids) {
@@ -2795,7 +2811,13 @@
         priorReturnKeys = newlyReviewed
           ? h.filter((x) => ["reentry", "recovery"].includes(x.mode)).map((x) => x._key)
           : previous?.priorReturnKeys;
-      reviews[peer] = { painKeys, ...(priorReturnKeys !== undefined ? { priorReturnKeys } : {}) };
+      reviews[peer] = {
+        painKeys,
+        ...(introductionPainKeys(s, peer).length
+          ? { introKeys: introductionPainKeys(s, peer) }
+          : {}),
+        ...(priorReturnKeys !== undefined ? { priorReturnKeys } : {}),
+      };
     }
     return { ...s, painResolutions: reviews };
   }
@@ -8651,6 +8673,19 @@
   }
   // Validate the complete imported/saved structure before any browser storage replacement.
   function validateBackup(input) {
+    (typeof module === "object" && module.exports
+      ? require("./introduction")
+      : globalThis.StrengthIntroduction
+    ).validate(input?.introduction);
+    if (input?.introductionArchive !== undefined) {
+      if (!Array.isArray(input.introductionArchive) || input.introductionArchive.length > 100)
+        throw Error("Invalid introduction archive");
+      for (const intro of input.introductionArchive)
+        (typeof module === "object" && module.exports
+          ? require("./introduction")
+          : globalThis.StrengthIntroduction
+        ).validate(intro);
+    }
     const object = (x) => x && typeof x === "object" && !Array.isArray(x);
     if (
       !object(input) ||
@@ -8846,6 +8881,9 @@
         if (
           !Object.hasOwn(MOVES, id) ||
           !object(review) ||
+          (review.introKeys !== undefined &&
+            (!Array.isArray(review.introKeys) ||
+              review.introKeys.some((key) => typeof key !== "string"))) ||
           !Array.isArray(review.painKeys) ||
           review.painKeys.some((key) => typeof key !== "string") ||
           (review.priorReturnKeys !== undefined &&
