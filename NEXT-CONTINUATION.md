@@ -1,3 +1,13 @@
+## Train activities and compact Settings
+
+Pause/resume now lives in Settings; Train links there when paused. Four bottom
+Settings tiles have compact matching rows. Train ends with Record alternative
+activity: time/effort, optional details and an explicit keep-schedule/next-day-rest
+choice. Swimming, skiing, kayaking, jogging and walking join the existing types.
+Older activity records retain automatic recovery unless deliberately edited.
+Starting-load copy explains its temporary, missing-foundations-only purpose.
+See docs/ALTERNATIVE-ACTIVITIES.md. No strength credit or storage migration.
+
 ## One-time workout day changes
 
 Train now offers Change day beside the next workout heading: choose a date,

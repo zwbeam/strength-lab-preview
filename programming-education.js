@@ -81,7 +81,7 @@ window.ProgrammingEducation = {
       sourceIds: [527, 606, 548],
       principle:
         "Walking can be programmed by duration; implements have distinct movement patterns and loading demands. Combining activities requires tradeoffs in available time and recovery.",
-      app: "Mountain, gravel, road and indoor rides, hiking and labor are logged separately. A replacing activity moves strength forward. Duration/effort/type estimate recovery; no biking minute becomes a kettlebell rep.",
+      app: "Log outside activities separately. Choose Stay on schedule or Rest the next day; replacing strength moves the unfinished workout forward. No activity minute becomes a kettlebell rep. Older records retain their automatic recovery estimate.",
       limits:
         "No directly reviewed cycling-specific physiological recovery prescription supports the app's one/two-day buffers. Easy prolonged activity may still need recovery.",
     },

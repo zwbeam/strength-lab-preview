@@ -974,3 +974,8 @@ details.preparation .prep-exercise .rx,details.preparation .prep-exercise .rx *{
 #change-day-dialog fieldset{border:1px solid var(--line,#454545);border-radius:10px;padding:.7rem}
 #change-day-dialog .change-day-choice{display:flex;align-items:center;gap:.6rem;margin:.65rem 0}
 #change-day-dialog input[type=radio]{width:auto;margin:0;flex-shrink:0}
+
+/* Rare Settings controls: compact matching rows, with room for touch. */
+.settings-hub>.hub-tile>summary{min-height:38px!important;padding:5px 11px!important}
+.settings-hub>.hub-tile{margin:4px 0!important;padding:0!important}
+.settings-hub>.hub-tile>.hub-content{padding:8px 11px}

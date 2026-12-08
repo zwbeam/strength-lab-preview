@@ -4763,6 +4763,10 @@
     );
   }
   function activityRecovery(a) {
+    // Explicit one-off choices govern new activity records. Records without
+    // this field retain their original automatic-recovery interpretation.
+    if (a.restNextDay === true) return 2;
+    if (a.restNextDay === false) return 0;
     // Conservative app planning heuristic, not physiological or strength equivalence.
     if (a.effort === "hard") return 2;
     if (a.effort === "moderate")
@@ -4779,6 +4783,11 @@
       "road",
       "indoor",
       "hiking",
+      "swimming",
+      "skiing",
+      "kayaking",
+      "jogging",
+      "walking",
       "trail",
       "labor",
       "other",
@@ -4806,6 +4815,7 @@
         throw Error("Invalid activity measurement");
     if (
       (a.notes !== undefined && typeof a.notes !== "string") ||
+      (a.restNextDay !== undefined && typeof a.restNextDay !== "boolean") ||
       (a.replacesStrength !== undefined && typeof a.replacesStrength !== "boolean")
     )
       throw Error("Invalid activity details");
@@ -7908,6 +7918,11 @@
                   "road",
                   "indoor",
                   "hiking",
+                  "swimming",
+                  "skiing",
+                  "kayaking",
+                  "jogging",
+                  "walking",
                   "trail",
                   "labor",
                   "other",

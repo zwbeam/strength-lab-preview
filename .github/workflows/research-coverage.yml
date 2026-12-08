@@ -141,6 +141,7 @@ jobs:
           node tests/training-settings.js
           node tests/training-schedule.js
           node tests/change-workout-day.js
+          node tests/alternative-activity-recovery.js
           node tests/paired-swing-reps.js
           node tests/endpoint-reviews.js
           node tests/prerequisite-evidence.js
@@ -379,6 +380,7 @@ jobs:
           export STRENGTH_LAB_SAMPLE_FILE=/tmp/strength-lab-interface-sample.json
           node tests/browser-train-overview.cjs
           node tests/browser-change-workout-day.cjs
+          node tests/browser-alternative-activity.cjs
           node tests/browser-consolidated-controls.cjs
           node tests/browser-personal-setup.cjs
           node tests/browser-coaching-settings.cjs

@@ -57,3 +57,11 @@ Change day moves the next training opportunity without changing the regular
 weekly schedule. An optional following-day rest is stored as a date exception,
 including if the moved workout is later missed. No completion or progression
 credit is created. Recovery and weekly opportunity limits still apply.
+
+### Explicit alternative-activity recovery
+
+New activity records carry a one-time Stay on schedule / Rest the next day
+choice. `restNextDay: false` requests no extra activity-derived rest buffer; true
+reserves the following date. All other recovery and technique gates still apply.
+Records without the field retain the original automatic recovery calculation.
+Neither choice earns lifting progress or alters regular weekly preferences.

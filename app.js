@@ -1265,27 +1265,48 @@ function compactPrescription(rx, showReturnHint = true) {
 }
 function pauseControls() {
   const paused = E.trainingPaused(state, today());
-  return `<details id="pause-training" ${paused ? "open" : ""}><summary>${paused ? "Training paused" + (state.pauseUntil ? " until " + state.pauseUntil : "") : "Pause training"}</summary>${paused ? '<p class="small">Your next unfinished workout is preserved. Activity logging remains available.</p><button class="button secondary" id="resume-training">Resume training</button>' : `<label>Pause<select id="pause-kind"><option value="manual">Until I resume</option><option value="duration">For a number of days</option><option value="date">Until a date</option></select></label><div class="two"><label id="pause-days-field" hidden>Days<input id="pause-days" type="number" min="1" max="365" value="7"></label><label id="pause-date-field" hidden>Resume date<input id="pause-date" type="date" min="${today()}" value="${C.add(today(), 7)}"></label></div><button class="button secondary" id="apply-pause">Pause training</button>`}</details>`;
+  return `<details class="hub-tile" id="pause-training" ${paused ? "open" : ""}><summary><strong>${paused ? "Training paused" + (state.pauseUntil ? " until " + state.pauseUntil : "") : "Pause training"}</strong></summary><div class="hub-content">${paused ? '<p class="small">Your next unfinished workout is preserved. Activity logging remains available on Train.</p><button class="button secondary" id="resume-training">Resume training</button>' : `<label>Pause<select id="pause-kind"><option value="manual">Until I resume</option><option value="duration">For a number of days</option><option value="date">Until a date</option></select></label><div class="two"><label id="pause-days-field" hidden>Days<input id="pause-days" type="number" min="1" max="365" value="7"></label><label id="pause-date-field" hidden>Resume date<input id="pause-date" type="date" min="${today()}" value="${C.add(today(), 7)}"></label></div><button class="button secondary" id="apply-pause">Pause training</button>`}</div></details>`;
+}
+function activityReplacesStrength(date) {
+  if (!date || Object.values(state.calendarRestDays || {}).includes(date)) return false;
+  const movedHere = state.calendarMoves?.[C.key(state, 0, today())] === date;
+  return (
+    (movedHere || E.isTrainingDay(state, date)) &&
+    !state.sessions.some((s) => s.date === date && s.items.some((x) => x.actualSets > 0))
+  );
 }
 function activityForm() {
+  const record = tab === "today",
+    date = record ? today() : selectedDate;
   const a = activityEdit || {
-    date: selectedDate,
-    type: state.trainingPreferences?.activityTypes?.[0] || "mountain",
+    date,
+    type: state.trainingPreferences?.activityTypes?.[0] || "hiking",
     duration: 45,
     effort: "easy",
-    status: selectedDate > today() ? "planned" : "completed",
-    replacesStrength: true,
+    status: date > today() ? "planned" : "completed",
+    replacesStrength: activityReplacesStrength(date),
+    restNextDay: false,
   };
-  return `<details id="activity-form" ${activityEdit ? "open" : ""}><summary>${activityEdit ? "Edit activity" : "Plan or record an activity"}</summary><div class="two"><label>Activity<select id="activity-type">${Object.entries(
+  const recovery = a.restNextDay === undefined ? "auto" : a.restNextDay ? "rest" : "schedule";
+  return `<details class="card" id="activity-form" ${activityEdit ? "open" : ""}><summary>${activityEdit ? "Edit activity" : "Record alternative activity"}</summary><div class="two"><label>Activity<select id="activity-type">${Object.entries(
     C.TYPES,
   )
+    .filter(([id]) => id !== "mobility" || a.type === "mobility")
     .map(
       ([id, name]) => `<option value="${id}" ${a.type === id ? "selected" : ""}>${name}</option>`,
     )
     .join(
       "",
-    )}</select></label><label>Date<input id="activity-date" type="date" value="${a.date}"></label><label>Duration (min)<input id="activity-duration" type="number" min="1" max="1440" value="${a.duration}"></label><label>Effort<select id="activity-effort">${["easy", "moderate", "hard"].map((v) => `<option ${a.effort === v ? "selected" : ""}>${v}</option>`).join("")}</select></label></div><label>Status<select id="activity-status"><option value="planned" ${a.status === "planned" ? "selected" : ""}>Planned</option><option value="completed" ${a.status === "completed" ? "selected" : ""}>Completed</option></select></label><label class="row small">Replaces strength that day<input type="checkbox" id="activity-replaces" ${a.replacesStrength !== false ? "checked" : ""}></label><details><summary>Optional details</summary><div class="two"><label>Distance (km)<input type="number" min="0" step="0.1" id="activity-distance" value="${a.distance ?? ""}"></label><label>Elevation (m)<input type="number" min="0" id="activity-elevation" value="${a.elevation ?? ""}"></label></div><label>Note<input id="activity-notes" value="${esc(a.notes || "")}"></label></details><p class="small muted">Activity never earns lifting credit. Recovery spacing is an app estimate from type, effort and duration; your next strength workout moves forward.</p><button class="button" id="save-activity">${activityEdit ? "Save changes" : "Save activity"}</button>${activityEdit ? '<button class="button secondary" id="cancel-activity">Cancel</button>' : ""}${activityEdit?.versions?.length ? '<button class="button secondary" id="restore-activity">Restore previous version</button>' : ""}</details>`;
+    )}</select></label><label>Date<input id="activity-date" type="date" value="${a.date}"></label><label>Time (minutes)<input id="activity-duration" type="number" min="1" max="1440" value="${a.duration}"></label><label>Effort<select id="activity-effort">${["easy", "moderate", "hard"].map((v) => `<option ${a.effort === v ? "selected" : ""}>${v}</option>`).join("")}</select></label></div><label>After this activity<select id="activity-recovery"><option value="schedule" ${recovery === "schedule" ? "selected" : ""}>Stay on schedule</option><option value="rest" ${recovery === "rest" ? "selected" : ""}>Rest the next day</option>${recovery === "auto" ? '<option value="auto" selected>Automatic recovery (saved activity)</option>' : ""}</select></label><details><summary>Optional details</summary><label>Note<input id="activity-notes" value="${esc(a.notes || "")}"></label><div class="two"><label>Distance (km)<input type="number" min="0" step="0.1" id="activity-distance" value="${a.distance ?? ""}"></label><label>Elevation (m)<input type="number" min="0" id="activity-elevation" value="${a.elevation ?? ""}"></label></div><label>Status<select id="activity-status"><option value="planned" ${a.status === "planned" ? "selected" : ""}>Planned</option><option value="completed" ${a.status === "completed" ? "selected" : ""}>Completed</option></select></label><label class="row small"><input type="checkbox" id="activity-replaces" ${a.replacesStrength !== false ? "checked" : ""}>Replaces strength on this date</label></details><p class="small muted">No lifting progress is added. A next-day rest is a one-time change; your regular training days stay the same.</p><button class="button" id="save-activity">${activityEdit ? "Save changes" : "Save activity"}</button>${activityEdit ? '<button class="button secondary" id="cancel-activity">Cancel</button>' : ""}${activityEdit?.versions?.length ? '<button class="button secondary" id="restore-activity">Restore previous version</button>' : ""}</details>`;
 }
+// An off-day activity is additional activity unless the user says otherwise.
+// It must not silently use up a planned strength opportunity next week.
+document.addEventListener("change", (e) => {
+  if (e.target.id === "activity-date" && !activityEdit) {
+    const date = e.target.value;
+    $("#activity-replaces").checked = activityReplacesStrength(date);
+  }
+});
 function renderCycle() {
   const days = C.week(state, today(), weekStart, { minutes: todayMinutes, readiness });
   return `<section id="training-calendar" aria-label="Rolling seven-day calendar"><div class="calendar-header"><button class="button secondary smallbtn" data-week="-1" aria-label="Previous week">‹</button><div><strong>${esc(new Intl.DateTimeFormat("en-US", { month: "short", day: "numeric", timeZone: "UTC" }).formatRange(new Date(weekStart + "T12:00:00Z"), new Date(C.add(weekStart, 6) + "T12:00:00Z")))}</strong></div><button class="button secondary smallbtn" data-week="1" aria-label="Next week">›</button></div><div class="calendar-grid">${days
@@ -1691,7 +1712,7 @@ function focusedStartingLoads(open = false) {
   const ids = Q.starters(state);
   if (!ids.length) return "";
   const id = ids[0];
-  return `<details class="card" id="focused-starting-loads" ${open ? "open" : ""}><summary>Choose a familiar starting load</summary><p class="small muted">Choose only a movement and load you already control. This records a starting reference, not completed training.</p><label>Movement<select id="coach-start-move">${ids.map((id) => `<option value="${id}">${esc(E.MOVES[id].name)}</option>`).join("")}</select></label><label>Owned load<select id="coach-start-weight">${E.availableWorkingLoads(
+  return `<details class="card" id="focused-starting-loads" ${open ? "open" : ""}><summary>Finish setting starting loads</summary><p class="small muted">These enabled foundational movements still need a starting weight. Choose a weight you already control. Set each once; this prompt disappears when they are filled. Other movements get their own load review when introduced. You can also set these in Settings.</p><label>Movement<select id="coach-start-move">${ids.map((id) => `<option value="${id}">${esc(E.MOVES[id].name)}</option>`).join("")}</select></label><label>Owned load<select id="coach-start-weight">${E.availableWorkingLoads(
     state,
     id,
   )
@@ -1748,7 +1769,7 @@ function renderToday() {
     ? `<section class="card" id="saved-workout"><h2>Workout in progress</h2><p>Your written workout and recorded sets are saved. Resume without starting another workout.</p><button class="button full" id="resume-workout">Resume Workout</button></section>`
     : "";
 
-  return `<section class="hero"><h1>Train</h1></section>${resume}<section id="selected-workout" class="selected-workout"><div class="workout-date-row"><h2>${draft ? "Saved workout" : p.paused ? "Training paused" : p.restDay ? "Recovery today" : p.items.length ? "Your next workout" + (next?.date ? '<span class="next-workout-date">' + new Intl.DateTimeFormat("en-US", { weekday: "short", month: "short", day: "numeric", timeZone: "UTC" }).format(new Date(next.date + "T12:00:00Z")) + "</span>" : "") : "Ready when you are"}</h2>${!draft && next && !p.paused ? `<button id="change-workout-day" class="text-button" ${mobilityStartedAt ? "disabled" : ""}>Change day</button>` : ""}</div><section class="train-quick-controls"><div class="train-control-row"><label><span>Time</span><select id="today-minutes" aria-label="Workout duration" ${draft ? "disabled" : ""}>${durationOptions(true)}</select></label><label><span>Readiness</span><select id="today-readiness" aria-label="Today's readiness" ${draft ? "disabled" : ""}>${readinessOptions(true)}</select></label></div></section>${p.items.length ? `<p class="small muted">Equipment and weights below · planned ${p.total} of ${p.budget.total} minutes</p>${prepSection(p, "warmup")}${p.items.map((rx) => `<div class="list-item compact-movement"><div>${movementLink(rx.id)}: <span class="rx">${compactPrescription(rx, false)}</span>${rx.role === "primer" && !rx.bodyweight ? '<p class="small muted">Supporting foundation for your selected tools.</p>' : ""}${contextualReviewButton(rx.id)}${rx.returnLoadReview ? `<button class="button secondary smallbtn return-weight-review" data-reentry-load="${esc(rx.id)}">It’s been a while, review weight</button>` : ""}</div></div>`).join("")}${prepSection(p, "cooldown")}${draft ? '<p class="small muted">This is your saved prescription. Use Resume Workout above to continue.</p>' : `<button id="start" class="button full" ${available && !mobilityStartedAt ? "" : "disabled"}>Start Workout</button>`}${!draft && !available && next ? `<p class="small">Next opportunity: ${esc(next.date)}. Mobility is available today.</p>` : ""}` : `${p.paused ? "<p>Training is paused. Your next unfinished workout is saved.</p>" : p.restDay ? "<p>Your recorded work is saved. Choose recovery or mobility today.</p>" : p.held.length ? '<p>A movement is on hold. Review it in the Training Log before resuming.</p><button class="button secondary" data-tab="progress">Review training</button>' : p.timeBlocked.some((x) => x.cannotFitAlone) ? "<p>The complete current prescription needs more time. Choose a longer workout; warmup and cooldown remain protected.</p>" : '<p>Set up your equipment and familiar starting loads, or choose mobility today.</p><button class="button" data-learn-settings>Training setup</button>'}${next ? `<p class="small">Next strength opportunity: ${esc(next.date)}</p>` : ""}`}</section>${p.paused ? pauseControls() : ""}${p.timeBlocked
+  return `<section class="hero"><h1>Train</h1></section>${resume}<section id="selected-workout" class="selected-workout"><div class="workout-date-row"><h2>${draft ? "Saved workout" : p.paused ? "Training paused" : p.restDay ? "Recovery today" : p.items.length ? "Your next workout" + (next?.date ? '<span class="next-workout-date">' + new Intl.DateTimeFormat("en-US", { weekday: "short", month: "short", day: "numeric", timeZone: "UTC" }).format(new Date(next.date + "T12:00:00Z")) + "</span>" : "") : "Ready when you are"}</h2>${!draft && next && !p.paused ? `<button id="change-workout-day" class="text-button" ${mobilityStartedAt ? "disabled" : ""}>Change day</button>` : ""}</div><section class="train-quick-controls"><div class="train-control-row"><label><span>Time</span><select id="today-minutes" aria-label="Workout duration" ${draft ? "disabled" : ""}>${durationOptions(true)}</select></label><label><span>Readiness</span><select id="today-readiness" aria-label="Today's readiness" ${draft ? "disabled" : ""}>${readinessOptions(true)}</select></label></div></section>${p.items.length ? `<p class="small muted">Equipment and weights below · planned ${p.total} of ${p.budget.total} minutes</p>${prepSection(p, "warmup")}${p.items.map((rx) => `<div class="list-item compact-movement"><div>${movementLink(rx.id)}: <span class="rx">${compactPrescription(rx, false)}</span>${rx.role === "primer" && !rx.bodyweight ? '<p class="small muted">Supporting foundation for your selected tools.</p>' : ""}${contextualReviewButton(rx.id)}${rx.returnLoadReview ? `<button class="button secondary smallbtn return-weight-review" data-reentry-load="${esc(rx.id)}">It’s been a while, review weight</button>` : ""}</div></div>`).join("")}${prepSection(p, "cooldown")}${draft ? '<p class="small muted">This is your saved prescription. Use Resume Workout above to continue.</p>' : `<button id="start" class="button full" ${available && !mobilityStartedAt ? "" : "disabled"}>Start Workout</button>`}${!draft && !available && next ? `<p class="small">Next opportunity: ${esc(next.date)}. Mobility is available today.</p>` : ""}` : `${p.paused ? `<p>Training is paused. Your next unfinished workout is saved.</p><button class="button secondary" data-tab="settings">Resume in Settings</button>` : p.restDay ? "<p>Your recorded work is saved. Choose recovery or mobility today.</p>" : p.held.length ? '<p>A movement is on hold. Review it in the Training Log before resuming.</p><button class="button secondary" data-tab="progress">Review training</button>' : p.timeBlocked.some((x) => x.cannotFitAlone) ? "<p>The complete current prescription needs more time. Choose a longer workout; warmup and cooldown remain protected.</p>" : '<p>Set up your equipment and familiar starting loads, or choose mobility today.</p><button class="button" data-learn-settings>Training setup</button>'}${next ? `<p class="small">Next strength opportunity: ${esc(next.date)}</p>` : ""}`}</section>${p.timeBlocked
     .filter((x) => x.cannotFitAlone && x.role !== "maintenance")
     .slice(0, 1)
     .map(
@@ -1757,7 +1778,7 @@ function renderToday() {
     )
     .join(
       "",
-    )}${!p.restDay && !p.paused ? developmentOpportunity() : ""}${focusedLoadReviews()}${focusedStartingLoads(!p.items.length && !p.restDay && !p.paused)}${mobilityPanel()}${!draft && !p.paused ? pauseControls() : ""}`;
+    )}${!p.restDay && !p.paused ? developmentOpportunity() : ""}${focusedLoadReviews()}${focusedStartingLoads(!p.items.length && !p.restDay && !p.paused)}${mobilityPanel()}${correctionNotice?.startsWith("Activity saved") ? `<p class="small" role="status">${esc(correctionNotice)}</p>` : ""}${activityForm()}`;
 }
 
 function setEditor(rx, item, i, history = false) {
@@ -2150,7 +2171,7 @@ function logSchedule() {
       (d) => d.date === selectedDate,
     ),
     plan = selected?.workout?.plan || (selectedDate === today() ? currentPlan() : null);
-  return `<details class="card training-plan-disclosure" id="log-calendar-panel"><summary>Training calendar</summary>${renderCycle()}<button class="button secondary smallbtn" data-calendar-today>Today</button>${selectedDate !== today() ? homeCalendarPreview() : ""}${activityForm()}</details>${rotationBoard()}${trainEmphasisSummary(plan)}`;
+  return `<details class="card training-plan-disclosure" id="log-calendar-panel"><summary>Training calendar</summary>${renderCycle()}<button class="button secondary smallbtn" data-calendar-today>Today</button>${selectedDate !== today() ? homeCalendarPreview() : ""}</details>${rotationBoard()}${trainEmphasisSummary(plan)}`;
 }
 function renderProgress() {
   const sessions = [...state.sessions].sort((a, b) => b.date.localeCompare(a.date));
@@ -2684,7 +2705,7 @@ function renderSettings() {
  ${row("matched-club-pairs", "Matched pairs (lb)", `<input id="matched-club-pairs" value="${esc((state.equipment?.clubPairs || []).join(", "))}">`)}
  </div></details>
 <button id="save-focused-setup" class="button full">Save training setup</button>`;
-  return `<div class="hub-page settings-hub"><section class="hero"><h1>Settings</h1></section><section class="card training-setup-card"><h2>Training setup</h2>${setup}</section>${section("Backup and restore", `<button class="button" id="export">Export JSON backup</button><button class="button secondary" id="export-csv">Export CSV</button><label>Restore JSON backup<input id="import" type="file" accept=".json,application/json"></label>`)}${section("App update", `<button class="button secondary" id="check-app-update">Check for App Update</button><p id="app-update-status" role="status"></p>`)}${section("Clear local data", `<button class="button danger" id="reset">Clear All Data</button><dialog id="reset-confirm-dialog"><h2>Clear all Strength Lab data?</h2><p>Export and verify your backup first. This permanently clears local history and drafts.</p><button class="button secondary" id="reset-download-backup">Download Backup</button><label><input id="reset-backup-confirmed" type="checkbox"> My backup is saved, or I accept permanent loss.</label><button class="button secondary" id="reset-cancel">Cancel</button><button class="button danger" id="reset-confirm" disabled>Clear All Data</button></dialog>`)}</div>`;
+  return `<div class="hub-page settings-hub"><section class="hero"><h1>Settings</h1></section><section class="card training-setup-card"><h2>Training setup</h2>${setup}</section>${pauseControls()}${section("Backup and restore", `<button class="button" id="export">Export JSON backup</button><button class="button secondary" id="export-csv">Export CSV</button><label>Restore JSON backup<input id="import" type="file" accept=".json,application/json"></label>`)}${section("App update", `<button class="button secondary" id="check-app-update">Check for App Update</button><p id="app-update-status" role="status"></p>`)}${section("Clear local data", `<button class="button danger" id="reset">Clear All Data</button><dialog id="reset-confirm-dialog"><h2>Clear all Strength Lab data?</h2><p>Export and verify your backup first. This permanently clears local history and drafts.</p><button class="button secondary" id="reset-download-backup">Download Backup</button><label><input id="reset-backup-confirmed" type="checkbox"> My backup is saved, or I accept permanent loss.</label><button class="button secondary" id="reset-cancel">Cancel</button><button class="button danger" id="reset-confirm" disabled>Clear All Data</button></dialog>`)}</div>`;
 }
 
 function controlDisclosureKey(el) {
@@ -3297,7 +3318,8 @@ document.addEventListener("click", async (e) => {
           "That day is unavailable under your current training or recovery limits. Choose another day.",
         );
       if (!persistTraining(next, draft)) {
-        $("#change-day-error").textContent = "The change could not be saved. Your schedule is unchanged.";
+        $("#change-day-error").textContent =
+          "The change could not be saved. Your schedule is unchanged.";
         return;
       }
       state = next;
@@ -3392,6 +3414,9 @@ document.addEventListener("click", async (e) => {
           effort: $("#activity-effort").value,
           status,
           replacesStrength: $("#activity-replaces").checked,
+          ...($("#activity-recovery").value === "auto"
+            ? {}
+            : { restNextDay: $("#activity-recovery").value === "rest" }),
           notes: $("#activity-notes").value,
         };
         for (const k of ["distance", "elevation"])
@@ -3402,8 +3427,7 @@ document.addEventListener("click", async (e) => {
       if (!persistTraining(next, draft)) return;
       state = next;
       activityEdit = null;
-      correctionNotice =
-        "Activity saved. Strength queue and recovery opportunities updated; no lifting credit added.";
+      correctionNotice = "Activity saved. Your next workout has been updated.";
       render();
     } catch (error) {
       alert("Cannot save activity: " + error.message);
