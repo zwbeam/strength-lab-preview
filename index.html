@@ -75,6 +75,17 @@
     <script src="vendor/lz-string-1.5.0.min.js"></script>
     <script src="storage-journal.js"></script>
     <script src="app.js?v=rc86-programming-synthesis" defer></script>
+    <dialog id="change-day-dialog" aria-labelledby="change-day-title">
+      <h2 id="change-day-title">Change workout day</h2>
+      <label>Workout date<input id="change-day-date" type="date"></label>
+      <fieldset><legend>For this change only</legend>
+        <label class="change-day-choice"><input type="radio" name="change-day-choice" value="keep" checked>Keep the remaining schedule</label>
+        <label class="change-day-choice"><input type="radio" name="change-day-choice" value="rest"><span id="change-day-rest-label">Rest on the following scheduled day instead</span></label>
+      </fieldset>
+      <p class="small muted">Your regular training days stay the same.</p>
+      <p id="change-day-error" class="small" role="alert"></p>
+      <div class="buttonrow"><button id="save-change-day" class="button">Save change</button><form method="dialog"><button class="button secondary">Cancel</button></form></div>
+    </dialog>
     <dialog id="transcript-dialog">
       <div class="reader-header">
         <div>

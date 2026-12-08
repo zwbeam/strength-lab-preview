@@ -50,3 +50,10 @@ records. They are excluded from new automatic workouts. A custom complex cannot
 make an excluded component eligible: new builder choices omit it, while existing
 definitions and unfinished written prescriptions remain recoverable without
 rewriting actual work or awarding component credit.
+
+### One-time calendar changes
+
+Change day moves the next training opportunity without changing the regular
+weekly schedule. An optional following-day rest is stored as a date exception,
+including if the moved workout is later missed. No completion or progression
+credit is created. Recovery and weekly opportunity limits still apply.

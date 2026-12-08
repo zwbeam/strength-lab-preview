@@ -1700,6 +1700,28 @@ function focusedStartingLoads(open = false) {
       "",
     )}</select></label><button id="coach-save-start" class="button secondary">Use starting load</button></details>`;
 }
+// One-time calendar changes never alter weekly preferences or completed work.
+function updateChangeDayChoice() {
+  const input = $("#change-day-date");
+  $("#change-day-error").textContent = "";
+  const valid = input.value && input.checkValidity();
+  $("#save-change-day").disabled = !valid;
+  if (!valid) return;
+  const date = C.nextScheduledDay(state, input.value);
+  $("#change-day-rest-label").textContent = date
+    ? "Rest on " +
+      new Intl.DateTimeFormat("en-US", {
+        weekday: "short",
+        month: "short",
+        day: "numeric",
+        timeZone: "UTC",
+      }).format(new Date(date + "T12:00:00Z")) +
+      " instead"
+    : "Rest on the following scheduled day instead";
+}
+document.addEventListener("change", (e) => {
+  if (e.target.id === "change-day-date") updateChangeDayChoice();
+});
 function renderToday() {
   if (draft && !trainOverview)
     return (
@@ -1726,7 +1748,7 @@ function renderToday() {
     ? `<section class="card" id="saved-workout"><h2>Workout in progress</h2><p>Your written workout and recorded sets are saved. Resume without starting another workout.</p><button class="button full" id="resume-workout">Resume Workout</button></section>`
     : "";
 
-  return `<section class="hero"><h1>Train</h1></section>${resume}<section id="selected-workout" class="selected-workout"><h2>${draft ? "Saved workout" : p.paused ? "Training paused" : p.restDay ? "Recovery today" : p.items.length ? "Your next workout" + (next?.date ? " · " + new Intl.DateTimeFormat("en-US", { weekday: "short", month: "short", day: "numeric", timeZone: "UTC" }).format(new Date(next.date + "T12:00:00Z")) : "") : "Ready when you are"}</h2><section class="train-quick-controls"><div class="train-control-row"><label><span>Time</span><select id="today-minutes" aria-label="Workout duration" ${draft ? "disabled" : ""}>${durationOptions(true)}</select></label><label><span>Readiness</span><select id="today-readiness" aria-label="Today's readiness" ${draft ? "disabled" : ""}>${readinessOptions(true)}</select></label></div></section>${p.items.length ? `<p class="small muted">Equipment and weights below · planned ${p.total} of ${p.budget.total} minutes</p>${prepSection(p, "warmup")}${p.items.map((rx) => `<div class="list-item compact-movement"><div>${movementLink(rx.id)}: <span class="rx">${compactPrescription(rx, false)}</span>${rx.role === "primer" && !rx.bodyweight ? '<p class="small muted">Supporting foundation for your selected tools.</p>' : ""}${contextualReviewButton(rx.id)}${rx.returnLoadReview ? `<button class="button secondary smallbtn return-weight-review" data-reentry-load="${esc(rx.id)}">It’s been a while, review weight</button>` : ""}</div></div>`).join("")}${prepSection(p, "cooldown")}${draft ? '<p class="small muted">This is your saved prescription. Use Resume Workout above to continue.</p>' : `<button id="start" class="button full" ${available && !mobilityStartedAt ? "" : "disabled"}>Start Workout</button>`}${!draft && !available && next ? `<p class="small">Next opportunity: ${esc(next.date)}. Mobility is available today.</p>` : ""}` : `${p.paused ? "<p>Training is paused. Your next unfinished workout is saved.</p>" : p.restDay ? "<p>Your recorded work is saved. Choose recovery or mobility today.</p>" : p.held.length ? '<p>A movement is on hold. Review it in the Training Log before resuming.</p><button class="button secondary" data-tab="progress">Review training</button>' : p.timeBlocked.some((x) => x.cannotFitAlone) ? "<p>The complete current prescription needs more time. Choose a longer workout; warmup and cooldown remain protected.</p>" : '<p>Set up your equipment and familiar starting loads, or choose mobility today.</p><button class="button" data-learn-settings>Training setup</button>'}${next ? `<p class="small">Next strength opportunity: ${esc(next.date)}</p>` : ""}`}</section>${p.paused ? pauseControls() : ""}${p.timeBlocked
+  return `<section class="hero"><h1>Train</h1></section>${resume}<section id="selected-workout" class="selected-workout"><div class="workout-date-row"><h2>${draft ? "Saved workout" : p.paused ? "Training paused" : p.restDay ? "Recovery today" : p.items.length ? "Your next workout" + (next?.date ? '<span class="next-workout-date">' + new Intl.DateTimeFormat("en-US", { weekday: "short", month: "short", day: "numeric", timeZone: "UTC" }).format(new Date(next.date + "T12:00:00Z")) + "</span>" : "") : "Ready when you are"}</h2>${!draft && next && !p.paused ? `<button id="change-workout-day" class="text-button" ${mobilityStartedAt ? "disabled" : ""}>Change day</button>` : ""}</div><section class="train-quick-controls"><div class="train-control-row"><label><span>Time</span><select id="today-minutes" aria-label="Workout duration" ${draft ? "disabled" : ""}>${durationOptions(true)}</select></label><label><span>Readiness</span><select id="today-readiness" aria-label="Today's readiness" ${draft ? "disabled" : ""}>${readinessOptions(true)}</select></label></div></section>${p.items.length ? `<p class="small muted">Equipment and weights below · planned ${p.total} of ${p.budget.total} minutes</p>${prepSection(p, "warmup")}${p.items.map((rx) => `<div class="list-item compact-movement"><div>${movementLink(rx.id)}: <span class="rx">${compactPrescription(rx, false)}</span>${rx.role === "primer" && !rx.bodyweight ? '<p class="small muted">Supporting foundation for your selected tools.</p>' : ""}${contextualReviewButton(rx.id)}${rx.returnLoadReview ? `<button class="button secondary smallbtn return-weight-review" data-reentry-load="${esc(rx.id)}">It’s been a while, review weight</button>` : ""}</div></div>`).join("")}${prepSection(p, "cooldown")}${draft ? '<p class="small muted">This is your saved prescription. Use Resume Workout above to continue.</p>' : `<button id="start" class="button full" ${available && !mobilityStartedAt ? "" : "disabled"}>Start Workout</button>`}${!draft && !available && next ? `<p class="small">Next opportunity: ${esc(next.date)}. Mobility is available today.</p>` : ""}` : `${p.paused ? "<p>Training is paused. Your next unfinished workout is saved.</p>" : p.restDay ? "<p>Your recorded work is saved. Choose recovery or mobility today.</p>" : p.held.length ? '<p>A movement is on hold. Review it in the Training Log before resuming.</p><button class="button secondary" data-tab="progress">Review training</button>' : p.timeBlocked.some((x) => x.cannotFitAlone) ? "<p>The complete current prescription needs more time. Choose a longer workout; warmup and cooldown remain protected.</p>" : '<p>Set up your equipment and familiar starting loads, or choose mobility today.</p><button class="button" data-learn-settings>Training setup</button>'}${next ? `<p class="small">Next strength opportunity: ${esc(next.date)}</p>` : ""}`}</section>${p.paused ? pauseControls() : ""}${p.timeBlocked
     .filter((x) => x.cannotFitAlone && x.role !== "maintenance")
     .slice(0, 1)
     .map(
@@ -3229,6 +3251,63 @@ document.addEventListener("click", async (e) => {
     selectedDate = today();
     weekStart = C.monday(today());
     render();
+    return;
+  }
+  if (b.id === "change-workout-day") {
+    if (draft || mobilityStartedAt) return;
+    const next = C.project(state, today(), undefined, {
+      minutes: todayMinutes,
+      readiness,
+      limit: 1,
+    })[0];
+    if (!next) return;
+    const dialog = $("#change-day-dialog");
+    dialog.dataset.queueKey = C.key(state, 0, today());
+    $("#change-day-date").min = today();
+    $("#change-day-date").max = C.add(today(), 83);
+    $("#change-day-date").value = next.date;
+    const choice = state.calendarRestDays?.[dialog.dataset.queueKey] ? "rest" : "keep";
+    dialog.querySelector(`[value="${choice}"]`).checked = true;
+    updateChangeDayChoice();
+    dialog.showModal();
+    return;
+  }
+  if (b.id === "save-change-day") {
+    try {
+      if (draft || mobilityStartedAt)
+        throw Error("Finish the active session before changing days.");
+      const dialog = $("#change-day-dialog"),
+        key = dialog.dataset.queueKey;
+      if (key !== C.key(state, 0, today()))
+        throw Error("Your next workout changed. Close and reopen Change day.");
+      const date = $("#change-day-date").value;
+      const rest =
+        dialog.querySelector('[name="change-day-choice"]:checked').value === "rest"
+          ? C.nextScheduledDay(state, date)
+          : null;
+      const next = C.reschedule(state, key, date, today(), rest);
+      E.validateBackup(next);
+      const opportunity = C.project(next, today(), undefined, {
+        minutes: todayMinutes,
+        readiness,
+        limit: 1,
+      })[0];
+      if (opportunity?.date !== date)
+        throw Error(
+          "That day is unavailable under your current training or recovery limits. Choose another day.",
+        );
+      if (!persistTraining(next, draft)) {
+        $("#change-day-error").textContent = "The change could not be saved. Your schedule is unchanged.";
+        return;
+      }
+      state = next;
+      selectedDate = date;
+      weekStart = C.monday(date);
+      dialog.close();
+      render();
+    } catch (error) {
+      $("#change-day-error").textContent = error.message;
+    }
     return;
   }
   if (b.dataset.moveWorkout || b.dataset.moveHere) {

@@ -1,3 +1,13 @@
+## One-time workout day changes
+
+Train now offers Change day beside the next workout heading: choose a date,
+then keep the remaining schedule or rest on the following scheduled day instead.
+The Tuesday-to-Wednesday/Thursday-rest example is covered in Node and phone-width
+browser tests, including cancellation, reversal, unchanged history/preferences,
+backup validation and offline persistence. Normal weekdays stay unchanged.
+See docs/CHANGE-WORKOUT-DAY.md. This user-directed exception is an app scheduling
+adaptation; it grants no progression and does not override recovery limits.
+
 ## Active engine beta verification
 
 See [engine-beta-acceptance](research/engine-beta-acceptance.md) and its JSON

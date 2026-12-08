@@ -89,6 +89,7 @@
     if (pause(s, now) && !s.pauseUntil) return entries;
     for (let attempts = 0; cursor <= end && attempts < 180; attempts++, cursor = add(cursor, 1)) {
       if (pause(s, cursor)) continue;
+      if (Object.values(s.calendarRestDays || {}).includes(cursor)) continue;
       if (
         planned.some(
           (x) =>
@@ -252,14 +253,38 @@
       };
     });
   }
-  function reschedule(s, queueKey, date, now) {
+  function nextScheduledDay(s, date) {
+    // Describe the following ordinary opportunity, ignoring one-time exceptions.
+    const regular = { ...s, calendarRestDays: {} };
+    if (E.trainingSchedule(regular).mode === "flexible")
+      return add(date, Math.max(1, Math.floor(7 / (s.trainingPreferences?.daysPerWeek || 3))));
+    for (let n = 1; n <= 14; n++) {
+      const candidate = add(date, n);
+      if (E.isTrainingDay(regular, candidate, [date])) return candidate;
+    }
+    return null;
+  }
+  function reschedule(s, queueKey, date, now, restDate = null) {
     if (
       !/^\d{4}-\d{2}-\d{2}$/.test(date) ||
       iso(Date.parse(date + "T12:00:00Z")) !== date ||
       date < now
     )
       throw Error("Choose today or a future date");
-    return { ...s, calendarMoves: { ...s.calendarMoves, [queueKey]: date } };
+    if (s.workoutDraft) throw Error("Finish or discard the active workout before changing its day");
+    if (restDate !== null && (restDate !== nextScheduledDay(s, date) || restDate <= date))
+      throw Error("Choose the following scheduled day for this one-time rest");
+    // Key by pending workout so revising a move can also undo its rest choice.
+    // The rest itself is date-based and survives missing the moved workout.
+    const rests = { ...s.calendarRestDays };
+    delete rests[queueKey];
+    if (Object.values(rests).includes(date)) throw Error("That date is already marked for rest");
+    if (restDate) rests[queueKey] = restDate;
+    return {
+      ...s,
+      calendarMoves: { ...s.calendarMoves, [queueKey]: date },
+      calendarRestDays: rests,
+    };
   }
   function activity(s, input) {
     const item = { ...input };
@@ -278,5 +303,18 @@
     }
     return next;
   }
-  return { TYPES, add, diff, monday, key, count, project, week, reschedule, activity, pause };
+  return {
+    TYPES,
+    add,
+    diff,
+    monday,
+    key,
+    count,
+    project,
+    week,
+    reschedule,
+    nextScheduledDay,
+    activity,
+    pause,
+  };
 });

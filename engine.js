@@ -5021,6 +5021,7 @@
     );
   }
   function isTrainingDay(s, date, projectedDates = []) {
+    if (Object.values(s.calendarRestDays || {}).includes(date)) return false;
     const schedule = trainingSchedule(s);
     if (schedule.mode === "flexible") return true;
     if (schedule.mode === "weekdays")
@@ -7925,19 +7926,20 @@
           new Date(s[key] + "T12:00:00Z").toISOString().slice(0, 10) !== s[key])
       )
         throw Error("Invalid pause date");
-    if (s.calendarMoves !== undefined) {
-      if (!s.calendarMoves || typeof s.calendarMoves !== "object" || Array.isArray(s.calendarMoves))
-        throw Error("Invalid calendar moves");
-      for (const [key, value] of Object.entries(s.calendarMoves))
-        if (
-          key.length > 300 ||
-          typeof value !== "string" ||
-          !/^\d{4}-\d{2}-\d{2}$/.test(value) ||
-          !Number.isFinite(Date.parse(value + "T12:00:00Z")) ||
-          new Date(value + "T12:00:00Z").toISOString().slice(0, 10) !== value
-        )
-          throw Error("Invalid moved date");
-    }
+    for (const dates of [s.calendarMoves, s.calendarRestDays])
+      if (dates !== undefined) {
+        if (!dates || typeof dates !== "object" || Array.isArray(dates))
+          throw Error("Invalid calendar moves");
+        for (const [key, value] of Object.entries(dates))
+          if (
+            key.length > 300 ||
+            typeof value !== "string" ||
+            !/^\d{4}-\d{2}-\d{2}$/.test(value) ||
+            !Number.isFinite(Date.parse(value + "T12:00:00Z")) ||
+            new Date(value + "T12:00:00Z").toISOString().slice(0, 10) !== value
+          )
+            throw Error("Invalid moved date");
+      }
     if (s.activities !== undefined) {
       if (!Array.isArray(s.activities)) throw Error("Invalid activities");
       const ids = new Set();
