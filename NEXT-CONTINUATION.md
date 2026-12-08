@@ -1,3 +1,12 @@
+## Guided introduction or manual fundamentals
+
+Top Settings box is now an orange, initially closed disclosure: Learn and
+Establish Starting Weights. It explains six paired visits, feedback-based load
+checks and explicit final application to KB Fundamentals / Club Fundamentals.
+The bottom action says “Yeah, let’s start here”. Manual entry skips an active
+introduction and opens the existing fundamental fields; completed runs are not
+rewritten when navigating to manual setup. Neither route creates earned progress.
+
 ## Introduction interface follow-up
 
 The introduction now has its own top Settings card; results populate familiar

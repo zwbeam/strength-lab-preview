@@ -979,3 +979,12 @@ details.preparation .prep-exercise .rx,details.preparation .prep-exercise .rx *{
 .settings-hub>.hub-tile>summary{min-height:38px!important;padding:5px 11px!important}
 .settings-hub>.hub-tile{margin:4px 0!important;padding:0!important}
 .settings-hub>.hub-tile>.hub-content{padding:8px 11px}
+
+/* Onboarding choice: orange marks setup guidance, without changing modality colors. */
+#introduction-settings{border:2px solid #f89b40;background:#30251b;padding:12px 14px}
+#introduction-settings>summary{color:#ffc078;min-height:32px;font-size:16px}
+#introduction-settings h3{margin:14px 0 6px;color:#ffd4a4}
+.introduction-pairings{padding-left:22px;font-size:12px;line-height:1.5}
+.introduction-pairings li{margin:7px 0}
+.introduction-choices{display:grid;grid-template-columns:1fr;gap:8px;margin-top:14px}
+#introduction-settings .introduction-choices>.button:last-child{background:#ffad5c;border-color:#ffad5c;color:#251708}

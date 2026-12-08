@@ -163,25 +163,50 @@ const assert = require("node:assert/strict"),
     );
     const nc = await H.context(b, 320),
       np = await H.page(nc);
-    assert.match(await np.locator("#app").innerText(), /Learn and establish starting weights/);
+    assert.match(await np.locator("#app").innerText(), /Learn and establish starting weights/i);
     await np.locator('[data-tab="settings"]').last().tap();
     assert.equal(
-      await np.locator(".settings-hub > section").nth(1).getAttribute("id"),
+      await np.locator(".settings-hub > .card").first().getAttribute("id"),
       "introduction-settings",
     );
+    assert.equal(await np.locator("#introduction-settings").evaluate((el) => el.open), false);
+    await np.locator("#introduction-settings > summary").tap();
+    assert.equal(await np.locator(".introduction-pairings li").count(), 6);
     assert.match(
       await np.locator("#introduction-settings").innerText(),
-      /fill in familiar movements and starting weights/,
+      /Accepted results fill in familiar movements and starting weights/,
     );
-    await H.open(np, "#intro-skip");
-    await np.locator("#intro-skip").tap();
+    await H.open(np, "#intro-manual");
+    await np.locator("#intro-manual").tap();
     assert.equal(await np.evaluate(() => state.introduction.status), "skipped");
     assert.equal(await np.evaluate(() => state.sessions.length), 0);
+    assert.ok(
+      await np.locator(".familiarity-controls").evaluateAll((xs) => xs.every((x) => x.open)),
+    );
+    assert.deepEqual(await np.locator(".familiarity-controls > summary").allTextContents(), [
+      "KB Fundamentals",
+      "Club Fundamentals",
+    ]);
+    await H.open(np, "#owned-kb-weights");
+    await np.locator("#owned-kb-weights").fill("12,14");
+    await np.locator("#owned-club-weights").fill("5,7");
+    await np.locator('[data-foundation-load="swing"]').fill("12");
+    await np.locator('[data-familiar-foundation="swing"]').check();
+    await np.locator('[data-foundation-load="cast"]').fill("5");
+    await np.locator('[data-familiar-foundation="cast"]').check();
+    await np.locator("#save-focused-setup").tap();
+    assert.equal(await np.evaluate(() => state.weights.swing), 12);
+    assert.equal(await np.evaluate(() => state.weights.cast), 5);
+    assert.equal(await np.evaluate(() => state.introduction.status), "skipped");
+    assert.equal(await np.evaluate(() => state.sessions.length), 0);
+    await H.open(np, "#intro-begin");
+    assert.equal(await np.locator("#intro-begin").innerText(), "Yeah, let’s start here");
     await np.locator("#intro-begin").tap();
     assert.equal(await np.locator("#introduction-next").count(), 1);
     assert.equal(await np.locator("[data-intro-task]").count(), 0);
     await np.locator('[data-tab="settings"]').tap();
     await np.screenshot({ path: "/tmp/strength-introduction-settings.png" });
+    await H.open(np, "#intro-home");
     await np.locator("#intro-home").tap();
     assert.equal(await np.locator("#introduction-next").count(), 1);
     assert.equal(await np.evaluate(() => document.documentElement.scrollWidth > innerWidth), false);

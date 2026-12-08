@@ -2,7 +2,10 @@
 
 ## December 8 — learning introduction
 
-The introduction has its own box at the top of Settings, explaining how reviewed
+The introduction is an orange, initially closed box at the top of Settings.
+Offer either guided learning or manual entry into KB Fundamentals and Club
+Fundamentals. Manual entry stops an active introduction without erasing reports;
+its existing fields retain actual-only progression rules. The box explains how reviewed
 results populate movement familiarity and initial loads. Beginning it queues visits
 on Train and Training Log's calendar. Train presents the next visit; Start/Continue
 opens the practice form and Back to Train preserves recorded trials. Keep mobility

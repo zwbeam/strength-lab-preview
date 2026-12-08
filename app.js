@@ -1782,7 +1782,18 @@ function introductionOverview() {
 function introductionSettings() {
   const i = state.introduction,
     active = I.active(state);
-  return `<section class="card" id="introduction-settings"><h2>Learn and establish starting weights</h2><p class="small">Six easy sessions over two weeks. Practice the fundamentals and find comfortable weights.</p><p class="small muted">After your review, the results fill in familiar movements and starting weights below. Equipment and your regular schedule stay in Training setup.</p>${i ? `<p class="small">${i.visits.length} of 6 sessions completed${i.status === "complete" ? " · starting points reviewed" : i.status === "skipped" ? " · introduction skipped" : ""}</p>` : ""}${active ? '<button class="button" id="intro-home">View introduction on Train</button><details><summary>Introduction options</summary><button class="button secondary smallbtn" id="intro-begin">Restart introduction</button><button class="button secondary smallbtn" id="intro-skip">Skip introduction</button></details>' : '<button class="button" id="intro-begin">Begin introduction</button>'}</section>`;
+  const pairs = I.TASKS.map(
+    (t, n) =>
+      `<li><strong>Session ${n + 1}</strong> · ${esc(E.MOVES[t.kb].name)} + ${esc(E.MOVES[t.club].name)}</li>`,
+  ).join("");
+  return `<details class="card introduction-settings" id="introduction-settings"><summary>Learn and Establish Starting Weights</summary><p>Choose the guided introduction, or enter movements and weights you already know manually.</p><h3>Six sessions · about two weeks</h3><p class="small">Three days per week, with recovery between visits. Each visit pairs one kettlebell and one club movement when both tools are selected. Missed visits stay queued; soreness or fatigue adds rest.</p><ol class="introduction-pairings">${pairs}</ol><h3>Find a comfortable starting weight</h3><p class="small">Read the movement lesson. If it is new, start with unloaded preparation. For a familiar movement, try three easy reps (one for a get-up), rest about two minutes, and record the weight, actual reps, control and effort. Check both sides. Choose a lighter weight manually if it feels too hard. Keep it to a few short sets. Your lightest controlled, manageable trial becomes a provisional starting point—not a maximum.</p><p class="small">After six sessions, review the suggested starting points. Accepted results fill in familiar movements and starting weights under <strong>KB Fundamentals</strong> and <strong>Club Fundamentals</strong>. Movements needing more practice remain unqualified. Existing history and established working loads stay protected.</p>${i ? `<p class="small">${i.visits.length} of 6 sessions completed${i.status === "complete" ? " · starting points reviewed" : i.status === "skipped" ? " · manual setup selected" : ""}</p>` : ""}${active && i.trials.length ? '<details><summary>Introduction options</summary><button class="button secondary smallbtn" id="intro-begin">Restart introduction</button></details>' : ""}<div class="introduction-choices"><button class="button secondary" id="intro-manual">I’ll fill them in manually</button><button class="button" id="${active ? "intro-home" : "intro-begin"}">Yeah, let’s start here</button></div></details>`;
+}
+// Manual setup uses the existing fields; it does not invent practice or progress.
+function openFundamentalSettings() {
+  tab = "settings";
+  render(false);
+  document.querySelectorAll(".familiarity-controls").forEach((el) => (el.open = true));
+  document.querySelector(".familiarity-controls")?.scrollIntoView({ block: "start" });
 }
 function introductionPage() {
   const i = state.introduction,
@@ -2763,8 +2774,8 @@ function chosenSchedule() {
 function familiarityControls() {
   const known = Q.familiarFoundations(state);
   return [
-    ["kb", "Familiar kettlebell fundamental movements"],
-    ["club", "Familiar club fundamental movements"],
+    ["kb", "KB Fundamentals"],
+    ["club", "Club Fundamentals"],
   ]
     .map(
       ([gear, label]) =>
@@ -3451,7 +3462,11 @@ document.addEventListener("click", async (e) => {
     render();
     return;
   }
-  if (b.id === "intro-begin" || b.id === "intro-skip") {
+  if (b.id === "intro-manual" && !I.active(state)) {
+    openFundamentalSettings();
+    return;
+  }
+  if (["intro-begin", "intro-skip", "intro-manual"].includes(b.id)) {
     try {
       if (draft || mobilityStartedAt) throw Error("Finish the active session first");
       const next = b.id === "intro-begin" ? I.start(state, today()) : I.skip(state, today());
@@ -3460,11 +3475,15 @@ document.addEventListener("click", async (e) => {
       state = next;
       introductionWorkoutOpen = false;
       if (simpleTimer.running) simpleTimerAction("pause");
-      if (b.id === "intro-skip") {
+      if (b.id === "intro-skip" || b.id === "intro-manual") {
         simpleTimer.running = false;
         delete simpleTimer.endAt;
         syncTrainingControls();
         saveSimpleTimer();
+      }
+      if (b.id === "intro-manual") {
+        openFundamentalSettings();
+        return;
       }
       tab = b.id === "intro-begin" ? "today" : tab;
       render();
