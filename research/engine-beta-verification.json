@@ -1,0 +1,452 @@
+{
+  "scope": "Simplified active-coach beta acceptance; preserves physical-technique limits and legacy records.",
+  "baseline": "50551b5b75f37baabe102e68523d2bbc4cc8032a",
+  "instructionDispositions": [
+    {
+      "id": "cast",
+      "disposition": "source-backed material; stated technique limits retained",
+      "coverage": "partial: technique and prerequisites; clearance and breathing need visual verification",
+      "sources": [
+        {
+          "id": 214,
+          "title": "Heavy Club Exercises - 2 Hand Shield Cast",
+          "url": "https://www.youtube.com/watch?v=oBdXsknqSEM",
+          "sha256": "862333fd9a638cd1b959d177e1ef6cc68e31ac3b01996e1d84c67cb7378f265b"
+        },
+        {
+          "id": 222,
+          "title": "Heavy Club Swinging 9 - 2 hand shield cast - essential for every athlete for a lifetime of Gains",
+          "url": "https://www.youtube.com/watch?v=W-iHvrjn72k",
+          "sha256": "520c1f3d7f7b2ef3d23d3307b9aecd0b0022d8dd935f515a5302b07fb3d9a612"
+        },
+        {
+          "id": 543,
+          "title": "Practical Shoulder Therapy Through Strength of Movement - Single Arm Heavy Club Shield Cast 7",
+          "url": "https://www.youtube.com/watch?v=huwc0g3yLWk",
+          "sha256": "80faa2476381c4caaefe9ef612825297ccd340905ca1cca81870fe33f56338df"
+        }
+      ]
+    },
+    {
+      "id": "snatch",
+      "disposition": "source-backed material; stated technique limits retained",
+      "coverage": "partial: source-backed staged progression; ballistic timing requires video verification",
+      "sources": [
+        {
+          "id": 413,
+          "title": "Kettlebell Snatch Technique",
+          "url": "https://www.youtube.com/watch?v=xQqCyl-2ixQ",
+          "sha256": "d345705b0b59936397e52ac78b371f0fb0c66bcd2f5537a46d3fa464095f4b26"
+        }
+      ]
+    },
+    {
+      "id": "doublePress",
+      "disposition": "source-backed material; stated technique limits retained",
+      "coverage": "partial: sourced clean and press prerequisites; technique still needs visual verification",
+      "sources": [
+        {
+          "id": 152,
+          "title": "Double Kettlebell Clean and Press - Double Kettlebell Series.",
+          "url": "https://www.youtube.com/watch?v=3OaK-lDtCY4",
+          "sha256": "e65354c613b8037484218baf1ce9d7b3a33322391ecf04aa57b6b2bfd5cb1da6"
+        },
+        {
+          "id": 365,
+          "title": "Kettlebell Double Clean",
+          "url": "https://www.youtube.com/watch?v=26GZTfSdz-s",
+          "sha256": "a32d24758a6cdcd289af7fd9ecd317a86f954ceac3b874c6d9a3eb25850d0db6"
+        },
+        {
+          "id": 368,
+          "title": "Kettlebell Double Press",
+          "url": "https://www.youtube.com/watch?v=VJZDDi-0vGU",
+          "sha256": "c65a5dcfecc9aed70a8fab1284b84f672813aea0683c9f56e23e252ab0a2a628"
+        }
+      ]
+    },
+    {
+      "id": "getup",
+      "disposition": "source-backed material; stated technique limits retained",
+      "coverage": "partial: source-backed primer; full transitions still require video review",
+      "sources": [
+        {
+          "id": 423,
+          "title": "Kettlebell Turkish Getup Nerd Math Goal 1 - Time Under Tension overview",
+          "url": "https://www.youtube.com/watch?v=Xxzkr3O-ujg",
+          "sha256": "0f7248fc54dc75d925de68b6134c1d3c4dc9671e94d10407cead8ba6301e3445"
+        },
+        {
+          "id": 604,
+          "title": "TURKISH GET UP - A PRIMER",
+          "url": "https://www.youtube.com/watch?v=2YollP91Wro",
+          "sha256": "263c75e3739077547601d9dd70e8bc6a2db30f281339f0e01fb9f88de8d0e7bf"
+        }
+      ]
+    },
+    {
+      "id": "pushup",
+      "disposition": "source-backed material; stated technique limits retained",
+      "coverage": "partial: sourced EMOM volume progression; detailed hand placement and regressions unverified",
+      "sources": [
+        {
+          "id": 609,
+          "title": "Tetris of Training: Pushup Progression Method 1 Nerd Math",
+          "url": "https://www.youtube.com/watch?v=DX_ZNGks1lU",
+          "sha256": "8745df016ac9d8cabb542d31e78333b6c6c0ae7af91196d4963cdf4807b11e27"
+        }
+      ]
+    },
+    {
+      "id": "carry",
+      "disposition": "legacy only; excluded from new automatic programming",
+      "coverage": "app-authored practical guidance; source/video verification pending",
+      "sources": []
+    },
+    {
+      "id": "front",
+      "disposition": "legacy only; excluded from new automatic programming",
+      "coverage": "app-authored practical guidance; source/video verification pending",
+      "sources": []
+    },
+    {
+      "id": "doubleClean",
+      "disposition": "source-backed material; stated technique limits retained",
+      "coverage": "partial: hard-style transcript outline; paired clearance and catch still require visual verification",
+      "sources": [
+        {
+          "id": 365,
+          "title": "Kettlebell Double Clean",
+          "url": "https://www.youtube.com/watch?v=26GZTfSdz-s",
+          "sha256": "a32d24758a6cdcd289af7fd9ecd317a86f954ceac3b874c6d9a3eb25850d0db6"
+        }
+      ]
+    },
+    {
+      "id": "complexCleanPress",
+      "disposition": "source-backed material; stated technique limits retained",
+      "coverage": "partial: combined technique outline; dose/rest are app defaults and visual review remains necessary",
+      "sources": [
+        {
+          "id": 295,
+          "title": "Kettlebell 17 - intro to clean and press - essential training for all athletic development",
+          "url": "https://www.youtube.com/watch?v=SSxB3m5qRas",
+          "sha256": "fc865a1fb773950920b2ef67a16fe52ab9d19f70145a41184a349f2cb8d621c4"
+        }
+      ]
+    },
+    {
+      "id": "complexCleanSquatPress",
+      "disposition": "source-backed material; stated technique limits retained",
+      "coverage": "partial: source-taught sequence; individual technique and transitions require visual review",
+      "sources": [
+        {
+          "id": 295,
+          "title": "Kettlebell 17 - intro to clean and press - essential training for all athletic development",
+          "url": "https://www.youtube.com/watch?v=SSxB3m5qRas",
+          "sha256": "fc865a1fb773950920b2ef67a16fe52ab9d19f70145a41184a349f2cb8d621c4"
+        },
+        {
+          "id": 305,
+          "title": "Kettlebell 23 - intro to single bell front squat - the fastest way to improve your abs",
+          "url": "https://www.youtube.com/watch?v=KTDVl0Lkdc4",
+          "sha256": "8af9409b41fdef123088df00bf5053fa32707da8afcdac928a15a15e85543a03"
+        },
+        {
+          "id": 335,
+          "title": "Kettlebell 78 Double Clean Squat Press",
+          "url": "https://www.youtube.com/watch?v=fWPDPBliCEk",
+          "sha256": "706e56a50b133c3507a65b056acc41ccd05d7a27e78c3530f21ccbe46d91c96e"
+        },
+        {
+          "id": 483,
+          "title": "MONSTER LIFTS - An introduction",
+          "url": "https://www.youtube.com/watch?v=eHdjJExPMW0",
+          "sha256": "e92c4e4e560268b5ce7e5009e54f881b7cdb86dbc83ca643eaece30deaee9895"
+        },
+        {
+          "id": 227,
+          "title": "Heavy / light Kettlebell training with One weight - Nerd math of kettlebell training",
+          "url": "https://www.youtube.com/watch?v=GBhcU6g7FfU",
+          "sha256": "0e9a874140bcf0ba0d411589741f7532b2930bb1f3292ee1490403d7298826c2"
+        }
+      ]
+    },
+    {
+      "id": "complexDoubleCleanSquatPress",
+      "disposition": "source-backed material; stated technique limits retained",
+      "coverage": "partial: full sequence described in transcript; clearance and transitions need visual confirmation",
+      "sources": [
+        {
+          "id": 335,
+          "title": "Kettlebell 78 Double Clean Squat Press",
+          "url": "https://www.youtube.com/watch?v=fWPDPBliCEk",
+          "sha256": "706e56a50b133c3507a65b056acc41ccd05d7a27e78c3530f21ccbe46d91c96e"
+        }
+      ]
+    },
+    {
+      "id": "doubleClubSwingClean",
+      "disposition": "source-backed material; stated technique limits retained",
+      "coverage": "partial: source-reviewed foundation; visual technique and individual setup verification remain incomplete",
+      "sources": [
+        {
+          "id": 206,
+          "title": "Heavy Club Double Swing Clean - foundational move - its looks like an arm exercise but its way more",
+          "url": "https://www.youtube.com/watch?v=XRyFEfRbHYY",
+          "sha256": "34b3760732918564b879d93b825f615a70aba4a3c49816f6684fe81c6bcba8de"
+        }
+      ]
+    },
+    {
+      "id": "doubleClubPullover",
+      "disposition": "source-backed material; stated technique limits retained",
+      "coverage": "partial: transcript-reviewed outline; overhead clearance and technique require visual review",
+      "sources": [
+        {
+          "id": 205,
+          "title": "Heavy Club Double Pullover - Double club series - Lots of abs",
+          "url": "https://www.youtube.com/watch?v=d6x6YACiUx8",
+          "sha256": "ad2bab8e61531486154080e0cb1ec458468a7c2039d72880e879495f9c134dab"
+        }
+      ]
+    },
+    {
+      "id": "doubleClubTechnicalSwipe",
+      "disposition": "source-backed material; stated technique limits retained",
+      "coverage": "partial: transcript-reviewed four-count version; performance version and visual technique validation remain incomplete",
+      "sources": [
+        {
+          "id": 207,
+          "title": "Heavy Club Double Swipe - heavy club foundations - double club series",
+          "url": "https://www.youtube.com/watch?v=Ec7n3S5G3Ko",
+          "sha256": "e6dcf17873452ed1e37a794acb5261d558c855396141feb2691d029f90011909"
+        },
+        {
+          "id": 206,
+          "title": "Heavy Club Double Swing Clean - foundational move - its looks like an arm exercise but its way more",
+          "url": "https://www.youtube.com/watch?v=XRyFEfRbHYY",
+          "sha256": "34b3760732918564b879d93b825f615a70aba4a3c49816f6684fe81c6bcba8de"
+        },
+        {
+          "id": 205,
+          "title": "Heavy Club Double Pullover - Double club series - Lots of abs",
+          "url": "https://www.youtube.com/watch?v=d6x6YACiUx8",
+          "sha256": "ad2bab8e61531486154080e0cb1ec458468a7c2039d72880e879495f9c134dab"
+        }
+      ]
+    },
+    {
+      "id": "doubleClubInside",
+      "disposition": "source-backed material; stated technique limits retained",
+      "coverage": "partial: transcript-reviewed alternating pattern; visual technique and held-club control verification remain incomplete",
+      "sources": [
+        {
+          "id": 147,
+          "title": "Double Heavy Club - Alternating Inside Circles - double club series",
+          "url": "https://www.youtube.com/watch?v=GP_7J_ncdBc",
+          "sha256": "5ab144f56377bb8aa235bd9be8fad3120fac9ca9a94b7c3ae753dd118ffb5970"
+        }
+      ]
+    },
+    {
+      "id": "doubleClubOutside",
+      "disposition": "source-backed material; stated technique limits retained",
+      "coverage": "partial: transcript-reviewed alternating pattern; visual technique and held-club control verification remain incomplete",
+      "sources": [
+        {
+          "id": 151,
+          "title": "Double Heavy Clubs - Alternating outside Circles - Double club series 3",
+          "url": "https://www.youtube.com/watch?v=5kSlzeUzVUU",
+          "sha256": "c947cb242ccda450f3dc5049f34d64f8b41dfaacd057d7b36e7ae2fc89720b1e"
+        }
+      ]
+    }
+  ],
+  "activeFiveYearScenarios": [
+    {
+      "name": "mixed",
+      "workouts": 638,
+      "mobility": 122,
+      "partials": 24,
+      "reduced": 658,
+      "raises": 34,
+      "checks": 6,
+      "movements": [
+        "swing",
+        "cast",
+        "clean",
+        "press",
+        "circles",
+        "squat",
+        "singleArmSwing",
+        "singleRackSquat",
+        "complexCleanPress",
+        "snatch",
+        "complexCleanSquatPress",
+        "getupFloor",
+        "clubInside",
+        "clubOutside",
+        "clubShield",
+        "clubInsidePendulum",
+        "getupElbow",
+        "clubFrontPullover",
+        "row",
+        "clubOutsidePullover",
+        "getupHand",
+        "getupHipPass",
+        "getup"
+      ],
+      "introductions": [
+        "singleArmSwing",
+        "singleRackSquat",
+        "snatch",
+        "getupFloor",
+        "clubInside",
+        "clubOutside",
+        "clubShield",
+        "clubInsidePendulum",
+        "getupElbow",
+        "clubFrontPullover",
+        "getupHand",
+        "clubOutsidePullover",
+        "getupHipPass",
+        "getup"
+      ]
+    },
+    {
+      "name": "singleKb",
+      "workouts": 638,
+      "mobility": 122,
+      "partials": 24,
+      "reduced": 543,
+      "raises": 31,
+      "checks": 6,
+      "movements": [
+        "swing",
+        "clean",
+        "press",
+        "squat",
+        "singleArmSwing",
+        "singleRackSquat",
+        "complexCleanPress",
+        "snatch",
+        "complexCleanSquatPress",
+        "getupFloor",
+        "getupElbow",
+        "getupHand",
+        "getupHipPass",
+        "getup",
+        "row"
+      ],
+      "introductions": [
+        "singleArmSwing",
+        "singleRackSquat",
+        "snatch",
+        "getupFloor",
+        "getupElbow",
+        "getupHand",
+        "getupHipPass",
+        "getup"
+      ]
+    },
+    {
+      "name": "singleClub",
+      "workouts": 638,
+      "mobility": 122,
+      "partials": 24,
+      "reduced": 365,
+      "raises": 11,
+      "checks": 6,
+      "movements": [
+        "cast",
+        "circles",
+        "clubInside",
+        "clubOutside",
+        "clubShield",
+        "clubInsidePendulum",
+        "clubFrontPullover",
+        "clubOutsidePendulum",
+        "clubOutsidePullover",
+        "clubInsidePullover"
+      ],
+      "introductions": [
+        "clubInside",
+        "clubOutside",
+        "clubShield",
+        "clubInsidePendulum",
+        "clubFrontPullover",
+        "clubOutsidePendulum",
+        "clubOutsidePullover",
+        "clubInsidePullover"
+      ]
+    },
+    {
+      "name": "doubleKb",
+      "workouts": 638,
+      "mobility": 122,
+      "partials": 24,
+      "reduced": 440,
+      "raises": 17,
+      "checks": 6,
+      "movements": [
+        "swing",
+        "clean",
+        "press",
+        "squat",
+        "doubleDeadlift",
+        "doubleClean",
+        "doublePress",
+        "singleRackSquat",
+        "doubleSquat",
+        "complexDoubleCleanSquatPress"
+      ],
+      "introductions": [
+        "doubleDeadlift",
+        "doubleClean",
+        "doublePress",
+        "singleRackSquat",
+        "doubleSquat"
+      ]
+    },
+    {
+      "name": "doubleClub",
+      "workouts": 638,
+      "mobility": 122,
+      "partials": 24,
+      "reduced": 311,
+      "raises": 17,
+      "checks": 6,
+      "movements": [
+        "cast",
+        "circles",
+        "clubInside",
+        "clubOutside",
+        "clubShield",
+        "doubleClubSwingClean",
+        "doubleClubPullover",
+        "doubleClubTechnicalSwipe"
+      ],
+      "introductions": [
+        "clubInside",
+        "clubOutside",
+        "clubShield",
+        "doubleClubSwingClean",
+        "doubleClubPullover",
+        "doubleClubTechnicalSwipe"
+      ]
+    }
+  ],
+  "verification": {
+    "nodeSetupFilesPassed": 129,
+    "nodeRun": "128 registered commands in the full runner plus the separately executed active-five-year-lifecycle.js; all passed.",
+    "browserSuitesPassed": 19,
+    "browserDemoGenerationPassed": true,
+    "browserCorrection": "Initial saved-complex browser fixture attempted the now-excluded front component. Updated to cast/circles; the complete suite rerun passed at both widths, with explicit exclusion and legacy-data preservation checks.",
+    "sourceAudit": "110 exact anchors and all 40 dispositions passed; instructional quote/URL checks passed in research-coverage.js.",
+    "legacyDraft": "Old unfinished excluded-component prescription validates and remains unchanged.",
+    "productionModified": false,
+    "dataMigration": false,
+    "knownUnresolvedProgrammingBlockers": []
+  }
+}

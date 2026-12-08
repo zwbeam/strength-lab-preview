@@ -188,7 +188,9 @@ jobs:
           node tests/modality-preferences.js
           node tests/automatic-wave-progression.js
           node tests/natural-development-replay.js
+          node tests/active-five-year-lifecycle.js
           node tests/saved-complexes.js
+          node tests/legacy-complex-boundary.js
           node tests/preparation-education.js
           node tests/rotation-capacity.js
           node tests/row-wave.js

@@ -1609,9 +1609,9 @@ function trainEmphasisSummary(plan) {
 }
 
 function savedComplexes() {
-  const groups = X.GROUPS,
+  const groups = X.BUILDER_GROUPS,
     saved = state.customComplexes || [];
-  return `<details class="card" id="saved-complexes"><summary>My complexes${saved.length ? " · " + saved.length : ""}</summary><p class="small muted">Save a familiar combination within one tool and handling style. It becomes available when component practice and equipment are ready. This is your combination, not a verified Wildman recipe. One rep is the whole sequence; its history stays separate.</p>${saved.map((d) => `<div class="list-item"><strong>${esc(d.name)}</strong><p class="small">${d.sequence.map((id) => esc(E.MOVES[id].name)).join(" → ")}</p><p class="small muted">${d.enabled ? "Included when ready" : "Saved, not scheduled"} · ${E.records(state, d.id).filter((r) => r.actualSets > 0).length} recorded exposures</p><button class="button secondary smallbtn" data-toggle-complex="${esc(d.id)}">${d.enabled ? "Pause this complex" : "Include when ready"}</button></div>`).join("")}<label>Name<input id="complex-name" maxlength="80" placeholder="My clean and press"></label><label>Tool and handling<select id="complex-style">${Object.entries(
+  return `<details class="card" id="saved-complexes"><summary>My complexes${saved.length ? " · " + saved.length : ""}</summary><p class="small muted">Save a familiar combination within one tool and handling style. It becomes available when component practice and equipment are ready. This is your combination, not a verified Wildman recipe. One rep is the whole sequence; its history stays separate.</p>${saved.map((d) => `<div class="list-item"><strong>${esc(d.name)}</strong><p class="small">${d.sequence.map((id) => esc(E.MOVES[id].name)).join(" → ")}</p><p class="small muted">${!X.available(d) ? "History only · legacy component" : d.enabled ? "Included when ready" : "Saved, not scheduled"} · ${E.records(state, d.id).filter((r) => r.actualSets > 0).length} recorded exposures</p><button class="button secondary smallbtn" data-toggle-complex="${esc(d.id)}" ${!X.available(d) ? "disabled" : ""}>${d.enabled ? "Pause this complex" : "Include when ready"}</button></div>`).join("")}<label>Name<input id="complex-name" maxlength="80" placeholder="My clean and press"></label><label>Tool and handling<select id="complex-style">${Object.entries(
     groups,
   )
     .map(
@@ -4519,7 +4519,7 @@ initializeStorage();
 
 document.addEventListener("change", (e) => {
   if (e.target?.id !== "complex-style") return;
-  const ids = X.GROUPS[e.target.value];
+  const ids = X.BUILDER_GROUPS[e.target.value];
   document.querySelectorAll("[data-complex-slot]").forEach((el, i) => {
     el.innerHTML =
       (i === 2 ? '<option value="">None</option>' : "") +

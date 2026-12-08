@@ -42,3 +42,11 @@ Use recent actual controlled familiarity and movement-specific prerequisites;
 do not require a whole completed cycle in an unrelated learning focus.
 Technique/load confirmation remains explicit. Reviewing a new task cannot create
 actual work or advance either task's progression.
+
+### Legacy components and saved complexes
+
+The legacy `front` and `carry` entries retain their identities for historical
+records. They are excluded from new automatic workouts. A custom complex cannot
+make an excluded component eligible: new builder choices omit it, while existing
+definitions and unfinished written prescriptions remain recoverable without
+rewriting actual work or awarding component credit.

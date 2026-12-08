@@ -23,6 +23,17 @@
     singleArmClub: ["clubInside", "clubOutside", "clubShield"],
     doubleClub: ["doubleClubSwingClean", "doubleClubPullover", "doubleClubTechnicalSwipe"],
   });
+  // Keep GROUPS/index positions stable: they form persisted complex identities.
+  // An old definition remains readable even when a component is no longer
+  // supported for new programming. Never delete or silently rewrite its work.
+  const LEGACY_ONLY = new Set(["front", "carry"]);
+  const available = (definition) =>
+    Array.isArray(definition?.sequence) && definition.sequence.every((id) => !LEGACY_ONLY.has(id));
+  const BUILDER_GROUPS = Object.freeze(
+    Object.fromEntries(
+      Object.entries(GROUPS).map(([key, ids]) => [key, ids.filter((id) => !LEGACY_ONLY.has(id))]),
+    ),
+  );
   function identity(sequence) {
     if (!Array.isArray(sequence)) throw Error("Choose compatible components");
     const group = Object.entries(GROUPS).find(([, ids]) =>
@@ -88,6 +99,7 @@
         family: "complex",
         complex: true,
         custom: true,
+        automaticEligible: available(d),
         sequence,
         practicePrereqs: sequence,
         requires: [...new Set(parts.flatMap((x) => x.requires || []))],
@@ -132,6 +144,7 @@
   function save(s, d) {
     if (s.workoutDraft) throw Error("Finish or discard the active workout before saving a complex");
     const defs = definitions(s);
+    if (!available(d)) throw Error("This legacy component is not available for new complexes");
     d = { ...d, id: identity(d.sequence) };
     if (defs.some((x) => x.id === d.id))
       throw Error("Saved identities are immutable; create a new complex for a changed sequence");
@@ -144,6 +157,8 @@
       throw Error("Finish or discard the active workout before changing a complex");
     if (typeof enabled !== "boolean" || !definitions(s).some((x) => x.id === id))
       throw Error("Unknown saved complex");
+    if (enabled && !available(definitions(s).find((x) => x.id === id)))
+      throw Error("This legacy component is not available for automatic training");
     return {
       ...s,
       customComplexes: s.customComplexes.map((x) => (x.id === id ? { ...x, enabled } : x)),
@@ -178,5 +193,16 @@
     out.useState = (s) => (current = engine(s));
     return out;
   }
-  return { GROUPS, identity, definitions, compiled, engine, save, toggle, facade };
+  return {
+    GROUPS,
+    BUILDER_GROUPS,
+    available,
+    identity,
+    definitions,
+    compiled,
+    engine,
+    save,
+    toggle,
+    facade,
+  };
 });

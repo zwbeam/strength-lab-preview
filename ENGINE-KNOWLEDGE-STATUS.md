@@ -1,3 +1,15 @@
+## Active engine beta verification
+
+See [engine-beta-acceptance](research/engine-beta-acceptance.md) and its JSON
+receipt for the final active-coach checks. A reproduced custom-complex bypass
+allowed the excluded two-hand club front swing to re-enter automatic workouts.
+The coach now blocks that compiled combination; the builder omits the component,
+while old definitions, records and unfinished prescriptions remain valid. No data
+migration or source claim was invented. The 16 catalog flags are explicitly
+split into 14 source-backed entries with technique limits and two legacy-only
+entries excluded from new programming. Physical form assessment remains distinct
+from programming-engine acceptance.
+
 ## Deliberate synthesis-to-engine review — 2026-12-07
 
 The current-coach audit now explicitly disposes all 26 conditional rules and 14

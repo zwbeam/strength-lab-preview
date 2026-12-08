@@ -164,6 +164,7 @@
   function enabled(s, id) {
     if (["front", "carry"].includes(id)) return false;
     const m = E.MOVES[id];
+    if (m?.automaticEligible === false) return false;
     if (m?.custom && !s.customComplexes?.some((x) => x.id === id && x.enabled)) return false;
     const p = s.trainingPreferences || {};
     if (m?.gear === "club" && p.clubRole === "warmup") return false;

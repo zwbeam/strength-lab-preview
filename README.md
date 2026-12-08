@@ -50,6 +50,8 @@ The main loop is **settings + completed history → coach → engine prescriptio
 
 The [beta source-to-engine audit](research/beta-source-audit-2026-12-07.md) traces core methods into behavior and distinguishes verified teaching from app adaptations. The broader [deliberate synthesis review](research/deliberate-engine-audit-2026-12-07.md) accounts for all 40 reconciled rules and findings, including explicit scope exclusions and human technique limits. Its source receipts and completeness checks run in CI; that is separate from claiming every transcript is fully implemented.
 
+The [engine beta acceptance record](research/engine-beta-acceptance.md) documents the repaired legacy-complex boundary, five-year active-coach scenarios and the distinction between programming checks and physical technique verification.
+
 For hands-on phone checks, see the [mobile beta verification guide](docs/MOBILE-BETA-VERIFICATION.md).
 
 ## Your training data

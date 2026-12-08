@@ -8,8 +8,9 @@ research failure. No claim that all transcripts, techniques or devices are verif
 The journal-duplication storage failure from the current audit is repaired and
 verified on full year-3/4/5 histories, including save/reload and unchanged earlier
 records; see research/storage-journal-repair-2026-12-06.json. Browser storage is
-still finite. **Mixed-curriculum continuity and fresh-path/catalogue/source gaps
-remain open.** Passing baseline suites does not close those cases.
+still finite. The current active-coach acceptance and the explicit catalog dispositions are
+recorded in research/engine-beta-acceptance.md and its JSON receipt. Older
+legacy-scheduler results alone do not certify current automatic programming.
 
 The deliberate 2026-12-07 review now records a disposition for each of the 40
 reconciled teaching rules/findings, with exact source validation in CI. See
@@ -17,6 +18,11 @@ research/deliberate-engine-audit-2026-12-07.md. These scoped dispositions do not
 turn the historical open-area label into proof of a reproduced current bug,
 nor certify the entire archive or physical technique. The current automatic
 coach and legacy scheduler are explicitly distinguished in that review.
+
+Current engine beta verification passed: 129 Node/setup files, 19 browser suites
+and five active-coach five-year scenarios totaling 3,190 strength workouts.
+The excluded-component custom-complex bypass is repaired without data migration.
+See research/engine-beta-verification.json for the measured scope and limits.
 
 Required for the simplified product:
 
