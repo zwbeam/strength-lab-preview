@@ -35,9 +35,21 @@ const assert = require("node:assert/strict"),
       }
       assert.match(
         await p.locator("#introduction-next").innerText(),
-        new RegExp("Session " + (n + 1) + " of 6"),
+        new RegExp("Intro Workout Session " + (n + 1) + "/6"),
       );
       assert.equal(await p.locator("[data-intro-task]").count(), 0);
+      assert.equal(
+        await p.locator('#introduction-next [data-panel="warmup"] > summary').innerText(),
+        "Warmup · 8 min",
+      );
+      assert.equal(
+        await p.locator('#introduction-next [data-panel="cooldown"] > summary').innerText(),
+        "Cooldown · 10 min",
+      );
+      await p.locator('#introduction-next [data-panel="warmup"] > summary').tap();
+      assert.ok((await p.locator("#introduction-next [data-warmup-movement]").count()) > 0);
+      await p.locator('#introduction-next [data-panel="cooldown"] > summary').tap();
+      assert.ok((await p.locator("#introduction-next [data-cooldown-movement]").count()) > 0);
       if (n === 0) {
         await p.locator("#intro-calendar").tap();
         assert.equal(await p.locator("#log-calendar-panel").evaluate((el) => el.open), true);
@@ -56,7 +68,10 @@ const assert = require("node:assert/strict"),
         await viewer.close();
       }
       await p.locator("#intro-open").tap();
-      assert.match(await p.locator("#app h1").innerText(), new RegExp("Introduction · " + (n + 1)));
+      assert.match(
+        await p.locator("#app h1").innerText(),
+        new RegExp("Intro Workout Session " + (n + 1) + "/6"),
+      );
       assert.equal(await p.locator("[data-intro-task]").count(), 2);
       assert.equal(await p.locator("#start").count(), 0);
       assert.equal(await p.locator("[data-simple-timer-setting]").count(), 0);
@@ -123,7 +138,10 @@ const assert = require("node:assert/strict"),
         );
         assert.equal(await imported.evaluate(() => state.sessions.length), 0);
         await imported.locator('[data-tab="today"]').tap();
-        assert.match(await imported.locator("#introduction-next").innerText(), /Session 4 of 6/);
+        assert.match(
+          await imported.locator("#introduction-next").innerText(),
+          /Intro Workout Session 4\/6/,
+        );
         assert.equal(await imported.locator("#intro-open").isDisabled(), true);
         await spare.close();
       }

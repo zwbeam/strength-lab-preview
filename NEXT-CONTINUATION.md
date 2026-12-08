@@ -1,3 +1,11 @@
+## Intro workout preview
+
+Train labels queued visits “Intro Workout Session N/6” and uses the standard
+selected-workout layout: expandable warmup, vertically stacked practice movements
+with easy rep targets, expandable cooldown, then Start/Continue. Reuses the actual
+preparation components and next learning plan, not static placeholder text. Weight
+selection remains in practice feedback; no prescribed working weight is invented.
+
 ## Guided introduction or manual fundamentals
 
 Top Settings box is now an orange, initially closed disclosure: Learn and
