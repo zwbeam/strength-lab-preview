@@ -8,7 +8,8 @@
  */
 /* Strength Lab v33. All training data stays in the browser. */
 "use strict";
-const I = window.StrengthIntroduction,
+const Y = window.StrengthYinYoga,
+  I = window.StrengthIntroduction,
   X = window.StrengthComplexes,
   Q = window.StrengthCoach,
   C = Q.calendar(window.RollingCalendar),
@@ -1346,7 +1347,7 @@ function renderCycle() {
           d.introDone ||
           d.sessions.some((s) => s.items.some((x) => x.actualSets > 0)) ||
           d.activities.some((a) => a.status === "completed");
-      return `<button data-calendar-day="${d.date}" class="calendar-day ${d.workout ? "strength" : rides ? "cycling" : d.activities.length ? "activity" : "recovery"} ${done ? "completed" : ""} ${d.today ? "current-day" : ""} ${selectedDate === d.date ? "selected-day" : ""}" aria-pressed="${selectedDate === d.date}" aria-label="${d.date}: ${esc(d.label)}${d.activities.map((a) => ", " + C.TYPES[a.type] + " " + a.status).join("")}"><small>${new Date(d.date + "T12:00:00Z").toLocaleDateString(undefined, { weekday: "short", timeZone: "UTC" })}</small><strong>${Number(d.date.slice(-2))}</strong><span class="calendar-label">${d.introDone ? "Intro" : d.sessions.some((x) => x.items.some((y) => y.actualSets > 0)) ? "Train" : d.activities.length ? (rides ? "Ride" : d.activities.some((a) => a.type === "mobility") ? "Mobility" : "Activity") : d.workout ? (d.workout.plan.coach?.kind === "introduction" ? "Intro" : d.workout.plan.coach?.kind === "conditioning" ? "Cond." : d.workout.index === 0 ? "Next" : "Plan") : d.paused ? "Paused" : "Rest"}</span><span class="calendar-completion" aria-label="${done ? "Completed" : "No completed activity"}">${done ? "✓" : ""}</span></button>`;
+      return `<button data-calendar-day="${d.date}" class="calendar-day ${d.workout ? "strength" : rides ? "cycling" : d.activities.length ? "activity" : "recovery"} ${done ? "completed" : ""} ${d.today ? "current-day" : ""} ${selectedDate === d.date ? "selected-day" : ""}" aria-pressed="${selectedDate === d.date}" aria-label="${d.date}: ${esc(d.label)}${d.activities.map((a) => ", " + activityLabel(a) + " " + a.status).join("")}"><small>${new Date(d.date + "T12:00:00Z").toLocaleDateString(undefined, { weekday: "short", timeZone: "UTC" })}</small><strong>${Number(d.date.slice(-2))}</strong><span class="calendar-label">${d.introDone ? "Intro" : d.sessions.some((x) => x.items.some((y) => y.actualSets > 0)) ? "Train" : d.activities.length ? (rides ? "Ride" : d.activities.some((a) => Y.isYin(a)) ? "Yin Yoga" : d.activities.some((a) => a.type === "mobility") ? "Mobility" : "Activity") : d.workout ? (d.workout.plan.coach?.kind === "introduction" ? "Intro" : d.workout.plan.coach?.kind === "conditioning" ? "Cond." : d.workout.index === 0 ? "Next" : "Plan") : d.paused ? "Paused" : "Rest"}</span><span class="calendar-completion" aria-label="${done ? "Completed" : "No completed activity"}">${done ? "✓" : ""}</span></button>`;
     })
     .join("")}</div></section>`;
 }
@@ -1427,12 +1428,62 @@ function recoverMobilityCheckpoint() {
 function mobilityRoutine() {
   return E.mobilityFor(state, { now: today() }).stages;
 }
+// The external player never reports completion back to this app. Only the
+// explicit actual-minutes form records a mobility activity through the journal.
+let yinMinutes = 20,
+  yinArea = "auto",
+  yinRecordedDate = "",
+  yinForm = {};
+function rememberYinInput(e) {
+  const key = {
+    "yin-actual-minutes": "minutes",
+    "yin-effort": "effort",
+    "yin-replaces": "replaces",
+    "yin-title": "title",
+    "yin-url": "url",
+    "yin-notes": "notes",
+  }[e.target.id];
+  if (key) yinForm[key] = key === "replaces" ? e.target.checked : e.target.value;
+}
+document.addEventListener("input", rememberYinInput);
+document.addEventListener("change", rememberYinInput);
+function activityLabel(a) {
+  return Y.isYin(a) ? "Yin Yoga" : C.TYPES[a.type] || a.type;
+}
+function yinPanel() {
+  const r = Y.recommend(state, { now: today(), minutes: yinMinutes, area: yinArea });
+  return `<details class="yin-yoga" id="yin-yoga"><summary>Yin Yoga with Matt</summary><div class="two"><label>Time available<select id="yin-minutes">${Y.MINUTES.map((n) => `<option value="${n}" ${yinMinutes === n ? "selected" : ""}>${n} minutes</option>`).join("")}</select></label><label>Focus<select id="yin-area">${Object.entries(
+    Y.AREAS,
+  )
+    .map(
+      ([key, name]) =>
+        `<option value="${key}" ${yinArea === key ? "selected" : ""}>${esc(name)}</option>`,
+    )
+    .join(
+      "",
+    )}</select></label></div><p><strong>${esc(r.focus)} · ${r.minutes} minutes</strong></p><p class="small muted">${esc(r.reason)}</p>${r.held.length ? '<p class="small warning">A movement is on pain hold. Do not use stretching to work through pain; review that hold before resuming it.</p>' : ""}<p class="small">Choose a video from Matt’s channel. This suggests a focus, not a specific reviewed class. Keep holds comfortable; shorten or skip any pose that hurts. Check the video for props before starting.</p><div class="buttonrow"><a class="button secondary" href="${esc(r.search)}" target="_blank" rel="noopener noreferrer">Find this focus on Matt’s channel</a><a class="text-button" href="${Y.CHANNEL}" target="_blank" rel="noopener noreferrer">Browse all Matt’s videos</a></div><p class="small muted">Videos need an internet connection. Yoga does not replace the warmup or cooldown of a strength workout.</p>${
+    yinRecordedDate === today()
+      ? '<p role="status" id="yin-recorded">Yin Yoga recorded. Your strength cycles are unchanged.</p>'
+      : `<details id="yin-report"><summary>Record what you did</summary><p class="small">Watching or opening a link records nothing. Enter the minutes you actually completed.</p><div class="two"><label>Actual minutes<input id="yin-actual-minutes" type="number" min="1" max="180" value="${esc(yinForm.minutes ?? yinMinutes)}"></label><label>How did it feel?<select id="yin-effort">${[
+          ["easy", "Easy / comfortable"],
+          ["moderate", "Moderate effort"],
+          ["hard", "Hard / fatiguing"],
+        ]
+          .map(
+            ([key, label]) =>
+              `<option value="${key}" ${(yinForm.effort || "easy") === key ? "selected" : ""}>${label}</option>`,
+          )
+          .join(
+            "",
+          )}</select></label></div><label class="yin-replace"><input id="yin-replaces" type="checkbox" ${yinForm.replaces !== false ? "checked" : ""}>Use instead of today’s strength workout</label><p class="small muted">Uncheck for extra mobility alongside training. Recovery follows the effort you record.</p><details><summary>Video and notes · optional</summary><label>Video title<input id="yin-title" maxlength="160" value="${esc(yinForm.title || "")}"></label><label>YouTube video link<input id="yin-url" type="url" value="${esc(yinForm.url || "")}" placeholder="https://www.youtube.com/watch?v=…"></label><label>How you felt / notes<textarea id="yin-notes" maxlength="1000">${esc(yinForm.notes || "")}</textarea></label></details><button class="button full" id="record-yin" ${draft || mobilityStartedAt ? "disabled" : ""}>Record Yin Yoga</button>${draft || mobilityStartedAt ? '<p class="small muted">Finish or cancel the active workout before recording yoga.</p>' : ""}<p id="yin-error" role="status"></p></details>`
+  }</details>`;
+}
 function mobilityPanel(timeBlocked = false) {
   const running = mobilityStartedAt > 0,
     routine = running && mobilityActiveRoutine ? mobilityActiveRoutine : mobilityRoutine(),
     duration = routine.reduce((n, x) => n + x.min, 0),
     time = (seconds) => (seconds % 60 === 0 ? seconds / 60 + " min" : seconds + " sec");
-  return `<details class="list-item" id="mobility-session" ${running || timeBlocked ? "open" : ""}><summary>Mobility & Movement · ${duration} minutes</summary><p class="small muted">Focus: ${esc(routine[0]?.focus || "Full body")}. Easy movement, then relaxed holds.</p><div class="mobility-movements">${routine.map((r, i) => `<div class="list-item compact-movement"><button class="movement-link" data-mobility-movement="${i}">${esc(r.title)}</button>: <strong>${time((r.min * 60) / (r.sides || 1))}${r.sides === 2 ? " / side" : ""}</strong></div>`).join("")}</div>${running ? `${mobilityPacing ? namedTimer(mobilityPacing, "data-mobility-clock", "Mobility") : `<p role="timer" id="mobility-clock">00:00 / ${formatTime(duration * 60)}</p>`}<button class="button full" id="finish-mobility">Record Mobility Session</button><button class="button secondary" id="cancel-mobility">Cancel</button>` : '<button class="button full mobility-start-button" id="start-mobility">Start Mobility Workout</button>'}</details>`;
+  return `<details class="list-item" id="mobility-session" ${running || timeBlocked ? "open" : ""}><summary>Mobility & Movement</summary>${yinPanel()}<h3>Guided mobility · ${duration} minutes</h3><p class="small muted">Focus: ${esc(routine[0]?.focus || "Full body")}. Easy movement, then relaxed holds.</p><div class="mobility-movements">${routine.map((r, i) => `<div class="list-item compact-movement"><button class="movement-link" data-mobility-movement="${i}">${esc(r.title)}</button>: <strong>${time((r.min * 60) / (r.sides || 1))}${r.sides === 2 ? " / side" : ""}</strong></div>`).join("")}</div>${running ? `${mobilityPacing ? namedTimer(mobilityPacing, "data-mobility-clock", "Mobility") : `<p role="timer" id="mobility-clock">00:00 / ${formatTime(duration * 60)}</p>`}<button class="button full" id="finish-mobility">Record Mobility Session</button><button class="button secondary" id="cancel-mobility">Cancel</button>` : '<button class="button full mobility-start-button" id="start-mobility">Start Mobility Workout</button>'}</details>`;
 }
 let mobilitySignalKey = "",
   mobilityStageIndex = -1,
@@ -2079,7 +2130,7 @@ function homeCalendarPreview() {
   const other = activities
     .map(
       (x) =>
-        `<p class="small muted">${esc(C.TYPES[x.type] || x.type)} · ${esc(x.duration)} min · ${esc(x.status)}</p>`,
+        `<p class="small muted">${esc(activityLabel(x))} · ${esc(x.duration)} min · ${esc(x.status)}</p>`,
     )
     .join("");
   const title =
@@ -2234,7 +2285,7 @@ function rotationEntries() {
             ? "Workout " + plan.coach.foundationPair
             : "Strength & skill"
         : activities.length
-          ? C.TYPES[activities[0].type] || "Activity"
+          ? activityLabel(activities[0])
           : "Rest",
     };
   });
@@ -2310,7 +2361,7 @@ function logSchedule() {
 function renderProgress() {
   const sessions = [...state.sessions].sort((a, b) => b.date.localeCompare(a.date));
   const activities = [...(state.activities || [])].sort((a, b) => b.date.localeCompare(a.date));
-  return `<section class="hero log-page-heading"><h1>Training Log</h1><button class="text-button log-help-link" data-atlas-node="teachings:reading-log">How to read this log</button></section>${correctionNotice ? `<p class="notice" role="status">${esc(correctionNotice)}</p>` : ""}${logSchedule()}${trainingDirection(true)}${introductionReport()}${movementProgress()}${savedComplexes()}${notebookHistoryTable(sessions)}${historyView ? `<section id="selected-history-workout" tabindex="-1">${renderHistory()}</section>` : ""}${activityEdit ? activityForm() : ""}${`<section class="card log-history-card"><details data-panel="other-history" ${panelState.get("other-history") ? "open" : ""}><summary>Other workouts logged <span>${activities.length}</span></summary><div class="history-table-wrap"><table class="history-table"><thead><tr><th>Date</th><th>Activity</th><th>Duration</th></tr></thead><tbody>${activities.map((a) => `<tr><td>${esc(a.date)}</td><td><button class="text-button" data-edit-activity="${esc(a.id)}">${esc(C.TYPES[a.type])}</button></td><td>${esc(a.duration)} min</td></tr>`).join("")}</tbody></table></div>${activities.length ? "" : '<p class="small muted">No other workouts logged yet.</p>'}</details></section>`}`;
+  return `<section class="hero log-page-heading"><h1>Training Log</h1><button class="text-button log-help-link" data-atlas-node="teachings:reading-log">How to read this log</button></section>${correctionNotice ? `<p class="notice" role="status">${esc(correctionNotice)}</p>` : ""}${logSchedule()}${trainingDirection(true)}${introductionReport()}${movementProgress()}${savedComplexes()}${notebookHistoryTable(sessions)}${historyView ? `<section id="selected-history-workout" tabindex="-1">${renderHistory()}</section>` : ""}${activityEdit ? activityForm() : ""}${`<section class="card log-history-card"><details data-panel="other-history" ${panelState.get("other-history") ? "open" : ""}><summary>Other workouts logged <span>${activities.length}</span></summary><div class="history-table-wrap"><table class="history-table"><thead><tr><th>Date</th><th>Activity</th><th>Duration</th></tr></thead><tbody>${activities.map((a) => `<tr><td>${esc(a.date)}</td><td><button class="text-button" data-edit-activity="${esc(a.id)}">${esc(activityLabel(a))}</button></td><td>${esc(a.duration)} min</td></tr>`).join("")}</tbody></table></div>${activities.length ? "" : '<p class="small muted">No other workouts logged yet.</p>'}</details></section>`}`;
 }
 // Keep only one overview category and one movement expanded at a time.
 document.addEventListener(
@@ -2922,6 +2973,8 @@ function render(preserveControls = true) {
           "search-full",
           "clear-source",
           "source-search",
+          "yin-minutes",
+          "yin-area",
           "import",
         ].includes(el.id) &&
         el.dataset.editActivity === undefined &&
@@ -2996,6 +3049,8 @@ function stopRuntimeSessionsAfterRestore() {
   finishPanel = false;
   historyView = null;
   introductionWorkoutOpen = false;
+  yinRecordedDate = "";
+  yinForm = {};
   historyEdit = null;
   correctionNotice = "";
   historyDateFrom = "";
@@ -3204,6 +3259,12 @@ document.addEventListener("input", (e) => {
       !fields.some((x) => x.dataset.simpleTimerSetting !== "sets" && Number(x.value) > 0);
 });
 document.addEventListener("change", (e) => {
+  if (["yin-minutes", "yin-area"].includes(e.target.id)) {
+    if (e.target.id === "yin-minutes") yinMinutes = Number(e.target.value);
+    else yinArea = e.target.value;
+    render();
+    return;
+  }
   if (
     ["today-minutes", "today-readiness", "settings-readiness", "train-timer-mode"].includes(
       e.target.id,
@@ -3273,6 +3334,34 @@ document.addEventListener("click", async (e) => {
       storageAccessRetrying = false;
       if (!storageWritable) render();
     });
+    return;
+  }
+  if (b.id === "record-yin") {
+    try {
+      if (draft || mobilityStartedAt) throw Error("Finish or cancel the active workout first");
+      if (yinRecordedDate === today()) return;
+      const r = Y.recommend(state, { now: today(), minutes: yinMinutes, area: yinArea });
+      const value = Y.activity({
+        id: "a" + newIdentity(),
+        date: today(),
+        minutes: Number($("#yin-actual-minutes").value),
+        effort: $("#yin-effort").value,
+        replacesStrength: $("#yin-replaces").checked,
+        area: r.key,
+        title: $("#yin-title").value,
+        url: $("#yin-url").value,
+        notes: $("#yin-notes").value,
+      });
+      const next = C.activity(state, value);
+      E.validateBackup(next);
+      if (!persistTraining(next, draft)) return;
+      state = next;
+      yinRecordedDate = today();
+      yinForm = {};
+      render();
+    } catch (error) {
+      $("#yin-error").textContent = error.message;
+    }
     return;
   }
   if (b.id === "start-mobility") {
@@ -4744,6 +4833,8 @@ document.addEventListener("click", async (e) => {
     if (!persistTraining(next, null)) return;
     state = next;
     introductionWorkoutOpen = false;
+    yinRecordedDate = "";
+    yinForm = {};
     draft = null;
     todayMinutes = state.defaultMinutes;
     simpleTimer = {

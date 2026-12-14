@@ -988,3 +988,10 @@ details.preparation .prep-exercise .rx,details.preparation .prep-exercise .rx *{
 .introduction-pairings li{margin:7px 0}
 .introduction-choices{display:grid;grid-template-columns:1fr;gap:8px;margin-top:14px}
 #introduction-settings .introduction-choices>.button:last-child{background:#ffad5c;border-color:#ffad5c;color:#251708}
+
+/* External yoga is a mobility choice, sharing compact forms and modality-neutral colors. */
+.yin-yoga{margin:8px 0 14px;padding:10px;border:1px solid #829daf;border-radius:8px;background:#192932}
+.yin-yoga>summary{color:#b6dce6;min-height:32px}.yin-yoga label{display:block;font-size:12px;margin:8px 0}
+.yin-yoga .buttonrow a{font-size:12px;text-decoration:none;text-align:center;white-space:normal}
+.yin-yoga .yin-replace{display:flex;align-items:center;gap:8px}.yin-yoga .yin-replace input{flex:none}
+.yin-yoga #yin-error{color:#ffb4aa}

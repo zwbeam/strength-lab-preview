@@ -1,5 +1,15 @@
 # Strength Lab — governing product direction
 
+## Optional Yin Yoga mobility
+
+Offer Matt's channel as an external mobility option without replacing the existing
+routine or strength preparation. Use actual completed training and available time
+for transparent focus guidance. Log actual minutes only, with an explicit choice
+between replacing today's opportunity and extra mobility. Retain fatigue recovery,
+pain holds, history and backup compatibility; no strength or component progression.
+Only recommend an individual video after its relevant details are verified. Until
+then, present channel navigation and focus guidance honestly as such. See docs/YIN-YOGA.md.
+
 ## December 8 — learning introduction
 
 The introduction is an orange, initially closed box at the top of Settings.

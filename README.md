@@ -18,6 +18,8 @@ Single and double kettlebells and clubs are the primary tools. Simple stationary
 
 To start the introduction on an existing installation, open **Settings → Learn and Establish Starting Weights → Yeah, let’s start here**. Alternatively choose **I’ll fill them in manually** to open **KB Fundamentals** and **Club Fundamentals** directly. Review each movement lesson, record short easy practice sets and feedback, and explicitly accept the starting-point review after six visits. Unfamiliar movements can remain unloaded practice. History is preserved; the introductory schedule and trial rules are app adaptations, not a strength test or a universal Wildman protocol.
 
+**Yin Yoga:** Train → Mobility & Movement includes [Yin Yoga with Matt](https://www.youtube.com/c/YinYogawithMatt), with time/focus guidance and actual-minute logging. Individual videos are not yet reviewed; the current option links to the channel rather than inventing specific class recommendations. See [scope and logging](docs/YIN-YOGA.md).
+
 ## Current status
 
 The core engine and interface are implemented and under regression testing. Real-phone use and physical workout acceptance are still important: automated tests cannot assess technique, diagnose pain, or prove every future prescription is correct.
@@ -32,6 +34,7 @@ The app is a static website: the browser loads ordinary HTML, CSS and JavaScript
 | --- | --- |
 | `index.html` | Opens the app and loads the modules in dependency order. |
 | `app.js` | Connects the four tabs, user actions, workout execution and saving. Start here for screen behavior. |
+| `yin-yoga.js` | Suggests a mobility focus from completed training and prepares explicit yoga activity records; video review limits are documented in `docs/YIN-YOGA.md`. |
 | `introduction.js` | Schedules six learning visits, validates practice feedback and suggests provisional starting loads without awarding progression. |
 | `coach.js` | Chooses the next useful workout from preferences, equipment, recovery and completed history. |
 | `engine.js` | Defines movements and their programming methods; computes earned cycle state, prescriptions and validation. |

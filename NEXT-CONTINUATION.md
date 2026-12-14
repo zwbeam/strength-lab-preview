@@ -1,3 +1,18 @@
+## Yin Yoga mobility option — video access still required
+
+Added a Yin Yoga with Matt option inside Mobility & Movement, preserving the
+existing guided 20-minute routine. Time/area selectors use seven-day actual-work
+exposure; only explicit actual-minute reporting records a normal mobility activity.
+Replacement versus extra mobility is explicit; fatigue recovery, pain holds,
+calendar, Log, backup and offline history retain existing rules. No strength credit
+or data migration. See docs/YIN-YOGA.md and yin-yoga.js.
+
+Important remaining scope: YouTube CONNECT requests are blocked with 403; the
+network-grant confirmation did not complete. No video was reviewed and no specific
+video is recommended. Current links browse/search the user-provided channel and
+suggest only focus/time. `reviewedVideos` must remain empty until actual source
+verification. Do not describe the specific-video shortlist as finished.
+
 ## Intro workout preview
 
 Train labels queued visits “Intro Workout Session N/6” and uses the standard

@@ -11,6 +11,7 @@ on:
       - source-index.json
       - training-settings.js
       - engine.js
+      - yin-yoga.js
       - coach.js
       - introduction.js
       - complexes.js
@@ -47,6 +48,7 @@ on:
       - source-index.json
       - training-settings.js
       - engine.js
+      - yin-yoga.js
       - coach.js
       - introduction.js
       - complexes.js
@@ -89,6 +91,7 @@ jobs:
           node --check app.js
           node --check training-settings.js
           node --check engine.js
+          node --check yin-yoga.js
           node --check coach.js
           node --check introduction.js
           node --check complexes.js
@@ -260,6 +263,7 @@ jobs:
           node tests/preparation-engine.js
           node tests/preparation-year-replay.js
           node tests/mobility-engine.js
+          node tests/yin-yoga.js
           node scripts/build-training-atlas.cjs --check
           node tests/training-atlas.js
           node tests/load-evidence.js
@@ -404,6 +408,7 @@ jobs:
           node tests/browser-shared-history.cjs
           node tests/browser-focused-preparation.cjs
           node tests/browser-mobility-engine.cjs
+          node tests/browser-yin-yoga.cjs
           node tests/browser-training-atlas.cjs
           node tests/browser-training-log.cjs
           node tests/generate-demo-backup.cjs strength-lab-engine-demo-backup.json
