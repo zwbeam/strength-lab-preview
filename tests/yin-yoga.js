@@ -107,3 +107,16 @@ assert.equal(
   "Hard reported mobility still calls for recovery",
 );
 console.log("PASS yoga preserves unresolved pain holds and reported fatigue recovery");
+const varied = Y.recommend({ ...s, sessions: [record("press"), record("squat")] }, o);
+assert.ok(varied.searches.some((x) => x.focus === Y.AREAS.shoulders));
+assert.ok(varied.searches.some((x) => x.focus === Y.AREAS.hips));
+assert.ok(varied.searches.some((x) => x.focus === Y.AREAS.full));
+for (const search of varied.searches) {
+  const url = new URL(search.url);
+  assert.equal(url.pathname, "/results");
+  assert.equal(url.searchParams.get("search_query"), search.query);
+  assert.match(search.query, /"Yin Yoga with Matt"/);
+}
+console.log(
+  "PASS relevant multi-area search suggestions use actual YouTube search queries, not channel filter links",
+);

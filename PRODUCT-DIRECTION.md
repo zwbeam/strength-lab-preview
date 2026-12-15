@@ -2,9 +2,11 @@
 
 ## Optional Yin Yoga mobility
 
-Offer Matt's channel as an external mobility option without replacing the existing
-routine or strength preparation. Use actual completed training and available time
-for transparent focus guidance. Log actual minutes only, with an explicit choice
+Offer guided mobility, Yin Yoga with Matt and Alternative Activities as three
+matching sibling Train dropdowns. Preserve the existing routine and strength
+preparation. Use actual completed training for concise suggested areas. Remove
+video time/focus pickers; present honest YouTube keyword-search links and channel
+navigation instead of claiming filtered or reviewed class results. Log actual minutes only, with an explicit choice
 between replacing today's opportunity and extra mobility. Retain fatigue recovery,
 pain holds, history and backup compatibility; no strength or component progression.
 Only recommend an individual video after its relevant details are verified. Until

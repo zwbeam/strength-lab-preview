@@ -48,25 +48,40 @@
               .join(", ") +
             (exposure.movementIds.length > 3 ? " and other movements" : "") +
             ". This suggests an area to explore, not a diagnosis of tightness.";
-    const query =
-      minutes +
-      " minute " +
-      (key === "full"
-        ? "full body"
-        : key === "hips"
-          ? "hips legs"
-          : key === "shoulders"
-            ? "shoulders upper back"
-            : key === "forearms"
-              ? "wrists forearms"
-              : "back spine");
+    // Use actual YouTube search URLs. Legacy channel search URLs may redirect
+    // to a channel homepage and silently drop filters. These links are not results.
+    const searchKeys = [
+      ...new Set([
+        key,
+        ...Object.keys(exposure.scores)
+          .filter((k) => exposure.scores[k] > 0)
+          .sort((a, b) => exposure.scores[b] - exposure.scores[a])
+          .slice(0, 2),
+        "full",
+      ]),
+    ].slice(0, 3);
+    const terms = {
+      full: "gentle full body",
+      hips: "hips legs",
+      shoulders: "shoulders upper back",
+      forearms: "wrists forearms",
+      back: "back spine",
+    };
+    const searches = searchKeys.map((k) => ({
+      focus: AREAS[k],
+      query: '"Yin Yoga with Matt" ' + terms[k],
+      url:
+        "https://www.youtube.com/results?search_query=" +
+        encodeURIComponent('"Yin Yoga with Matt" ' + terms[k]),
+    }));
     return {
       key,
       focus: AREAS[key],
       minutes,
       reason,
       channel: CHANNEL,
-      search: CHANNEL + "/search?query=" + encodeURIComponent(query),
+      search: searches[0].url,
+      searches,
       held,
       reviewedVideos: [],
     };
@@ -118,7 +133,7 @@
     const link = videoUrl(url);
     const text = [
       "Yin Yoga with Matt.",
-      "Focus: " + AREAS[area] + ".",
+      "Suggested focus: " + AREAS[area] + ".",
       title.trim() ? "Video: " + title.trim() + "." : "",
       link,
       notes.trim(),

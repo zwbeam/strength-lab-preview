@@ -18,7 +18,7 @@ Single and double kettlebells and clubs are the primary tools. Simple stationary
 
 To start the introduction on an existing installation, open **Settings → Learn and Establish Starting Weights → Yeah, let’s start here**. Alternatively choose **I’ll fill them in manually** to open **KB Fundamentals** and **Club Fundamentals** directly. Review each movement lesson, record short easy practice sets and feedback, and explicitly accept the starting-point review after six visits. Unfamiliar movements can remain unloaded practice. History is preserved; the introductory schedule and trial rules are app adaptations, not a strength test or a universal Wildman protocol.
 
-**Yin Yoga:** Train → Mobility & Movement includes [Yin Yoga with Matt](https://www.youtube.com/c/YinYogawithMatt), with time/focus guidance and actual-minute logging. Individual videos are not yet reviewed; the current option links to the channel rather than inventing specific class recommendations. See [scope and logging](docs/YIN-YOGA.md).
+**Yin Yoga:** Train has separate Mobility, Yin Yoga and Alternative Activities dropdowns. Yin Yoga links to [Yin Yoga with Matt](https://www.youtube.com/c/YinYogawithMatt), with recent-training suggestions, YouTube keyword searches and actual-minute logging. Individual videos are not yet reviewed; the current option provides keyword searches and channel navigation, not reviewed class recommendations. See [scope and logging](docs/YIN-YOGA.md).
 
 ## Current status
 

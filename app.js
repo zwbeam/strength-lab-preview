@@ -1317,7 +1317,7 @@ function activityForm() {
     restNextDay: false,
   };
   const recovery = a.restNextDay === undefined ? "auto" : a.restNextDay ? "rest" : "schedule";
-  return `<details class="card" id="activity-form" ${activityEdit ? "open" : ""}><summary>${activityEdit ? "Edit activity" : "Record alternative activity"}</summary><div class="two"><label>Activity<select id="activity-type">${Object.entries(
+  return `<details class="card ${record ? "train-recovery-option activity-option" : ""}" id="activity-form" ${activityEdit ? "open" : ""}><summary>${activityEdit ? "Edit activity" : "Alternative Activities"}</summary><div class="two"><label>Activity<select id="activity-type">${Object.entries(
     C.TYPES,
   )
     .filter(([id]) => id !== "mobility" || a.type === "mobility")
@@ -1430,9 +1430,7 @@ function mobilityRoutine() {
 }
 // The external player never reports completion back to this app. Only the
 // explicit actual-minutes form records a mobility activity through the journal.
-let yinMinutes = 20,
-  yinArea = "auto",
-  yinRecordedDate = "",
+let yinRecordedDate = "",
   yinForm = {};
 function rememberYinInput(e) {
   const key = {
@@ -1451,20 +1449,11 @@ function activityLabel(a) {
   return Y.isYin(a) ? "Yin Yoga" : C.TYPES[a.type] || a.type;
 }
 function yinPanel() {
-  const r = Y.recommend(state, { now: today(), minutes: yinMinutes, area: yinArea });
-  return `<details class="yin-yoga" id="yin-yoga"><summary>Yin Yoga with Matt</summary><div class="two"><label>Time available<select id="yin-minutes">${Y.MINUTES.map((n) => `<option value="${n}" ${yinMinutes === n ? "selected" : ""}>${n} minutes</option>`).join("")}</select></label><label>Focus<select id="yin-area">${Object.entries(
-    Y.AREAS,
-  )
-    .map(
-      ([key, name]) =>
-        `<option value="${key}" ${yinArea === key ? "selected" : ""}>${esc(name)}</option>`,
-    )
-    .join(
-      "",
-    )}</select></label></div><p><strong>${esc(r.focus)} · ${r.minutes} minutes</strong></p><p class="small muted">${esc(r.reason)}</p>${r.held.length ? '<p class="small warning">A movement is on pain hold. Do not use stretching to work through pain; review that hold before resuming it.</p>' : ""}<p class="small">Choose a video from Matt’s channel. This suggests a focus, not a specific reviewed class. Keep holds comfortable; shorten or skip any pose that hurts. Check the video for props before starting.</p><div class="buttonrow"><a class="button secondary" href="${esc(r.search)}" target="_blank" rel="noopener noreferrer">Find this focus on Matt’s channel</a><a class="text-button" href="${Y.CHANNEL}" target="_blank" rel="noopener noreferrer">Browse all Matt’s videos</a></div><p class="small muted">Videos need an internet connection. Yoga does not replace the warmup or cooldown of a strength workout.</p>${
+  const r = Y.recommend(state, { now: today() });
+  return `<details class="card train-recovery-option yin-yoga" id="yin-yoga"><summary>Yin Yoga with Matt</summary><p><strong>Consider ${esc(r.focus.toLowerCase())}</strong></p><p class="small muted">${esc(r.reason)}</p>${r.held.length ? '<p class="small warning">A movement is on pain hold. Do not use stretching to work through pain; review that hold before resuming it.</p>' : ""}<p class="small">Try these YouTube searches. These are search links, not reviewed video recommendations; check that a result is from Matt and suits your available time.</p><div class="yin-searches">${r.searches.map((search) => `<a class="button secondary" href="${esc(search.url)}" target="_blank" rel="noopener noreferrer">Search: ${esc(search.focus)}</a>`).join("")}</div><p><a class="text-button" href="${Y.CHANNEL}" target="_blank" rel="noopener noreferrer">Browse Matt’s channel</a></p><p class="small muted">Keep holds comfortable and check the video for props. Videos need internet; yoga does not replace a strength workout’s warmup or cooldown.</p>${
     yinRecordedDate === today()
       ? '<p role="status" id="yin-recorded">Yin Yoga recorded. Your strength cycles are unchanged.</p>'
-      : `<details id="yin-report"><summary>Record what you did</summary><p class="small">Watching or opening a link records nothing. Enter the minutes you actually completed.</p><div class="two"><label>Actual minutes<input id="yin-actual-minutes" type="number" min="1" max="180" value="${esc(yinForm.minutes ?? yinMinutes)}"></label><label>How did it feel?<select id="yin-effort">${[
+      : `<details id="yin-report"><summary>Record what you did</summary><p class="small">Watching or opening a link records nothing. Enter the minutes you actually completed.</p><div class="two"><label>Actual minutes<input id="yin-actual-minutes" type="number" min="1" max="180" value="${esc(yinForm.minutes ?? "")}"></label><label>How did it feel?<select id="yin-effort">${[
           ["easy", "Easy / comfortable"],
           ["moderate", "Moderate effort"],
           ["hard", "Hard / fatiguing"],
@@ -1483,7 +1472,7 @@ function mobilityPanel(timeBlocked = false) {
     routine = running && mobilityActiveRoutine ? mobilityActiveRoutine : mobilityRoutine(),
     duration = routine.reduce((n, x) => n + x.min, 0),
     time = (seconds) => (seconds % 60 === 0 ? seconds / 60 + " min" : seconds + " sec");
-  return `<details class="list-item" id="mobility-session" ${running || timeBlocked ? "open" : ""}><summary>Mobility & Movement</summary>${yinPanel()}<h3>Guided mobility · ${duration} minutes</h3><p class="small muted">Focus: ${esc(routine[0]?.focus || "Full body")}. Easy movement, then relaxed holds.</p><div class="mobility-movements">${routine.map((r, i) => `<div class="list-item compact-movement"><button class="movement-link" data-mobility-movement="${i}">${esc(r.title)}</button>: <strong>${time((r.min * 60) / (r.sides || 1))}${r.sides === 2 ? " / side" : ""}</strong></div>`).join("")}</div>${running ? `${mobilityPacing ? namedTimer(mobilityPacing, "data-mobility-clock", "Mobility") : `<p role="timer" id="mobility-clock">00:00 / ${formatTime(duration * 60)}</p>`}<button class="button full" id="finish-mobility">Record Mobility Session</button><button class="button secondary" id="cancel-mobility">Cancel</button>` : '<button class="button full mobility-start-button" id="start-mobility">Start Mobility Workout</button>'}</details>`;
+  return `<details class="card train-recovery-option mobility-option" id="mobility-session" ${running || timeBlocked ? "open" : ""}><summary>Mobility · 20 min</summary><h3>Guided mobility · ${duration} minutes</h3><p class="small muted">Focus: ${esc(routine[0]?.focus || "Full body")}. Easy movement, then relaxed holds.</p><div class="mobility-movements">${routine.map((r, i) => `<div class="list-item compact-movement"><button class="movement-link" data-mobility-movement="${i}">${esc(r.title)}</button>: <strong>${time((r.min * 60) / (r.sides || 1))}${r.sides === 2 ? " / side" : ""}</strong></div>`).join("")}</div>${running ? `${mobilityPacing ? namedTimer(mobilityPacing, "data-mobility-clock", "Mobility") : `<p role="timer" id="mobility-clock">00:00 / ${formatTime(duration * 60)}</p>`}<button class="button full" id="finish-mobility">Record Mobility Session</button><button class="button secondary" id="cancel-mobility">Cancel</button>` : '<button class="button full mobility-start-button" id="start-mobility">Start Mobility Workout</button>'}</details>`;
 }
 let mobilitySignalKey = "",
   mobilityStageIndex = -1,
@@ -1829,7 +1818,7 @@ function introductionOverview() {
   const tasks = I.tasks(state, Math.min(n, 5));
   const hasEquipment = tasks.some((t) => E.availableWorkingLoads(state, t.id).length);
   const started = state.introduction.trials.some((t) => t.session === n);
-  return `<section class="hero"><h1>Train</h1></section><div id="introduction-next"><section class="selected-workout" id="selected-workout"><h2>${complete ? "Review starting weights" : `Intro Workout Session ${n + 1}/6`}</h2><p>${complete ? "Six sessions completed" : esc(next?.date || "Training paused")}</p><p class="small muted">Learn and establish starting weights</p>${!complete ? `${prepSection(plan, "warmup")}<div class="introduction-movements">${tasks.map((t) => `<div class="list-item">${movementLink(t.id)}<p class="rx">${t.id === "getup" ? "1 easy rep" : "3 easy reps"}${E.MOVES[t.id].side === 2 ? " per side" : ""} · establish weight during practice</p></div>`).join("")}</div>${prepSection(plan, "cooldown")}` : ""}<button class="button full" id="intro-open" ${ready && (hasEquipment || complete) ? "" : "disabled"}>${complete ? "Review starting weights" : started ? "Continue introduction workout" : "Start introduction workout"}</button>${!hasEquipment && !complete ? '<p>First add your equipment in Settings.</p><button class="text-button" id="intro-setup">Set up equipment</button>' : !ready ? '<p class="small muted">Your next practice stays queued while you recover.</p>' : ""}<button class="text-button" id="intro-calendar">View introduction calendar</button></section></div>${mobilityPanel()}${activityForm()}`;
+  return `<section class="hero"><h1>Train</h1></section><div id="introduction-next"><section class="selected-workout" id="selected-workout"><h2>${complete ? "Review starting weights" : `Intro Workout Session ${n + 1}/6`}</h2><p>${complete ? "Six sessions completed" : esc(next?.date || "Training paused")}</p><p class="small muted">Learn and establish starting weights</p>${!complete ? `${prepSection(plan, "warmup")}<div class="introduction-movements">${tasks.map((t) => `<div class="list-item">${movementLink(t.id)}<p class="rx">${t.id === "getup" ? "1 easy rep" : "3 easy reps"}${E.MOVES[t.id].side === 2 ? " per side" : ""} · establish weight during practice</p></div>`).join("")}</div>${prepSection(plan, "cooldown")}` : ""}<button class="button full" id="intro-open" ${ready && (hasEquipment || complete) ? "" : "disabled"}>${complete ? "Review starting weights" : started ? "Continue introduction workout" : "Start introduction workout"}</button>${!hasEquipment && !complete ? '<p>First add your equipment in Settings.</p><button class="text-button" id="intro-setup">Set up equipment</button>' : !ready ? '<p class="small muted">Your next practice stays queued while you recover.</p>' : ""}<button class="text-button" id="intro-calendar">View introduction calendar</button></section></div>${mobilityPanel()}${yinPanel()}${activityForm()}`;
 }
 function introductionSettings() {
   const i = state.introduction,
@@ -1959,7 +1948,7 @@ function renderToday() {
     )
     .join(
       "",
-    )}${!p.restDay && !p.paused ? developmentOpportunity() : ""}${focusedLoadReviews()}${focusedStartingLoads(!p.items.length && !p.restDay && !p.paused)}${mobilityPanel()}${correctionNotice?.startsWith("Activity saved") ? `<p class="small" role="status">${esc(correctionNotice)}</p>` : ""}${activityForm()}`;
+    )}${!p.restDay && !p.paused ? developmentOpportunity() : ""}${focusedLoadReviews()}${focusedStartingLoads(!p.items.length && !p.restDay && !p.paused)}${mobilityPanel()}${yinPanel()}${correctionNotice?.startsWith("Activity saved") ? `<p class="small" role="status">${esc(correctionNotice)}</p>` : ""}${activityForm()}`;
 }
 
 function setEditor(rx, item, i, history = false) {
@@ -2973,8 +2962,6 @@ function render(preserveControls = true) {
           "search-full",
           "clear-source",
           "source-search",
-          "yin-minutes",
-          "yin-area",
           "import",
         ].includes(el.id) &&
         el.dataset.editActivity === undefined &&
@@ -3259,12 +3246,6 @@ document.addEventListener("input", (e) => {
       !fields.some((x) => x.dataset.simpleTimerSetting !== "sets" && Number(x.value) > 0);
 });
 document.addEventListener("change", (e) => {
-  if (["yin-minutes", "yin-area"].includes(e.target.id)) {
-    if (e.target.id === "yin-minutes") yinMinutes = Number(e.target.value);
-    else yinArea = e.target.value;
-    render();
-    return;
-  }
   if (
     ["today-minutes", "today-readiness", "settings-readiness", "train-timer-mode"].includes(
       e.target.id,
@@ -3340,7 +3321,7 @@ document.addEventListener("click", async (e) => {
     try {
       if (draft || mobilityStartedAt) throw Error("Finish or cancel the active workout first");
       if (yinRecordedDate === today()) return;
-      const r = Y.recommend(state, { now: today(), minutes: yinMinutes, area: yinArea });
+      const r = Y.recommend(state, { now: today() });
       const value = Y.activity({
         id: "a" + newIdentity(),
         date: today(),

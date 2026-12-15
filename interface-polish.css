@@ -990,8 +990,16 @@ details.preparation .prep-exercise .rx,details.preparation .prep-exercise .rx *{
 #introduction-settings .introduction-choices>.button:last-child{background:#ffad5c;border-color:#ffad5c;color:#251708}
 
 /* External yoga is a mobility choice, sharing compact forms and modality-neutral colors. */
-.yin-yoga{margin:8px 0 14px;padding:10px;border:1px solid #829daf;border-radius:8px;background:#192932}
+
 .yin-yoga>summary{color:#b6dce6;min-height:32px}.yin-yoga label{display:block;font-size:12px;margin:8px 0}
 .yin-yoga .buttonrow a{font-size:12px;text-decoration:none;text-align:center;white-space:normal}
 .yin-yoga .yin-replace{display:flex;align-items:center;gap:8px}.yin-yoga .yin-replace input{flex:none}
 .yin-yoga #yin-error{color:#ffb4aa}
+
+/* Three equal Train choices: movement, yoga and other activity. */
+#app>.train-recovery-option{box-sizing:border-box;margin:10px 0;padding:12px 14px;border:1px solid color-mix(in srgb,var(--recovery-accent) 55%,#34484e);border-left:3px solid var(--recovery-accent);border-radius:8px;background:var(--recovery-background)}
+#app>.train-recovery-option>summary{min-height:30px;padding:0;font-size:14px;line-height:1.4;font-weight:750;color:var(--recovery-accent);display:list-item}
+.mobility-option{--recovery-accent:#8ad7b1;--recovery-background:#192e29}
+.yin-yoga{--recovery-accent:#c0b1ef;--recovery-background:#252638}
+.activity-option{--recovery-accent:#e9c17d;--recovery-background:#30291d}
+.yin-searches{display:grid;gap:8px;margin:10px 0}.yin-searches a{font-size:12px;text-decoration:none;text-align:left}

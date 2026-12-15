@@ -18,7 +18,7 @@ const assert = require("node:assert/strict"),
       assert.equal(await p.locator("#pause-training").count(), 0);
       assert.equal(
         await p.locator("#activity-form > summary").innerText(),
-        "Record alternative activity",
+        "Alternative Activities",
       );
       assert.equal(await p.locator("#activity-form").evaluate((x) => x.open), false);
       const before = await p.evaluate(() =>
